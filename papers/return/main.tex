@@ -1,0 +1,3921 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,microtype}
+\usepackage[inner=29mm,outer=27mm,top=27mm,bottom=27mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr,booktabs}
+\definecolor{ink}{RGB}{21,63,84}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,bookmarksnumbered=true]{hyperref}
+\usepackage{bookmark}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\dd}{\mathrm d}
+\setlength{\emergencystretch}{2em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Shared area and the return of a quantum record}
+\fancyhead[R]{\small\color{ink}SAQG\quad 15 December 2026}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\hypersetup{pdftitle={Shared area and the return of a quantum record},pdfauthor={York Quantum Geometry Project}}
+\title{Shared area and the return of a quantum record\\[5pt]
+\large A common gravitational calibration and a conditional exterior channel}
+\author{York Quantum Geometry Project}
+\date{15 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A massive particle displaces the geometry of an occupied radiation
+experiment at the order of its quantum fluctuations. In a specified
+material-frame quantization the curvature of six area readings
+and the lost symplectic area of a tensor wave measure the same
+coupling. The comparison uses the ordered packet limit on a
+regular branch. Active gravitational mass alone cannot return
+a qubit carried by equal-energy states. We therefore follow the
+noncommuting record. A radial tension can slow an outgoing
+signal and its gravitational backreaction together. We give an
+exact characteristic construction in spherical symmetry and
+identify the negative flux required for reopening. We also
+construct recoil-closed radiation codes attaining the leading
+single-channel duration bound and determine its logarithmic
+correction. The causal continuation and its quantum energy
+supply are separate physical tests. In particular an isometry
+of internal states alone cannot establish evaporation.
+\end{abstract}
+\setcounter{tocdepth}{1}
+\tableofcontents
+\clearpage
+\section{One physical comparison at a cut}\label{sec:law}
+
+In the shared-area model \cite{baseline} a particle has to do three things with one momentum. It determines
+its own speed relative to the rods, it deflects the rods and the
+surfaces they locate, and it supplies the fluctuations required for
+unitary evolution of a gravitational wave. These are distinguishable
+operations. In particular an independently specified Gaussian force
+can imitate a symmetrized stress correlation without carrying the
+required commutator.
+
+\paragraph{Working hypothesis.}
+Take the physical carrier of geometry to be the two sides of an
+oriented area on which a continuation of the matter and the normal
+frame has to be specified. A deformation costs the work of changing
+the common embedding. A change of the contraction of the ends costs
+the difference of their proper energies. Use \emph{one} constrained
+generator for this work. Its derivatives with respect to the metric
+and material labels define stress and clock rate. When a continuation
+ends the same operator that changes its mass must transfer its record
+to the remaining fields. The first part can be tested within an
+existing regular branch of shared-area quantum gravity (SAQG).
+The last part is a new choice of dynamics.
+
+\subsection{Kinematic reduction and normalization}
+
+Six squared areas measure the quadratic form
+$C(\nu,\nu)=(\det q)\nu^\top q^{-1}\nu$ on spatial covectors.
+Use the three material coordinate covectors and their three pair
+sums. With $C>0$,
+\[
+ q=(\det C)^{1/2} C^{-1},\qquad \sqrt{\det q}=(\det C)^{1/4}.
+\]
+Thus a spatial volume and the angles in the spatial stress tensor
+are functions of the same shape. In the classical regular chart the
+cotangent lift of this change of variables gives the momenta. With
+the future convention $K_{ij}=\tfrac12{\cal L}_n q_{ij}$, the
+trace term of the ADM potential is
+$T_Y\,\mathrm dV=\mathrm d(T_YV)-V\,\mathrm dT_Y$,
+$T_Y=-2M_4^2 K/3$, $M_4^2=(8\pi G)^{-1}$. Hence $+V$ generates
+increasing York time after the exact differential is removed.
+This fixes a sign that affects both the recoil and the interaction
+phase. The three rods have positive stiffness and the optional
+fourth scalar rolls on the laboratory interval. They are included
+in the stress. The interval is one of ordinary, regular constant
+mean curvature (CMC) time of one sign. A monotone change of parameter
+is allowed. The physical sine modification of the clock in Part VIII
+of the baseline is excluded here, in view of the remote tidal
+response in the later interference test \cite{delta}.
+
+At an actual two-surface take the normal angle to be a relative
+Lorentz boost $\eta$. The Einstein corner contribution in the
+polarization with fixed boost is
+$\Theta_{\partial}=A\,\mathrm d\eta/(8\pi G)$, up to orientation
+and an exact variation \cite{corner,edges}. On gluing, equal
+induced areas and opposite oriented charges cancel the common
+frame variation. We keep a relative boost for a physically
+marked cut. This is a boundary polarization of the gravitational
+action. Adding another independent copy of its area to the CMC
+volume would charge the same motion twice. The local normalization
+gives
+\begin{equation}
+ B_A=\frac{A}{8\pi G},\qquad
+ \delta E_{\rm boost}=\kappa\,\delta B_A,\qquad
+ \delta S_{\rm rev}=2\pi\,\delta B_A .
+ \label{eq:boost}
+\end{equation}
+The middle equation is a work variation at fixed instantaneous
+boost rate $\kappa=\dot\eta$ relative to the exterior time. The
+last equality uses a smooth reversible thermal comparison of
+period $2\pi$ in imaginary boost. It is a hypothesis about the
+state. For a varying rate integrate the one-form $\kappa\,dB_A$,
+rather than assigning energy $\kappa B_A$. In the nonrotating
+vacuum comparison $A=16\pi G^2 M^2$,
+$\kappa=1/(4GM)$, and indeed $\kappa\,dB_A=dM$.
+Throughout the black-hole calculation $c=\hbar=k_B=1$.
+
+The contraction space of $n$ fundamental and $n$ dual ends is
+\[
+ {\cal C}_n=\operatorname{Inv}_{SU(N)}
+       [(\mathbb C^N\otimes\overline{\mathbb C^N})^{\otimes n}],
+ \qquad D_n=\int_{SU(N)}|\tr U|^{2n}\,dU .
+\]
+The identity follows by Haar projection. It counts the span of
+the contractions with their actual overlap, not the number of
+permutations. Near a center element write $U=z\exp(iX)$ with
+$X$ traceless Hermitian. Then
+$|\tr U|^2=N^2-N\tr X^2+O(|X|^4)$. The complement of small
+center neighborhoods is exponentially suppressed. In fixed
+$N\ge2$ this gives
+\begin{equation}
+ D_n=c_N N^{2n} n^{-\alpha}(1+O(n^{-1})),\qquad
+ \alpha=(N^2-1)/2,\quad c_N>0 .
+ \label{eq:count}
+\end{equation}
+The expansion continues in integer inverse powers by smooth
+Laplace expansion. Matching the extensive term with
+(\ref{eq:boost}) for $A_n=2na_c$ gives $a_c=4G\log N$.
+This requires that the accessible degeneracy grows precisely
+as the contraction space, with no additional extensive factor.
+For $N=3$ the determinant junction of the baseline is available.
+Its orientation index is distinct from the three spatial axes.
+
+There is a useful independent normalization check. On a bundle
+of affine null generators take $A=\det J$ for the optical Jacobi
+matrix $J$. The free comparison of two drifting transverse
+vectors contributes $2\det J'$ to $A''$. If the entire increment
+of the boost charge pays the null matter work with entropy
+$s_{\rm cell}=2\log N$ per pair, the measured recoil law of
+Appendix H of the baseline is
+\[
+ A''-2\det J'=-(4\pi a_c/s_{\rm cell}) A\,T_{LL}
+            =-8\pi G A\,T_{LL}.
+\]
+The optical identity makes the left side $-A\,{\rm Ric}_{LL}$.
+Null contractions for all directions and conservation then
+give the Einstein equation up to the cosmological constant.
+The full recoil postulate is essential. The identity alone fixes
+no gravitational coupling. We use the Einstein representative
+and the short-wave lower-work selection of the December notes
+as input. This check shows precisely where the same constant
+enters the clock and the material source.
+
+\subsection{A choice of quantum Hamiltonian}
+
+Here and below the labels ABP, ABQ, ABR, ABN, ABX, ABY and
+AHA--AHD refer to the specific research notes listed in the
+source guide \cite{delta}. We select the WF/WL material-frame
+version with the XA massless projection and the ABP positive
+resolvent ordering. This fixes one theory for the following
+comparison. In particular, separating all normal states with
+the earlier area instrument is not an assumption about this
+representation.
+
+In the scaled variables of ABP let $h=\sqrt{\varepsilon/R}$,
+with fixed microscopic parameter $\varepsilon$, length unit
+$\sqrt R$ and physical particle masses $\sqrt\varepsilon\,\mu_i$.
+The time variable is $s=\sqrt R\,T_Y$ in those units. Put
+$M_*=M_4^2$, $B=3s^2/(2M_*^2)$, $q=w^4\gamma$,
+$\det\gamma=1$, $Z=w^8$ classically. The operator equations
+on the regular chart are
+\begin{align}
+ B Z_x^{3/2}
+  &= k_x+{\cal R}_{{\rm geom},x}(Z)+{\cal L}_x(Z),\nonumber\\
+ {\cal H}&=\int Z_x^{3/4}\,d^3x,\qquad ih^2\partial_s\Psi={\cal H}\Psi ,
+ \label{eq:vol}\\
+ {\cal L}_x(Z)
+ &=\frac{2}{\pi M_*}\sum_i\int_0^\infty
+ D_{ixu}^\dagger Z_x(Z_x+u)^{-1}D_{ixu}\frac{du}{\sqrt u},
+ \nonumber\\
+ D_{ixu}&=\sqrt h\,\Pi_i\sqrt{K(x,y_i)}\,\Pi_i
+             L_u(\gamma(x)^{-1/2}P_i;\mu_i),\qquad P_i=-ih\partial_{y_i},
+ \nonumber\\
+ L_u(k;\mu)&=\left[\frac{\sqrt{|k|^4+u\mu^4}+|k|^2}{2}\right]^{1/4}.
+ \nonumber
+\end{align}
+$K$ here is the positive receiving kernel, $\Pi_i=1$ for
+massive particles and projects off only the constant mode for
+massless particles. The kinetic square $k_x$ uses the projected
+field momentum plus the solution of the rod constraint for
+the \emph{total} current
+$J(z)=(h/2)\sum_i\Pi_i\{K(z,y_i),P_i\}\Pi_i$.
+The geometric reaction includes the ordinary spatial curvature,
+rod gradients and the chosen finite-width links. We retain the
+ABP definitions and common domain, including the small chart
+and three nonzero widths, throughout. With the positive solution
+comparable to the ABQ graph, propagation exists on the direct
+sum of the admitted occupation sectors. In particular opposite
+currents can cancel while the two particle energies still add.
+
+For commuting arguments the integral can be read from the
+discontinuity of $\sqrt Z\sqrt{|k|^2+\mu^2\sqrt Z}$ along the
+negative real axis. Its upper imaginary part at $-u$ is
+$\sqrt u\,L_u^2$. The resulting Stieltjes identity is
+\[
+ \frac1\pi\int_0^\infty L_u^2\frac{Z}{Z+u}\frac{du}{\sqrt u}
+       =\sqrt Z\sqrt{|k|^2+\mu^2\sqrt Z}.
+\]
+Upon variation of the solved volume with respect to an
+infinitesimal particle weight, the adjoint constraint inverse
+is the lapse $N_{\!L}$, and variation of the momentum
+constraint supplies the shift $\beta$. The actual one-particle
+Hamiltonian is the receiving average of
+\begin{equation}
+ e=N_{\!L}\sqrt{\mu^2+q^{ij}p_i p_j}+\beta^i p_i .
+ \label{eq:probe}
+\end{equation}
+We use $ds_4^2=-N_{\!L}^2ds^2+q_{ij}(dx^i-\beta^i ds)
+(dx^j-\beta^j ds)$. Differentiating the same energy in $q$
+gives stress. A second, independently normalized radiation
+force would spoil the symplectic comparison below.
+
+This is a number-conserving spin-zero law. To discuss discharge
+we shall have to specify a transition between different
+contraction and radiation sectors. We will separate consequences
+of (\ref{eq:vol}) from that additional physical hypothesis.
+
+\section{One massive particle in the radiation experiment}\label{sec:tag}
+
+The isolated active-mass calculation AHA--AHC had no surrounding
+particle cloud. The tensor response HQ--HR used a cloud and a
+different earlier presentation of the fluctuations. A way to
+join them is to make the dilute probe a displacement, of precisely
+one fluctuation unit, of the occupied experiment. This makes a
+prediction for the full ordered characteristic function. It also
+shows which information about the probe geometry cannot carry
+at this order.
+
+\subsection{Comparison at finite resolution}
+
+Use a fixed smooth family of ordinary expanding solutions on the
+three-torus. For the explicit curvature measurement below take a
+homogeneous spatially flat solution with isotropic rods, a rolling
+scalar and a nonzero isotropic massless distribution $f$ smooth
+and supported in a compact momentum annulus. In the scaled units
+$h\to0$ the cloud has $n_b$ quanta in packet group $b$ with
+$c_{b,h}=hn_b\to c_b>0$. Its real scalar occupations are the
+positive-frequency XA particles, not an extra copy of the
+rolling field. Take a distinguishable massive species of parameter
+$\mu>0$, empty in run 0 and containing precisely one particle
+in run 1. Both runs are in the same direct-sum Hamiltonian. The
+same integer cloud, field preparation and apparatus are used.
+
+For momentum $P\ne0$ and initial rod reading $x_*$ insert the
+normalized probe by the isometry of AGQ,
+\[
+ (I_{x_*,P,h}\Psi)(y)=
+ \widehat d(y)^{1/2}\lambda^{-3/2}
+ b((\widehat X(y)-x_*)/\lambda)
+ \exp[iP\cdot(\widehat X(y)-x_*)/h]\,\Psi,\qquad
+ \lambda=\sqrt h ,
+\]
+where $\widehat d$ is the rod Jacobian, $b$ is a normalized
+smooth compact packet, and its support lies within the coordinate
+patch. The Jacobian gives unit norm in the particle coordinate
+for every allowed rod configuration. Differentiating the phase
+shifts the field momentum by $h(D_qX(y_*))^*P$ and the particle
+carrier by $p_*=(d_y X(y_*))^\top P$. These are a single
+constraint-compatible preparation. Adding an independent shear
+impulse would change the experiment. The global rod charge may
+change. This operation does not model a spacetime-local switch
+between states of different ADM energy.
+
+Let $O_j$ be any finite set of smooth radiation, field and
+geometry readings of ABT, including the bounded inverse squared
+areas of AGU. At time $s_j$ set
+$W_{j,h}(t)=\exp[it(\widehat O_j-O^0_{j,c})/h]$ in Heisenberg
+form. $O^0_{j,c}$ is the actual finite-resolution center of run 0
+using its integer weights. Each observable uses its own sector's
+root. Use a fixed order in the product.
+
+\paragraph{Joint prediction.}
+In the ordered packet limit the expectation in run 1 is
+\begin{align}
+ \lim\left\langle\prod_j W_{j,h}(t_j)\right\rangle_1
+ &=\exp\left(i\sum_j t_j(m_j+D_j)
+             -\tfrac12\sum_{ij}t_i C_{ij}t_j
+             -\tfrac i2\sum_{i<j}t_i t_j\sigma_{ij}\right).
+ \label{eq:tag}
+\end{align}
+Run 0 has the same expression with $D_j=0$. Here $C,\sigma,m$
+are the covariance, symplectic phase and packet-spreading mean
+of the occupied background. If $F_j$ is the classical reading
+pulled back to the preparation surface by the coupled flow,
+\begin{equation}
+ D_j=\frac{\delta F_j}{\delta f_\mu}(y_*,p_*)
+      +P\cdot D_qX(y_*)[(F_j)_{\pi_{\rm field}}] .
+ \label{eq:leg}
+\end{equation}
+The derivative is evaluated at zero density of the tagged species
+and at the actual, nonzero density of the other species. A ratio
+of the two expectations removes the preparation-dependent mean.
+One may use bounded exponential probes throughout.
+
+\paragraph{Why the same expansion works.}
+Assume the positive graph estimates, finite-packet bounds and
+smooth data hypotheses of ABJ--ABR and AGQ. First fix the
+widths, momentum gaps and finitely many cloud centers. Add
+one distinguished slot of weight $h$ before solving for the
+numerical center of run 1. Work along that new trajectory.
+The reduced inverse remains bounded on the regular chart.
+In the expansion of the positive resolvent root the sums of
+the squared leg factors were bounded by $\sum_b hn_b$. The
+additional slot adds $h$ and has no permutation multiplicity.
+For smooth functions of the collective variables, the field
+increment is $hX$, and the centered empirical increment of a
+cloud group is of order $h$, since
+$h\lambda\sqrt{n_b}=h\sqrt{c_{b,h}}$. Its deterministic spread
+is also of order $h$. The distinguished increment about its
+own center is $\lambda R_*$ with external weight $h$.
+The explicitly new terms in the Hamiltonian through weight four
+in $\lambda$ are consequently
+\[
+ h\lambda\,e_z R_* \ +\
+ \tfrac12 h\lambda^2 e_{zz}[R_*,R_*].
+\]
+The scalar and linear changes in the other variables have
+already entered their shifted center and moving frame.
+The cross term between the distinguished fluctuation and a
+collective fluctuation costs $h\lambda h=\lambda^5$, as does
+$h\lambda^3$. Terms quadratic in its weight with no fluctuating
+letters are retained in the center. This last qualification
+matters for phases divided by $h^2$.
+
+More explicitly, differentiate the implicit positive-root
+equation on the comparison packet columns. Each term containing
+the new slot carries two factors $\sqrt h$ from its energy or
+one factor $h$ from its current. The linear inverse at the
+shifted center has the same bounds. A product of a first
+derivative on the new slot with a centered sum of old slots is
+bounded on the comparison vectors by their number-weighted
+moments times $\lambda^5$, including the mean spread of the
+sum. Products of differentiated old columns obey the ABM
+symmetric-product estimates unchanged. This counting is on
+the symmetrized cloud after summation, not an absolute sum of
+unscaled individual deviations. The distinguished carrier
+commutes with the symmetrizers. The real single-slot quadratic
+transport cancels its order-four term. The remaining residual
+has norm $O_*(\lambda^5)$, where the star allows the slow
+window losses of ABN. The actual Duhamel error after division
+by $h^2$ tends to zero. Smooth non-Gaussian $b$ can first be
+approximated in the oscillator graph by fixed Hermite sums.
+
+At the reading itself the new slot's intrinsic spread contributes
+$h\lambda/h=\lambda$. Its center changes the collective
+linearized generator by $O_*(h)$, including the changes of the
+old trajectories. Hence the two preparations have the same
+limiting fluctuation propagator. A fixed product of readings
+has the same estimate after each insertion by the ABU Weyl
+comparison on displaced graphs. The difference of classical
+centers divided by $h$ is the first variation
+(\ref{eq:leg}). This proves (\ref{eq:tag}) subject to the
+stated comparison estimates. Treating the new slot as a cloud
+group with a vanishing limiting weight would not justify
+those estimates.
+
+\paragraph{Order of the limits.}
+First take $h\to0$, then enlarge the fixed preparation windows
+and refine the cloud. The tag derivative is evaluated by the
+backward smooth-test equation. In that equation the empty
+massive species supplies a test transported along its orbit.
+It does not modify the adjoint equation through a background
+density. The occupied species do modify it. For fixed tests
+the ABX ordered limits of link, receiver and field heat widths
+then give the Einstein--scalar--Vlasov response to
+\begin{equation}
+ T^*_{ab}=\mu\int u_a u_b\,\delta_g(x,z(\tau))\,d\tau ,
+ \qquad \dot x=e_p,\quad \dot p=-e_x .
+ \label{eq:tagstress}
+\end{equation}
+One may first smear the point source in initial phase space
+and pass to the point by the dual formula. Only after these
+steps let $P\to0$ through massive orbits for the rest experiment.
+The smooth positive-mass Hamiltonian on the limiting background
+makes the test derivative continuous there. The last limit
+avoids imposing uniform symbol estimates at $P=0$ on the earlier
+quantum columns. The stress on an initial slice is a density
+with energy $\sqrt{\mu^2+|p|_q^2}$ and momentum $p_i$, with
+the delta normalized by physical volume. It is the variation
+of the same $e$ that determines flight.
+
+\subsection{The near-field residue in the presence of radiation}
+
+Choose the rest limit on the flat homogeneous solution with
+$q_{ij}=a^2\delta_{ij}$. At first order the tagged particle is
+at fixed comoving $x_*$, with no momentum density or anisotropic
+stress. Its own perturbed orbit enters the total stress only at
+the next order in its weight. We prove a smeared transverse
+curvature result. Smearing is important because a uniform
+direction-by-direction pointwise expansion need not follow
+from a power bound on Fourier coefficients.
+
+For each nonzero wave vector $k$, $K=|k|$, work on CMC slices
+in the scalar spatial gauge $\delta q_{ij}=2a^2\psi\delta_{ij}$.
+The source is scalar under rotations about $k$, so the mean
+response has no vector or tensor component. Only the continuum
+isotropic momentum limit is used here. The scalar perturbation
+of the trace of extrinsic curvature vanishes. Its trace-free
+part has zero contraction with the background. The Hamiltonian
+constraint therefore gives exactly
+\begin{equation}
+ 4K^2\psi_k/a^2=16\pi G
+ \left[\mu a^{-3}e^{-ik\cdot x_*}+\delta\rho_{{\rm env},k}\right].
+ \label{eq:poisson}
+\end{equation}
+Fourier coefficients have unit coordinate volume convention.
+The environment includes rods, rolling scalar, gas and variations
+of the invariant measures. A finite dielectric renormalization
+of the leading residue would require its density to have a
+nonvanishing order-zero component at large $K$.
+
+To exclude this possibility, write $U_k$ for the sum of the
+norms of the first-order canonical field pairs
+$(K\delta X,\delta\pi_X)$, $(K\delta\phi,\delta\pi_\phi)$
+and the perturbed gas density in a momentum $L^2$ norm on its
+fixed annulus. Background factors of $a$ in the pairs are
+uniformly bounded above and below on the interval. Write
+$L_k$ for the sum of the lapse perturbation, $|\psi_k|$ and
+the magnitude of the scalar shift in an orthonormal frame.
+The CMC lapse equation has elliptic principal part $K^2/a^2$
+and source bounded by $C(1+U_k+L_k)$. The momentum constraint
+bounds shear by $C(U_k+L_k)/K$. Preserving zero longitudinal
+trace-free spatial strain divides that shear by a further
+$K$ to give the shift. Equation (\ref{eq:poisson}) and
+absorption of the small lower-order terms give
+\[
+      L_k\le C K^{-2}(1+U_k),\qquad K\gg1 .
+\]
+Here $1$ accounts for the direct particle source. The scalar
+gauge can be taken initially with the rods and their canonical
+momenta unperturbed in the rest limit. Metric-dependent
+conversion of the initial variables costs at most $O(K^{-2})$.
+
+In canonical coordinates the wave equations for rods and scalar
+have a uniformly bounded energy propagator on these pairs.
+A metric insertion costs at most one spatial derivative.
+The gas equation has skew free transport $ik\cdot v$ and
+driving term $ik\cdot\partial_p f\,\delta e_k$. It too costs
+at most one derivative. Thus
+\[
+ U_k(t)\le C K^{-2}+C\int_{t_0}^t[U_k(l)+K L_k(l)]\,dl
+              \ \Longrightarrow\ U_k(t)\le C'/K .
+\]
+No inverse streaming frequency or exclusion of particles
+moving along a particular direction is needed. The estimate
+is uniform on compact regular times. It follows that
+\begin{equation}
+ \psi_k=\frac{4\pi G\mu}{aK^2}e^{-ik\cdot x_*}+O(K^{-3}).
+ \label{eq:tail}
+\end{equation}
+
+Take two orthogonal physical axes 1 and 2, a point at physical
+distance $r$ in direction 1, and a normalized smooth aperture
+of radius $\zeta r$ there, $0<\zeta<1/2$. The variation of
+intrinsic sectional curvature is
+$-a^{-2}(\partial_1^2+\partial_2^2)\psi$. Spatial relabeling
+adds no variation of the zero background curvature. The
+remainder in (\ref{eq:tail}) contributes at most
+$C\sum_{k\ne0} K^{-1}(1+\zeta r K/a)^{-5}
+=O_\zeta(r^{-2})$. The torus Green function has local
+singular part $G\mu/r$ in $\psi$. In the indicated frame
+$(\partial_{1,{\rm phys}}^2+\partial_{2,{\rm phys}}^2)(1/r)=1/r^3$
+at the central point. Hence
+\begin{equation}
+ {\cal G}_{\rm area}:=
+ -\lim_{\zeta\downarrow0}\lim_{r\downarrow0}
+ \frac{r^3}{\mu}\,\delta K_{12}^{(3)}[r,\zeta]=G .
+ \label{eq:areaG}
+\end{equation}
+One reconstructs the six area variations from
+$\delta C(\nu,\nu)=-Y_\nu^{-2}\delta Y_\nu$,
+$Y_\nu=1/C(\nu,\nu)$, and transfers both derivatives onto
+the smooth aperture. These are repetitions on the same
+preparation, with no joint sharp spectrum assumed. The
+result is insensitive at leading order to the collisionless
+gas even though the gas changes the fluctuation dynamics.
+
+\section{Predicting the quantum force from the area measurement}
+\label{sec:response}
+
+Make the second measurement in the same gas on the same clock
+branch. Let $t$ be conformal time, $dt=N_{\!L}ds/a$, and
+$e(k\cdot x)=\sqrt2\cos(k\cdot x)$. Choose a real polarization
+$E$ with $Ek=0$, $\tr E=0$ and $\tr E^2=1$. Write $Q,\Pi$
+for the normalized strain and its canonical momentum in this
+mode, $K=|k|>0$. Let $\omega=p/|p|$, $u=\omega\cdot k/K$,
+$D(p)=-|p|\omega^\top E\omega/2$ and
+$\mathcal E=\int |p| f(p)d^3p$. The comoving massless density
+$f$ is constant in conformal time on the reference orbit.
+Use compact test extensions equal to these symbols on its support.
+
+\subsection{Which response has to be quantized?}
+
+The TT variation of (\ref{eq:probe}) in conformal time is
+$D(p)eQ$. The linearized lapse and scalar volume have no TT
+term on the isotropic background. The momentum constraint has
+no longitudinal response to a transverse shear. In the limit
+of the ABV labels the free stress quadrature is the initial
+particle fluctuation tested by
+\[
+ A_t(x,p)=D(p)e(k\cdot x+Ku(t-t_0)).
+\]
+The packet velocity and momentum quadratures have
+canonical commutators. A label with measure $c_b$ enters the
+linear reading as $\sqrt{c_b}\,\nabla A_t\cdot R_b$.
+The limiting phase is therefore
+\begin{align}
+ [Y_t,Y_l]/i&=\int f\{A_t,A_l\}_{x,p}\,d^3x\,d^3p \nonumber\\
+ &=\int D^2(k\cdot\nabla_p f)\sin[Ku(t-l)]\,d^3p
+          =:\chi(t,l).
+ \label{eq:phase}
+\end{align}
+This obtains the HQ kernel in the ABP ordering. No identification
+between distinct finite-width Hilbert spaces is used.
+The same Poisson bracket follows by solving the forced Vlasov
+equation $(\partial_t+\omega\cdot\nabla_x)\delta f
+=D e'(k\cdot x)(k\cdot\nabla_p f)Q$ and testing it against
+$D e$. Thus
+\begin{align*}
+ Q'&=d_t\Pi,\qquad d_t=4/(M_*a^2),\\
+ \Pi'&=-\left[M_*a^2K^2/4+f_R^2a^2/2+2\mathcal E/15\right]Q
+      -Y_t-\int_{t_0}^t\chi(t,l)Q(l)\,dl .
+\end{align*}
+$f_R^2$ is the rod stiffness in the baseline normalization.
+The diagonal matter term is the second variation of the same
+massless energy in log shape. The integral is the redistribution
+of momenta. The rest probe creates no mean tensor source. More
+generally (\ref{eq:tag}) says its effect on smooth fluctuations
+is a displacement. The commutator phase is unchanged even when
+a moving probe produces a nonzero displacement. This absence
+of additional noise is sensitive to the one-slot scaling.
+
+\subsection{A relation between independent measurements}
+
+Let $G_t$ denote the homogeneous transfer of $(Q,\Pi)$ at
+fixed initial matter variables, $G_{t_0}=I$, and let
+$G_{i2}(t,l)$ be the response to an impulse in $\Pi$ at $l$
+with zero earlier perturbation. The retarded memory implies
+that the initial-value matrix need not compose as a
+two-dimensional group. Variation of constants gives
+$R_t=G_t R_0+\xi_t$ with
+$\xi_{t,i}=-\int_{t_0}^tG_{i2}(t,l)Y_l\,dl$.
+Symplecticity of the joint dynamics yields
+\begin{equation}
+ 1-\det G_t=\frac{[\xi_{t,1},\xi_{t,2}]}i
+ =\int_{t_0}^t\!\!dr\int_{t_0}^t\!\!dl\
+      G_{12}(t,r)G_{22}(t,l)\chi(r,l).
+ \label{eq:det}
+\end{equation}
+One can measure the determinant by two independent small
+coherent displacements. Ordered Weyl loops determine
+the matter phase independently. With $W(A)=e^{iA}$ the group
+commutator $W(A)W(B)W(-A)W(-B)$ equals $e^{-i\sigma(A,B)}$
+for $[A,B]=i\sigma(A,B)$.
+
+In (\ref{eq:phase}) the angular mean of
+$u^2(\omega^\top E\omega)^2$ is $2/105$.
+Differentiation at $t=l$ and the compact radial integral
+$\int P^4 f'(P)dP=-4\int P^3 f(P)dP$ give
+$\partial_t\chi|_{t=l}=-2K^2\mathcal E/105$.
+Since $G_{12}(t,r)=d_0(t-r)+O(\Delta^2)$ and
+$G_{22}(t,l)=1+O(\Delta)$ for $\Delta=t-t_0$,
+the integral of $(t-r)(r-l)$ on the time square is
+$-\Delta^4/12$. Combining with the independently calibrated
+(\ref{eq:areaG}) gives
+\begin{equation}
+ \boxed{\displaystyle
+ -\lim_{\zeta\downarrow0}\lim_{r\downarrow0}
+       \frac{r^3\delta K_{12}^{(3)}[r,\zeta]}{\mu}
+ =\frac{315a_0^2}{16\pi K^2\mathcal E}
+       \lim_{\Delta\downarrow0}\frac{1-\det G_{t_0+\Delta}}{\Delta^4}
+ ={\cal G}_{\rm area}.}
+ \label{eq:common}
+\end{equation}
+Here $a_0$ is the initial scale factor of the tensor experiment.
+The area residue can be read at any interior regular time after
+preparation. Both outer apparatus limits follow the ordered
+state and width limits. In physical time at a reference event,
+$\mathcal E/a_0^4$ and $K/a_0$ are the corresponding density
+and wave number. The canonical pair must be transported
+in converting the determinant. The powers of $a_0$ then cancel.
+An independently normalized commuting random force cannot
+satisfy both (\ref{eq:det}) and (\ref{eq:common}) when
+$K^2\mathcal E>0$.
+
+\paragraph{Clock and causality.}
+For observables smoothly supported in the four material
+coordinates, the ordered symplectic phase of ABY is the
+retarded variation minus the advanced variation. This follows
+by integrating the linearized symplectic current between
+source-free cuts and using conservation of combined stress
+including the variation of the labels. The two causal solutions
+give zero pairing for spacelike separated tests. The insertion
+changes the mean, so the central phases in a commutator
+cancel in precisely the same way in run 1. This gives the
+same limiting locality statement on the displaced preparation.
+A Fourier mode is not a local test. Comparing two separately
+solved initial constraints is not a protocol for signalling
+from a source after the preparation.
+
+\paragraph{Why a mass signal alone cannot return a qubit.}
+At this order two orthogonal internal states of equal mass,
+center and carrier have identical $D_j$ for geometry readings.
+For an exactly degenerate spectator label on which
+(\ref{eq:vol}) acts as the identity the assertion holds for
+arbitrary words at finite resolution. Tracing that label leaves
+a constant channel on its state, regardless of the size of its
+active mass. Distinct classical sources supply a record of
+their difference but lose relative coherence if the sources
+remain in orthogonal states and are discarded. A transfer
+of noncommuting matrix units needs a dynamical change in
+the carrier.
+
+\section{The sharp cost of returning the contraction space}
+\label{sec:radial}
+
+Appendix B enlarged the energy simplex to bound the duration of
+a complete record. Does exact three-momentum closure raise the
+cost? We give a matching construction for its radial observable,
+including the logarithmic correction. This determines what the
+outlet can carry. A physical source must still populate it.
+
+Work at rest energy $M$, or fibrewise in a common envelope. The
+shares $x_i=E_i/M$ are positive and sum to one. At multiplicity
+$m$ take symmetric half-densities $F_m$ in flat simplex measure.
+Use one normalized angular state conditional on each set of shares
+with $\sum_i x_i\mathbf n_i=0$. A nondegenerate closed polygon
+exists if $\max x_i<1/2$, $m\ge3$. We stay a fixed distance
+from equality. For example take the constant normalized in the
+conditional rotationally invariant phase measure, finite and
+nonzero almost everywhere in this open set. The angular section
+is the same for every message.
+
+The Appendix B radial analyzer operates on the scalar coefficient
+after angular identification. The relative timing form is
+\begin{align}
+ M^2 T_E^2[F]&=\sum_m Q_m[F_m],\nonumber\\
+ Q_m[F]&=\int\sum_i x_i
+   \left|D_iF+\tfrac12(x_i^{-1}-m)F\right|^2\,dx,\qquad
+ D_i=\sum_j(\delta_{ij}-x_j)\partial_{x_j}.
+ \label{eq:timer}
+\end{align}
+A detector differentiating the angular section in ambient
+coordinates or a compact time gate is a different experiment.
+Writing $F=\sqrt{\prod x_i}\,f$ yields a Jacobi form with
+weight $\prod x_i$ plus $m(m-1)$. Its eigenvalue at symmetric
+polynomial degree $\ell$ is $h(h-1)$, $h=m+\ell$.
+The comparison space through $h\le H$ has dimension $p(H)$,
+the partition number, since symmetric generators on the
+simplex have degrees $2,\ldots,m$. This count includes a
+fictitious one-body state.
+
+\subsection{A radial lift for counting forbidden shares}
+
+Introduce auxiliary $y_i>0$, $s=\sum_i y_i$, $x_i=y_i/s$,
+with product measure $\prod_i y_i e^{-y_i}dy_i$.
+It becomes $s^{2m-1}e^{-s}ds\prod_i x_i\,dx$.
+Lift a normalized degree-$\ell$ angular polynomial to
+\begin{equation}
+ {\cal N}_{H,h}\,s^\ell L_{H-h}^{(2h-1)}(s) f(x),
+                    \qquad h=m+\ell\le H ,
+ \label{eq:lift}
+\end{equation}
+with unit radial normalization. This is a polynomial in $y$ of
+degree $H-m$. It is orthogonal to every polynomial of lower
+degree. Expand a homogeneous test as $s^j g(x)$.
+When $j<\ell$ angular orthogonality suffices, and otherwise
+the remaining power $j-\ell$ is below $H-h$ in the Laguerre
+measure. Counting dimensions, these lifts span the entire
+symmetric shell of exact degree $H-m$. A second orthonormal
+basis is therefore formed by symmetrizing products of the
+normalized $L_{j_i-1}^{(1)}(y_i)$ with $\sum j_i=H$,
+$j_i\ge1$. Each unordered partition occurs once.
+
+In each lifted angular basis vector the three-term Laguerre
+recurrence gives
+\[
+ \langle s\rangle=2H,\qquad
+ \langle s^2\rangle=4H^2+(H-h+1)(H+h)+(H-h)(H+h-1)
+                      \le 7H^2 .
+\]
+Cauchy--Schwarz on $s\ge H$ gives probability at least $1/7$.
+The radial and angular distributions in that vector factorize.
+For fixed $0<a<b<1/2$, the trace of the bad-share indicator
+$\mathbf1_{\{\max x_i>a\}}$ in the angular comparison space
+is thus at most seven times the trace of
+$\mathbf1_{\{\max y_i>aH\}}$ on the lifted shell. This uses
+factorization on a basis only, avoiding any claim of
+factorization for superpositions of different degrees.
+
+Evaluate the latter trace in the partition basis. For each
+fixed positive integer $l$ the recurrence gives
+$\langle y_i^l\rangle_{j_i}\le C_l j_i^l$.
+In the symmetrized product the expectation of $\sum_i y_i^l$
+is the sum of these moments because the one-body density is
+diagonal in the occupied orbitals. For a partition with
+largest part at most $H^{3/4}$,
+\[
+ \Pr(\max y_i>aH)\le C_l a^{-l}
+   H^{-l}\sum_i j_i^l\le C_l a^{-l}H^{-(l-1)/4}.
+\]
+The number of exceptional partitions is bounded by
+$\sum_{j>H^{3/4}}p(H-j)$. By the Hardy--Ramanujan formula
+\cite{partitions} their fraction is smaller than every power
+of $H^{-1}$. Consequently the bad-share trace divided by
+$p(H)$ is $O_L(H^{-L})$ for every fixed $L$.
+
+\subsection{Uniform codes and the logarithmic correction}
+
+Compress the bad-share indicator to the degree space and keep
+its spectrum below $H^{-4}$. The retained dimension is
+$p(H)(1-O_L(H^{-L}))$ for each $L$ by the trace estimate.
+Multiply by a smooth symmetric cutoff $\chi$ equal to one on
+$\max x_i\le a$ and zero for $\max x_i\ge b$.
+For example take the product of the same one-variable cutoff
+over the $x_i$. Only $1/a$ factors at most can be in transition,
+so $\sum_i x_i|D_i\chi|^2\le C_{a,b}$ independently of $m$.
+There are no surviving one- or two-particle components. On
+every unit vector in the retained space,
+\[
+ \|\chi F\|^2\ge1-H^{-4},\qquad
+ Q[\chi F]^{1/2}\le\sqrt{H(H-1)}+C_{a,b}H^{-2}.
+\]
+This follows from the product rule in (\ref{eq:timer}) and
+the support of the cutoff derivatives. The polar isometry
+of multiplication by $\chi$ normalizes the code at once.
+Thus an exact momentum-closed output with one radial profile
+can approach the entire comparison count. The statement
+covers coherent inputs and entangled references.
+
+Let $H_D$ be the least integer with $p(H_D)\ge D$.
+The minimum over $D$-dimensional codes of the worst-case
+$M T_E$ is between $\sqrt{H_D(H_D-1)}$ and $H_D+O(1)$.
+Increasing $H_D$ by a bounded number absorbs the discarded
+fraction. For the root mean square over an orthonormal basis
+the lower bound is $H_D-O(\sqrt{H_D})$. Indeed the minimum
+on the enlarged space fills the lowest eigenvalues first.
+The expected deficit in level from $H_D$ is bounded by
+$\sum_{j\ge1} p(H_D-j)/D=O(\sqrt{H_D})$ by the partition
+asymptotic. The upper bound already holds on every vector.
+
+Finally $\log p(H)=\pi\sqrt{2H/3}-\log H+O(1)$.
+Using (\ref{eq:count}), $M_n^2=n\log N/(2\pi G)$ and
+$D=D_n$, the minimum duration with either convention is
+\begin{equation}
+ \boxed{\displaystyle
+ \frac{T_{\rm opt}}{G^2 M_n^3}
+ =24\left[1-\frac{(\alpha-2)\log n}{n\log N}
+                               +O(n^{-1})\right].}
+ \label{eq:sharp}
+\end{equation}
+For $N=3$ the coefficient $\alpha-2$ is two. The logarithmic
+reduction of singlet degeneracy competes with the
+pre-exponential cost in the radiation count. This result
+does not fix the lifetime. It constrains every proposed map
+that returns all singlets through this particular outlet.
+
+\section{How an outgoing characteristic survives a trapped interval}
+\label{sec:echo}
+
+A change solely to the future of the complete material graph in
+Appendix L cannot send a new signal to the original infinity.
+Every finite retarded time there lies on its ordinary side.
+Keep the compact incident region and a finite trapped segment
+containing the input. Change the continuation of the outer
+body as well as the interior, with onset independent of the
+unknown record. A permanent event horizon separating the
+carrier from the specified infinity would preclude this route.
+
+Stationary inner horizons can compress an outgoing signal
+severely over a long lifetime \cite{frolov}. Consider instead
+a constant radial tension per unit length with no transverse
+pressure. At a critical value its contribution to the reduced
+action cancels the sphere curvature potential. This suggests
+slowing the wave and its gravitational backreaction together.
+
+\subsection{An explicit material source}
+
+Write the metric as $g_2+r^2d\Omega^2$. Integrate the Einstein
+action over the sphere, dropping boundary terms for the local
+equations. Add a radial string density and scalar field,
+\begin{equation}
+ I=\int\sqrt{-g_2}\,d^2z
+ \left[\frac{r^2{\cal R}_2+2(\nabla r)^2+2}{4G}
+       -{\cal T}(V)-\frac{\Lambda}{2}(\nabla V)^2
+       -2\pi r^2(\nabla\phi)^2\right].
+ \label{eq:string}
+\end{equation}
+Here $V$ is an ingoing null label, $\Lambda$ a multiplier,
+and $\mathcal T$ the total tension of radial continuations.
+An ensemble of radial world sheets integrates their induced
+two-areas to the tension term. The four-dimensional density
+is $\mathcal T/(4\pi r^2)$, radial pressure minus that density
+and transverse pressure zero. The multiplier enforces
+$(\nabla V)^2=0$. Its stress is $\Lambda\,dV^2/(4\pi r^2)$.
+Variation of $V$ requires
+$\nabla_a(\Lambda\nabla^a V)={\cal T}'(V)$ in the two-metric.
+The exchange current must change with the geometry.
+
+The new input is a phase in which transported area ends form
+such tensile continuations. Its critical tension and detuning
+are
+\begin{equation}
+ \mathcal T_*=\frac1{2G}=\frac{2\log N}{a_c},\qquad
+ f(V)=1-2G\mathcal T(V).
+ \label{eq:tension}
+\end{equation}
+The unit sphere term fixes this critical value. It does not
+guarantee that the phase occurs. The multiplier can have
+negative sign. An unconstrained negative-energy dust field
+would have no lower bound. We use (\ref{eq:string}) as an
+effective stress model, subject to a microscopic supply test.
+
+\subsection{Exact characteristic equations}
+
+Take $v=V$ and an outward increasing null label $x$.
+Then
+\[
+ ds_2^2=2 e^{2\sigma}dx\,dv,\qquad
+ (\nabla r)^2=2e^{-2\sigma}r_x r_v=1-2Gm/r.
+\]
+Future outgoing rays have $x$ fixed and increasing $v$.
+Future incident rays have $v$ fixed and decreasing $x$.
+Thus the second data surface must be on the outer side of
+the packet. The mixed equations are
+\begin{align}
+ (r r_v)_x&=\tfrac12 f(v)e^{2\sigma},&
+ \sigma_{xv}&=-r_{xv}/r-4\pi G\phi_x\phi_v,\nonumber\\
+ (r\phi)_{xv}&=r_{xv}\phi,&
+ \Lambda_x&= e^{2\sigma}{\cal T}'(v).
+ \label{eq:mixed}
+\end{align}
+The constraints are
+\begin{align}
+ r_{xx}-2\sigma_xr_x&=-4\pi G r\phi_x^2,\nonumber\\
+ r_{vv}-2\sigma_vr_v&=-4\pi G r\phi_v^2-G\Lambda/r .
+ \label{eq:nullconst}
+\end{align}
+Indeed $G_{xv}=2r_{xv}/r+(2r_xr_v-e^{2\sigma})/r^2$.
+The scalar has no mixed component, but it contributes to the
+angular equation even for a weak nonchiral disturbance.
+
+\subsection{A solution-generating map including the scalar stress}
+
+Take \emph{any} smooth solution of the ordinary spherical
+Einstein--massless-scalar equations on an untrapped null
+rectangle, denoted
+\[
+ ds_0^2=2e^{2\sigma_0(x,u)}dx\,du+r_0(x,u)^2d\Omega^2,
+ \qquad\phi_0(x,u),\qquad r_{0,x},r_{0,u}>0 .
+\]
+Here $u$ denotes an auxiliary advanced coordinate. Its convention
+is chosen to agree with $v$ when the tension vanishes. Define
+\begin{align}
+ U(v)&=u_i+\int_{v_i}^v f(z)\,dz,\qquad
+ (r,\sigma,\phi)(x,v)=(r_0,\sigma_0,\phi_0)(x,U(v)),\nonumber\\
+ \Lambda(x,v)&=-\frac{f'(v)}{G}\,r_0 r_{0,u}(x,U(v)).
+ \label{eq:map}
+\end{align}
+Use the two-metric $2e^{2\sigma}dx\,dv$ without an extra
+factor $f$. This qualification is essential. The metric
+remains nondegenerate when $f=0$, and its causal behavior
+changes. Assume the range of $U$ stays in the seed rectangle.
+
+For the seed, $(r_0 r_{0,u})_x=e^{2\sigma_0}/2$. Therefore
+the first three equations of (\ref{eq:mixed}) are just the
+seed equations multiplied by $f$, while
+$\Lambda_x=-f'e^{2\sigma}/(2G)$ is precisely the required
+current equation. The first of (\ref{eq:nullconst}) is
+unchanged. The second follows from
+\[
+ r_{vv}-2\sigma_v r_v
+ =f^2(r_{0,uu}-2\sigma_{0,u}r_{0,u})+f' r_{0,u}
+ =-4\pi G r\phi_v^2-G\Lambda/r .
+\]
+No division by $f$ was used, so this includes a smooth
+crossing of zero and any plateau there. The result is exact
+at finite classical scalar amplitude.
+
+The invariant consequence, with $m_0$ the seed Misner--Sharp
+mass, is
+\begin{equation}
+ 1-\frac{2Gm}{r}=f(v)\left(1-\frac{2Gm_0}{r}\right),
+ \qquad m={\cal T}(v)r+f(v)m_0.
+ \label{eq:massmap}
+\end{equation}
+For $f<0$ both future null expansions are negative. At zero
+the outgoing expansion vanishes. The scalar contribution to
+the mass at fixed areal radius carries the same factor $f$
+as the detuning. An estimate that adds $2G E_{\rm local}/r$
+to the background compactness without this factor would
+incorrectly require $E_{\rm local}\ll |f|r/G$. Here a finite
+local stress changes the null focusing and the seed mass
+while preserving the sign of trapping throughout the
+untrapped seed domain. No claim is made for perturbations
+of the tension law itself.
+
+This construction can be posed as forward characteristic
+evolution. On $v=v_i$ prescribe the scalar data and solve
+the incoming constraint, for example in the gauge $r=x$,
+\[
+ \sigma_i(x)=\sigma_i(x_+)-2\pi G\int_x^{x_+}
+                           y\,(\partial_y\phi_i)^2dy .
+\]
+On the outer characteristic $x=x_+$ prescribe no new scalar
+input and the same exterior mass for all code states. With
+constant seed mass $m_s$ in a vacuum outer collar one may take
+$r_{+,u}=(1-2Gm_s/r_+)/2$, $e^{2\sigma_+}=r_{0,x}|_+$.
+Then $\Lambda_+=(r_+-2Gm_s){\cal T}'$, independent of the
+profile inside. Reserve enough $m_s$ to cover the packet and
+keep the inner seed mass nonnegative. Giving a finite positive
+pulse exactly zero exterior mass would force a compensating
+negative mass. Equal-energy preparations or a stated energy
+reservoir are required. The interior $\Lambda$ follows by
+integration of its field equation from $x_+$. In particular
+no external apparatus has to know the incident quantum state
+to determine this boundary current.
+
+From $v_i$ the equations at fixed $v$ determine
+$r_v,\phi_v,\sigma_v$ by integration in $x$ from the outer
+edge. On a compact rectangle bounded away from $r=0$ these
+integral expressions are locally Lipschitz in the profiles
+and their first $x$ derivatives. For example first solve
+for $rr_v$, then $(r\phi)_v$, then $\sigma_v$.
+This also gives the seed for small \emph{negative} excursions
+of $U-u_i$ with the same characteristic data. No seed
+measurement from the physical future is supplied. The use
+of a negative auxiliary increment reverses the reduced
+evolution of outgoing data while physical advanced time
+continues forward.
+
+\subsection{What is returned, and at what energy?}
+
+Suppose the incoming pulse has been turned into outgoing data
+in the interior, and the outer characteristic is vacuum as above.
+Choose a tension excursion with
+\begin{equation}
+  f(v_i)=f(v_e)=1,\qquad f'(v_i)=f'(v_e)=0,\qquad
+          \int_{v_i}^{v_e} f(v)\,dv=0 .
+ \label{eq:compensation}
+\end{equation}
+Then all the characteristic data of the scalar and the metric,
+including $r_v,\phi_v,\sigma_v$, at $v_e$ are precisely their
+values at $v_i$. A translation of $v$ is understood. In
+particular this is an identity of a family of nonlinear
+solutions, so its differential is the identity on the
+corresponding perturbations. No reversal of an unknown
+wavefunction by complex conjugation has been invoked.
+At $f=0$ the data are constant in $v$ even though the
+transverse stress $T_{xx}=(\partial_x\phi)^2$ can be nonzero.
+
+There is a simple duration estimate. A plateau $f=-\epsilon$
+of duration $L$ costs only $\epsilon L$ of auxiliary excursion.
+Balance this signed displacement by positive portions of the
+profile. On any seed domain of fixed available length $b$ take
+$\epsilon L<b$ with allowance for the ramps. The residence
+time can be arbitrarily large with bounded seed derivatives.
+For a detuning error $\delta f$ the exit displacement is
+$\delta U=\int\delta f\,dv$. The map is sensitive to this
+integral even when every local timing error is small. A
+carrier with auxiliary bandwidth $\Omega$ loses coherent
+registration when $\Omega |\delta U|$ is of order one, unless
+the offset is measured and corrected. A static bias therefore
+requires a tolerance of order $1/(\Omega L)$. Bounded local
+curvature alone does not provide the required registration.
+
+The negative flux can be read directly on the outer vacuum
+collar. There $m={\cal T} r+f m_s$ at fixed $r$, and
+\begin{equation}
+ L_{\rm in}(r,v)=\left.\partial_v m\right|_r
+                 =-\frac{r-2Gm_s}{2G}\,f'(v).
+ \label{eq:price}
+\end{equation}
+In the advanced normalization this is the ingoing luminosity.
+Closing from one to $-\epsilon$ adds
+$(1+\epsilon)(r-2Gm_s)/(2G)$; reopening removes precisely
+the same amount. A long waiting time does not increase this
+integrated cost. There is no second mass supply in the
+echo, and there is no implied large flux of positive energy
+to infinity on re-emergence. An exterior that performs this
+cycle must store, convert or radiate the balancing work.
+Keeping an entire macroscopic sphere at this tension requires
+macroscopic work even for one bit.
+
+\subsection{The action test and the physical clock}
+
+The shared slowing in (\ref{eq:map}) has a canonical reason.
+Substitution of the null gauge into the bulk action after
+variation of the constraints gives, up to surface terms,
+\begin{equation}
+ I=\int dx\,dv\left[
+ \frac{2r r_x\sigma_v+r_x r_v}{G}
+ -4\pi r^2\phi_x\phi_v+\frac{f(v)}{2G}e^{2\sigma}\right].
+ \label{eq:canonicalnull}
+\end{equation}
+Indeed $\mathcal R_2=-4e^{-2\sigma}\sigma_{xv}$ and the
+first term comes from one integration by parts in $x$.
+The null current has a vanishing on-shell Lagrangian but
+a nonzero constraint contribution. At fixed $V$ the bulk
+one-form in (\ref{eq:canonicalnull}) is independent of $f$.
+All undifferentiated bulk work in this gauge is multiplied
+by $f$. Normal-frame and energy charges at the edges must
+also be carried. The scalar data on this one null strip
+do not by themselves constitute a closed Hamiltonian system
+with arbitrary incoming flux.
+
+For a local check use the vacuum seed $r_0=x+(u-u_i)/2$,
+$\sigma_0=0$. Then $ds_2^2=-f(v)dv^2+2dv\,dr$.
+The ordinary variable $t=v-r$ obeys
+$g^{ab}\partial_a t\partial_b t=f-2<0$ for $f\le1$.
+Its slices cross both zeros. No physical observer is told
+to reverse a proper clock. The vanishing of $f$ is a
+vanishing outgoing radial velocity relative to a surface of
+fixed area. The future expansion changes sign, whereas an
+ordinary scalar has a positive normal energy throughout.
+This time chart need not be a global York chart.
+
+The moving seed also identifies a possible quantum comparison.
+If the completed characteristic system, including its boundary
+variables, has an autonomous self-adjoint generator $H_0$ and
+all its dynamical terms acquire precisely the factor $f$, its
+transport is $\exp[-i H_0(U(v)-u_i)]$ in these units. This is
+an implication of an additional boundary and ordering hypothesis.
+It is not needed to quantize the radial tangent field below.
+A negative coordinate generator in a trapped region does not
+authorize an independent negative-energy particle spectrum.
+
+\subsection{Tangent field, reference and readout}
+
+In the vacuum seed write $b=\sqrt{4\pi}r\,\delta\phi$.
+The last wave equation in (\ref{eq:mixed}) becomes $b_{xv}=0$.
+A compact outgoing mode $b=A(x)$ therefore crosses the entire
+band with unchanged real symplectic form
+$\int(A_1 A_2'-A_2 A_1')dx$, up to the orientation of the cut.
+The incoming component $B(v)$ is independent. In the final
+flat region with $f=1$ the retarded coordinate is
+$u_\infty=v-2r=v_e-2x$ at exit, when (\ref{eq:compensation})
+holds and $r_i=x$. The orientation convention converts the
+physical positive frequency conjugately to the outgoing
+retarded coordinate. With the same convention at entrance
+there is a translation, with no mixing of positive and negative
+frequency and no loss of bandwidth. One must either join to
+the original exterior along the full outgoing tube or include
+its subsequent scattering. This is a local calculation on the
+vacuum seed, not a claim that the spherical exterior has no
+potential during evaporation.
+
+For comparison, the ordinary incident tube of Appendix L
+takes a smooth packet of radial carrier $k$ on a weak early
+shell to a canonical pair on a finite trapped segment.
+For any fixed transport order $D$ the mismatch of the two
+one-particle directions is bounded by $C_D k^{-D-1/2}$.
+The full escaping scalar algebra of the \emph{old} comparison
+then saw at most $d^{-2}+\eta$ Bell overlap on a $d$-state
+oscillator code. That algebra had no access to the modes
+retained on the cut. Suppose the new interior now transports
+that pair by a symplectic map to an outgoing profile on this
+strip. A regular center with odd reflection of $r\delta\phi$
+and a smooth finite intervening tube supplies such a map in
+geometrical optics when there are no additional inaccessible
+branches. If the input and output collars together give
+direction error $\epsilon_{\rm col}$ on the two bounded
+canonical pairs, the same finite-dimensional symplectic
+comparison as in Appendix L gives the exterior decoder error
+\begin{equation}
+ \|\rho^{\rm rec}_{dF}-\rho_{dF}\|_1
+ \ \le\ \frac{C d}{\|P\Omega\|}
+       \left[C_D k^{-D-1/2}+\epsilon_{\rm col}\right].
+ \label{eq:recover}
+\end{equation}
+Here $P$ is the initial supply projector and $F$ any reference.
+One uses the output image of
+$C_b=\sum_{l\ge0}|dl+b\rangle\langle l|$ and the matrix units
+$C_b C_a^\dagger$. For nearby bounded symplectic pairs a
+quadratic implementer in their joint span differs from unity
+on a vector by at most a constant times the direction error
+times its number graph norm. The encoding costs at most
+$d(\mathcal N+1)$ in that graph, and purification gives
+(\ref{eq:recover}). The strip contributes no factor growing
+with the waiting time. If further interactions mix in unobserved
+modes, their channel error must be added. A large classical
+transmission coefficient alone cannot certify this estimate.
+
+There are two distinct statements here. The exact metric
+solution returns classical outgoing data even with their
+backreaction. The quantum argument is exact for the specified
+linear mode on the strip, and conditional at the collars and
+the exterior. In particular the material cap and the outgoing
+profile encode the same algebra at successive times. A second
+independently readable copy left on the cap would violate
+isometry on superpositions.
+
+\section{How a scalar writes and releases an invariant state}
+\label{sec:write}
+
+The stress of a real scalar alone is even under sign reversal.
+An interaction preserving this parity gives zero matrix elements
+between its even and odd sectors for every evolved purely geometric
+observable. In particular the relative phase of $|0\rangle$ and
+$|1\rangle$ cannot be transferred completely to area in that
+model. The earlier number-conserving particle law also cannot
+absorb an incident quantum outright. We introduce an explicit
+termination rule. One scalar quantum can open one neutral pair,
+preserving combined scalar and pair parity. We first test it
+with an energy-balanced time-bin qubit. The oscillator code of
+Appendix L has a larger energy requirement.
+
+\subsection{An interaction on the physical surface}
+
+On a timelike round material interface use
+$R=\sqrt{A/(4\pi)}$ and take a nonnegative dimensionless
+operator $D_0$ of angular action. An angular quantum on
+a surface costs a proper energy of order $1/R$. Put
+\begin{equation}
+ m(A,\Phi)=\frac{D(\Phi)}R,\qquad
+ D(\Phi)=e^{-ig\Phi Q_c}D_0 e^{ig\Phi Q_c},\qquad
+ Q_c=J+J^\dagger .
+ \label{eq:surface}
+\end{equation}
+Here $J$ appends the normalized singlet cup on a retained pair
+of adjacent occupation sectors and is zero on the upper one.
+$\Phi$ is a resolved scalar reading in the rest frame,
+for instance a difference across the contact, in units making
+$g\Phi$ dimensionless. Use the same local proper-time action
+$ i\langle\chi,D_\tau\chi\rangle-\langle m\rangle$ for surface
+motion, scalar source and internal propagation. This is a
+candidate addition to (\ref{eq:vol}), with propagation in the
+ordinary exterior until the separate tension phase is needed.
+Positive conjugation leaves the proper mass spectrum fixed
+at a given area. For a moving scalar it rotates its eigenvectors.
+The derivative at zero is $-ig[Q_c,D_0]/R$. A gap
+$\Delta D$ therefore gives a capture matrix element of
+magnitude $|g\Delta D|/R$ per unit probe amplitude.
+Equivalently a change of internal frame yields a derivative
+coupling and a shift of the field momentum. Its square must
+be kept. A commuting scalar-dependent energy would carry
+no such off-diagonal matrix element.
+
+At fixed proper scalar and material labels, a uniform dilation
+gives surface density $\sigma_\Sigma=\langle m\rangle/A$ and
+$p_\Sigma=-\partial_A\langle m\rangle=\sigma_\Sigma/2$.
+Changes of the smearing itself contribute the corresponding
+form-factor stress. Because $R=Z^{1/4} R_\gamma$ on a round
+receiver, the proper mass in (\ref{eq:surface}) enters the
+commuting York source as
+\begin{equation}
+ \sqrt Z \sqrt{|p|_\gamma^2+m^2\sqrt Z}
+       =\sqrt Z\sqrt{|p|_\gamma^2+D(\Phi)^2/R_\gamma^2}.
+ \label{eq:angular}
+\end{equation}
+Hence the new positive column can use the same massless
+ordering $C^\dagger Z^{1/2} C$ with the fourth root of the
+last radicand in $C$. It is monotone in $Z$ when the
+material test, $D$ and $R_\gamma$ are kept fixed in that
+root. This construction does not assume their commutation
+with $Z$. Closing the resulting moving-interface domain
+for the entire spectrum remains an additional requirement.
+
+The induced area rather than a second mass term carries
+the corner boost. A positive area spectrum cannot possess
+a self-adjoint conjugate shifting it by arbitrary real
+numbers. We use finite boosts generated by $A/(8\pi G)$
+and discrete changes in end occupation. $A_n=2na_c$ is a
+saturation curve, not an exact constraint on every fluctuating
+area during exchange.
+
+\subsection{A finite gravitational recoil}
+
+The choice of a proper mass has an immediate check. Write
+$V=dR/d\tau$, $b_\pm=\sqrt{1-2GM_\pm/R+V^2}$ in this
+paragraph. On the ordinary branch of the spherical junction~\cite{junction}
+the angular curvature jump is
+$b_--b_+=Gm/R$. Squaring gives
+\begin{equation}
+ M_+-M_-=m b_--Gm^2/(2R).
+ \label{eq:binding}
+\end{equation}
+The shell charge is therefore generally different from its
+proper mass. For an outgoing radial impulse at fixed interior
+mass and approximately fixed $R$, finite pressure contributes
+no impulse. Proper energy and radial momentum conservation
+give $m\,dV/b_-=dm$ in the thin pulse limit. For
+$V=\sqrt{1-2GM_-/R}\sinh y$ this means $y_f-y_i=\log(m_f/m_i)$.
+Substitution in (\ref{eq:binding}) yields
+\begin{equation}
+ M_{+,i}-M_{+,f}=(b_{+,i}+V_i)\frac{m_i^2-m_f^2}{2m_i}.
+ \label{eq:redshift}
+\end{equation}
+Infall at the future horizon makes this factor vanish. A local
+resonance does not by itself open an exterior channel.
+
+A tempting interpretation fails a quantitative test. If the
+entire body were a static material sheet with empty interior
+and $m=D_n^{\rm ang}/R$, its exterior energy at rest would be
+$D_n^{\rm ang}/R-G(D_n^{\rm ang})^2/(2R^3)$. Its stationary
+point is a maximum, with $Gm/R=2/3$, $b_+=1/3$, $M_+=4R/(9G)$.
+Matching the saturation curve there gives
+$D_n^{\rm ang}=na_c/(3\pi G)$. The leading exterior gap is
+$4\log N/(9\pi R)$, only $8/9$ of the horizon first-law
+gap at equal area. We consequently use the sheet as a
+contact, and keep the horizon mass in the solved geometry.
+
+\subsection{An exact two-window write operation}
+
+Take \(N=3\), \(n\ge2\), \(J:{\cal C}_{n-1}\to{\cal C}_n\) and let
+\(P\) exchange the new positive end with a marked old positive end.
+The reduced density matrix of the appended cup is \(I/3\) on
+the new end. Consequently \(J^\dagger P J=I/3\) on every old
+state. With \(\eta=1/3\), \(s=\sqrt{1-\eta^2}\) define
+\[
+ J_0=J,\qquad J_1=(P-\eta I)J/s,\qquad
+ J_a^\dagger J_b=\delta_{ab}I.
+\]
+On this two-column space \(P\) has entries
+\((\eta,s;s,-\eta)\) and \(Q=JJ^\dagger\) is the first projector.
+In the proper rest frame couple only the first column to
+a scalar pulse by the resonant part of (\ref{eq:surface}).
+The available generators include \(P\) and \(Q\) up to known
+scalar phases, since
+\(2t_1\cdot t_2=P-I/3\) and \(2t_1\cdot\bar t_2=I/3-3Q\).
+
+A full swap leaves a fraction \(1/9\) bright. Instead use three
+encounters with the signed integrated phases
+\begin{equation}
+ W=e^{i\theta P}e^{i\chi Q}e^{i\theta P},\qquad
+ \sin\theta=\frac{1}{\sqrt2\,s}=\frac34,\qquad
+ e^{i\chi}=\bar a/a,\quad a=\cos\theta+i\eta\sin\theta .
+ \label{eq:write}
+\end{equation}
+Its first diagonal entry is \(e^{i\chi}a^2-s^2\sin^2\theta=0\).
+The off-diagonal is \(2is\sin\theta\,\bar a=i e^{-i\arg a}=w\).
+Thus \(W\) exchanges \(J_0,J_1\) with the same phase \(w\). An
+error \(\delta\chi\) at fixed \(\theta\) leaves precisely
+\(\sin^2(\delta\chi/2)\) probability in the original column.
+
+With two orthogonal incident pulses of the same line shape,
+the first absorption is moved to the dark column before the
+second arrives. For matched half exchanges and no other
+records,
+\begin{equation}
+ (\alpha|E\rangle+\beta|L\rangle)\psi
+ \longrightarrow |{\rm vac}\rangle
+                       (\alpha w J_1+\beta J_0)\psi .
+ \label{eq:bins}
+\end{equation}
+Release the bright component, repeat the recoupling and release
+again. The temporal modes are reversed. On the stated subspace
+the old remnant is restored even when entangled with an
+arbitrary reference. This assumes isolated resonances, coherent
+controls and a common or undone internal motion. The pressure
+and recoil histories must be included in that comparison.
+
+\subsection{A neutral recursion for the invariant space}
+
+One pair alone has only one singlet. We construct an isometry
+\(W_n:{\cal C}_n\to{\cal C}_{n-1}\otimes\mathbb C^9\)
+where the nine letters are neutral output profiles and all
+remaining states obey the actual singlet constraint. We choose
+the recursion to undo the two physical insertions above on every
+old state. For more distant mismatches the rule is a hypothesis.
+
+Write \(V=\mathbb C^3\). At fixed \(n\) use
+\[
+ V^{\otimes n}=\bigoplus_{\lambda\vdash n,\ \ell(\lambda)\le3}
+             V_\lambda\otimes M_\lambda,\qquad
+ {\cal C}_n=\bigoplus_\lambda M_\lambda\otimes\bar M_\lambda .
+\]
+The carrier of \(V_\lambda\otimes\bar V_\lambda\) in each summand is
+the \emph{fixed} unit singlet \(\sum_p|p,\bar p\rangle/\sqrt{d_\lambda}\)
+with \(d_\lambda=\dim V_\lambda\). A determinant shift cannot identify
+two distinct diagrams of the same size. Denote the unit basis of
+\({\cal C}_n\) by \(|\lambda,S,T\rangle\), where \(S,T\) are standard
+tableaux, equivalently row words of legal box additions. Their order
+uses marked physical positions. The row numbers refer to representations
+and carry no magnetic or gauge index.
+
+Delete the last boxes of \(S,T\), in rows \(i,j\) respectively. The
+shorter paths \(s,t\) end at \(A=\lambda-i\), \(B=\lambda-j\), where
+subtraction of a row label means deletion of one box there. If \(i=j\)
+output \(|A,s,t\rangle\otimes |ii\rangle\). For \(i\ne j\) the truncated
+paths do \emph{not} form an invariant at the smaller area. Emitting the two
+row labels alone with both truncated paths unchanged fails.
+
+\subsubsection*{A reversible matching with a short-link preference}
+
+For each unordered pair of distinct predecessors \(A,B\) of \(\lambda\),
+match paths to these two shapes in pairs. Use the tree of their common
+row-word prefixes. Starting at its leaves, match opposite types still
+available at each node, in lexicographic order within each type. Pass
+only the unmatched paths to the parent. The resulting partial bijection
+\(h:A\leftrightarrow B\) exhausts the smaller set, since the root has
+only one type left over. It matches paths with identical first \(n-2\)
+steps whenever possible. We use \(h\) in either direction. Matched
+membership and the partner are determined by the shapes and the path.
+
+\begin{itemize}
+\item If \(s\) is matched, keep the minus path and emit
+  \(|B,h(s),t\rangle\otimes |ji\rangle\).
+\item If \(s\) is unmatched, \(t\) is necessarily matched. Keep the plus
+  path and emit \(|A,s,h(t)\rangle\otimes |ij\rangle\).
+
+\end{itemize}
+For a received state \(|\mu,u,v\rangle\otimes|cd\rangle\), the previous
+shape was \(\lambda=\mu+c\). If \(c\ne d\), the matching is the one for
+\(\mu,\lambda-d\). A matched \(u\) identifies the first case and an
+unmatched \(u\) the second. Undo \(h\) on the converted path and append
+the corresponding last boxes. For \(c=d\) append \(c\) to both. Invalid
+outputs lie outside the range. This proves the raw map \(W_n^0\) sends
+an orthonormal basis injectively to an orthonormal basis. Extend linearly
+without a measurement or branch label. Taking ranks in the two path
+sets and matching equal ranks gives another injection, but can miss
+the local diamonds used below.
+
+\subsubsection*{The two modes that a single exchange actually writes}
+
+For \(n\ge2\) let \(J:{\cal C}_{n-1}\to{\cal C}_n\) append the normalized
+cup on the last two opposite ends. Let \(P\) swap the last two positive
+ends. The identity \(J^\dagger PJ=I/3\) follows by tracing the new
+fundamental in its maximally mixed marginal. Hence
+\[
+ J_0=J,\quad J_1=(P-1/3)J/\sqrt{8/9},
+ \qquad J_b^\dagger J_{b'}=\delta_{bb'}I.
+\]
+These are the two capture modes of (\ref{eq:bins}). The same
+two-body exchange and singlet phase can interchange them.
+
+For \(r=|\mu,S,T\rangle\) let \(a\) be the last row of \(S\). Branching
+of \(V_\mu\otimes V\) is multiplicity free. The fixed singlet of this
+product decomposes with weights
+\[
+ w_c=\sqrt{d_{\mu+c}/(3d_\mu)},\qquad
+ Jr=\sum_{c\ {\rm allowed}}w_c\,|\mu+c,Sc,Tc\rangle.
+\]
+Indeed the squared norm of a maximally entangled pair projected on a
+summand on one side is its dimension fraction. In the real orthogonal
+tableau convention the adjacent transposition acts on \(Sc\) with
+diagonal and swapped entries
+\[
+ p_{ac}=\frac{1}{(\mu_c+1-c)-(\mu_a-a)},\qquad
+ q_{ac}=\sqrt{1-p_{ac}^2}.
+\]
+The denominator is the difference of the two box contents. This follows
+from \(X_k=\sum_{l<k}P_{lk}\), acting by the content at step \(k\),
+and \(X_nP-PX_{n-1}=1\). Row and column neighbors have \(q=0\).
+When \(q\ne0\), the swapped plus path ends in \(ca\) instead of \(ac\).
+Its truncation and \(S\) share the first \(n-2\) steps and are therefore
+direct partners under \(h\). In particular the rule \emph{convert plus when
+matched} returns the original remnant, independently of the minus path.
+It follows that
+\[
+ W_n^0Jr=r\otimes e_0,\qquad W_n^0PJr=r\otimes e_P,\qquad
+ e_0=\sum_c w_c|cc\rangle,\quad
+ e_P=\sum_c w_c(p_{ac}|cc\rangle+q_{ac}|ca\rangle).
+\]
+Set \(e_1=(e_P-e_0/3)/\sqrt{8/9}\). The pair \(e_0,e_1\) is orthonormal
+for every allowed \((\mu,a)\). A real nine-mode rotation controlled by
+these two remaining representation labels sends the pair to fixed
+profiles \(f_0,f_1\). Complete both frames by orthogonalizing the
+ordered coordinate vectors and omitting zero residuals. Postcompose
+\(W_n^0\) with this controlled rotation to obtain
+\[
+                W_n J_b r=r\otimes f_b .
+\]
+This holds for coherent superpositions and for remnants entangled with
+an arbitrary reference. With a single remaining pair there is just
+\({\cal C}_1=\mathbb C\), and its one possible discharge carries no
+independent symbol. No nine-state unconstrained site was inserted.
+
+\subsubsection*{What is a physical hypothesis}
+
+The impulse algebra fixes the cup weights and the transposition matrix.
+The longest-prefix matching, the choice of the releasing mark and the
+rotation on the unused modes specify extra dynamics. A concrete sector
+coupling on resonant waves is
+\[
+ H_{\rm rel}=g\begin{pmatrix}0&W_n^\dagger\\ W_n&0\end{pmatrix}
+\]
+in the smaller notation where the upper block is the old area and
+the lower block the new area with one neutral packet. A pulse of
+integrated strength \(\pi/2\) realizes \(-iW_n\) on the old area, with
+the reciprocal action on its image and transparent unused states.
+Equivalently replace \(W_n\) by its nine component maps multiplied by
+the corresponding neutral field creation maps on empty incoming modes.
+The pulse description assumes common total energy and negligible
+differential detuning in the comparison. An autonomous continuum
+coupling and positive lapse near the releasing cut require separate
+dynamical input.
+
+An exchange realization at the level of operators can be given without
+choosing a Haar unitary. Projectors on paths are joint spectral
+projectors of the commuting \(X_k\) on the two orientations. On a
+fixed shape all standard paths are connected by allowed adjacent
+transpositions, since they are linear extensions of the box partial
+order. Sandwiching an adjacent exchange between its two path projectors
+and dividing by its nonzero \(q\) gives the corresponding matrix unit.
+Products connect any two paths of that shape. To realize a matched
+conversion, first change the full path inside \(\lambda\) to the path
+ending in the kept row with the desired prefix. Then cap with
+\(J^\dagger\), dividing by its nonzero weight \(w_c\). Both orientations
+end in the kept row before the cap. Summing these terms coherently
+gives precisely the components of \(W_n^0\). The factors are matrix
+elements in a Hamiltonian, not probabilities of successful measurements.
+
+Thus no open color register is needed. If prefix representations live
+on neighboring fusion links, a short diamond uses a local exchange
+and a cap. Large unmatched suffixes can require propagation over many
+links. A reversible comparison front may carry the conditional operations
+along those links and undo its work. The algebraic construction establishes
+neither a uniformly bounded circuit depth nor an emission rate. Applying
+the entire matching instantaneously over a macroscopic cut would be a
+nonlocal postulate.
+
+\subsubsection*{Consequences and the exterior condition}
+
+Iterating the isometry down to \({\cal C}_0=\mathbb C\) releases exactly
+\(D_n\) coherent states. The allowed subspace occupies a fraction
+\(D_n/9^n\sim c_3 n^{-4}\) of the unrestricted output. Nine is the
+smallest fixed integer alphabet possible for one decrement per step
+on all sufficiently large sectors since \(D_n/D_{n-1}\to9\).
+For a maximally mixed old sector, the two calibrated profiles each have
+probability \(D_{n-1}/D_n\), because their entire remnant fibers are in
+the image. More strongly, capture followed immediately by aligned
+release returns the qubit with a factorized old remnant, even if the
+remnant was unknown. Arbitrary subsequent internal evolution can
+delocalize that record over the full sequence. The detector then needs
+the inverse coherent sequence and the internal propagator.
+
+The same mechanism gives apparently featureless early letters in a
+different preparation. Start with \(I_{{\cal C}_n}/D_n\) and retain the
+remnant \(B\) and the first \(k\) letters \(R\). Allow arbitrary
+unitary interludes inside each remnant. The joint output is a flat
+projector of rank \(D_n\) in dimension \(D_{n-k}9^k\), whence
+\[
+ \tfrac12\|\rho_{BR}-I/(D_{n-k}9^k)\|_1
+ =1-\frac{D_n}{D_{n-k}9^k},\qquad
+ I(B:R)\le \log\frac{D_{n-k}9^k}{D_n}.
+\]
+For fixed \(k\) the distance is \(4k/n+O(n^{-2})\). Even for a
+fixed lost fraction \(k/n\to x<1\), the mutual information is at most
+\(-4\log(1-x)+o(1)\) nats. If the initial state is purified by a
+reference \(F\), purity and \(S(R)\ge\log D_n-\log D_{n-k}\) also imply
+\[
+ I(F:R)\ge 2\log(D_n/D_{n-k}).
+\]
+Thus a nearly uniform early record can already be strongly correlated
+with an external purifier. These are ensemble statements about the
+neutral profiles. They imply neither a Planck frequency distribution
+nor a Page time for a specified pure infall.
+
+The profiles require real bandwidth, including recoil closure and Bose
+symmetry. A sequence of symbols specifies the source code. For a single
+radial outlet one still needs an isometric embedding into its physical
+joint radiation space, as in Section~\ref{sec:radial}.
+A two-body transition at sharp masses in a single fixed angular wave
+has no such ninefold degeneracy on its own. Appendix B's timing bound
+survives, and Appendix L's original early scalar outlet remains
+uninformative unless the new vertex is causally connected to a later
+escaping region.
+
+\section{Paying for a change of expansion}
+\label{sec:budget}
+
+Return of the data is useful only if the stress between
+the cuts can be produced. Consider the flat seed, with
+\(r=x+s(v)\), \(s'=f/2\). Its two-metric \(2dx\,dv\)
+remains flat throughout the excursion. The required
+area-integrated ingoing flux is \(-r s''/G\).
+Assign a chiral conformal field to the radial continuations,
+with total central charge \(C>0\) and renormalized flux
+\(F_\chi(v)\) in the flat affine normalization. Lift its
+stress by division by \(4\pi r^2\) with zero transverse
+pressure. The unknown incident scalar remains a tangent
+field. Add a nonnegative ingoing component \(P(x,v)\).
+\begin{equation}
+ F_\chi+P=-r s''/G,\qquad P\ge0,\qquad
+                   P_x=-s''/G=\mathcal T' .
+ \label{eq:twoflux}
+\end{equation}
+This split respects the label equation. \(P\) exchanges
+energy with the tension. The chiral channel is an additional
+physical hypothesis concerning an intrinsically two-dimensional
+stress. This is not the anomaly of the full four-dimensional
+scalar.
+
+For a reparametrized incoming vacuum with \(p'=y^{-2}>0\),
+the Schwarzian expectation \cite{bs} and the chiral energy
+inequality \cite{qei} are
+\begin{align}
+ F_\chi&=-\frac C{24\pi}\{p,v\}
+          =\frac C{12\pi}\frac{y''}{y},\nonumber\\
+ 0&\le\int\left[\frac C{12\pi}\,g'^2+F_\chi g^2\right]dv .
+ \label{eq:qei}
+\end{align}
+Here \(g\) is any real smooth compact test. For this family
+the second line follows simply by writing the integral as
+\((C/12\pi)\int(g'-g y'/y)^2dv\).
+
+\subsection{An obstruction independent of the timing profile}
+
+First test a complete affine channel with no additional positive
+flux before or after the tension excursion. Take
+\(g(v)=1/r(x,v)\) on the comparison interval, extend it
+continuously by its endpoint values, and go to zero over
+arbitrarily long source-free intervals at both ends. Corners
+can be smoothed in \(H^1\). The extension has vanishing limiting
+derivative cost. For (\ref{eq:compensation}) the two boundary
+values of \(r'/r\) agree. With
+\(\ell_C^2=GC/(12\pi)\), (\ref{eq:twoflux}) and
+(\ref{eq:qei}) give
+\[
+ 0\le\ell_C^2\int \frac{r'^2}{r^4}\,dv
+               -\int\frac{r''}r\,dv
+    =\int\frac{r'^2}{r^4}(\ell_C^2-r^2)\,dv .
+\]
+Thus a necessary condition for a nontrivial isolated cycle is
+\begin{equation}
+ \ell_C^2\ \ge\
+ \frac{\int r'^2/r^2\,dv}{\int r'^2/r^4\,dv}
+            \ \ge\ r_{\min}^2 .
+ \label{eq:anomalybound}
+\end{equation}
+The first inequality is stronger than a local estimate on
+the peak luminosity. It holds on every generator of the
+active band. If the active charges are counted by independent
+ends at the smallest cross section,
+\(N_{\rm end}=4\pi r_{\min}^2/a_c\), the minimum central
+charge per end is \(12\log N\). A dimension \(N\) alone
+does not imply this central charge. A different count of
+propagating fields or extra compensating energy outside the
+interval changes the test. In particular a single free radial
+field cannot support an isolated macroscopic cycle in this
+construction.
+
+\subsection{A precursor that changes the duration cost}
+
+Consider an idealized pair of short pulses in the area-integrated
+chiral flux, \(+E_+\) at zero and \(-E_-\) at time \(L\).
+In the inequality minimize the derivative cost for assigned
+values \(g_0,g_L\). The minimizer between pulses is linear,
+and the outer costs can be made arbitrarily small. Positivity of
+\[
+ \frac{C}{12\pi L}(g_L-g_0)^2+E_+g_0^2-E_-g_L^2
+\]
+is equivalent to
+\begin{equation}
+ E_-\le \frac{E_+}{1+12\pi E_+ L/C}.
+ \label{eq:interest}
+\end{equation}
+At equality one can use \(y=1\) before the first pulse,
+\(y=1+12\pi E_+v/C\) in the gap and \(y\) constant afterwards.
+This constructs a local state with the required Schwarzian.
+It has a change in asymptotic slope of the null coordinate
+map. Returning the entire reference to its original state
+would require another operation. Finite smooth profiles can
+be obtained from smooth \(y''\) pulses, with strengths adjusted
+so the derivative returns to zero. Statements about exact
+thresholds below refer to the thin-pulse limit. Local vacuum
+descendants can be extended outside any compact test region
+by continuing the positive derivative to a smooth
+diffeomorphism. Its additional flux must be included for a
+global preparation.
+
+Suppose \(f\) falls from 1 to \(-\epsilon\), then returns
+to 1 after \(L\). Write \(R_1\) for the smallest active
+radius at closure, \(W\) for the radial width of the packet
+band and \(R_2=R_1+W-\epsilon L/2\) for the largest radius
+at opening. Positivity of \(P\) forces
+\(E_+\le(1+\epsilon)R_1/(2G)\) and
+\(E_-\ge(1+\epsilon)R_2/(2G)\). Thus \(R_2<R_1\)
+and
+\begin{equation}
+ C\ge \frac{6\pi(1+\epsilon)L}{G}
+                    \frac{R_1 R_2}{R_1-R_2}.
+ \label{eq:waitcost}
+\end{equation}
+For comparable radii of order \(R\) and a long wait
+\(L\sim R^3/G\), this costs at least order \(R^4/G^2\).
+An area-proportional number of ordinary channels is insufficient
+for this simple history.
+
+The way out of the long-wait cost is to change the last part
+of the motion. Use the early closure work entirely in the
+positive component \(P\). After the slow stage make a second
+fall from \(-\epsilon\) to \(-a\), \(a>\epsilon\), over
+a short interval. Remain there for a duration \(b\) and
+open to 1. Let \(R_1\) now denote the inner radius at this
+second fall, \(R_2=R_1+W-ab/2\) the outer radius at opening.
+Write \(A=(a-\epsilon)R_1,\ B=(1+a)R_2\). The chiral
+field can pay the late negative pulse if
+\begin{equation}
+   A>B,\qquad C\ge\frac{6\pi b}{G}\frac{AB}{A-B}.
+ \label{eq:precursor}
+\end{equation}
+Indeed set \(E_-=B/(2G)\), use equality in
+(\ref{eq:interest}) to determine \(E_+\), and leave the
+rest of the positive flux in \(P\). This realizes the signs
+on the \emph{whole band}. At fixed dimensionless ratios
+with \(b=O(R)\) the price scales as \(R^2/G\), independently
+of the earlier storage time. Finally let \(f=1\) until the
+signed displacement vanishes, within the regular seed
+rectangle. A nonzero preceding gradient of \(y\), other
+incoming radiation or an earlier compensation changes these
+bounds. They discriminate two schedules in one specified
+field model.
+
+\subsection{Why a large central charge is dangerous}
+
+For nonchiral conformal matter coupled to the sheet metric
+the integrated geometric terms in the vacuum convention are
+\[
+ T_{xv}^{(2)}=-\frac C{12\pi}\sigma_{xv},\qquad
+ T_{vv}^{(2)}\big|_{\rm geom}=\frac C{12\pi}
+                 (\sigma_{vv}-\sigma_v^2).
+\]
+The angular equation is unchanged for fields independent of
+radius in their action. Eliminating \(\sigma_{xv}\) gives
+\begin{equation}
+ \left(r-\frac{\ell_C^2}{r}\right)r_{xv}
+ =\frac f2 e^{2\sigma}-r_xr_v+4\pi G\ell_C^2\phi_x\phi_v .
+ \label{eq:critical}
+\end{equation}
+The flat seed solves this even at its degenerate radius.
+Perturbations have no such protection. The isolated-cycle
+inequality (\ref{eq:anomalybound}) requires at least one
+point with \(r\le\ell_C\). Continuing the same active sheet
+theory to large radius encounters a zero determinant.
+A tuned background does not give a regular initial-value
+theory through it. This motivates giving up complete local
+rephasing under these assumptions.
+
+The difficulty persists for a class of modified radial actions.
+Replace the terms in the gravitational and tension bracket
+by \(D(r){\cal R}_2+2j'(r)[(\nabla r)^2+f]\), \(D'=2j\),
+\(j,j'>0\). This retains the flat radial seed for any \(f\).
+In affine null gauge its constraint is
+\(j r''=-G{\cal L}\). The mixed metric equation contains
+\((j r_v)_x+\ell_C^2\sigma_{xv}\) and the radius equation
+contains \(j\sigma_{xv}+j' r_{xv}\) up to terms with first
+derivatives only. Thus the determinant has sign
+\(j^2-\ell_C^2j'\).
+Applying (\ref{eq:qei}) with \(g=1/j\) to the same reset gives
+\[
+ 0\le\int \frac{j' r'^2}{j^2}
+           \left(\frac{\ell_C^2j'}{j^2}-1\right)dv .
+\]
+A strictly positive determinant everywhere forbids a nontrivial
+isolated reset in this class. Changing the local entropy
+variable by itself does not remove the conflict. The result
+assumes no additional sources on the affine extension and no
+transverse pressure from the conformal fields. It leaves
+different outlets and incomplete local reset open.
+
+\section{A redshifted route to the original exterior}
+\label{sec:red}
+
+The quantity to be returned is the algebra of the incident
+record. Requiring the original area, velocity and clock reading
+at the same place is much more restrictive. Give up that
+condition. The price will be a low frequency, a slowly emptying
+radiation cavity and a residual material inventory.
+
+\subsection{An inexpensive change of sign}
+
+Use the flat seed in the annulus, \(x\in[R,R+W]\) on the
+initial cut and \(R\gg\ell_C\). At closure let \(f\) decrease
+from 1 to \(-\epsilon\). At advanced time \(L\gg R\) increase
+it to \(\delta>0\) and keep it there. Choose
+\begin{equation}
+ \epsilon=\frac{\alpha\ell_C^2}{(R+W)L},\qquad
+ \delta=\frac{\beta\ell_C^2}{(R+W)L},\qquad
+ \alpha,\beta>0,\qquad \alpha+\beta<2 .
+ \label{eq:shallow}
+\end{equation}
+The radial displacement during storage is
+\(\epsilon L/2=O(\ell_C^2/R)\). In the thin limit put
+\[
+ E_-=\frac{(R+W-\epsilon L/2)(\epsilon+\delta)}{2G},
+ \qquad z=\frac{G E_- L}{\ell_C^2}<1,\qquad
+ E_+=\frac{E_-}{1-z}.
+\]
+The piecewise linear \(y\) of (\ref{eq:interest}) gives
+the chiral flux \(+E_+\) and then \(-E_-\). It has
+\(y_{\rm final}/y_{\rm initial}=1/(1-z)\).
+Closure requires positive work of order \(R/G\). Only
+\(O(C/L)\) of this is in the chiral pulse. The remainder
+is positive material flux. Reopening costs \(O(C/L)\)
+and (\ref{eq:twoflux}) leaves \(P\ge0\) even at the outer
+edge. The change of vacuum coordinate is the same for
+all logical inputs.
+
+For smooth switches choose chiral flux proportional to
+\(-f'\) on each ramp separately. Bound radii by the inner
+minimum on the fall or the outer maximum on the rise.
+With a strict margin in \(z\), a small increase of the opening
+magnitude and adjustment of the closing magnitude keep
+\(P\ge0\) and return \(y'\) to zero. This follows by
+continuous dependence of the transfer of \(y,y'\) and its
+nonzero derivative \(1-z\) with respect to the first slope
+at zero pulse width. Use durations short compared with \(L\)
+and sufficiently small displacements to remain in the band.
+
+Almost all the mass that produced trapping remains present.
+Both trapped and untrapped states are close to a marginal
+string configuration. On the flat strip the anomaly terms
+vanish and \(r^2-\ell_C^2>0\). This is a local mean source
+for the change of sign. The initial conversion from a deep
+collapse, the end of the strings and stress fluctuations
+require additional physics.
+
+\subsection{An outlet with a calculable reflection probability}
+
+Use a regular static end after the switch, with metric
+\[
+ ds^2=-F(r)\,dv^2+2dv\,dr+r^2d\Omega^2,\qquad
+ F(r)=1-(1-\delta)\,\mu(r)/r .
+\]
+Take \(\mu=r\) on the signal band and up to a radius \(B\)
+above it. An explicit outer profile with continuous first
+derivative is
+\[
+ \mu(r)=2B-B^2/r,\quad r\ge B,\qquad
+ F=\delta+(1-\delta)(1-B/r)^2 .
+\]
+The outer mass tends to \((1-\delta)B/G\).
+The stress from the spherical equations is
+\(\rho=(1-\delta)\mu'/(8\pi G r^2)\),
+\(p_r=-\rho\), \(p_\perp=-(1-\delta)\mu''/(16\pi G r)\).
+Outside \(B\) the latter equals \(\rho\), while in the
+band it vanishes. Below the signal choose \(\mu=r H(r)\)
+with \(H=1\) near the band, \(H=O(r^2)\) at a regular
+center and \(0\le H\le1\). Then \(F\ge\delta\).
+The core transition may need extra stress. The vacuum
+between the old star and infinity has been changed. This
+is one asymptotic end with a residual body.
+
+For the radial scalar \(b=\sqrt{4\pi}r\delta\phi\) use the
+tortoise coordinate \(dy=dr/F\) and static time \(t=v-y\).
+The wave operator has spatial part
+\[
+ H=-\partial_y^2+V,\qquad V=F F'/r .
+\]
+An outgoing carrier \(A(x)\sim\exp(ikx)\) from the flat
+strip is observed in \(v-2y\) with
+\(\omega=k\delta/2\). A small positive \(F\) is sufficient
+for a ray to escape, but not for high transmission of the
+wave. To compute the first transmission through the outer
+region continue the flat band as a free left lead and put
+\(y(B)=0\) for this comparison. Let \(g_\omega\) be the
+right solution asymptotic to \(e^{i\omega y}\). Then
+\[
+ t_\omega=\frac{2i\omega}{g_\omega'(0)+i\omega g_\omega(0)} .
+\]
+Here primes on the solutions are in \(y\). At zero energy
+the bounded solution with value one at infinity is
+\begin{align*}
+ g_0(r)&=r\int_r^\infty\frac{dr'}{r'^2 F(r')},\\
+ g_0(B)&=\frac{\arctan\sqrt{(1-\delta)/\delta}}
+                      {\sqrt{\delta(1-\delta)}}=:b_\delta,\qquad
+ g_0'(0)=(\delta b_\delta-1)/B .
+\end{align*}
+
+The small-frequency result is uniform in a relevant joint
+limit. On \(y\ge0\) the potential is nonnegative. The Volterra
+integral for \(g_\omega\) is bounded in modulus by the
+zero-frequency solution, by iteration and
+\(|\sin(\omega d)|/\omega\le d\). At fixed \(r/B>1\),
+\(\omega y(r)\to0\) when \(\omega B/\sqrt\delta\to0\).
+On any such exterior interval the integrable first moment
+of the translated potential is bounded uniformly, so the
+Volterra series converges to its zero-energy value there.
+For the boundary derivative use
+\[
+ g_\omega'(0)=i\omega-\int_0^\infty
+                 \cos(\omega y)V(y)g_\omega(y)\,dy .
+\]
+In \(z=1-B/r\) the majorant for \(B V g_0\,dy\) is
+\(2(1-\delta)z(1-z)g_0\,dz\), uniformly bounded since
+\((1-z)g_0=\int_z^1[\delta+(1-\delta)u^2]^{-1}du\).
+Dominated convergence gives \(B g_\omega'(0)\to-1\),
+while \(\omega B b_\delta\to0\). Hence
+\begin{equation}
+ \boxed{\displaystyle
+     |t_\omega|^2=4(\omega B)^2[1+o(1)]
+                  =(k B\delta)^2[1+o(1)]}
+ \label{eq:direct}
+\end{equation}
+for \(\delta\downarrow0\), \(k B\sqrt\delta\to0\).
+For example \(1/W\ll k\ll1/(B\sqrt\delta)\) requires a
+band wider than \(B\sqrt\delta\). This is the first-pass
+amplitude of the open barrier, with no returning core wave.
+It is not the ultimate probability on the complete exterior
+history.
+
+\subsection{Recovery after repeated returns}
+
+Restore the regular center and impose \(b=0\) there.
+Now choose the origin of \(y\) at the center. On this
+half-line
+\begin{equation}
+ H=\left(-\partial_y-\frac{r_y}{r}\right)
+    \left(\partial_y-\frac{r_y}{r}\right).
+ \label{eq:nobound}
+\end{equation}
+The boundary term at zero vanishes on regular data.
+There is no negative spectrum. At zero the regular solution
+is proportional to \(r(y)\), hence unbounded at infinity.
+There is neither an eigenstate nor a bounded zero resonance.
+At fixed \(\delta>0\) the potential is regular and has a
+finite first moment at infinity. Incoming and outgoing
+Volterra solutions have Wronskian \(2i\omega\) up to
+orientation, so no nonzero regular solution decays at
+positive energy. The real regular solution has conjugate
+asymptotic coefficients of equal, nonzero modulus. The
+half-line spectral representation therefore has one open
+channel and a phase of unit modulus. In particular its
+resolvent kernel, built from the regular solution on the
+left and the outgoing one on the right, has continuous
+boundary values on compact positive frequency intervals.
+Stone inversion there excludes a singular remainder.
+Together with (\ref{eq:nobound}) and the zero test this
+exhausts the spectrum.
+
+The outgoing radiation transform on the complete future
+of this static region therefore carries both quadratures
+of every regular compact scalar pair. One way to construct
+a decoder is to expand the two data sets in the regular
+spectral basis, divide out the measured scattering phase
+and test the corresponding two outgoing profiles. Smooth
+frequency windows compactly inside \((0,\infty)\) increase
+to the identity in the one-particle norm. Their time tests
+may then be approximated by smooth finite windows. The
+strong closure of the measured Weyl algebra contains the
+two recovered Weyl groups and hence the oscillator matrix
+units. Restriction to one direct pulse instead loses most
+of the norm in (\ref{eq:direct}). This is a distinction
+between two detectors at the same infinity.
+
+The conclusion assumes the post-switch scalar has no
+dissipative coupling to the core or the surface. At fixed
+geometry the argument uses linear propagation on smooth
+finite-energy data in the regular representation. If the
+earlier collapse state uses a different one-particle norm
+one must also transport the compact-data approximations
+through the finite intervening evolution. A sufficient
+condition is a bounded inverse on the radial energy and
+dual energy spaces, followed by interpolation at the
+one-particle index. There is no uniform time window as
+\(\delta\to0\), and no conclusion at \(\delta=0\).
+The bound in (\ref{eq:recover}) applies with the actual
+remaining collar error. This model releases a finite
+quantum input. It does not empty the entire contracting
+body.
+
+\subsection{The missing preparation and a measurable correlation}
+
+Why is (\ref{eq:shallow}) compatible with focusing? On an
+affine outgoing ray let \(Y=y'/y\) and
+\({\cal W}=rr'+\ell_C^2Y\). The null constraint and the
+Schwarzian law give the exact relation
+\begin{equation}
+ (e^{-r^2/\ell_C^2}{\cal W})'
+ =-e^{-r^2/\ell_C^2}\left[
+ \frac{{\cal W}^2}{\ell_C^2}
+ +\left(\frac{r^2}{\ell_C^2}-1\right)r'^2+GP\right].
+ \label{eq:focus}
+\end{equation}
+If \({\cal W}\le0\) on a trapped cut with \(r>\ell_C\),
+a regular continuation with the same assumptions cannot
+give \({\cal W}>0\). In particular a quiet trapped beam
+with \(Y=0\) cannot turn into a quiet escaping beam.
+The geometry alone does not label the incoming state.
+
+In the shallow construction \(Y(L^-)=z/L\), even though
+\(F_\chi=0\) between the pulses. On the outer ray just before
+release, \(r=R+W-\epsilon L/2\) and
+\(\ell_C^2 z/L=r(\epsilon+\delta)/2\). Thus
+\({\cal W}=r\delta/2>0\) there. The inner rays have an
+even larger value before release. Throughout the trapped
+part of the band the classical area is decreasing but this
+generalized expansion has never become negative. The state
+was prepared at closure, prior to any decision based on the
+unknown message. This route is unavailable on initial data
+already trapped in the stronger sense of (\ref{eq:focus}).
+
+There is a direct diagnostic on the incoming conformal
+channel. In the idealized two-pulse example choose \(p(0)=0\)
+and \(y(0)=1\). With \(b=1-z\),
+\[
+ p(-t)=-t,\quad p(L)=bL,\quad p(L+s)=bL+b^2s,\qquad t,s>0.
+\]
+Inside each of the three intervals \(p\) is a fractional
+linear transformation. For a free chiral derivative field,
+the kernel \(p'(v)p'(v')/(p(v)-p(v'))^2\) there is the
+ordinary vacuum kernel. Across the two pulses its ratio to
+the vacuum kernel is
+\begin{equation}
+ {\cal R}(t,s)=\left[\frac{b(t+L+s)}
+                              {t+bL+b^2s}\right]^2 .
+ \label{eq:crossmeter}
+\end{equation}
+Measurements may be smeared away from the switches. The
+fractional change is independent of the number of identical
+fields. The same measured \(b\) fixes
+\(\delta=2\ell_C^2(1-b)/(rL)-\epsilon\) on the outer ray
+when the negative pulse saturates its required current.
+Thus a correlation of the supplying field predicts a
+frequency shift of a different field. An unrelated
+stationary vacuum in the gap cannot reproduce this joint
+test just by having zero mean flux there.
+
+\subsection{Can one resolve the small positive expansion?}
+
+It would be unsafe to treat the mean sign of \(F\) as a
+detector outcome. We give a first fluctuation test on the
+affine outer generator. It distinguishes two preparations of
+the clock. This calculation concerns the induced linear
+fluctuations from the conformal source. It does not fix the
+intrinsic quantum state of the radial metric or the material
+reservoir.
+
+Take \(C\) independent free chiral derivative fields. With
+\(\widehat g(k)=\int g(v)e^{-ikv}dv\), Wick contraction of
+\(-1/[4\pi(v-v'-i0)^2]\) gives
+\begin{equation}
+ {\rm Var}\,T(g)=\frac{C}{48\pi^2}
+           \int_0^\infty k^3|\widehat g(k)|^2dk .
+ \label{eq:vacvar}
+\end{equation}
+Indeed the connected stress kernel is
+\(C/[8\pi^2(v-v'-i0)^4]\). The power integral in
+(\ref{eq:vacvar}) is the Fourier representation of this
+distribution. In the transformed vacuum replace \(g\) by
+\(g(p^{-1}(u))p'(p^{-1}(u))\). The Schwarzian is a number
+and drops out of the connected kernel.
+
+To distinguish small perturbations from the cost of
+assembling the entire body, consider an initial stage already
+close to marginal but on the untrapped side,
+\(f_i=\gamma\ell_C^2/[(R+W)L]\). The positive chiral payment
+fits in the first fall when
+\[
+ \frac{(\gamma+\alpha)R}{2(R+W)}
+              >\frac{z}{1-z}.
+\]
+One can choose a fixed \(\gamma\) with a strict margin.
+The preceding macroscopic positive matter has to establish
+this initial condition. Both subsequent ramps can be smooth
+fractions of \(L\). During a fixed multiple of \(L\),
+\(r=R_{\rm ray}+O(\ell_C^2/R)\), with all derivatives of
+that error in \(v/L\) bounded by the same order.
+Use \(p(v)=L\bar p(v/L)\) on this interval with bounded
+smooth derivatives and \(\bar p'\) bounded away from zero.
+
+At the incident boundary fix affine gauge and vary the
+constraint at a specified material flux \(P\). The induced
+radius fluctuation \(\xi\) satisfies
+\begin{equation}
+ \xi''+\frac{r''}{r}\xi=-\frac G r\,\delta T .
+ \label{eq:stoch}
+\end{equation}
+The coefficient \(L^2r''/r=O(\ell_C^2/R^2)\) is small.
+No sharp initial measurement of the stress is legitimate.
+For a clock-calibrated comparison choose a smooth sampling
+function \(g(v)=g_0(v/L)\) vanishing near the two ends.
+The exact weak equation reads
+\[
+ \int (g''+g r''/r)\xi\,dv=-G\,\delta T(g/r).
+\]
+In particular the right side has standard deviation
+\(O(G\sqrt C/(RL))\), by scaling (\ref{eq:vacvar}).
+With \(g\) nearly constant across the reopening ramp this
+tests the change in affine velocity, including the small
+response term on the left. One can keep the support in an
+interval of size \(O(L)\) without overlapping the earlier
+closing pulse. The predicted signal is of order
+\(\ell_C^2/(RL)\). Thus the relative induced noise in a
+matched smooth comparison is \(O(C^{-1/2})\), and the
+corresponding displacement noise on scale \(L\) is
+\(O(G\sqrt C/R)\). The regular interval and the statistical
+limit are compatible in
+\[
+                 1\ll C\ll R^2/G .
+\]
+This window is absent for the isolated full reset. For an
+incident carrier of wave number \(k\) additional phase
+resolution requires \(kG\sqrt C/R\ll1\) in this test.
+It can coexist with \(kW\gg1\) and the low transmission
+regime of (\ref{eq:direct}) for sufficiently broad bands
+and long waits.
+
+A different result follows if the slope is reset independently
+of the incoming vacuum. To see the distinction, freeze \(1/r\)
+at \(1/R\) over the plateau and calculate the induced
+displacement between two smoothed readings separated by \(L\).
+For a stationary retarded primitive of the vacuum force the
+Fourier multiplier is
+\((e^{ikL}-1)\widehat h(k\tau)/k^2\), with \(h\) a smooth
+unit integral averaging profile of width one. Thus the
+displacement variance is
+\[
+ \frac{G^2 C}{48\pi^2 R^2}
+ \int_0^\infty\frac{|e^{ikL}-1|^2}{k}|\widehat h(k\tau)|^2dk
+ =\frac{G^2 C}{24\pi^2 R^2}\log(L/\tau)+O(G^2C/R^2).
+\]
+Here \(\tau\ll L\). A subtraction of the measured initial
+slope, or a propagation from fixed zero slope with vacuum
+input starting at that cut, instead replaces the numerator
+amplitude by \(e^{ikL}-1-ikL\). The leading variance now
+contains \( (L/\tau)^2\int_0^\infty u|\widehat h(u)|^2du\)
+in place of the logarithmic integral. These formulas concern
+the translation-invariant plateau comparison and the indicated
+boundary condition. They exhibit a real cost of stripping the
+past from the physical preparation. A joint preparation has
+to control the homogeneous solutions of (\ref{eq:stoch}), as
+well as the induced term and the noise of the material flux.
+The estimate of the latter from an actual positive clock
+is an independent test.
+
+\section{A material clock and its quantum accuracy}
+\label{sec:clock}
+
+The profile \(f(v)\) was a constitutive choice on an ingoing
+label. An external schedule could put an unlimited computer
+and energy supply into that label. We give a finite material
+clock on a regular operating interval and a quantized
+comparison of its accuracy. Its ability to prescribe a
+history does not guarantee that the quantum stress required
+by the history is available.
+
+\subsection{Which angle measures the time?}
+
+As an example of a microscopic time dependence consider
+\(k\) alternative continuations with amplitudes \(e^{ia\theta}\),
+\(0\le a<k\). Assign their squared differences the sphere
+work scale of (\ref{eq:tension}). Excluding the diagonal
+self-pairs gives
+\[
+ 2G{\cal T}(\theta)=
+  \frac{\sum_{a<b}|e^{ia\theta}-e^{ib\theta}|^2}{k(k-1)},
+ \qquad
+ f(\theta)=\frac{k^{-1}|\sum_a e^{ia\theta}|^2-1}{k-1}.
+\]
+The detuning is one at alignment, has minimum \(-1/(k-1)\)
+and integrates to zero around the circle. For constant
+\(d\theta/dv=2\pi/L\) its primitive has excursion at most
+\(L/[2(k-1)]\) by positivity and reflection symmetry of the
+squared sum. This is a way to generate a classical near-critical
+interval and return. The isolated quantum constraint
+(\ref{eq:anomalybound}) selects against simply using this
+entire cycle with a fixed collection of weakly coupled sheets.
+A different available response is
+\(\mathcal T=(1-\cos\theta)/(2G)\) for two paths.
+Operate near \(\pi/2\) with a small smooth phase modulation
+and stop on the positive side of zero detuning. The initial
+state of the supplying fields is then essential.
+
+Consider the outer end of a finite layer containing the
+annulus. Taper the tension by a radial derivative \(W'(r)\),
+with \(W=r-2Gm_s\) in the vacuum overlap and \(W=d\)
+at the material clock of radius \(R_b\). The interior mass
+there is \(M_-(\theta)=m_s+d{\cal T}(\theta)\).
+This follows by radial integration of the density, and the
+transition has transverse pressure
+\(-W''{\cal T}/(8\pi r)\). Let the total exterior energy
+on an operating interval be \(E(P)=E_0+\omega P\), where
+\(P\) is the action of the clock. Require
+\(\sup M_-<E(P)<R_b/(2G)\). Write
+\[
+ b=\sqrt{1-2GM_-/R},\qquad c=\sqrt{1-2GE(P)/R},
+ \qquad b_b=b(R_b,\theta),\quad c_b=c(R_b,P).
+\]
+With \(R\) the clock radius, a proper material action is
+\begin{align*}
+ I_b&=\int [P b_b\,d\theta+{\cal A}_R\,dR-m_b\,d\tau],\\
+ m_b&=\frac R G(b-c)+\frac{\nu}2(R-R_b)^2,\qquad
+ {\cal A}_R=-\frac R G\log b,\qquad \nu>0 .
+\end{align*}
+The factors in this action are intrinsic state functions. The
+coupling \(-\log b\,d(A/8\pi G)\) can be put entirely in the
+material mass by subtracting the exact differential of
+\({\cal S}=\int_{R_b}^R{\cal A}_r dr\) and using the canonical
+momentum \(P b_b-{\cal S}_\theta\). It is a constitutive
+response, without adding a second gravitational corner.
+
+On the static orbit \(d\tau=b_b\,dv=c_b\,dT\) with \(T\)
+the exterior time. The action derivative gives
+\(b_b\dot\theta=\omega/c_b\). The boundary force of the
+ingoing current cancels \(-\partial_\theta m_b\), hence
+\(\dot P=0\). The density jump is (\ref{eq:binding}).
+For the angular jump the pressure required by the spherical
+junction is
+\[
+ p_b=\frac{b_b-c_b}{16\pi G R_b}
+        \left(\frac1{b_b c_b}-1\right)
+      -\frac{\partial_v M_-}{8\pi R_b b_b^3}.
+\]
+The first term is \(-m_{b,R}/(8\pi R_b)\); the second is
+\(-{\cal A}_{R,\theta}\dot\theta/(8\pi R_b)\).
+Omitting the strain term would violate this equation.
+With \(\chi=\int^\theta b_b(\theta')d\theta'\),
+\begin{equation}
+ \frac{d\chi}{dT}=\omega,\qquad
+ \frac{d\theta}{dv}=\omega/c_b,\qquad
+ \frac{dU}{dT}=c_b f(\theta)/b_b .
+ \label{eq:clockrate}
+\end{equation}
+The integrated vanishing for the full periodic example is
+therefore with respect to the physical measure \(d\chi\).
+When the null flux is a sum of quantum and positive components,
+the clock has to supply their \emph{total} pressure and the
+correct correlations. The displayed balance proves the
+classical junction for the equivalent total current.
+
+\subsection{A positive autonomous quantum comparison}
+
+Fix a narrow exterior energy band and first freeze \(c_b\)
+at its central value. Choose a clock circle of length
+\(D_\chi=\oint b_b\,d\theta\) and \(P=-i\partial_\chi\).
+Let \(K\) be a self-adjoint generator of the returned comparison
+sector in the auxiliary parameter \(U\). Examples include a
+finite band of outgoing modes in the flat strip and a finite
+collection of contact transitions. For the complete cycle take
+\[
+ A'(\chi)=c_b f(\theta(\chi))/b_b,\qquad A(0)=0 .
+\]
+The primitive is periodic. For an open segment use the same
+primitive there and extend smoothly on an unused part of the
+clock. The experiment ends before the extension is reached.
+Define the multiplication unitary and Hamiltonian
+\begin{equation}
+ {\cal V}(\chi)=\exp[-i A(\chi)K/\omega],\qquad
+ H_{\rm lab}={\cal V}\,{\cal E}(P)\,{\cal V}^\dagger .
+ \label{eq:rotor}
+\end{equation}
+Here \({\cal E}(p)>0\) is smooth, equal to \(E_0+\omega p\)
+on \(|p-p_0|\le B_p\) in the allowed mass interval and
+continued positively outside. The domain is the unitary
+image of \(D({\cal E}(P))\). In the transformed linear
+band the expression equals \(E_0+\omega P+A'K\).
+This realizes both signs of the auxiliary velocity with
+a positive total spectrum. Truncating the \emph{sum} of an
+unbounded negative term and an independent clock would not
+give this conclusion.
+
+On the linear band the joint wavefunction at time \(T\) is
+\begin{equation}
+ e^{-iE_0T}
+ e^{-i[A(\chi)-A(\chi-\omega T)]K/\omega}
+              \Psi_i(\chi-\omega T).
+ \label{eq:clockU}
+\end{equation}
+A full turn returns the joint vector up to a scalar phase,
+including all its correlations. On a product \(h\otimes\psi\)
+centered at \(p_0\) with clock momentum deviation \(\Delta P\),
+the norm error of (\ref{eq:clockU}) for the actual positive
+law is bounded at every time by
+\[
+ \frac2{B_p}\left(\Delta P+
+              \frac{\|A'\|_\infty}{\omega}\|K\psi\|\right).
+\]
+Conjugate the initial state by \({\cal V}^\dagger\), estimate
+the spectral tail by the norm of \(P-p_0\), then use agreement
+of the groups on the band. The same bound holds with an
+arbitrary untouched reference. The energy margin must cover
+the pulse. At an open reading with angular standard deviation
+\(\Delta\chi\) the additional error relative to a prescribed
+evolution is bounded by
+\[
+ \frac{\|K\psi\|}{\omega}
+ \sup_{\rm packet}|A'(\chi)-A'(\chi-\omega T)|\,\Delta\chi
+\]
+for a packet supported in an unwrapped chart. A tail outside
+it adds twice its norm. For shallow windows the two derivatives
+are small, even if the intervening evolution was long.
+If both endpoints are in the same cyclic phase there is no
+angular error at all.
+
+The approximation of constant \(c_b\) must be checked. Over
+an exterior energy range \(\Delta E\) with \(c_b\ge c_{\min}>0\),
+the corresponding change of \(c_b\) is bounded by
+\(G\Delta E/(R_b c_{\min})\). The phase excursion error for
+a classical mixture of those charges is controlled by this
+number times \(\|K\psi\|\left|\int f\,d\theta\right|/\omega\)
+over the observed arc. This is a scale estimate, not an
+operator substitution for a broad coherent ADM band. On a
+cycle the integral vanishes in every fixed-charge sector.
+The apparatus width, exterior energy and permissible source
+are genuine limitations. In particular (\ref{eq:rotor}) is
+a quantized control comparison and is not a quantization of
+the full nonlinear metric and current in (\ref{eq:string}).
+
+\subsection{A simultaneous scale window and a dangerous offset}
+
+The narrowest requirement on a material clock is not that
+its energy be small compared with the mass of the entire body.
+An independent, unsuppressed mass offset \(\Delta m\) shifts
+the null detuning by \(2G\Delta m/R\). Preserving the sign
+in (\ref{eq:shallow}) requires
+\begin{equation}
+             |\Delta m|\ll R\delta/G=O(C/L).
+ \label{eq:offset}
+\end{equation}
+The exact map (\ref{eq:massmap}) suppresses changes of seed
+mass by \(f\) at fixed \(r\). This is why a finite local
+quantum can fit even where an independent gravitational offset
+cannot. In particular adding a proper mass directly to the
+exterior mass without solving the binding constraint can give
+a spurious loss of the channel.
+
+As an existence check on the hierarchy of scales set
+\(B_*=R/\sqrt G\to\infty\), \(W\) a small fixed fraction
+of \(R\), and the taper and clock radii comparable with \(R\).
+Use
+\[
+ L\asymp R B_*^2,\qquad C\asymp B_*,\qquad
+ k_{\rm sig}R\asymp B_*^{1/2},\qquad
+ \epsilon,\delta\asymp B_*^{-3}.
+\]
+Here \(k_{\rm sig}\) is the incident wave number conjugate
+to \(x\), not the path count. On the shallow clock arc take
+\(\omega\asymp L^{-1}\), \(\Delta P\asymp B_*^{1/3}\),
+\(B_p\asymp B_*^{2/3}\), with positive exterior redshift
+margins at the actuator. Only the initial clock support enters
+the derivative estimate on \({\cal V}^\dagger\Psi_i\).
+Arrange \(|A'|=O(\delta)\) on that support and the reading
+window by using the small detuning modulation, and
+\(\Delta\chi=O(B_*^{-1/3})\). Then
+\[
+ \omega B_p\ll C/L,\qquad
+ \frac{\delta k_{\rm sig}}{\omega}=O(B_*^{-1/2}),\qquad
+ k_{\rm sig}G\sqrt C/R=O(B_*^{-1}).
+\]
+Thus the charge spread, the finite-band error, the induced
+displacement noise at the selected resolution and the
+angular error can all be small on the same scales. The
+linear band could not pay an order-one detuning of this
+carrier. The large classical energy offset and the
+macroscopic preparation are separate resources. This
+hierarchy controls passage through the band and the switch,
+not the much longer stationary residence of a reflected
+wave. In fact (\ref{eq:direct}) predicts a first-pass
+probability of order \(B_*^{-5}\) if the static taper
+is left unchanged. It strongly disfavors treating that
+opening as an efficient prompt outlet.
+
+\section{A faster outlet from the same radial degrees of freedom}
+\label{sec:fast}
+
+The projection in (\ref{eq:direct}) is small because the
+\emph{four-dimensional} radial scalar feels the variation
+of sphere area through the potential \(r_{yy}/r\).
+The chiral fields needed to change the expansion have another
+property. An internal massless current on a radial continuation
+has a two-dimensional kinetic term with no \(r^2\) prefactor.
+It is unaffected by that potential. This provides a physical
+reason to try a conversion of the record before the taper.
+It can be tested separately from assuming efficient emission
+of every contraction state.
+
+\subsection{A lossless local change of carrier}
+
+In the reopened part of the constant-\(F\) band put
+\(b=\sqrt{4\pi}r\delta\phi\) and denote one normalized real
+sheet coordinate by \(c\). Use the sheet's outgoing sector
+with an independently calibrated incoming state. The quadratic
+bulk scalar action after integration by parts is
+\[
+ -\tfrac12\int\sqrt{-g_2}\left[(\nabla b)^2+
+                                      (\Box_2 r/r)b^2\right].
+\]
+Consider the following additional, reversible matching of the
+two continuations in an annular material layer of positive
+width. Let \(X=(b,c)^\top\), \(J_{21}=1=-J_{12}\),
+\(J_{11}=J_{22}=0\), and use
+\begin{equation}
+ I_X=-\tfrac12\int\sqrt{-g_2}
+   \left[(\nabla_a X-JX\nabla_a\vartheta)
+         \cdot(\nabla^a X-JX\nabla^a\vartheta)
+          +(\Box_2 r/r)b^2\right]d^2z .
+ \label{eq:change}
+\end{equation}
+The phase is a smooth function of the physical areal radius
+or of material marks, constant at 0 on the inner side and
+\(\Theta\) on the outer side. Keep its entire gradient inside
+the flat radial band. It describes which outgoing combination
+of two equal-impedance waves continues the incident scalar.
+This is a hypothesis on the contact. Both the linear current
+coupling and the term quadratic in \(\nabla\vartheta\) are
+fixed by the positive square. A linear mixing term alone
+would change the impedance and generally reflect the wave.
+
+Set \(X=e^{J\vartheta}Y\) in the layer. The derivative
+becomes \(e^{J\vartheta}\nabla Y\) and \(\Box_2 r=0\).
+An arbitrary incident profile therefore exits, without
+reflection at either face, with amplitudes
+\((\cos\Theta,\sin\Theta)\). This holds at every frequency.
+The Wronskian and the normal kinetic stress are preserved.
+For the static phase the time generator of the two oscillators
+is preserved as well. The area variation of the potential
+must still be kept for a backreacting signal. The observable
+distinction between the continuations lies outside the layer:
+the bulk scalar sees a nonzero potential there and the sheet
+field does not. Rotating both asymptotic detectors along with
+the variables would erase this distinction by convention.
+
+A choice \(\Theta=\pi/2\) exchanges the two algebras. It
+neither copies the input nor requires the outgoing sheet
+oscillator to begin in its vacuum. Its previous state moves
+to the other port. If populated initially, that state and
+its stress have to be included in the apparatus. For an
+empty second port, a one-quantum test sees prompt transmission
+probability
+\begin{equation}
+      {\cal P}_{\rm first}=\sin^2\Theta+
+                                \cos^2\Theta\,|t_\omega|^2
+ \label{eq:prompt}
+\end{equation}
+when both outgoing species are counted, and \(\sin^2\Theta\)
+in the sheet alone. This comparison holds for separated
+first arrivals with the indicated detector calibrations.
+For the two-dimensional signal itself a static exterior
+conformal factor changes no transfer amplitude. A second
+matched layer would be required to read it as an ordinary
+four-dimensional scalar at a distant instrument.
+
+\subsection{A static radial continuation including the anomaly}
+
+Extending the sheet modes outward without their vacuum stress
+could change the sign of a very small \(F\). An explicit
+static construction checks this issue on the exterior side.
+Use \(ds_2^2=A(y)(-dt^2+dy^2)\), write \(\rho=\log A/2\),
+\(H=dr/dy>0\), \(F=H^2/A\), \(J=d\rho/dr\).
+There is no background flux in these asymptotically normalized
+static null coordinates. For the nonchiral two-dimensional
+fields the integrated covariant components are
+\[
+ T_{tt}^{(2)}=\frac C{24\pi}(2\rho_{yy}-\rho_y^2),
+ \qquad T_{yy}^{(2)}=-\frac C{24\pi}\rho_y^2 .
+\]
+The detuning is now a static configuration of a material
+tension \({\cal T}_{\rm stat}(r)\), allowed to depend on area.
+Its radial pressure equals minus its density. Subtracting
+the two radial Einstein equations to eliminate this tension
+and then using the radial pressure equation gives
+\begin{align}
+ r(r_{yy}-2\rho_y r_y)&=-\ell_C^2(\rho_{yy}-\rho_y^2),
+ \nonumber\\
+ \frac{d}{dr}\log(H/A)
+   &=-\frac{\ell_C^2(J'+J^2)}{r+\ell_C^2 J},\nonumber\\
+ 2G{\cal T}_{\rm stat}&=1-F(1+2rJ+\ell_C^2J^2).
+ \label{eq:statictaper}
+\end{align}
+Indeed \(G^r{}_r=(F-1+2rFJ)/r^2\) and the anomaly
+pressure is \(-\ell_C^2 FJ^2/(2G)\) before division by
+\(4\pi r^2\). In this paragraph \(J'=dJ/dr\). Conservation
+fixes the material angular pressure to
+\(-{\cal T}_{\rm stat}'/(8\pi r)\); the sheet action has no
+direct variation in \(r\). Thus the angular Einstein equation
+follows wherever \(H>0\). We are solving for one admissible
+material profile, not deriving its microscopic constitutive law.
+
+Prescribe the lapse, not both metric functions. With a fixed
+integer \(p\ge4\) set
+\[
+ A(r)=a+(1-a)(1-B/r)^p\quad(r\ge B),\qquad
+ A=a\quad\hbox{on the inner signal band},\qquad 0<a\ll1 .
+\]
+This is a different static taper from the one used to compute
+(\ref{eq:direct}). Use \(H/A\to1\) at infinity. Its exact
+solution is
+\begin{equation}
+ h(r):=\log(H/A)=\int_r^\infty
+       \frac{\ell_C^2(J'+J^2)}{r'+\ell_C^2J}\,dr',
+ \qquad F=Ae^{2h}.
+ \label{eq:staticH}
+\end{equation}
+The integration variable in the integrand is \(r'\).
+Since \(J\ge0\), the denominator is positive. With
+\(z=1-B/r\) the inner transition has width \(O(a^{1/p})\)
+in \(z\). Direct differentiation bounds
+\(B|J|\lesssim (a^{1/p}+z)^{-1}\) and
+\(B^2|J'|\lesssim (a^{1/p}+z)^{-2}\) for \(z\le1/2\).
+Beyond it \(J=O(B/r^2)\), \(J'=O(B/r^3)\).
+It follows that
+\begin{equation}
+ \sup |h|=O_p(\zeta),\qquad
+ \zeta=\frac{\ell_C^2}{B^2 a^{1/p}} .
+ \label{eq:smallstatic}
+\end{equation}
+The flat band has physical \(F=a e^{2h(B)}\).
+For \(\ell_C^2/(B^2\delta^{1/p})\ll1\), continuity between
+\(a=\delta/2\) and \(2\delta\) supplies
+\(a=\delta[1+O_p(\zeta)]\) matching \(F=\delta\) there.
+The two-dimensional static time has a constant relative
+normalization in the band. In the hierarchy of the clock
+example \(p=4\) already makes \(\zeta=O(B_*^{-1/4})\),
+while blindly perturbing a quadratic taper would give no
+small error estimate.
+
+The required material tension is nonnegative for sufficiently
+small \(\zeta\). Without the anomalous terms,
+\(2G{\cal T}_{\rm stat}=(1-a)[1-z^p-p(1-z)z^{p-1}]\).
+This is strictly positive on \(0\le z<1\), decreasing
+to zero at infinity. On \(z\le1/2\) the correction is
+\(O_p(\zeta)\) because \(A rJ\) and \(A(BJ)^2\) are bounded.
+On \(z\ge1/2\) one has
+\(h=O_p(\ell_C^2 B/r^3)\) and
+\(\ell_C^2 J^2=O_p(\ell_C^2 B^2/r^4)\), while the leading
+positive expression is bounded below by a constant times
+\(B^2/r^2\). The ADM mass is finite,
+\(M_{\rm ADM}=p(1-a)B/(2G)\), and no static zero of \(F\)
+occurs. A different taper therefore requires a different
+mass budget even when it agrees on the narrow band. The
+assignment of area and mass of an isolated Schwarzschild
+horizon cannot be reapplied to this entire static body.
+
+On the band the advanced coordinate normalized to unit
+cross coefficient satisfies \(v=e^{-h(B)}v_\infty\),
+up to a translation, since \(A/H=e^{-h(B)}\). The same
+factor relates retarded times. Hence the sheet signal
+has
+\begin{equation}
+ \omega_\infty=e^{-h(B)}\frac{\delta k}{2},
+ \qquad
+ \Delta u_\infty=\frac{2 e^{h(B)}}{\delta}\Delta x .
+ \label{eq:redtime}
+\end{equation}
+Their product is invariant. For an orthonormal pair of
+temporal profiles at a common carrier, the conformal sheet
+implements the same dilation and translation on both.
+The scalar-product normalization incorporates the dilation.
+The detector can take the inverse on the two selected
+profiles. Their common phase is irrelevant to the logical
+qubit. A transfer of vacuum--one-particle coherence instead
+requires an external phase reference or a complete material
+one.
+
+This static calculation applies after the pulses with a
+vacuum in the indicated static coordinates and separately
+propagating test modes. It fixes the cost of extending
+the radiation degrees outward, including their leading
+geometric anomaly. The construction of a time-dependent
+transition to that exterior, with the correct state
+functions on both null families, is a further matching
+problem. Merely joining the static solution to a
+time-dependent one at equal \(F\) would miss both a
+proper-time normalization and a stress variation.
+
+\section{One complete input--output experiment at tangent order}
+\label{sec:experiment}
+
+A global comparison is stronger than a positive opening on an
+isolated ray. We give one assembled mean geometry and its
+linear quantum signal. We will specify both the early and late
+ports. Three decisions distinguish this experiment from
+assuming a return after an ordinary dust collapse.
+
+\begin{enumerate}
+ \item The body is initially near marginal and material. It
+ admits a real finite trapped region. Its outer evolution is
+ already part of the initial data. It does not preserve the
+ infinite future of the dust cylinder.
+ \item The quantum field paying the inward flux uses a vacuum
+ defined by null material labels. This is a different physical
+ subtraction from the geometric one in (\ref{eq:statictaper}).
+ The ordinary metric still determines causal cones.
+ \item A selected perturbation of a four-dimensional scalar can
+ terminate on a timelike layer. It leaves in a neutral mode
+ on the radial sheets. The rest of the body need not disappear.
+\end{enumerate}
+
+\subsection{A matter frame in which the entire feed is specified}
+
+In addition to the ingoing scalar label \(V\), take an outgoing
+one \(X\) with independent null gradient in the active region.
+Let \(J=g_2^{ab}X_aV_b>0\). Use the action
+\[
+ I_{\rm medium}=-\int\sqrt{-g_2}\left[
+  {\cal V}(r,V)+\tfrac12P(\nabla V)^2+
+                    \tfrac12Q(\nabla X)^2\right]d^2z .
+\]
+The streams are on the nonnegative branches. At given proper
+spatial derivative \(V_z\) a positive null multiplier costs
+\(\pi_V^2/(2P)+P V_z^2/2\), whose stationary value is
+\(|\pi_V V_z|\). In the following \(Q=0\) is the uncharged
+constraint branch, with the outgoing label fixed by the
+physical frame. The order of imposing the label constraints
+and varying the metric matters.
+
+Quantize the two-dimensional supplying fields with respect to
+\(\widehat g=J g_2\), including their measure. On the null
+constraints \(\widehat g=2\,dX\,dV\) in this notation.
+The vacuum subtraction in the material coordinates is flat.
+Vary \(Jg_2\) before setting the gradients null. The variation
+of \(J\) multiplies the trace, zero on this background. The
+variation of \(g_2\) gives exactly the integrated tensor
+\(F_\chi(V)dV^2\) for a prepared incoming state and outgoing
+vacuum. Neither the radial pressure from the trace nor an
+independent multiplier of negative sign has been silently
+added. In the bulk the distinction from an Einstein-frame
+subtraction is the integrated Weyl variation
+\[
+ W[e^{2\Omega}g_2]-W[g_2]
+   =\frac{C}{24\pi}\int\sqrt{-g_2}
+       [\Omega{\cal R}_2+(\nabla\Omega)^2]d^2z,
+                 \qquad\Omega=\tfrac12\log J
+\]
+with the corresponding boundary terms and state convention.
+The curvature term shifts the local boost coefficient by
+\(C\Omega/(12\pi)\). One may set \(J=1\) on the flat
+signal band by normalizing \(X=x\) there. At other cuts
+the state and the corner term must be transformed together.
+The field content and the subtraction are an explicit
+additional law. The unmodified geometric vacuum stress
+cannot be used there at the same time.
+
+\subsection{Pressure and energy from one potential}
+
+Take \(V=v\) advanced and normalized at the original end,
+and use the mean metric
+\[
+ ds^2=-F(v,r)dv^2+2dv\,dr+r^2d\Omega^2,\qquad
+ F=1-2Gm(v,r)/r .
+\]
+Choose \(R<R+W<B_0<B\) and \(a(v)<B_0\), placing the
+impact within the band \([R,R+W]\) with margins. The material core surface is at
+\(a(v)\). For \(r>a(v)\) use \(\mu=r\) through \(B\)
+and \(\mu=2B-B^2/r\) above it. Let \(S(r)\) increase
+smoothly from zero at \(B_0\) to one at \(B\). Put
+\begin{align}
+ m_b&=\frac{1-\delta}{2G}\mu,\qquad
+ d=\frac{\epsilon+\delta}{2G}\mu(1-S),\qquad m_h=m_b+d ,
+ \nonumber\\
+ m(v,r)&=A(v)m_h(r)\quad\hbox{at closure},\qquad
+ m(v,r)=m_b(r)+q(v)d(r)\quad\hbox{at release}.
+ \label{eq:history}
+\end{align}
+\(A\) rises from \((1-f_i)/(1+\epsilon)\) to 1.
+The holding value is \(m_h\), after which \(q\) falls
+from 1 to zero. Choose smooth endpoints. These functions
+specify the material potential \({\cal V}=m_r|_v\).
+Once that potential and the incoming current are specified,
+the radial mass constraint fixes \(m\) up to the boundary
+charge. Its value is the one in (\ref{eq:history}).
+The equations of the medium and the metric now give
+\begin{align}
+ P&=m_v-F_\chi,\qquad \partial_r P=\partial_V{\cal V},
+ \nonumber\\
+ \rho&=m_r/(4\pi r^2),\qquad
+ p_r=-\rho,\qquad p_\perp=-m_{rr}/(8\pi r).
+ \label{eq:medium}
+\end{align}
+In particular the change of tension along the null label
+and the change in its energy flux are not independent.
+The shoulder has \(F=-\epsilon+(\epsilon+\delta)S\)
+during the wait. For a fixed fractional shoulder width
+\((\epsilon+\delta)B\|S'\|_\infty\ll1\) ensures positive
+material density. The angular pressure is finite. Outside
+the shoulder the final static taper is in place throughout
+reopening. No incoming net power is required there during
+that operation.
+
+Define \(D=\max_r\mu(r)(1-S(r))\), with
+\(B_0\le D\le B\). Replace the outer-ray radius in the
+pulse cost by this maximum over the whole medium. On release
+take \(F_\chi=E_-q'\), \(E_-=(\epsilon+\delta)D/(2G)\).
+Then \(P=(d-E_-)q'\ge0\), including the outer portion where
+\(P=-F_\chi\). Use (\ref{eq:interest}) on the earlier
+positive pulse with \(z=G E_- L/\ell_C^2<1\). This is
+possible for \((\alpha+\beta)D<2(R+W)\) with strict margin,
+and initial detuning \(f_i\) large enough that
+\[
+ E_+<\frac{f_i+\epsilon}{2G}\inf_{\rm closure}a(v).
+\]
+The same choice of temporal shape as \(A'\) then makes
+\(P\) nonnegative everywhere on closure. The material
+continues to the moving surface, not down to \(r=0\).
+Extending the same incoming pulse to a center with
+\(m_v\to0\) would fail this positive-current test.
+The proper wall receives the combined flux and must absorb
+the incoming supplying field or route it to other controlled
+channels. We assume a transmitting termination into a material
+store with vacuum incident in the reverse direction.
+A mirror imposed on the supplying field would require
+different stress data.
+
+\subsection{A physically moving inner surface}
+
+Use a regular Minkowski ball inside the material surface.
+Let \(\tau\) be its proper time, \(V_a=da/d\tau\),
+\(b_-=\sqrt{1+V_a^2}\), \(b_+=\sqrt{f+V_a^2}\).
+With \(s=b_+-V_a=1/\dot v>0\),
+\(\lambda=(b_--V_a)/s>1\), the two normalizations imply
+\begin{align}
+ s^2&=\frac{\lambda^{-1}-f}{\lambda-1},&
+ \frac{da}{dv}&=\frac{f-s^2}{2}
+            =\frac{\lambda^2 f-1}{2\lambda(\lambda-1)},\nonumber\\
+ \sigma_\Sigma&=\frac{(\lambda-1)s}{4\pi G a},&
+ p_\Sigma&=-\frac{\sigma_\Sigma}2+
+                     \frac1{8\pi G}\partial_\tau\log\lambda .
+ \label{eq:move}
+\end{align}
+Indeed the jump of angular extrinsic curvature is
+\(-(\lambda-1)s/a\). The two radial metrics are flat at
+the surface. Both time curvatures are minus the proper
+derivative of the logarithm of the corresponding inverse
+advanced speed. The difference is
+\(\partial_\tau\log\lambda\), which supplies the pressure
+term. With \(m_\Sigma=4\pi a^2\sigma_\Sigma\),
+\[
+ m(a^+)=m_\Sigma b_--\frac{Gm_\Sigma^2}{2a},\qquad
+ \dot m_\Sigma+p_\Sigma\partial_\tau(4\pi a^2)
+                     =-\frac{af'}{2G s^2}.
+\]
+These verify the rest, binding and incident work accounts
+on the same trajectory. There is no negative proper mass
+at this wall.
+
+Let \(c=1+2p_\Sigma/\sigma_\Sigma\).
+Equation (\ref{eq:move}) yields
+\(\lambda_v=c(1-\lambda f)/a\).
+Take \(\gamma>\beta>\alpha>0\), where
+\(f_i,\delta,\epsilon\) have these respective coefficients
+in the scale \(\ell_C^2/[(R+W)L]\). Start at
+\(\lambda_i=f_i^{-1/2}\), accelerate to a fixed
+\(\lambda_*>2\), coast during impact, brake to
+\(\lambda_f=\delta^{-1/2}\) and settle to rest.
+Throughout this range \(b_+>0\), since its numerator
+\(1+\lambda(\lambda-2)f\) stays positive for
+\(\epsilon/\delta<1\).
+For example take \(c=-1,0,2,0\) successively, rounding
+switches within the allowed interval. Then
+\(|p_\Sigma|\le\sigma_\Sigma\).
+On the plateau the total durations of the two moving legs
+are bounded by \(a_i(\lambda_i+\lambda_f/2)\), which fits
+for \(L\gg R^3/\ell_C^2\). This holds in the scale example.
+The displacement on a leg follows from
+\[
+ \frac{d\log a}{d\lambda}=
+ -\frac{1+\epsilon\lambda^2}
+   {2c\lambda(\lambda-1)(1+\epsilon\lambda)} .
+\]
+Its integrated magnitude is \(O(1/\lambda_*)\) for large
+fixed \(\lambda_*\) and small detuning. Coasting through
+a narrow pulse uses an additional finite width. Waiting
+with \(\lambda\) of order \(1/\sqrt{\delta}\) costs
+\(O(\delta L)\) of radial displacement. The initial
+surface radius can therefore be chosen to leave margins
+on both sides. These are constitutive transitions between
+surface pressures. They use a material clock and velocity
+data, without measuring the input.
+
+\subsection{Follow the incident quantum record}
+
+Prepare an early weak shell with a compact incoming radial pair
+as in Appendix L. Choose its advanced coordinate \(v_*\) in
+the coasting part of the trapped interval. The initial slice
+can be placed far enough back that the body is untrapped and
+the incoming preparations lie at large radius. A slice
+\(v-r=\mathrm{constant}\) is spacelike since the norm
+squared of its gradient is \(F-2<0\). Bend it through the
+regular ball. The incoming ray follows \(v=v_*\) from the
+ordinary end through the shoulder into \(F=-\epsilon\).
+It crosses a trapped spacelike segment before encountering
+the moving wall. With \(x=r-\int^v f/2\),
+\[
+                  dx_\Sigma/dv=-s^2/2<0 .
+\]
+The emerging wave of constant \(x\) stays on the outer side
+of the wall even while its areal radius is decreasing.
+After reopening the radius increases. The complete spacetime
+has no event horizon separating this ray from the original
+infinity.
+
+A transparent center would introduce another travel time.
+A fixed-radius reflector inside \(F<0\) would be spacelike.
+Instead use (\ref{eq:change}) between the largest wall
+radius and \(B_0\), with \(\vartheta=0\) on the inner side
+and \(\pi/2\) outside. The area-dependent kinetic response
+is a local law, so its gradient need not be the worldline
+of a device. Since \(\Box_2 r=0\) there even during switching,
+the two rotated coordinates are free waves.
+An ordinary incoming scalar \(b\) approaches the wall as
+\(-c\) in the inner basis. At the moving timelike wall set
+\begin{equation}
+           b-c=0,\qquad n^a\partial_a(b+c)=0 .
+ \label{eq:mirror}
+\end{equation}
+This is the perfectly reflecting limit of a positive penalty
+on the difference and a free symmetric combination. Include the
+boundary term appropriate to the rescaled scalar variable.
+The difference reflects with sign minus, the sum with sign
+plus. Hence the two ports are swapped.
+
+In the exterior basis the total reflection matrix is
+\(e^{J\pi/2}\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)
+e^{-J\pi/2}\), the negative swap. The returning scalar signal
+therefore travels on the sheet. Omitting the wall swap would
+undo the change of carrier on the return trip. Reserve a test
+polarization distinct from the modes supplying the quantum
+stress at the wall. Its vacuum contribution belongs in the
+background subtraction if it is retained beyond test order.
+
+Let the coasting value be \(s_*\) and the arriving profile
+\(I(v)\). Then \(A(x_\Sigma(v))=-I(v)\), so at frequency
+\(\omega_i\) and width \(\Delta v_i\),
+\(k=2\omega_i/s_*^2\), \(\Delta x=s_*^2\Delta v_i/2\).
+The packet must remain in the coasting window, with room for
+its width before it enters the mixing layer on the way out.
+The outgoing sheet sees no scalar potential. The relation
+between independent observables in the material-frame law is
+\begin{equation}
+ \boxed{\displaystyle
+   \frac{\omega_o}{\omega_i}=\frac{\delta}{s_*^2},
+ \qquad
+   \frac{\Delta u_o}{\Delta v_i}=\frac{s_*^2}{\delta},
+ \qquad
+   \delta=\frac{2\ell_C^2(1-b)}{D L}-\epsilon .}
+ \label{eq:outlaw}
+\end{equation}
+Here \(b\) in the last expression is the slope parameter of
+(\ref{eq:crossmeter}), distinct from the scalar amplitude.
+The equality uses saturated narrow-pulse payment for the
+whole shoulder. For smooth pulses use the measured transfer
+of \(y,y'\) instead. The Einstein-frame static branch
+(\ref{eq:redtime}) has a different normalization.
+
+There is still an incoming four-dimensional potential. For
+a smooth fixed geometry, use the incident tube construction
+of Appendix L up to reflection. The eikonal \(v\) is regular
+through the trapped segment. The amplitude transport equations
+cancel successive powers of the carrier and a finite-energy
+estimate bounds the remaining source. In a stationary region
+the integral of the absolute radial potential in tortoise
+distance is bounded by \(\int |F_r|dr/r\). A single pass on
+this taper therefore has high-frequency reflection of order
+\(1/(\omega_i B)\) in amplitude. Only the incoming pass through
+the exterior is required. A uniform simultaneous limit needs
+estimates at moving fronts. The comparison first fixes the
+body and times, then chooses the pulse and the resolution of
+the contact.
+
+For matched packets the ideal transformation of the two
+profiles is a common increasing affine change of argument
+and a known sign. It preserves the real symplectic pair and
+the positive-frequency norm. An observer measures the two
+dilated quadratures on the original end. Their oscillator
+matrix units recover the initial code with the error of
+(\ref{eq:recover}), including any contact error. In the
+original scalar outlet alone this returning pulse is absent.
+A distant apparatus sensitive only to ordinary matter needs
+a second calibrated converter. The energy difference between
+incident and emerging pulses is work on the wall and the
+medium at quadratic order. A record of the arrival time
+left in either would spoil the result for a finite coherent
+signal. This is a tangent experiment about a specified
+mean geometry.
+
+\subsection{A positive material clock instead of a zero-current wait}
+
+A stronger realization replaces the stream \(P\) of
+(\ref{eq:medium}) by a finite-inertia scalar \(q\).
+Keep null labels for the vacuum convention. Use
+\[
+ I_q=-\int\sqrt{-g_2}
+   \left[\partial_r m(q,r)+\tfrac12 h(q,r)(\nabla q)^2\right]d^2z,
+ \qquad h(q,r)=\partial_q m(q,r)-F_\chi(q).
+\]
+Here \(m(q,r)\) is the constitutive function of
+(\ref{eq:history}) with \(v\) replaced by \(q\).
+The last relation fixes a susceptibility and a matching
+preparation. The Hamiltonian does not depend on the
+subsequent quantum state.
+On the working interval \(q=v\) solves the Euler equation:
+\(\nabla q\) is null, \(\nabla_a(h\nabla^a q)=h_r=m_{qr}\).
+The same \(h\) gives positive Hamiltonian density
+\(\pi_q^2/(2h)+h q_z^2/2+m_r\) in a local orthonormal
+frame for \(h>0\), and the integrated flux is
+\(h+F_\chi=m_v\). A small positive current sustains the
+clock even during storage. At fixed mass the required
+chiral mean in the gap is therefore negative.
+
+Set \(K_C=C/(12\pi)\), \(h_0=K_C u^2/L^2\),
+\(0<u<\pi/2\). Take impulses in \(y''/y\) with strengths
+\(A_c/L\) and \(-B_o/L\) on a background \(-u^2/L^2\).
+Begin with \(y=1,y'=0\). During the wait,
+\[
+ y(v)=\cos(uv/L)+(A_c/u)\sin(uv/L).
+\]
+Requiring \(y'=0\) after the second pulse fixes
+\begin{align}
+ A_c&=\frac{B_o\cos u+u\sin u}{\cos u-(B_o/u)\sin u},
+ &y_e&=\frac1{\cos u-(B_o/u)\sin u},\nonumber\\
+ \frac{(\alpha+\beta)D}{2(R+W)}&<B_o<u\cot u .
+ \label{eq:paidclock}
+\end{align}
+The lower bound enforces \(h\ge h_0\) throughout the
+receiving shoulder. At closure choose
+\((\gamma+\alpha)\inf a(v)/[2(R+W)]>A_c\), using the same
+ramp shape for the control flux and rise of \(m\).
+The upper bound is the price of positive inertia. For small
+positive \(u\) this interval exists with strict margins.
+The derivative of \(Ly'_e\) in \(A_c\) is the positive
+denominator, so smoothed ramps admit a nearby tuning.
+Outside the working interval taper \(q'\) to zero on the
+constant portions with \(h=h_0\) and \(F_\chi=-h_0 q'^2\),
+including those transfers in the boundary data for \(y\).
+
+An explicit state preparer uses a joined elastic line. In
+its rest comparison let the receiving and supplying halves
+have Hamiltonian densities
+\((\pi^2+X_z^2)/2\) and
+\(a(t)(\pi^2+X_\xi^2)/2\), respectively, with
+\(a=a_0/y^2>0\). Scale both terms together. Continuity of
+\(X\) and \(X_z=aX_\xi\) gives an incoming profile
+\(B_{\rm in}(p(v))\) and a partner on the supply
+\(D(v(p))\), \(p'=a\). Here \(B_{\rm in}\) and \(D\)
+are the unperturbed incident waves on the two sides. Start
+with the stationary vacuum of the joined line. The change
+of rate transforms the vacuum two-point function into the
+one used in (\ref{eq:qei}). Unlike a negative scalar particle
+energy, this state is produced by positive elastic evolution.
+For the active clock the derivative kernel during the wait
+is now proportional to
+\[
+                   \frac{(u/L)^2}{\sin^2[u(v-w)/L]}
+\]
+with the usual boundary prescription, since \(p\) is a
+fractional linear function of \(\tan(uv/L)\). For the
+quiet clock it was \(1/(v-w)^2\). The mean metric in the
+gap is identical. This difference of clocks is observable.
+
+The partner pulse costs real energy. The inverse Schwarzian
+is \(-F_\chi(v)/p'(v)^2\). For constant-rate collars with
+zero derivative of \(y\), integration by parts gives the two
+energies in the final common time normalization,
+\[
+ E_\chi=K_C\int(y'/y)^2dv,\qquad
+ E_{\rm partner}=\frac{K_C}{y_e^2}\int (y')^2dv .
+\]
+The actuator pays their sum. \(E_\chi\) is already included
+in the ingoing mass constraint. The partner may be retained
+at the feed or measured there. It cannot also be assigned
+to the interior. To make \(p\) the identity at both remote
+ends, scale \(y\) to make its final value one and include a
+slow earlier joining portion with
+\(\int(y^{-2}-1)dv=0\) over the completed history, in
+units \(a_0=1\). A portion with \(y>1\) can supply arbitrary
+negative integral at finite positive derivative. At fixed
+strict margins, extending its duration to \(L_p\gg L\)
+costs additional integrated absolute stress \(O(C/L_p)\).
+Include its positive part in the earlier preparation of
+the incoming material.
+
+This construction answers a limited question of existence.
+A source in the asymptotic preparation region can produce
+the specified correlations. At a finite gravitating actuator
+one still has to include the proper rate \(dp/d\tau\),
+the changing inertia, the support and the partner in the
+same junction. It would be inconsistent to use the stationary
+first integral of the isolated clock while silently charging
+the partner to it.
+
+\subsection{Does an incident quantum fit the mass budget?}
+
+The outgoing solution-generating map suppresses a seed mass
+variation by \(f\). Incoming energy is different. In the
+unit advanced gauge adding incident integrated current \(j(v)\)
+changes the mass by \(\Delta M'=j\), hence changes \(F\)
+by \(-2G\Delta M/r\) without a factor \(f\). The scale
+example for an already outgoing packet therefore fails
+for an uncompensated incident quantum of energy \(k_i\)
+if \(k_i\gtrsim C/L\). The following shorter wait is a
+consistent window for the stronger tests.
+
+Write \(N_R=R^2/G=B_*^2,\ H_L=L/R,\ K_x=kR\).
+At fixed impact Doppler factor \(k_i\asymp k\), a conservative
+phase error from such a residual mass through a direct exit
+of duration \(O(R/\delta)\) is
+\(O(K_x^2 H_L/C)\). The energy and the phase require
+\(K_x H_L/C\ll1\) and \(K_x^2 H_L/C\ll1\), respectively.
+Take instead
+\begin{equation}
+ H_L\asymp B_*^{2/3},\qquad C\asymp B_*^{3/2},\qquad
+ K_x\asymp B_*^{1/8},\qquad \epsilon,\delta\asymp B_*^{-7/6}.
+ \label{eq:chosen}
+\end{equation}
+Then \(H_L\sqrt\delta\to\infty\), so the moving legs fit.
+The first-exit perturbation is \(O(B_*^{-7/12})\).
+The induced phase test \(K_x\sqrt C/N_R\), the slow
+clock excursion \(K_x C/N_R\) and the condition
+\(K_x\sqrt\delta\ll1\) all have strict margins. The
+distinction between direct sheet transmission and scalar
+leakage is large. The latter cannot be assigned the direct
+exit error over its whole residence.
+
+Acceleration has an additional price. For a single ideal
+reflecting conformal polarization the outgoing affine
+coordinate on the surface has \(du_{\rm aff}/dv=s^2\).
+Writing \(Z=1/s\), the inverse Schwarzian gives
+\(F_{\rm aff}=-Z^3 Z''/(12\pi)\).
+The integrated energy is \(\int (Z')^2dv/(12\pi)\) for
+stationary endpoints. In the smooth pressure schedule
+the legs have \(Z'=O(1/R)\) over \(O(R/\sqrt\delta)\),
+and the slow ramps add \(O(1/L)\) to the integrated cost.
+Even treating the resulting \(O(1/(R\sqrt\delta))\)
+as an independent mass perturbation gives first-exit
+phase \(O(K_x/(N_R\delta^{3/2}))=O(B_*^{-1/8})\).
+The supplying channels cannot all be reflected in this way.
+Their own occupation and termination law are separate inputs.
+A bound on their mean flux is not control of all fluctuations.
+
+The hierarchy (\ref{eq:chosen}) demonstrates simultaneous
+parametric room, not a uniform theorem for the quantized
+actuator. The limit keeps microscopic action fixed and the
+selected alphabet finite. The original macroscopic preparation
+and subsequent weak optical tests remain part of the model.
+
+\section{How much information can the same exterior receive?}
+\label{sec:many}
+
+\subsection{The difference between storage and continual writing}
+
+One incoming oscillator can pass through a very long-lived
+radial chamber. Can the chamber hold the entire area entropy?
+Write \(K\) for affine energy on an outgoing cut and take
+\(K\le K_*=\eta R/G\), \(0<\eta\ll1\). The exterior
+energy is then at most \(\delta K_*/2\) on this branch.
+For a passive load of \(d\) radial Bose channels impose a
+common spatial aperture of scale \(W\) on the mean detector
+energy. Its second moment on each one-particle amplitude
+is \(\int|\partial_k(\sqrt{k}\,a(k))|^2 dk\), with total
+moment \(Q\le W^2 K_*\). Translation of the aperture does
+not vary between messages.
+
+For positive \(k\) use the one-particle form
+\[
+ H_W=\tfrac12\left(Wk+
+                   \frac{\sqrt{k}(-\partial_k^2)\sqrt{k}}W\right).
+\]
+The functions \(\sqrt{y}\,e^{-y/2}L_{j-1}^{(1)}(y)\),
+\(y=2Wk\), have eigenvalues \(j=1,2,\ldots\) and are
+complete by the Laguerre weight. Thus
+\(\langle d\Gamma(H_W)\rangle=(WK+Q/W)/2\le WK_*\).
+Bounding the log partition sum by \(d\pi^2/(6b)\) at inverse
+parameter \(b\), the entropy of a mixture of orthogonal
+inputs obeys
+\begin{equation}
+         \log D_{\rm load}\le\pi\sqrt{2d W K_*/3}.
+ \label{eq:load}
+\end{equation}
+This assumes the positive energy detector with no independent
+zero-mode label. For \(W=O(R)\) and fixed \(d\) the bound
+is only \(O(R/\sqrt G)\), whereas
+\(\log D_n\sim\pi R^2/G\). Even growing \(d=o(R^2/G)\)
+does not suffice at fixed \(\eta\). A large redshift
+changes the energy and the duration inversely. It cannot
+increase this count.
+
+If the body keeps writing after release, apply the same
+comparison to the exterior energy and time aperture.
+At fixed field content a complete record with energy of
+order \(\eta\delta R/G\) needs a duration at least of
+order \(nR/(\eta\delta)\). A trial with only \(O(n)\)
+quanta then needs exterior energies of order \(\delta/R\)
+per step or less. A material vibration spread over proper
+length \(O(R/\sqrt\delta)\) has proper gap
+\(O(\sqrt\delta/R)\), and the remaining lapse gives
+\(O(\delta/R)\) in exterior units. This motivates a
+distributed resonant support. Ordinary modes of a round
+surface with proper gap \(1/R\) are too costly on their own.
+The difference is important in interpreting the angular
+mass law (\ref{eq:surface}).
+
+\subsection{A finite-rate register with a controlled error}
+
+A rate based only on the dimension of a packet space could
+be misleading. Here is a second, explicit physical option
+for the soft contact. It permits a uniform fidelity estimate
+over the alphabet and an account of the energy of the vacuum
+disturbance. It requires additional structure of the massless
+currents. We select ten identical complex massless fermionic
+channels on the radial sheets, with opposite chiralities
+present for gravitational anomaly cancellation. Only the
+outgoing components are used for this transmission. They may
+be a finite subset of the available gapless modes if the
+microscopic current theory has that spectrum. The count of
+\(SU(3)\) singlets does not supply these modes. There is no
+claim of equivalence to the number-conserving spin-zero
+particles of (\ref{eq:vol}). No magnetic color is exposed.
+
+At a material interface on the reopened branch use nine
+degenerate upper fermionic levels of exterior energy
+\(\Omega>0\), initially empty, and one reference level
+at \(-\Omega\), initially filled. Work in the vacuum with
+the negative-energy sea filled. A physical hole costs
+positive energy. For one step, pump one occupied upper
+level and one reference hole using the isometry
+\[
+  \psi\longmapsto
+       \sum_{a=1}^9 K_{j,a}\psi\otimes
+                   d_a^\dagger d_0\,|{\rm ready}\rangle,\qquad
+ \sum_a K_{j,a}^\dagger K_{j,a}=1 .
+\]
+The \(K_{j,a}\) are the nine components of \(W_j\)
+in the contraction construction. A fixed cup fills the
+vacated pair of positions. Only the remaining unprocessed
+positions are used in the next step. On the active resonant
+doublet a Hermitian exchange of the pump quantum of energy
+\(2\Omega\) and this isometry implements the map at pulse
+area \(\pi/2\). It is fermion even and number neutral.
+The same energy is charged for every letter. The end
+positions can remain supported by the body even as their
+multiplicity state is reset.
+
+\paragraph{A continuum without negative physical excitations.}
+Consider one level of energy \(e=\pm\Omega\) coupled to a
+unit-speed chiral fermion on the full line. This is a driven
+resonant-level model, with a point contact and linear
+dispersion as physical idealizations \cite{resonant}.
+In exterior time the one-particle free generator on the
+line is \(-i\partial_z\). At the contact use real amplitude
+\(\lambda(t)\), a jump \(-i\lambda d\) of the field
+and the average of its two limits in the level equation.
+Writing the incident and outgoing boundary fields as
+\(b_{\rm in}, b_{\rm out}\), one obtains
+\begin{align}
+ b_{\rm out}(t)&=b_{\rm in}(t)-i\lambda(t)d(t),\nonumber\\
+ \dot d(t)&=-(ie+\lambda(t)^2/2)d(t)
+                          -i\lambda(t)b_{\rm in}(t).
+ \label{eq:lead}
+\end{align}
+The derivative of the level norm is the incoming minus
+outgoing flux. Reversing the evolution gives its inverse.
+The time-delta anticommutator uses the full signed
+one-particle spectrum. Relative to the filled sea the
+physical excitations are particles above and holes below
+zero. Replacing this line by a positive-frequency Bose
+field would invalidate the time-delta calculation.
+
+Suppose the contact is active on \([0,T]\), let
+\(\Gamma=\lambda^2\), \(A(t)=\int_0^t\Gamma\) and
+\(q=e^{-A(T)}\). The normalized outgoing waveform carrying
+the initial level and the incoming mode left in the level
+are, up to fixed phases,
+\begin{align*}
+ g_e(t)&=\frac{\lambda(t)e^{-iet-A(t)/2}}{\sqrt{1-q}},&
+ h_e(t)&=\frac{\lambda(t)e^{-iet-[A(T)-A(t)]/2}}{\sqrt{1-q}} .
+\end{align*}
+Solving (\ref{eq:lead}) shows that the final level contains
+the initial level with amplitude of modulus \(\sqrt q\),
+and the \(h_e\) mode with modulus \(\sqrt{1-q}\).
+Conversely the outgoing \(g_e\) mode contains the initial
+level with modulus \(\sqrt{1-q}\). Unitarity forces the
+remaining two by two block to be a rotation up to phases.
+The map on all orthogonal modes is independent of the letter.
+It is important that the contact be opened in all ten
+channels, including the unused ones.
+
+On the two-mode fermionic Fock space the unitary differs in
+operator norm from a perfect swap with matched phases by at
+most a constant times \(\sqrt q\). This follows on the
+one-particle subspace by rotation and on the doubly occupied
+subspace by the common determinant. A fixed number of levels
+only multiplies the constant. The approximation holds
+regardless of the entanglement of the entering modes.
+It remains to return the levels to the ready state for reuse.
+
+\paragraph{Uniform reset with a physical sea.}
+For a train of \(n\) letters let \(\ell=\log(2+n)\).
+Take a fixed real unit \(L^2\) bump \(w\) supported
+inside \((0,1)\) with
+\(\|\partial^j w\|_\infty\le C_0^{j+1}(j!)^2\), for example
+a normalized product of the positive-side functions
+\(\exp(-1/t)\) and \(\exp[-1/(1-t)]\), zero beyond the
+interval. Put
+\begin{equation}
+ A(T)=a=A_0\ell,\qquad
+ \lambda(t)=\sqrt{a/T}\,w(t/T),\qquad
+                   \Omega T=B_0\ell^2 .
+ \label{eq:gate}
+\end{equation}
+All switching scales are finite. The probability of an
+occupied entering mode at \(+\Omega\), or a missing particle
+at \(-\Omega\), is the wrong-sign Fourier tail of \(h_e\).
+For either envelope after removing its carrier and rescaling
+to \((0,1)\), the norm of its \(j\)th derivative is bounded by
+\(C\sqrt a[C_1(a+j^2)]^j\) for \(a\ge1\).
+To verify the bound differentiate the exponential using
+\(F'=\pm a w^2 F/2\), \(|F|\le1\). For orders \(m\le j\),
+\(\binom ml(l!)^2\le j^{2l}\). In the derivative recurrence
+the sum over \(l\) is dominated by a geometric series after
+dividing by a sufficiently large multiple of \(a+j^2\)
+per derivative. Multiplication by \(w\) costs the same bound.
+Plancherel therefore bounds the square root of each wrong-sign
+probability by
+\[
+ C\sqrt a\left[\frac{C_1(a+j^2)}{\Omega T}\right]^j .
+\]
+Choose \(j=\lceil b\ell\rceil\), then sufficiently large
+\(B_0\) and \(A_0\). The leakage amplitude and \(\sqrt q\)
+can both be made \(O(n^{-p})\) at any preassigned \(p>2\).
+
+Different time windows give exactly orthogonal incident
+modes in the signed-spectrum one-particle space. The filled
+sea has correlations between them. Nevertheless the
+occupation projectors of these orthogonal modes commute.
+The probability of any incorrect input among all \(10n\)
+is \(O(n^{1-2p})\) by summation. Replacing the initial
+sea by its normalized component with every entering mode
+ready costs \(O(n^{1/2-p})\) in vector norm. This projection
+is an estimate on the original state, with no postselection
+in the device. On the comparison state the input occupations
+are pure and disentangled from all complementary modes.
+The full swap then gives exact reset for the next letter.
+The \(O(n^{-p})\) unitary errors telescope even in the
+presence of arbitrary old-state entanglement. Including
+the initial comparison the total error is
+\(O(n^{1-p})\) in isometry norm on the code, and at most
+twice that order in output trace norm with any reference.
+Because the outgoing logical alphabet is even, the
+fixed order of the time windows introduces no unknown
+fermionic sign. The receiver undoes the aligned \(W_j\)
+on the ordered modes. This prescription does not require
+resolving a line with spacing exponentially small in the
+original entropy.
+
+\paragraph{What it costs to switch the contacts.}
+A positive signal energy estimate must include the
+particle--hole cloud created from the sea. Eliminating
+the level from the input--output relation gives the
+field kernel, in addition to the identity,
+\[
+ B(t,s)=-\mathbf1_{s<t}\lambda(t)\lambda(s)
+                e^{-ie(t-s)-[A(t)-A(s)]/2}
+\]
+within each live window. With the initial level of each
+window retained separately there are no cross-window blocks
+in \(B\). The sum over \(n\) windows satisfies
+\[
+ \|B\|_{\rm HS}^2\le na,\qquad
+ \|(\partial_t+\partial_s)B\|_{\rm HS}^2\le C n a/T^2 .
+\]
+For the first inequality integrate in \(dA(t)dA(s)\).
+The simultaneous derivative kills the step and the carrier.
+Each term differentiating a switch is bounded in square by
+a constant times \(\int|\lambda'|^2\) per window. For the
+exponential term use
+\[
+ |\Gamma(t)-\Gamma(s)|^2\le4[A(t)-A(s)]
+                         \int_s^t|\lambda'(u)|^2du .
+\]
+The integral over \(s<u<t\) of
+\([A(t)-A(s)]e^{-[A(t)-A(s)]}dA(t)dA(s)\)
+is at most two. This proves the second inequality with a
+constant independent of the number of windows.
+
+On opposite sides of the filled sea
+\(|\omega|\le|\omega-\nu|\). In the two-frequency kernel
+convention the latter is the multiplier of the simultaneous
+derivative up to a phase. Cauchy--Schwarz thus bounds the
+mean excitation energy from \(B\) by \(C n a/T\).
+The remaining sources in the line are the initial level
+operators of each live interval times their outgoing
+envelopes. Each level operator has norm one, even after
+all previous operations. On disjoint time supports the
+squared \(L^2\) norm of the sum on any vector is at most
+\(n\), and its squared derivative norm at most
+\(C n(\Omega+a/T)^2\). Interpolation bounds its first
+absolute frequency moment by \(C n(\Omega+a/T)\).
+Apply this argument to annihilation on positive frequencies
+and creation on negative frequencies. The unscattered free
+terms annihilate the incident sea in each case.
+The triangle inequality in the energy norm allows all
+interference terms with the levels. Consequently
+\begin{equation}
+ \langle E_{\rm rad}\rangle\le C_* n(\Omega+a/T),\qquad
+  T_{\rm train}=O(n\log^2(2+n)/\Omega)
+ \label{eq:train}
+\end{equation}
+for fixed channel number, including switching radiation.
+The duration includes a fixed number of gate intervals
+per step provided the recouplings can be operated within
+that budget. The estimate requires no Markov approximation
+to a positive-frequency boson. In the idealized linear
+fermion line the scattering map is implementable at the
+time ends: the off-diagonal sea blocks are Hilbert--Schmidt
+and there are finitely many level rotations in each finite
+train. Equivalently, truncate and pass to the finite-pair
+limit of the canonical transformation with a fixed sea
+phase convention. The absolute ground work of a point
+contact at intermediate times needs a regulator or a
+specified subtraction. The estimate is on outgoing energy.
+
+Take \(\Omega=c_0\delta/R\) with a sufficiently small
+constant \(c_0>0\). Since \(n=\pi R^2/(2G\log N)\) in
+the saturated preparation, (\ref{eq:train}) fits a fixed
+small fraction of \(\delta R/G\). The required duration
+is \(O(nR\log^2(2+n)/\delta)\), within a squared logarithm
+of the fixed-channel scaling bound. A fixed finite set of
+outgoing currents is used again and again. There is no
+permanent channel label for each original contraction.
+
+This is a conditional large-record result with a real
+continuum and a finite-error decoder. Its mechanism
+requires the specified soft pump and a charged level pair
+or an equivalent pair of neutral fermionic excitations,
+matched on the same material time. The ideal emission
+interaction does not include the gravitational noise of
+the pump. The work stored in the clock and pump must be
+budgeted, the resonant gates must meet the timing tolerance,
+and the driven contraction front must propagate causally.
+An exact microscopic symmetry forbidding these neutral
+currents would remove this version. The body returns to a
+known internal state in the ideal comparison. It retains
+almost all its mass. Complete evaporation would require a
+different stress history.
+
+\section{Can the record and its mass both leave?}
+\label{sec:disperse}
+
+A static store is a convenient choice of readout. It is not
+required forever by the mean junction. There is a simple
+outgoing branch on which the stored energy can itself reach
+the same infinity after the record. The sign of the retarded
+pressure is important. A decreasing \emph{ingoing} mass at
+a static spherical junction has a different stress.
+
+\subsection{An exact positive dispersal tail}
+
+Start after the last incoming front and on a retarded cut
+behind the selected outgoing packet. The exterior of the
+settled wall at radius \(a\) is the static material solution
+of (\ref{eq:history}) with \(\mu(a)=a\), \(\mu'(a)=1\)
+and finite \(\mu_\infty=2B\) for the quadratic taper.
+The inner ball is flat. In the static overlap pass to
+retarded time \(u=v-2\int^r dr'/F(r')\) and take
+\begin{align}
+ ds_2^2&=-F(u,r)du^2-2du\,dr,\qquad F=1-2Gm/r,\nonumber\\
+ m(u,r)&=\frac{1-b(u)^2}{2G}\,\mu(r),\qquad
+              \sqrt\delta\le b(u)<1,\quad b_u\ge0 .
+ \label{eq:disperse}
+\end{align}
+Here \(b\) denotes the lapse at the wall. This continues
+the same exterior, with no second asymptotic end. Initially
+\(b=\sqrt\delta\). The outgoing characteristic carrying
+the earlier record is ahead of this front. Spherical waves
+on the two-dimensional transmission line keep their retarded
+label. The same ordering would require a separate estimate
+for a bulk scalar still reflecting in the cavity.
+
+The Einstein equations give the radial string stress and
+the integrated outward luminosity
+\begin{equation}
+ {\cal L}(u,r)=-m_u=\frac{\mu(r)}G b b_u,\qquad
+ M_B(u)=\frac{\mu_\infty}{2G}(1-b^2).
+ \label{eq:bondi}
+\end{equation}
+There is a local action for the distributed part of this
+exchange. Retain an outgoing material null label \(U=u\)
+and replace the potential after the ingoing episode by
+\((1-b(U)^2)\mu'(r)/(2G)\). Take the nonnegative outgoing
+multiplier equal to \({\cal L}\). The label equation is
+\(-\partial_r{\cal L}=\partial_U{\cal V}\), consistent
+with (\ref{eq:bondi}) because \(\nabla^a U=-\partial_r^a\).
+The use of the outgoing family is a new constitutive
+choice. Its initial reading must be launched by the wall
+after it is timelike at rest. A useful global potential
+is the previous \(m_r(V,r)\) multiplied by a factor
+\(H(U)\) that starts at one and decreases only on
+characteristics wholly to the future of the last ingoing
+change. On this later region \(H=(1-b^2)/(1-\delta)\).
+The two dynamic portions then have disjoint support and
+a common static interval.
+
+\subsection{The required surface law}
+
+The radial part of the metric is flat in the constant
+tension band outside \(a\), but the spheres are curved.
+At a static wall \(d\tau=b\,du\). Its exterior normal
+acceleration is \(F_u/(2b^3)+F_r/(2b)=b_u/b^2\),
+while the inner acceleration vanishes. The jump of
+angular curvature is \(-(1-b)/a\). Hence
+\begin{align}
+ \sigma_\Sigma&=\frac{1-b}{4\pi G a},&
+ p_\Sigma&=-\frac{\sigma_\Sigma}{2}
+                         +\frac{b_u}{8\pi G b^2},\nonumber\\
+ m_\Sigma&=\frac aG(1-b),&
+ \frac{dm_\Sigma}{d\tau}&=-\frac{a b_u}{G b}
+                   =-\frac{{\cal L}(u,a)}{b^2}.
+ \label{eq:tailpressure}
+\end{align}
+In particular the proper mass is positive. Its redshifted
+output pays for the flux at \(a\), while the extended
+tension does the remaining work between \(a\) and infinity.
+
+Choose the stress ratio \(\gamma=1+2p_\Sigma/\sigma_\Sigma\).
+For this preparation an equation of state specifies a
+luminosity:
+\begin{equation}
+ b_u=\frac{\gamma}{a}b^2(1-b),\qquad
+ -\frac{dM_B}{du}=\frac{\mu_\infty\gamma}{G a}b^3(1-b).
+ \label{eq:evap}
+\end{equation}
+The interval \(0\le\gamma\le3\) has outward luminosity and
+obeys the surface dominant energy inequality. The case
+\(\gamma=0\) holds the body. Pressureless material has
+\(\gamma=1\). A freely chosen fixed positive \(\gamma\)
+after the signal gives
+\[
+ \left[\log\frac{b}{1-b}-\frac1b\right]_{b_0}^{b(u)}
+              =\gamma (u-u_0)/a .
+\]
+One may ramp \(\gamma\) smoothly by replacing the right
+side with its integral. There is no trapped sphere after
+opening since \(F\ge b^2>0\). The first rise from a small
+\(b_0\) to an order-one value takes time of order
+\(a/(\gamma b_0)\). At late times \(1-b\) decays exponentially
+in \(u\), the wall and tension masses tend to zero and
+\(\int_{u_0}^\infty {\cal L}(u,\infty)du=M_B(u_0)\).
+At no finite time is a nonzero static inventory forced to
+disappear. The incoming negative work and outgoing positive
+work have separate time supports and are not counted twice.
+
+The branch differs from putting an opaque positive shell
+between two vacuum Vaidya masses. At \(a^+\) the radial
+gradient of the mass is \((1-b^2)/(2G)\), not zero.
+It cancels the usual static attraction term in \(F_r\).
+This is why releasing a radial tension medium at zero
+surface pressure solves the junction. It has no implication
+that an isolated Schwarzschild black hole made of arbitrary
+matter follows (\ref{eq:evap}).
+
+\subsection{Putting the extensive signal in this energy account}
+
+A consistency test can be done with a finite temporal
+resolution. It is important because total energy alone
+does not bound the peak power a wall must supply. We
+describe a version in which the matter transitions occur
+at successive positions, each with its own initially
+ready set of levels. The positions may be coupled
+sequentially to the same outgoing lines. Their retarded
+time windows are disjoint. Assume the ideal recoupling
+control has loaded the letters before each emission
+with no additional charge per symbol depending on the
+letter. One can equivalently prepare the entire finite
+train of level states by the singlet isometries before
+opening the ports. This second realization requires
+storage for \(O(n)\) levels, at the same positions, and
+is not an argument for arbitrarily small control memory.
+
+In a window the input field is independent of the initially
+loaded levels in this latter realization. The ten-component
+stress is the sum over species. Every term quadratic in
+the levels in this window has the same kernel for each
+of the nine upper states. Its expectation uses only
+\(\sum_a\langle d_a^\dagger d_a\rangle=1\) and the fixed
+occupation of the reference level. All linear terms vanish
+by fermion parity and the vacuum. The output stress on
+the code therefore compresses to a multiple of the identity
+as a one-point function. This includes coherent inputs.
+Correlations of stresses at separated windows need not be
+scalar. Equal mean geometries cannot certify decoupling of
+a fluctuating metric.
+
+Let \(F_j\) be the mean excess flux in a single window in
+the asymptotically affine outgoing sheet frame. Smear with a
+smooth squared profile \(w((t-u)/T)^2/T\) of unit integral
+and fixed shape. Its support meets at most a fixed number
+of windows. For the single-window experiment the flux
+vanishes outside the live window by (\ref{eq:lead}) and
+its total is at most \(C_*\Omega\) by (\ref{eq:train}).
+Apply the chiral inequality to \(w\) and separately to
+\(\sqrt{A-w^2}\), \(A>\sup w^2\), extending the latter
+constant by long smooth tails outside the window. The two
+derivative costs are \(O(1/T)\). This gives for the entire
+train
+\begin{equation}
+ -C_1/T^2\le\bar F(u)
+           \le C_2\Omega/T+C_3/T^2 .
+ \label{eq:smear}
+\end{equation}
+The constants include the fixed number of species. The
+argument applies to the free outgoing state. Alternatively
+the same mean can be prepared by an input-independent
+common displacement of the schedule with this probability
+density, retaining that displacement as a shared clock
+reading. A decoder conditioned on that reading has the
+same error. Ignoring the displacement is unjustified for
+a phase-sensitive decoder.
+
+For a semiclassical history with this mean stress take
+\(b_0^2=\delta\) and use a nearly constant aggregate power
+\(P_0=C_4\Omega/T\) at the wall covering
+(\ref{eq:smear}), with provision for switching tails. During
+the train set
+\begin{equation}
+   \frac{a b b_u}{G}=P_0,\qquad
+   \gamma(u)=\frac{G P_0}{b^3(1-b)},\qquad
+   Q(u,r)=\frac{\mu(r)}a P_0-\bar F(u).
+ \label{eq:power}
+\end{equation}
+Here \(Q\) is the remaining outward material current.
+It is nonnegative since \(\mu(r)\ge a\) outside the wall,
+and its radial derivative is just that required by the
+outgoing potential. On the plateaux \(P_0\) can be fixed
+in advance. No controller has to read the codeword.
+These formulas use the same material subtraction as the
+incoming solution. The preferred outgoing affine label is
+the retarded time at the original infinity.
+
+Writing \(T=B_0\log^2(2+n)/\Omega\) as in (\ref{eq:gate}),
+one finds
+\[
+ b_{\rm end}^2-b_0^2=O(G n\Omega/a),\qquad
+ \gamma=O\!\left(\frac{G c_0^2\sqrt\delta}
+                           {R^2\log^2(2+n)}\right).
+\]
+For \(a\asymp R\) the relative change in \(b^2\) is
+\(O(c_0)\), uniformly in \(n\). Thus the pressure need
+only move slightly away from its supporting tension.
+The exterior luminosity includes distributed work by
+the factor \(\mu_\infty/a\), already accounted for in
+(\ref{eq:bondi}). Maintain the desired frequency \(\Omega\)
+by varying the proper splitting as \(\Omega/b(u)\).
+The nominal proper gap remains of order \(\sqrt\delta/R\).
+At the end, after the last retarded profile, turn on the
+faster positive dispersal branch of (\ref{eq:evap}).
+
+This realizes the following conditional composition. The
+radiative isometry has a uniform error estimate at fixed
+control and the mean geometry pays the same logical
+transitions at its specified resolution. At late times the
+mean Bondi mass tends to zero. To promote the composition to
+unitary evaporation requires deriving the carrier currents
+and the supportive stress as operators of one closed
+system, without leaking a copy into clock or material
+fluctuations. A remaining state of zero mean mass is not
+by itself a proof that there is a unique vacuum. We have
+not identified the full initial collapse Hilbert space with
+the finite contraction sector.
+
+\section{A record invisible to the full stress algebra}
+\label{sec:protected}
+
+Equal one-point functions do not suffice for a coherent
+gravitational experiment. A clock that couples twice to the
+stress might still resolve the emitted letter. There is a
+different way to use the shared-area currents, based on the
+fact that gravity measures their \emph{sum}. It protects
+against arbitrary ordered stress measurements, and ties the
+timing spectrum of Appendix B to the same protection. The
+price is an explicit change in the assumed release vertex.
+
+\subsection{The relative time operator is a conformal Casimir}
+
+Take \(d\) independent neutral chiral Bose currents on the
+outgoing radial sheets, in their oscillator Fock space with
+zero charges. Their two-dimensional kinetic terms are the
+ones in Section~\ref{sec:fast}. The inward fields needed for
+nonchiral gravity can be held in a common state. On a smooth
+energy core for one outgoing component let
+\[
+ P=E,\qquad D=-i(E\partial_E+1/2),\qquad
+ K=\sqrt E(-\partial_E^2)\sqrt E .
+\]
+These are the translations, dilations and special conformal
+transformations of the weight-one current in positive energy
+normalization. For many particles sum the three generators.
+In total energy \(r\) and shares \(x_i\), conjugate by the
+Jacobian factor \(r^{-(m-1)/2}\) of the baseline. The
+derivative column of the \(K\) form splits orthogonally into
+its component along \((\sqrt{x_i})_i\) and its perpendicular
+part. The former is \(\partial_r(\sqrt r\,\Psi)\) and the
+latter is the form in (\ref{eq:timer}) divided by \(r\).
+Consequently in this half-density convention
+\begin{equation}
+ P=r,\quad D=-i(r\partial_r+1/2),\quad
+ K=\sqrt r(-\partial_r^2)\sqrt r+\mathsf Q/r,\qquad
+ \tfrac12(PK+KP)-D^2=\mathsf Q .
+ \label{eq:casimir}
+\end{equation}
+Indeed the radial part of the symmetrized product is
+\(-r^2\partial_r^2-2r\partial_r-1/4\), exactly \(D^2\).
+The last identity includes the square-root endpoints in
+the energy-weighted detector. It would fail for a bare
+unweighted arrival time. On a lowest-weight representation
+of weight \(h\), the eigenvalue is \(h(h-1)\). Thus the
+entire positive-energy orbit of a lowest-weight vector has
+the same relative cost at fixed energy. This explains
+the Jacobi degeneracy without using a coordinate-time
+origin.
+
+There is more symmetry in the actual stress than in these
+three generators. Put outgoing retarded time on a circle
+by \(u=W\tan(\theta/2)\), and set
+\[
+ L_0=\tfrac12(WP+K/W),\qquad
+ L_j=\tfrac12\sum_{a=1}^d\sum_{l\in\mathbb Z}
+                :\alpha^a_{j-l}\alpha^a_l:,\qquad
+ [\alpha_m^a,\alpha_n^b]=m\,\delta_{m+n,0}\delta^{ab}.
+\]
+Use zero current zero modes and vacuum-normalized circle energy.
+These are the generators of the common chiral stress, with
+central charge \(d\). The three global generators are the real
+span of \(L_0,L_{\pm1}\). The other modes test whether a
+degeneracy under these three alone survives a local timing
+deformation.
+
+\subsection{A constructive multiplicity code}
+
+At level \(h>0\) take the simultaneous kernel of \(L_1,L_2\).
+Their commutators generate all the positive modes. This is a
+finite linear operation on colored partitions of \(h\).
+Choose an orthonormal basis \(|h,a\rangle\) of that kernel
+by orthogonalizing in a fixed partition order. Commuting
+positive modes through negative modes gives
+\[
+ \langle h,a|L_I^\dagger L_J|h,b\rangle
+                     =\delta_{ab}\,G_{IJ}(d,h)
+\]
+for every two descending words. The possible null vectors
+have the same Gram kernel in every copy. Completing their
+quotient gives the reducing summand
+\begin{equation}
+             \mathcal V_{d,h}\otimes\mathbb C^{m_h},
+       \qquad L_j=L_j^{(d,h)}\otimes I_{m_h}.
+ \label{eq:mult}
+\end{equation}
+This representation-theoretic fact about the Virasoro
+algebra is standard \cite{vir}. Its application here is
+to use the multiplicity for a material message rather than
+changing its stress.
+
+For clarity, the dimensions can be calculated without any
+model of evaporation. For integer \(d>1\) the unitary
+positive-weight modules have no singular vectors. In the
+Kac determinant convention \(d=1+6(b+b^{-1})^2\) the
+possible roots are
+\(\big[(b+b^{-1})^2-(rb+s/b)^2\big]/4\) with positive
+integers \(r,s\). For \(d\ge25\) take \(b>0\), and for
+\(1<d<25\) take \(b\) on the unit circle in the first
+quadrant. In the latter case real roots require \(r=s\);
+in either case none is strictly positive. At zero the
+vacuum translation descendant is removed. Decomposing
+the current Fock character by taking successive orthogonal
+complements of descendant spaces gives
+\begin{align}
+ \prod_{j\ge1}(1-q^j)^{-d}
+ &=(1-q+\sum_{h\ge1}m_h q^h)
+                       \prod_{j\ge1}(1-q^j)^{-1},\nonumber\\
+ m_h&=p_{d-1}(h)+\mathbf1_{h=1},\qquad d\ge2 .
+ \label{eq:primcount}
+\end{align}
+Here \(p_j\) counts partitions with \(j\) colors. In
+particular two currents already have \(m_h=p(h)\) at
+\(h\ge2\). With only one uncharged Bose current the
+vacuum Fock character instead splits into the \(c=1\)
+modules of weights \(j^2\), once each: their numerators
+\(q^{j^2}-q^{(j+1)^2}\) telescope \cite{c1}. This last
+statement uses the irreducible \(c=1\) characters and
+does not follow by substituting \(d=1\) into
+(\ref{eq:primcount}).
+
+For a message of dimension \(D_n\), select \(h\) with
+\(m_h\ge D_n\). Map the contraction basis in
+Section~\ref{sec:write} in order into the first \(D_n\)
+multiplicity labels. Use the same unit vector \(v\)
+in \(\mathcal V_{d,h}\) for all. For the resulting
+isometry \(J_h\) and any bounded \(A\) in the von Neumann
+algebra of the total stress,
+\begin{equation}
+      J_h^\dagger A J_h=\langle v,A^{(d,h)}v\rangle I_{D_n}.
+ \label{eq:protected}
+\end{equation}
+All off-diagonal stress matrix elements vanish, including
+for products at different times. Equivalently the channel
+to this algebra is independent of a logical reference.
+In a fixed single-current vacuum sector the multiplicity-one
+decomposition excludes any nontrivial exact code for this
+whole algebra: it contains rank-one projections in each
+irreducible summand, and their compressions cannot all be
+nonzero scalar matrices on a code of rank above one.
+This restriction does not apply to a single integrated
+energy reading, to additional charge sectors, or to just
+a finite set of stress probes.
+
+\subsection{A clock, a field and the same protected word}
+
+For the lowest-weight vector \(v\) the ordinary energy
+spectrum is a gamma law,
+\begin{equation}
+ p_h(E)=\frac{(2W)^{2h}}{\Gamma(2h)}
+                 E^{2h-1}e^{-2WE},\qquad
+ \langle P\rangle=\frac hW,\quad
+ {\rm Var}\,P=\frac{h}{2W^2}.
+ \label{eq:gamma}
+\end{equation}
+One direct derivation uses (\ref{eq:casimir}) at the
+lowest relative eigenvalue of this module. The radial
+ground equation \(L_0v=h v\) has half-density
+\(E^{h-1/2}e^{-WE}\); normalizing gives (\ref{eq:gamma}).
+The mean excess flux is uniform on the circle above the
+common vacuum. Transforming both stress tensors to the
+line cancels the Schwarzian and gives
+\[
+ \langle T(u)\rangle-\langle T(u)\rangle_0
+       =\frac h{2\pi}\left(\frac{2W}{u^2+W^2}\right)^2 .
+\]
+It integrates to \(h/W\) and has energy-normalized second
+moment \(W^2\). The relative moment computed fibrewise
+from (\ref{eq:casimir}) is instead
+\(h(h-1)\langle1/E\rangle/\langle E\rangle\).
+With (\ref{eq:gamma}) this is
+\(2(h-1)W^2/(2h-1)\). The small difference is the
+common-origin contribution. The entire distribution of
+energy, not just its mean, is identical for every word.
+
+Choose two currents and \(h=H_{D_n}\ge2\) of
+Section~\ref{sec:radial}. A word of dimension \(D_n\)
+can then be invisible to every total stress reading at
+the same leading clock cost as the one-profile lower bound.
+For a mean energy \(\bar E\) the width is
+\[
+ W=\frac{H_{D_n}}{\bar E}
+    \sim\frac{3(\log D_n)^2}{2\pi^2\bar E}.
+\]
+Here the radiation consists of two internal sheet currents
+on a spherical support, with the support carrying recoil.
+This is a separate realization from the exactly momentum-closed
+single-profile outgoing bulk particles of Section~\ref{sec:radial}.
+Simply applying a many-particle angular cutoff to these
+Virasoro vectors need not preserve (\ref{eq:protected}).
+The agreement in leading cost refers to the two indicated
+measurements. For the shallow energy allowance
+\(\bar E=O(\eta\delta R/G)\), the required width grows as
+\(nR/(\eta\delta)\) at fixed area-to-position ratio.
+
+Equation (\ref{eq:protected}) is preserved by a large class
+of nonlinear gravitational couplings. If the clock, constraints,
+support and geometry see the currents only through the
+total stress, they act as the identity on the multiplicity
+factor. Finite products, bounded functional calculus, positive
+form sums and strong resolvent limits preserve this property
+provided the common domains reduce the multiplicities.
+For example, a norm-bounded geometric receiver coupled
+to two smeared stresses can scatter the descendant state into
+many other states of \(\mathcal V_{d,h}\), while the
+multiplicity is unchanged. This is why testing only the
+mean gravitational energy was unnecessarily weak.
+The statement also specifies the limitation of such a
+universal gravitational interaction: it cannot read the
+message. At least one termination and one detector must see
+the individual currents or their invariant combinations
+beyond the total stress. Distinct velocities, unequal
+smearings, separately measured energies and species-dependent
+boundary conditions are possible sources of leakage.
+
+\subsection{An actual positive release operator}
+
+An isometry from multiplicities alone would leave the time
+evolution of emission unspecified. We give a solvable
+one-transition law and state precisely what it assumes.
+Use one copy of a Friedrichs--Lee Hamiltonian \cite{fried}
+per incoming contraction, with an identical form factor
+for every copy. The continuum in copy \(a\) is the
+\emph{actual} translation orbit of the current primary
+\(|h,a\rangle\), including the fixed cleared material state.
+It has simple positive-energy spectrum on its global
+conformal submodule, by (\ref{eq:casimir}) and the cyclic
+density (\ref{eq:gamma}). Other descendants can be
+retained as spectators until a stress interaction excites
+them. In unit energy measure put
+\begin{equation}
+ H_{\rm open}=
+ \begin{pmatrix}
+ E_0&\langle v|\\ |v\rangle&P
+ \end{pmatrix}\otimes I_{D_n},\qquad
+ P\psi(E)=E\psi(E).
+ \label{eq:fried}
+\end{equation}
+The first position is the occupied body, with energy
+above the cleared configuration. The two sides of the
+transition use the same letter. No exterior copy of the
+letter exists on the first side. The operator is embedded
+by identifying multiplicities in the two direct summands,
+not by keeping an extra unobserved register. The choice
+of these matrix elements is new. It is a collective
+alternative to the sequential \(W_j\) emitter.
+
+Let \(p(E)>0\) be a smooth normalized energy density on
+\(E>0\), with finite second and inverse first moments.
+For definiteness take (\ref{eq:gamma}) with \(h\ge2\).
+Write
+\[
+ G(z)=\int_0^\infty\frac{p(E)}{z-E}\,dE,\qquad
+ E_0=\int E p(E)dE,\qquad
+ v(E)=\frac{\sqrt{p(E)}e^{i\varphi(E)}}{G(E+i0)} .
+\]
+This \(G(z)\) is a resolvent function. Newton's constant
+does not enter its definition. Its imaginary part has a
+strict sign in each open half-plane and \(G<0\) on
+the negative real axis. Thus \(G\) has no zero there.
+The discontinuity of \(z-E_0-1/G(z)\) has density
+\(|v(E)|^2\), since \(\Im G(E+i0)=-\pi p(E)\).
+The function decays as \({\rm Var}_p(E)/z\). For the
+stated densities contour integration gives
+\begin{equation}
+ z-E_0-\frac1{G(z)}
+       =\int_0^\infty\frac{|v(E)|^2}{z-E}\,dE,\quad
+ \|v\|^2={\rm Var}_p(E),\quad
+ E_0-\int\frac{|v|^2}{E}\,dE=
+                         \frac1{\int p(E)\,dE/E}>0 .
+ \label{eq:inverse}
+\end{equation}
+At the lower endpoint \(G(0)\) is finite nonzero.
+The last identity also follows by taking the negative
+axis limit. Thus the perturbation is bounded and completing
+the square in the continuum form proves positivity on the
+physical domain. The Schur complement identifies \(G\) as
+the occupied-state resolvent. There is no missing bound
+fraction in that column.
+
+For initial occupied state \(\psi\) the remaining amplitude
+is \(a(t)=\int e^{-iEt}p(E)dE\), common to all words.
+The continuum amplitude in the interaction picture is
+\(-i v(E)\int_0^t e^{iEs}a(s)ds\).
+For (\ref{eq:gamma}) this gives
+\begin{align}
+ a(t)&=(1+it/(2W))^{-2h},\nonumber\\
+ b_{\rm out}(E)&=v(E)G(E+i0)=\sqrt{p(E)}e^{i\varphi(E)} .
+ \label{eq:friedout}
+\end{align}
+The strong error is bounded by
+\(\|v\|\int_t^\infty |a(s)|ds\) in the emitted component
+and \(|a(t)|\) in the body. Both vanish, independently of
+\(D_n\) and of an entangled reference. With full access to
+the outgoing field, projection to the chosen primary
+multiplicity and inversion of the fixed basis map recover
+the word. With access only to stress, (\ref{eq:protected})
+still applies. The entire evolution inside the model has
+a conserved total energy with the same spectral probability
+in each letter.
+
+For \(\varphi=0\) this comparison prepares the temporal
+profile (\ref{eq:gamma}) centered at the chosen origin.
+It cannot be interpreted as a point source just turned
+on there. The pulse has early tails and the positive
+continuum was specified in energy space. This limitation
+motivates the causal response test below.
+
+\subsection{A causal port test with a calculable latency}
+
+The translation spectral factor of a chiral primary of
+weight \(h\) is \(E^{h-1/2}\) in unit energy measure.
+This follows by Fourier transforming the two-point kernel
+proportional to \((u-u'-i0)^{-2h}\). Instead of demanding
+a Gaussian or exponential bandwidth on that factor, take
+the following desired outgoing amplitude with \(\Omega>0\):
+\begin{equation}
+ f_h(E)={\cal N}_h
+       \frac{E^{h-1/2}}{(1-iE/\Omega)^{2h}},\qquad E>0 .
+ \label{eq:filter}
+\end{equation}
+Normalize on the half-line, set \(p=|f_h|^2\) and use
+\(v=f_h/G_+\) in (\ref{eq:fried}). The moments are
+\[
+ \langle E^j\rangle=\Omega^j
+   \frac{\Gamma(h+j/2)\Gamma(h-j/2)}{\Gamma(h)^2},
+                         \qquad |j|<2h .
+\]
+They follow by putting \(t=(E/\Omega)^2\) in the beta
+integral. The resolvent proof still applies for \(h\ge2\).
+The survival integral is absolutely integrable in time
+by two integrations by parts. There are no extra poles
+off the positive continuum.
+
+After stripping off the physical primary spectral factor
+the coupling has an upper half-plane continuation
+\[
+ A_{\rm port}(z)=
+ \frac{{\cal N}_h}{(1-iz/\Omega)^{2h}G(z)} .
+\]
+It is regular for \(\Im z>0\), finite at zero and
+\(O(|z|^{1-2h})\) at large modulus. For the stated smooth
+rational density the large-energy estimate on the rim
+follows by splitting the Cauchy integral at half the
+energy and subtracting the local value in the principal
+part. With the convention \(\widehat a(z)=\int e^{izt}a(t)dt\)
+the inverse response vanishes for \(t<0\) by closing the
+contour above. The on-shell amplitude divided by its
+primary factor has a pole only at \(-i\Omega\), with
+impulse proportional to \(t^{2h-1}e^{-\Omega t}\)
+on the positive half-line. The coupling is complex with
+its conjugate at the inverse vertex. This is causality
+in the port response. A positive-frequency projection
+is not an operator localized in a compact spacetime
+region. A local preparation of this collective vertex
+is an additional requirement.
+
+The latency is fixed rather than being hidden in an arbitrary
+spectral phase. The energy-weighted mean detection time
+relative to the source origin is
+\(\bar t=\langle D\rangle/\langle P\rangle\).
+The second moment is \(\langle K\rangle/\langle P\rangle\).
+For \(x=E/\Omega\), the logarithmic derivative of
+\(\sqrt E f_h\) is \(h(1-x^2+2ix)/(E(1+x^2))\).
+Its modulus is \(h/E\).
+Thus the derivative part of \(K\) contributes
+\(h^2\langle 1/E\rangle\); the relative part contributes
+\(h(h-1)\langle1/E\rangle\).
+The beta integral gives
+\(\langle D\rangle=\Gamma(h+1/2)^2/\Gamma(h)^2\) and
+\(\langle1/E\rangle/\langle E\rangle=\Omega^{-2}\).
+Consequently
+\begin{equation}
+ \boxed{\displaystyle
+ \bar t=\frac{h-1/2}{\Omega},\qquad
+ {\rm Var}_E(t)=\frac{h^2-1/4}{\Omega^2},\qquad
+ T_E^2=\frac{h(h-1)}{\Omega^2}.}
+ \label{eq:latency}
+\end{equation}
+The last two quantities differ because projecting off the
+common time derivative is stronger than subtracting only
+a mean time. For a long word the distinction becomes
+subleading. The conditional law therefore has a
+cross-process prediction. Once \(N\), the occupied area
+and the mean emitted energy are fixed, the minimal
+two-current multiplicity choice fixes \(h\) and
+\(\Omega\); the two timing measurements and the undecayed
+probability are then linked.
+
+The contact in (\ref{eq:fried}) effectively has access to a
+primary operator of very high dimension. Its required
+matrix elements have not been derived from the local
+exchange alone. Conversely, the explicit sequential
+contact of Section~\ref{sec:many} does not automatically
+satisfy (\ref{eq:protected}). They are two different
+physical realizations. Measuring ordered stress in the
+radiation can distinguish them even if both return
+the same set of qubits at the same mean energy.
+
+\paragraph{Research record.}
+The York Quantum Geometry Project developed this working paper
+with OpenAI Codex. The proposed exterior channel is conditional.
+A public \href{https://github.com/g3173028019-beep/SAQG/blob/main/papers/return/README.md}{source guide}
+lists the assumptions, earlier calculations and scope of this edition.
+\begin{thebibliography}{99}
+\bibitem{baseline} York Quantum Geometry Project,
+\emph{Quantum geometry on shared area}, 14 December 2026,
+211 pages, sections 2 and 6 and Appendices B, F--L.
+\href{https://github.com/g3173028019-beep/SAQG/blob/main/papers/theory/manuscript.pdf}{Public technical manuscript}.
+\bibitem{delta} SAQG analytical working archive, 14--15 December
+2026. The \href{https://github.com/g3173028019-beep/SAQG/blob/main/papers/return/README.md}{source guide}
+lists the equation families for tensor response, mass, fluctuations
+and clocks. The underlying working notes are unpublished.
+\bibitem{corner} T. Takayanagi and K. Tamaoka,
+\emph{Gravity edges modes and Hayward term},
+\href{https://doi.org/10.1007/JHEP02(2020)167}{JHEP 02 (2020) 167}.
+\bibitem{edges} L. Freidel, M. Geiller and D. Pranzetti,
+\emph{Edge modes of gravity. II. Corner metric and Lorentz charges},
+\href{https://arxiv.org/abs/2007.03563}{arXiv:2007.03563}.
+\bibitem{partitions} NIST Digital Library of Mathematical Functions,
+\href{https://dlmf.nist.gov/27.14}{27.14, Unrestricted partitions},
+especially the Hardy--Ramanujan asymptotic formula.
+\bibitem{frolov} V. P. Frolov and A. Zelnikov,
+\emph{Quantum radiation from an evaporating non-singular black hole},
+\href{https://arxiv.org/abs/1704.03043}{arXiv:1704.03043}.
+\bibitem{bs} E. Bianchi and M. Smerlak,
+\emph{Entanglement entropy and negative energy in two dimensions},
+\href{https://arxiv.org/abs/1404.0602}{arXiv:1404.0602}.
+\bibitem{cf} S. M. Christensen and S. A. Fulling,
+\emph{Trace anomalies and the Hawking effect},
+\href{https://doi.org/10.1103/PhysRevD.15.2088}{Phys.\ Rev.\ D 15, 2088 (1977)}.
+\bibitem{qei} C. J. Fewster and S. Hollands,
+\emph{Quantum energy inequalities in two-dimensional conformal field theory},
+\href{https://arxiv.org/abs/math-ph/0412028}{arXiv:math-ph/0412028}.
+\bibitem{resonant} Background for the time-dependent resonant level,
+\href{https://arxiv.org/abs/2208.00180}{\emph{Thermoelectric study
+of the time-dependent resonant level model}, arXiv:2208.00180}.
+The pulse, encoding and error comparison here are specified in
+the text.
+\bibitem{junction} W. Israel, \emph{Singular hypersurfaces
+and thin shells in general relativity},
+\href{https://doi.org/10.1007/BF02710419}{Nuovo Cimento B 44 (1966), 1--14}.
+\bibitem{vir} S. Ribault, \emph{Conformal field theory on the plane},
+\href{https://arxiv.org/abs/1406.4290}{arXiv:1406.4290}, Sec.\ 2.1.
+\bibitem{c1} A. Wassermann, \emph{Direct proofs of the Feigin--Fuchs
+character formula for unitary representations of the Virasoro algebra},
+\href{https://arxiv.org/abs/1012.6003}{arXiv:1012.6003}, Secs.\ 7--9.
+\bibitem{fried} D. Lonigro, \emph{The self-energy of Friedrichs--Lee
+models and its application to bound states and resonances},
+\href{https://arxiv.org/abs/2109.02939}{arXiv:2109.02939}.
+\end{thebibliography}
+
+\end{document}

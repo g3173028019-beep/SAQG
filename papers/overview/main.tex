@@ -1,0 +1,2490 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,mathrsfs,microtype}
+\usepackage[inner=30mm,outer=28mm,top=28mm,bottom=29mm,headheight=14pt]{geometry}
+\usepackage{booktabs,xcolor,fancyhdr}
+\definecolor{ink}{RGB}{21,67,91}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,bookmarksnumbered=true]{hyperref}
+\usepackage{bookmark}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\bra}[1]{\langle #1|}
+\newcommand{\ket}[1]{|#1\rangle}
+\newcommand{\col}{\hspace{0.55em}}
+\setlength{\emergencystretch}{1.6em}
+\setcounter{secnumdepth}{1}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{ink}A shared-area model of gravitational scattering and recoil}
+\fancyhead[R]{}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\sectionmark}[1]{\markboth{Section \thesection}{}}
+\hypersetup{pdfauthor={York Quantum Geometry Project},pdftitle={A shared-area model of gravitational scattering and recoil}}
+\title{A shared-area model of gravitational\\scattering and recoil\\[4pt]
+\large Vacuum response, temporary binding and a quantum clock}
+\author{York Quantum Geometry Project}
+\date{14 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We propose that two gravitational waves can change which ends of an
+oriented area transport momentum together. A single plane wave does no
+work on the proposed switch. Two counterpropagating waves can change its
+impedance before the relative shape has time to relax. We construct a
+quantum model in which the two possible connections share a space of
+radiative states and a common energy reference. For a specified population
+of short segments with massive ends, the proper excitation frequency grows
+as $L^{-1/2}$ while its share of the measured shear work falls as $L^{3/2}$.
+The two powers permit a finite relative vacuum energy at fixed transverse
+area. A reaction that temporarily binds the incident energy changes a
+York volume and emits radiation. In the narrow-line regime, comparing
+one graviton with one quantum of the clock eliminates the unknown lifetime.
+Crossing a neutral spin-one probe then rules out the simplest continuation
+of the measured scalar residue. We give a tensor completion and a separate
+test of it in the first loop. For a single radial radiation channel
+we bound the relative arrival-time spread needed to recover a
+complete singlet record. A separate collapse model shows how
+information encoded in a weak exterior shell can remain recoverable
+on a material cut while becoming nearly invisible in the escaping
+scalar field. We also give a two-pulse test of the hard scattering
+operator. The conclusions depend on the preparation, the physical
+resolution and the order of the limits.
+\end{abstract}
+
+\section{A collision with no external switch}
+\label{intro:collision}
+
+Consider two waves approaching each other in a region in which rods
+and clocks already measure an ordinary Lorentzian metric. After the
+waves have passed, matter can reveal two quite different outcomes.
+The outgoing momenta may change direction. Alternatively, even if
+the directions are recovered, energy may have spent a finite proper
+time in a bound configuration. These histories exert different
+pressures. A quantum clock can retain a record of that difference.
+
+We take a microscopic area to have two transverse ends. Each end
+transports momentum and carries a choice of continuation. A change
+of partners at a meeting can store energy in a relative deformation.
+The common displacement of the ends carries the ordinary gravitational
+wave. We keep the same incident wave in the description before,
+during and after the encounter. This requirement is restrictive.
+Giving a contact potential energy without the corresponding change of
+inertia would make its formation energy divergent in the example below.
+
+\subsection*{The work available to initiate the change}
+
+Normalize one real transverse, traceless (TT) wave to canonical
+coordinates $H,\pi$, and denote its spatial wave number by $k$.
+Hold the internal motion fixed while varying the amount of area
+engaged. If the clamped wave retains its light frequency, its
+Hamiltonian at relative impedance $Z_k^2$ is
+\[
+ H_{\rm cl}=\frac{\pi^2}{2Z_k^2}+\frac12 Z_k^2 k^2 H^2 .
+\]
+The symbol $H$ denotes the wave coordinate.
+Write $d_k$ for the derivative of $\log Z_k^2$ with respect to
+the applied loading at the unperturbed state. The work available
+at fixed canonical data is
+\begin{equation}
+ {\cal W}_k=\frac{d_k}{2}(k^2H^2-\pi^2).
+ \label{core:first}
+\end{equation}
+For a plane front the corresponding expression in position space is
+proportional to the product of the two opposite null derivatives.
+For a real Fourier oscillator it is proportional to $a^2+a^{\dagger 2}$.
+There is no diagonal number term. The cosine and sine oscillators
+together annihilate a pair of opposite momenta with matrix element
+$k d_k$. This elementary calculation motivates the proposed order of
+events. The waves supply the work of changing a connection. The new
+connection can subsequently respond to the applied strain.
+
+The distinction can be tested by varying the duration of a pulse.
+An apparatus that slowly prepares the new ground state measures an
+overlap. A contact that opens for one transit measures a return
+amplitude, with an additional phase even when the two magnitudes
+agree. Assigning the static overlap to every possible collision would
+miss that phase.
+
+\subsection*{Three ways to interrogate the same region}
+
+First one can hold the two ends at measured positions. Their
+mixed response to a change in the metric determines $d_k$ and hence
+the amplitude entering (\ref{core:first}). Second, one can let the
+region recoil. The high-frequency tail of the emitted spectrum predicts
+how much the energy of formation changes when inert ballast is added.
+Third, one can measure an actual lifetime. For a narrow scalar line
+prepared and read in distinct hard channels, let a slow standing
+clock mode have a measured logarithmic stretch $\lambda_c$ per
+matrix element. Compare production of a quantum of this mode to
+production of a graviton in a small solid angle $\dd\Omega_q$.
+At matched proper frequencies the prediction in the unresolved
+endpoint limit is
+\begin{equation}
+  \frac{1}{P_{\rm clock}}
+       \frac{\dd P_g}{\dd\log\omega\,\dd\Omega_q}
+        =\frac{G\omega^2}{4\pi^2\lambda_c^2}.
+ \label{core:leadingratio}
+\end{equation}
+Both probabilities refer to the same hard conversion and incident
+packet. In the rest frame the outgoing hard axes coincide with the
+incoming axes. We use distinct detectors or orthogonal projections,
+a common open frequency band with nonzero rates and identical
+acceptance for the other records. The hard acceptance and branching
+fractions must vary slowly across the sampled energies.
+The final energies must be read in the appropriate free channels.
+The force that excites the clock and the gravitational radiation
+from the temporary stop of the incident rays contain the same
+difference of resolvents. That difference cancels in the ratio.
+We derive this statement below and explain how finite bandwidth and
+a change of the spatial stress can spoil it.
+
+We use $c=\hbar=1$, $M_4^2=(8\pi G)^{-1}$ and
+$\kappa^2=32\pi G$. Timelike squared energies are positive in
+scattering formulas. On a spatial section $q_{ij}$ is positive.
+The mean curvature is $K=q^{ij}{\cal L}_n q_{ij}/2$ for future
+normal $n$. Our time coordinate on a regular constant-mean-curvature
+section is $T=-2M_4^2 K/3$ \cite{york,roser}.
+In this normalization the conjugate volume generates the reduced
+motion. We assume an ordered Einstein regime and a fixed physical
+transverse area. All claims about removing auxiliary cutoffs retain
+these inputs. In scattering formulas the letter $T$ can also label
+a squared energy when the channel is specified explicitly.
+
+
+% CHOICE
+\section{Oriented area and the states of a connection}
+
+Take two gravitational waves in a vacuum. Far apart
+they have ordinary positive null momenta $p_1,p_2$.
+If they meet, their joint momentum can be timelike,
+with
+\[
+  s=(p_1+p_2)^2=2E_1E_2(1-\cos\theta),\qquad
+                   u=(p_1+p_2)/\sqrt{s}.
+\]
+This supplies a rest clock and a natural transverse
+comparison. A single freely moving wave cannot supply
+that clock by itself. The same is true of a pair moving
+in exactly the same direction. Our proposal places
+the new short-distance physics in the work that a
+timelike comparison can take from, carry with, and
+return to its incident waves. An unprepared vacuum
+reaction must produce the support as part of the
+event.
+
+\subsection*{What constitutes a microscopic state}
+
+An elementary oriented area carries transverse shape,
+the momentum of its normal deformation and a transported
+index. The two orientations have opposite symplectic
+signs. Their sum and difference give an ordinary moving
+center and its conjugate impulse. An area of the ordered
+phase has measured size $a_c>0$. For a directed share
+$x_i$ of a single comparison the end coordinates obey
+\[
+ [b_{\pm i}^1,b_{\pm i}^2]=\pm i\ell^2/x_i,\qquad
+                         2\pi\ell^2=a_c .
+\]
+Indeed a common impulse $Q$ acts on this end by $x_i Q$.
+The symplectic phase of that impulse must be unchanged
+if the share is partitioned into coincident pieces.
+For an unknown positive factor $c(x_i)$ in place of
+$1/x_i$, this requires $x^2 c(x)$ additive with value
+one at $x=1$. The stated commutator follows. Two
+independent bodies can of course be separated without
+changing either body's proper orbital size.
+
+The index carries the information about which end
+joins which. We choose $SU(N)$ with the two signs in
+dual representations. The small number $N=3$ allows
+an invariant termination of three distinct oriented
+slots by a determinant. We take it as a physical
+choice. This is an internal connection, with no
+identification with the observed color of a quark.
+It does not supply extra independent metrics.
+
+The gluing of $n$ positive ends to $n$ negative ones
+lies in
+$\mathcal K_n=\mathrm{Inv}(V^{\otimes n}\otimes
+ \bar V^{\otimes n})$. With a common transported frame,
+two normalized contractions have overlap
+\[
+     \langle\sigma|\pi\rangle
+         =N^{\#\mathrm{cycles}(\sigma^{-1}\pi)-n}.
+\]
+Each closed index circuit gives one factor $N$.
+Exchange of two positive ends has generator
+$2\sum_A t^A\otimes t^A=P-1/N$ by completeness,
+where $P$ interchanges the ends and
+$\tr t^A t^B=\delta^{AB}/2$.
+The phase $\phi$ measured for this impulse gives
+\[
+ U_e=e^{-i\phi/N}(\cos\phi+iP\sin\phi),\qquad
+ \Pr(\hbox{changed contraction})=(1-N^{-2})\sin^2\phi
+\]
+when the initial state has two direct singlets.
+The new state orthogonal to the initial one is a
+pair of adjoints coupled to a singlet. In the crossed
+orientation the same generator is $1/N-N\Pi_1$,
+with $\Pi_1$ the singlet projector. Relative phase
+splittings in the two arrangements therefore have
+magnitudes $2|\phi|$ and $N|\phi|$ at the same
+integrated impulse. The common phase of a region
+has to be calibrated by its gravitational work.
+
+A personal label on each possible route would
+change this Hilbert space. We only count additional
+records carried by an actual motion of matter or
+geometry. This prescription is the origin of both
+the overlap in a small experiment and the entropy
+calculation in a large one.
+
+\subsection*{How the area is calibrated}
+
+If two currents have already produced a large
+connected area, the internal singlets offer a
+specific count. With $n$ positions on either side
+and fixed external geometry,
+\[
+ D_n=\int_{SU(N)}|\tr U|^{2n}\dd U,\quad
+ A_n=2n a_c,\quad
+ \log D_n=2n\log N-\tfrac12(N^2-1)\log n+O(1).
+\]
+The power follows by expanding the trace at
+a center element of the group and integrating
+over its $N^2-1$ tangent directions. The leading
+entropy is $A_n/(4G)$ if these positions carry
+the full entropy step and $a_c=4G\log N$.
+We adopt this entropy calibration \cite{bh,r9505012} where an
+absolute value of $a_c$ is needed. It assumes that the other fields
+are held fixed in taking the entropy difference. Neither the existence
+of a horizon nor the conversion probability follows from this count.
+
+
+\section{Free propagation and the vacuum of a comparison}
+
+The ground configuration of a comparison can be
+defined by the quiet overlap of its returning motions.
+If they leave no other record, take the product of
+their normalized overlap amplitudes, counting only
+independently paid comparisons. Write this amplitude
+as $\exp(-W(q))$ after fixing a common phase.
+A reversible exchange $q\leftrightarrow q'$ can be
+given the positive work
+\[
+ c_{qq'}\left|e^{[W(q')-W(q)]/2}\Psi(q')
+             -e^{[W(q)-W(q')]/2}\Psi(q)\right|^2 ,
+             \qquad c_{qq'}=c_{q'q}>0 .
+\]
+Each such work annihilates that state. On a connected
+graph these ratios determine a unique quiet ray if
+there is no nontrivial phase around a closed path.
+Measuring how the clamped energies change and how a
+switch alters a material wave tests the choice.
+For continuous motions the corresponding energy
+is a positive square of $\partial+\partial W$.
+The kinetic coefficient comes from the impulse
+that moves the ends. The overlap alone cannot fix
+a time scale.
+
+\subsection*{The spectrum seen between encounters}
+
+A constant displacement of both sides carries the
+total momentum. Suppose a clamped shear comparison
+has stiffness $C_\infty$ and its relaxed stiffness
+is $C_0$. Set $r=(C_\infty-C_0)/C_0$. Our vacuum
+hypothesis is that the same fraction of work read
+in a material comparison can travel with a relative
+motion on a cut. It makes a quantitative prediction
+even at the quadratic level.
+
+For one polarization let $h$ be the measured shear,
+$\pi$ its normal momentum, $\chi=M_4^2/2$, and
+$Q_t,\Pi_t$ normalized return amplitudes and momenta
+in a positive unit measure $\dd\rho(t)$ of invariant
+squared mass. Put $\bar Q=\int Q_t\dd\rho(t)$ and
+$\eta^2=r/\chi$. Take
+\begin{align*}
+ {\cal H}_n&=\pi^2/(2\chi)
+             +\tfrac12\int[(\Pi_t-\eta\pi)^2+t Q_t^2]\dd\rho,\\
+ {\cal H}_s&=\tfrac{\chi}2|\nabla(h+\eta\bar Q)|^2
+                   +\tfrac12\int|\nabla Q_t|^2\dd\rho .
+\end{align*}
+The gradient matrix is the inverse of the normal
+kinetic matrix. This follows by taking two independent
+lapse variations of their quadratic terms. Their bracket
+generates the ordinary spatial displacement on every
+field exactly when the matrix product is the identity.
+This linear calculation assumes transport of the
+same modes on both sections.
+
+The canonical coordinates $h+\eta\bar Q,\ Q_t$ and
+momenta $\pi,\ \Pi_t-\eta\pi$ diagonalize the motion.
+Thus the common wave has frequency $k$ and the others
+$\sqrt{k^2+t}$. For the full shear seen by matter the
+vacuum covariance and the massless fraction are
+\begin{equation}
+ \langle |h_k|^2\rangle'=\frac1{2\chi}
+           \left[\frac1k+r\int\frac{\dd\rho(t)}{\sqrt{k^2+t}}\right],
+ \qquad Z_{\rm null}=\frac1{1+r}.
+ \label{concise:vacuum}
+\end{equation}
+The prime removes the momentum delta function.
+A pole is only a spectral contribution of the
+motion already included. The vacuum can contain
+multiparticle continua. We never count a resonance
+again as an independent species above breakup.
+
+
+% SCALE
+\subsection*{The additional weight of an occupied comparison}
+
+There is a direct way to see which part of this
+description the short-distance geometry can modify.
+For a physical separation $L$ take initially parallel
+transverse geodesics on a spatial section. The
+change in the separation matrix, to first order in
+curvature, is
+\[
+ \delta J_{AB}=-\int_0^L(L-s)R_{AnBn}(x+sn)\dd s .
+\]
+The logarithmic distortion of their transverse
+metric is $\epsilon=2(\delta J)^{\rm TF}$.
+Use $|\epsilon|^2=\tr(\epsilon^2)/2$. The overlap of
+$n_b$ independent quiet pairs of minimum transverse
+wave packets is $\cosh(|\epsilon|/2)^{-n_b}$.
+This follows by integrating two Gaussians squeezed
+by opposite amounts along the principal axes. For
+one comparison per volume $n_b a_c L$, the isotropic
+angular average therefore gives
+\begin{equation}
+ W_{\rm rel}=\frac{L^3}{40 a_c}
+          \int \dd v\, |R_{ij}^{\rm TF}|^2+\cdots ,
+ \qquad l_{\rm rel}^3=\frac{L^3}{20\zeta},\quad
+ \zeta=M_4^2 a_c .
+ \label{short:rel}
+\end{equation}
+Indeed, the transverse traceless projection has
+rank two in the five-dimensional space of traceless
+spatial tensors. Including the factor of one half in
+the norm gives $L^4/5$ multiplying the curvature
+square. In the transverse traceless (TT) wave,
+$R_{ij}=k^2 h_{ij}/2$ at linear order. Dividing
+the Gaussian precision by the measured inertia
+gives the coefficient $l_{\rm rel}^3$ of $k^4$.
+This is a conditional contribution to the ground
+state of a comparison.
+
+The same calculation can be done at any wavelength.
+For the Gaussian orbital with transverse covariance
+$S\,1$, $S=a_c/(8\pi)$, the result in the measured
+long-wave inertia is
+\begin{align*}
+ \Omega_{\rm rel}&=l_{\rm rel}^3 k^4\,{\cal P}(k),\\
+ {\cal P}(k)&=\frac52\int_0^1\frac{1+6\mu^2+\mu^4}{8}
+       |J(kL\mu)|^2 e^{-Sk^2(1-\mu^2)}\dd\mu,\qquad
+ J(z)=2\int_0^1(1-u)e^{izu}\dd u.
+\end{align*}
+Here $\mu$ is the cosine of the angle to the wave.
+The polynomial weights the two TT projections.
+At high $k$ the unsuppressed directions are nearly
+parallel, with $1-\mu=O(1/(Sk^2))$. There
+$J(z)\sim2i/z$, so $\Omega_{\rm rel}$ tends to
+$L/(4\zeta S)$.
+
+The actual end momentum feels the local orbital at
+each end and omits the propagation factor $|J|^2$.
+Its inertia fraction is the same integral with
+$J=1$, asymptotic to $5/(4Sk^2)$. On this inertia
+the high frequency moment is $L k^2/(5\zeta)$.
+A finite travel time across the apparatus can
+distribute that moment over many poles. The first
+resonance may remain of order $1/L$. In particular
+the local $k^4$ term, the saturated precision, a
+quadratic internal moment and the isolated linear
+wave in (\ref{concise:vacuum}) refer to different
+measurements. A positive spectral sum for the
+propagating wave cannot suppress its massless
+pole at large Euclidean momentum.
+
+\subsection*{What a common vacuum requires}
+
+The electric and geometric readings act on the same carrier.
+They can therefore change the same contraction. This does not
+require their coefficients to agree. A magnetic force integrated
+over a prescribed time and a tidal displacement of two endpoints
+probe different aspects of the carrier. We use the common index
+for the exchange, and determine each force from the motion of
+the ends on which it acts.
+
+\section{The deformation carried by a meeting region}
+
+There is a serious constraint on the interpretation
+of the overlap. One might try to generate it entirely
+by the internal propagating modes in
+(\ref{concise:vacuum}). We can test that idea without
+guessing their masses.
+
+Hold the canonical shear $H=\sqrt\chi\, h$ fixed.
+The kinetic metric on the other coordinates is then
+$M=1+r|v\rangle\langle v|$, with $v(t)=1$ the unit
+vector of the mass measure. Set $Y=M^{1/2}Q$,
+$A=M^{-1/2}tM^{-1/2}$ and
+$\delta=r/(1+r)$. At wave number $k$ the internal
+oscillators have squared frequency $k^2+A$ and
+linear force $-\sqrt\delta\,k^2 Hv$. The overlap
+of the two normalized ground states at shear zero
+and shear $H$ is therefore
+\[
+ -\log F_{\rm wave}
+   =\tfrac{\delta}{4} k^4|H|^2
+            \langle v,(A+k^2)^{-3/2}v\rangle .
+\]
+The Jacobi measurement instead gives
+$\tfrac12 l_{\rm rel}^3 k^4|H|^2\mathcal P(k)$.
+After matching the $k^4$ coefficient the first
+fractional loss per unit $k^2$ would have to agree.
+By the power-mean inequality and by direct expansion
+of the triangular spatial weight, respectively,
+\[
+ B_{\rm wave}\ge\frac{3L^2}{2(10\zeta\delta)^{2/3}},
+ \qquad B_{\rm area}=\frac{11L^2}{378}+\frac{10S}{21}.
+\]
+The first exceeds the second for any positive mass
+distribution at the triplet area with $S\le L^2$.
+At high $k$ the normalized wave profile goes as
+$k^{-3}$ whereas the geometry gives $k^{-4}$.
+The identification fails at both ends.
+
+\subsection*{The proper frequency of a supported deformation}
+
+We place a tidal deformation on the occupied region
+itself. Its spatial reach is the actual Jacobi
+comparison. Its clock is the proper time of that
+region. Let $\mathcal C$ read the transported
+distortion with $\mathcal C^\dagger\mathcal C=
+k^4\mathcal P(k)$ and put
+\begin{equation}
+ H_{\rm reg}=\frac12\int\dd\sigma(\Omega)
+  \left[\|\Pi_\Omega\|^2+
+        \Omega^2\left\|Y_\Omega+
+       \frac{\sqrt\delta}{\Omega^2}\mathcal C H\right\|^2\right].
+ \label{short:reg}
+\end{equation}
+The positive unit measure here is over proper
+frequencies of the body. We take its force strength
+from the measured fraction $\delta$ and assume
+no residual work after static relaxation. Both are
+physical assumptions. The motion is transported
+with the support. It has no separate propagation
+between distant supports. The equilibrium overlap
+is exactly the measured one if
+\[
+ \delta\langle(\Omega L)^{-3}\rangle=\frac1{10\zeta}.
+\]
+Thus one frequency suffices, and its value can be
+predicted from the static calibration.
+
+For a stationary uniform population of these regions
+coupled to one incident canonical wave, the
+single-frequency Hamiltonian has two moving
+eigenfrequencies. Their squared sum is
+$k^2+\Omega^2+\delta k^4\mathcal P(k)/\Omega^2$
+and their product is $k\Omega$. At resonance,
+\[
+ \frac{\omega_+-\omega_-}{\Omega}
+                 =\sqrt{\delta\mathcal P(\Omega)}
+                       \qquad(k=\Omega).
+\]
+At high wave number one approaches $k$ and the
+other approaches $\Omega$. This provides a finite
+resolution mechanism with a measurable splitting.
+The additional motion is available in a timelike
+encounter without changing the propagation of an
+isolated graviton.
+
+\subsection*{Equilibrium contrast and the phase of a finite stroke}
+
+Start the supported oscillator in its undisturbed
+ground state, hold the tidal distortion for one
+transit, then release. Set $y=\Omega L$,
+$C=\delta L^3\|\mathcal C H\|^2/2$. The initial
+wave in displaced coordinates is coherent with
+mean occupation $C y^{-3}$ per spectral weight.
+Summing its phases gives the real-time return
+and the static overlap,
+\[
+ \log A_L=-C\langle y^{-3}(1-e^{-iy})\rangle,\qquad
+ \log F_{\rm eq}=-\tfrac C2\langle y^{-3}\rangle.
+\]
+Demanding the same contrast after a single
+stroke as in the equilibrium measurement gives
+\begin{equation}
+ \delta\ge\frac{\pi^3}{270\zeta},\qquad
+ \frac{-\arg A_L}{-\log |A_L|}>\frac23
+                 \quad (a_c=4G\log3).
+ \label{short:quench}
+\end{equation}
+For the first bound write $w=y^{-3}$. The tangent
+to $2w(1-\cos y)$ at $y=\pi/3$ lies above this
+function everywhere. Equality of the contrasts
+therefore implies $\langle w\rangle\le(3/\pi)^3$.
+For the second use the probability reweighted by
+$w$. Its mean cosine is one half and its third
+moment of $y$ is $10\zeta\delta$. The elementary
+bound $\sin y\ge1-\cos y-16\sqrt2\,y^3/(27\pi^2)$
+then gives (\ref{short:quench}). The phase is
+continued from zero displacement.
+
+The least participating strength selects just
+$\Omega L=\pi/3$. At that point the phase to
+log-contrast ratio is $\sqrt3$. The phase survives
+averaging the two signs of a turn. A quiet
+contraction alone therefore cannot be used as
+the full amplitude of a collision. The experiment
+also distinguishes a slow preparation from a
+single sudden stroke.
+
+
+% SHORT JOIN
+\section{A common quantum state before and after formation}
+
+The choice of spatial comparison matters more than
+the large-frequency behavior of a single classical
+eigenvalue. Here are two physical choices that
+decide whether a change of geometry is possible
+on the original state space.
+
+\subsection*{Measuring the two ends independently}
+
+For a single bright motion put
+$q_k^2=\delta k^4\mathcal P(k)$. In
+(\ref{short:reg}) the two modes are rotated at
+large $k$ by an angle $q_k/k^2$. The sum of squared
+pair-creation coefficients between the unoccupied
+and occupied vacua is asymptotic to
+$q_k^2/(2\Omega k^3)$. For a guided parallel launch
+$q_k^2$ tends to a nonzero constant. This fails the
+Shale test~\cite{rS00029947196201375046} logarithmically in three spatial
+dimensions even in a fixed box.
+
+For a freely joined segment we choose the two
+physical endpoints. Hold the near position fixed
+and vary the far one. The resulting change in the
+near impulse is the mixed Hessian of the segment
+action. It is insensitive to a phase at either end.
+If $D$ propagates an angular displacement with
+$D(0)=0,D'(0)=1$, the measured response in units
+of the flat one is
+\[
+ LD(L)^{-1}-1
+       =L^2\int_0^1u(1-u)R_{AnBn}(x+uLn)\dd u
+                      +O(L^4 R^2).
+\]
+This follows by integrating the Jacobi equation
+once in curvature with unperturbed solution $s\,1$.
+It also follows by crossing the two variations
+$(1-u)\delta b_0,u\delta b_1$ of the stationary
+segment. Its strain gain is one third of that for
+a parallel beam. The normalized transfer replaces
+$J$ by $J_b=6\int_0^1u(1-u)e^{izu}\dd u$. Write
+$\mathcal P_b$ for the resulting profile. The
+physical coupling is now
+\[
+ q_k^2=\frac{\delta k^4}{9}\mathcal P_b(k)
+   =\frac{20\delta}{SL^4 k^2}
+         [\cos^2(kL/2)+O(k^{-1})].
+\]
+Both ends of the weight vanish, so $J_b$ falls
+as $1/z^2$ and the quantum test converges. The
+overlap and force both use the new gain, leaving
+the normalized proper-frequency and stroke tests
+unchanged. The choice changes the spatial gain of a physical instrument.
+It leaves the free light cone unchanged.
+
+\subsection*{Matching the inertia of the clamped wave}
+
+With the new spatial comparison the excited energy
+is finite. However, using the unmodified wave inertia
+leaves a ground energy shift per mode starting as
+$q_k^2/(4\Omega^2 k)$. In three dimensions this
+still gives a logarithm. The calibration we select
+is that holding the relative coordinate fixed
+can change the impedance of the wave, while
+preserving its light frequency. The clamped
+stiffness fixes the normal inertia uniquely in
+the diagonal momentum class,
+\begin{equation}
+ Z_k^2=1+\frac{q_k^2}{\Omega^2 k^2},\qquad
+ H_k=\frac{\pi^2}{2Z_k^2}+\frac{k^2 H^2}{2}
+         +\frac{\Pi^2}{2}+
+             \frac{\Omega^2}{2}(Y+q_k H/\Omega^2)^2 .
+ \label{short:selected}
+\end{equation}
+In coordinates $Z_k H,Y$ the diagonal entries
+of the squared-frequency matrix are exactly
+$k^2,\Omega^2$ and the off-diagonal is $q_k/Z_k$.
+The resulting frequencies obey
+$\omega_+^2+\omega_-^2=k^2+\Omega^2$ and
+$\omega_+\omega_-=k\Omega/Z_k$.
+This is the selected moving prediction, replacing
+the uncorrected resonance formula above. At
+$k=\Omega$ the two squared frequencies shift by
+opposite fractions $\sqrt{1-Z_k^{-2}}$ of
+$\Omega^2$. The static clamped overlap is unchanged.
+
+The virtual energy shift now starts as
+$-q_k^2/[4\Omega k(k+\Omega)]$.
+It is summable. The physical switch costs
+$k(Z_k-Z_k^{-1})^2/4$ on the old vacuum, also
+summable, before subtracting the changed minimum.
+Giving the contact only a fraction of its normal
+inertia leaves the complementary fraction of the
+original logarithm. The common energy reference
+is needed to compare phases of two geometries.
+
+This result extends beyond uniform loading. Let
+$K$ be the positive free wave frequency on a compact
+cap with its zero modes set aside and $C$ the
+two-ended force operator including its strength.
+Assume $C$ bounded and $CK^{-1}$ Hilbert--Schmidt,
+as for the profile above multiplied by any bounded
+spatial loading. Let the proper frequencies lie
+in a positive bounded interval. Then
+\[
+ Z K^2 Z=K^2+C^\dagger\Omega^{-2}C,\qquad
+ Z=K^{-1}(K^4+K C^\dagger\Omega^{-2} C K)^{1/2}K^{-1}.
+\]
+The finite normal calibration may be spatially
+nonlocal. It makes the clamped work free in
+coordinates $Z H$. To see why a common Fock space is possible, put
+$X=(K^4+KC^\dagger\Omega^{-2}CK)^{1/2}-K^2$. The operator
+$X$ is positive and bounded by $\|C^\dagger\Omega^{-2}C\|/2$.
+Expanding $\|(K^2+X)e_j\|^2$ on a free frequency eigenvector
+gives $2X_{jj}\le\|\Omega^{-1}Ce_j\|^2$. Hence
+$\Tr(Z-1)\le\|\Omega^{-1} CK^{-1}\|_2^2/2$ where the subscript
+denotes the Hilbert--Schmidt norm. In the calibrated coordinates
+the off-diagonal coupling has the relative norm of
+$\Omega^{-1}CZ^{-1}K^{-1}$. It is Hilbert--Schmidt and has
+operator norm strictly below one by positivity of the original
+square and the invertible calibration. The two canonical changes
+are implementable on the original space at fixed loading.
+This statement leaves the free background metric fixed.
+
+\subsection*{A quantum transition between the two connections}
+
+Use the direct singlets and the orthogonal changed
+contraction as an orthonormal basis. Choose the
+first state to be dormant and the second to carry
+the response $C$. Give the latter a measured bare
+formation energy $\Delta_c$. A switch of strength
+$j$ acts by $-j(P-1/N)$ at fixed canonical data.
+In the proper clock of this comparison it gives
+\begin{equation}
+ \widehat H=\begin{pmatrix}
+ H_0&-j b_N\\
+ -j b_N&H_C+\Delta_c+2j/N
+ \end{pmatrix},\qquad b_N=\sqrt{1-N^{-2}} .
+ \label{short:auto}
+\end{equation}
+The two diagonal operators have the common free
+reference just constructed. The exchange is bounded,
+so the whole operator is self-adjoint and lower
+bounded. All wave occupations and momenta remain.
+For zero initial changed weight, the total probability
+$p$ of a changed record obeys
+$|\dot p|\le2|j|b_N\sqrt{p(1-p)}$, including every
+radiative state. The empty and occupied ground states
+have nonzero overlap $\mathcal O$, whose square
+is $\det(1+\beta^\dagger\beta)^{-1/2}$.
+
+Let $\mathcal E(C)$ be the finite shift of ground
+energy. The detuning is
+$\Delta_c+2j/N+\mathcal E(C)$. At weak exchange
+compared with the compact gap, the minimum level
+splitting is $2|j|b_N\mathcal O+O(j^2)$.
+At resonance the ground state becomes a coherent
+sum of two differently dressed geometries.
+For weak loading the probability $p_{\alpha j}$
+of creating a wave of frequency $k_j$ and an
+internal motion of frequency $\Omega_\alpha$ during
+an abrupt comparison begins as
+\[
+ p_{\alpha j}=
+ \frac{|C_{\alpha j}|^2}{4 k_j\Omega_\alpha(k_j+\Omega_\alpha)^2}.
+\]
+At this order $1-\mathcal O^2=\sum p_{\alpha j}$
+and $\mathcal E(C)=-\sum(k_j+\Omega_\alpha)p_{\alpha j}$.
+Thus real emission predicts both the displacement
+and the width of the material crossing.
+
+Even better, this same operator accepts two
+ordinary waves. For a uniform region put
+$\Sigma_k=\omega_++\omega_-$ and use the real
+polarization coordinates $\sqrt k H,\sqrt\Omega Y$.
+The changed ground precision and the matrix
+element for two opposite traveling TT waves of
+equal helicity are
+\begin{align*}
+ T_k&=\frac1{\Sigma_k}
+   \begin{pmatrix}
+    Z_k^2 k+Z_k\Omega&q_k/\sqrt{k\Omega}\\
+    q_k/\sqrt{k\Omega}&\Omega+k/Z_k
+   \end{pmatrix},\\
+ {\cal M}_{\rm join}(k)&=-j b_N\mathcal O\,
+                [(1-T_k)(1+T_k)^{-1}]_{11}.
+\end{align*}
+The second formula follows by expanding the
+normalized Gaussian in pairs of the original
+creation operators. Its absolute normalization
+is fixed by the minimum crossing measurement.
+The bracket is strictly negative for nonzero
+coupling. At large $k$ it goes as
+$-10\delta\cos^2(kL/2)/(S L^4\Omega^2 k^4)$ up
+to terms of order $k^{-5}$. Finite duration
+provides the integral of the phase with the
+measured detuning minus $2k$. This is a Hamiltonian
+matrix element in the compact region. The question
+of forming a mobile comparison in an unprepared
+spacetime requires additional dynamics.
+
+
+% SHORT SPECTRUM
+\section{What fixes the shortest internal time scales?}
+
+A fixed nonzero elementary area permits arbitrarily
+nearby marks. The distribution of their separations
+is part of the physics. We take an isotropic
+comparison and assume that an empty length in the
+rest frame renews independently, with termination
+probability $\mu\,\dd L$ to first order. A typical
+active position sees two independent exponential
+distances to the neighboring ends. The whole
+length has measure
+\[
+                   \dd p(L)=\mu^2 L e^{-\mu L}\dd L .
+\]
+The active position matters. Sampling the outgoing
+segment from an endpoint instead would omit the
+factor $L$. We give each portion of the response
+the indicated weight in the physical comparison.
+Even after the kinetic cancellation, taking a
+constant bright fraction $\delta$ and $\Omega L$
+constant gives a logarithm in the integrated
+ground energy. Modes with $kL$ of order one have
+been left at every frequency.
+
+\subsection*{What sets the short-distance frequency}
+
+For a body of ground mass $m_b(L)$ let $\nu$ be
+the fixed transverse excitation in squared mass
+and $\Delta$ the extra cost of the changed
+attachment in the same units. The two-level
+material work calculation gives
+\[
+ \Omega=\sqrt{m_b^2+\Delta+\nu}-m_b,\qquad
+ r=\frac{2m_b\nu}{\Delta(2m_b+\Omega)} .
+\]
+We now equate this first mixed line on the body
+to the tidal oscillator. The held overlap and
+$\delta=r/(1+r)$ then require
+\begin{equation}
+ \Omega^4[(2m_b+\Omega)^2-\nu]=\frac{20\zeta m_b\nu}{L^3},
+ \qquad \delta=\frac{(\Omega L)^3}{10\zeta}.
+ \label{short:spec}
+\end{equation}
+The left side increases above the zero-attachment
+gap. There is exactly one solution with $\Delta>0$
+if $L(\sqrt{m_b^2+\nu}-m_b)<(10\zeta)^{1/3}$.
+
+For $m_b\to m_0>0$ as $L\to0$, this predicts
+\[
+ \Omega\sim(20\zeta m_0\nu)^{1/6}L^{-1/2},\qquad
+ \Delta\sim(20\zeta m_0\nu)^{1/3}/L,\qquad
+ \delta\ \propto L^{3/2}.
+\]
+The response gets weaker as the frequency rises.
+For a closed current of tension $\tau$ the
+projected first transverse harmonic gives
+$\nu=8\pi\tau$. Taking $n_b$ returning pairs
+to cost $m_b=m_0+2n_b\tau L$ makes the all-length
+condition $2\pi/n_b\le(10\zeta)^{1/3}$. At the
+triplet area the least allowed $n_b$ is six.
+This uses a specific tension assignment. Such
+relative strains cannot also generate the full
+Einstein stiffness in the one-group model. We
+retain the common metric momentum and its ordered
+stiffness as inputs.
+
+For example $\|C e_k\|^2$ on a normalized plane
+wave is bounded at large $k$ by a constant times
+$k^2\int \delta(L)(1+kL)^{-4}\dd p(L)$ apart from
+exponentially suppressed directions. This is
+$O(k^{-3/2})$ for massive ends. Both $C K^{-1}$
+and $\Omega^{-1}C K^{-1}$ are Hilbert--Schmidt.
+The relative ground energy and the common state
+space survive the integral down to zero length.
+These conclusions concern the quadratic equations
+of a specified material vacuum. They use finite
+transverse area throughout.
+
+\subsection*{Recoil distinguishes two spectra}
+
+A body can release an external wave of momentum
+$\mathbf k$ and keep a real internal excitation
+$\Omega_\alpha$. The intermediate energy above
+rest is
+\[
+ D_{\alpha k}=k+\sqrt{(M+\Omega_\alpha)^2+k^2}-M.
+\]
+The external momentum is balanced by the whole
+body. At leading order in the force, the rest
+shift and sudden-comparison spectrum are now
+\[
+ \Delta_M^{(2)}
+    =-\sum_{k,\alpha}
+       \frac{|C_{\alpha k}|^2}{4k\Omega_\alpha D_{\alpha k}},
+ \qquad
+ dp_M(k,\alpha)=
+       \frac{|C_{\alpha k}|^2}{4k\Omega_\alpha D_{\alpha k}^2}.
+\]
+The high-frequency probability for a fixed internal
+line is one quarter of the clamped result at the
+same momentum. Its mean energy is finite, while a
+nonrelativistic expansion of the recoil would need
+a divergent second moment.
+
+This gives a way of testing (\ref{short:spec}).
+At fixed microscopic profiles put extra inert
+ballast on the translating body. For a single
+baseline the clamped spectrum at high $k$ has
+density $B/k^3$ after averaging its oscillations.
+Then
+$\Delta_M^{(2)}-\Delta_\infty^{(2)}
+ \sim B\log(M L)/(2M)$.
+For the distribution with massive ends the leading
+density becomes $B_*\log(k L_{\rm ref})/k^3$.
+The shift instead has leading value
+$B_*\log^2(M L_{\rm ref})/(4M)$.
+The additional logarithm is from spans
+$1/k\ll L\ll L_{\rm ref}$, where their contribution
+to the inverse-frequency moment is proportional to
+$\dd L/L$. Both coefficients are therefore fixed
+by the measured real spectrum, without an energy
+cutoff or a separate fit of the virtual phase.
+
+
+% SHORT ACTIVATION
+\section{A common force for gravitational and matter waves}
+
+A body can pay for a switch independently of the
+incident waves. In empty space a constant switch
+times the stationary two-wave overlap starts too
+early in the soft expansion. Even multiplying this
+overlap by the total energy gives, on including
+the recoil denominator, a real $s^{9/2}$ term
+in a direct exchange whose two-wave cut begins at
+$s^8$. The long calculation rejects this stationary
+continuation in a model without other soft cuts.
+
+Our selection is that the incident work starts
+the switch before the newly occupied tidal motion
+has had time to relax. Differentiate the clamped
+Hamiltonian in the amount of loading at fixed
+incoming canonical data. Its kinetic and spatial
+pieces have opposite signs,
+\[
+ {\cal W}_k=\tfrac12 d_k(k^2H^2-\pi^2),\qquad
+                d_k=q_k^2/(\Omega^2 k^2).
+\]
+There is no zero point or diagonal number term
+in this derivative. A single plane wave has
+only one nonzero null derivative. Their product
+requires a meeting. The sine and cosine modes
+together give $k d_k$ on an opposite pair. With
+one available center per volume $V_0$ and effective
+volume $V_f$ of the loaded profile, our normalized
+rest vertex for the incident spin singlet is
+\[
+ v_h(E)=\xi_{\rm sw} b_N\frac{V_f}{\sqrt{V_0}}\,
+        \frac{\delta}{72\Omega^2} E^3\mathcal P_b(E/2),
+ \qquad E=2k.
+\]
+The dimensionless gain $\xi_{\rm sw}$ requires
+one calibration. If the same nonzero material line
+at $E=M$ measures this switch, its value to leading
+order is $j(2-\Omega/D_{\Omega,M/2})/(2M)$.
+This ordering specifies a new dynamical hypothesis
+for the entrance. The measured stationary overlap
+remains appropriate on the material branch.
+
+\subsection*{Two entrances into one quantum state}
+
+A mixed variation of the endpoints of an open
+Wilson transport closed against its reference
+has two transverse contractions,
+\[
+ \delta^{AB}M_{AB}=g_f L\int_0^1u(1-u)\partial_i F_{in}\dd u,
+ \qquad
+ \varepsilon^{AB}M_{AB}=g_f\int_0^1 B_n\dd u .
+\]
+Fields are evaluated along the segment. The latter
+term comes from varying the path tangent. The
+two opposite quantum orbitals can excite it even
+in a constant magnetic field. Their first mixed
+matrix element is
+$(\ell^2/2)(\delta^{AB}-i\varepsilon^{AB})$.
+The corresponding squared tangent per canonical
+wave, called $\mathcal X_f$, starts at
+$\chi_f g_f^2\ell^4 k^2/(12 V_0)$. Here $g_f$ is the connection
+coupling, $I=\mathcal A/(g_f^2 L)$ its electric inertia and
+$\chi_f=\langle(J^a)^2\rangle$ the variance of one electric
+generator in a neutral state, with no sum over $a$.
+We write $x=L/I$ for the dimensionless electric transfer.
+For gravity it
+is $\mathcal X_h=q_k^2/(2\Omega^3)$, of order $k^4$.
+Let $\bar\omega_i$ be the measured mean excitation
+gap of each displaced state. The double commutator
+for a translated internal Hamiltonian gives the
+clamped work $U_i(k)=2\bar\omega_i\mathcal X_i$,
+integrated over the population in a common region.
+For the index field $U_f$ is the response per adjoint index.
+The normalized singlet carries $\sqrt{N^2-1}\,U_f$ in the amplitude.
+The same trigger therefore predicts
+\[
+ v_i(E)=\xi_{\rm sw} b_N\frac{V_f}{\sqrt{V_0}}\,
+                     \frac{U_i(k)}{k},\qquad
+ \frac{\Gamma_f}{\Gamma_h}
+          =(N^2-1)\left|\frac{U_f(k)}{U_h(k)}\right|^2 .
+\]
+The width ratio is for that singlet at a common mass line with two
+massless channels and the same attachment. For the single neutral
+spin-one probe used in the crossing test, $U_f$ denotes its own
+response. There is no adjoint multiplicity in either its amplitude
+or its width. The gain cancels. The signed amplitudes
+also determine which linear combination of the two
+entrances should be dark.
+
+There is a selection of microscopic states here.
+For a single electric bundle $V_0=\mathcal A L$,
+the unrestricted heat kernel gives $x\chi_f\to1$
+at short lengths. The coefficient of $k^2$ in
+$\mathcal X_f$ then grows as $L^{-3}$ and even
+the length average of the response to a fixed
+weak wave diverges. On an occupied mark we therefore
+use the actual $n_b$ terminating index slots.
+Their total electric momentum is $\sum t_i^a$.
+Taking its trace in the product of singlets
+before positive transfer gives
+$\chi_f\le n_b/(2N)$. The coefficient is now
+at most of order $L^{-1}$ for fixed aperture,
+and is integrable. Empty propagation between
+prescribed charges still obeys the series law.
+
+For finite limiting coupling and bounded positive orbital gaps the two response functions obey $U_f\sim
+B_f/k^3$ and $U_h\sim B_h/k^2$ at fixed internal
+distribution with massive ends. The predicted
+width ratio changes from a low-frequency $k^{-4}$
+law to a $k^{-2}$ law. Changing the population
+with the incident energy can change these powers.
+In a confining phase the measurement uses neutral
+states or sufficiently inclusive resolved jets.
+
+\subsection*{Positive evolution in the accepting channels}
+
+In a reduced invariant-mass model set
+$F_i(s)=\sqrt M E v_i(E)/(4\pi)$, with the
+singlet multiplicities included in this column.
+The squared mass on continuous channels of
+measure $\dd s$ and one internal line is
+\[
+ {\cal K}=\begin{pmatrix}s&F\\F^\dagger&M^2\end{pmatrix},
+ \qquad D(z)=M^2-z-\int_0^\infty
+                 \frac{\|F(t)\|^2}{t-z}\dd t .
+\]
+The multiplication operator $s$ and the discrete
+line give a positive mass under the sharp stability
+test $D(0)>0$. Both the two-body normalization
+and the subtraction at zero are finite with the
+selected profiles. The exact on-shell matrix is
+\[
+ S(s)=1+\frac{2\pi i F(s)F(s)^\dagger}
+                  {\Re D(s+i0)-i\pi\|F(s)\|^2}.
+\]
+Its single nontrivial eigenvalue has unit modulus.
+Additional physical products must share the same
+denominator. For example, the Gaussian change
+of geometry has a nonzero four-wave column even
+on projecting every internal variable onto its
+quiet state. Its products conserve one total
+momentum. A material body left internally excited
+belongs in a separate channel with a remnant.
+
+The leading matrix of exchange coefficients after
+stripping the external powers is rank one for a
+single common pole. In particular
+$|C_{hf}|^2=C_{hh}C_{ff}$ in that contribution.
+This does not fix an independent real contact.
+The proposal below selects such a contact at
+first crossed order using the angular states
+of the same index. Adding this reduced resonance
+again would count the same transition twice.
+
+
+% ORDERED LIFE
+\section{The ordered Einstein phase and the first gauge reaction}
+
+\subsection*{The ordered phase}
+
+We interpret any massive tensor lines of the index sector as collective excitations of its connection. In the absence of freely propagating
+fundamentals take it to confine. The large distance
+description also has the metric and the physical
+clocks and rods. On a regular cap we choose
+\[
+ S=S_{\rm EH}[g]+S_{\rm clocks,visible}[g,\Phi]
+ -\tfrac14\int\sqrt{-g}\,F_{\mu\nu}^A F^{A\mu\nu}\dd^4x
+\]
+with the York boundary term. Einstein dynamics and
+the existence of this ordered phase are matching
+assumptions. At an ordinary spatial section with
+metric $q$ the new terms in the constraints are
+\[
+ \mathcal H_f=\frac{q_{ij}E^{iA}E^{jA}}{2\sqrt q}
+      +\frac{\sqrt q}{4}q^{ik}q^{jl}F_{ij}^A F_{kl}^A,\quad
+ \mathcal P^f_i=F_{ij}^A E^{jA},\quad D_i E^{iA}=\rho^A .
+\]
+Bracketing two normal motions brings a derivative
+of the lapse down from the magnetic term. The
+antisymmetric part is the momentum displacement
+with vector $q^{ij}(N\partial_j M-M\partial_j N)$
+up to Gauss rotations. A change in just the magnetic
+coefficient would produce a different displacement
+of the flux than of the rods. This is how a common
+light cone enters in a region without spatial
+symmetries. The argument assumes that common normal
+motions exist in that phase.
+
+Work in constant mean curvature (CMC) time $T$
+normalized so that its reduced generator is the
+physical volume. Solve $q=\psi^4\bar q$ at given
+unimodular shape and momentum. Both terms of
+$\mathcal H_f$ scale as $\psi^{-2}$, so the positive
+flux term in the conformal equation scales as
+$\psi^{-3}$. The momentum of the rods must compensate
+the flux momentum as well as that of the geometry
+and the remaining fields. The rod energy includes
+the square of this sum. Metric and matter therefore
+exchange work even in a quantum superposition with
+vanishing mean momentum. Varying the solved volume
+gives the lapse through the adjoint of the linearized
+conformal equation. This is the same lapse in the
+matter Hamiltonian.
+
+\subsection*{One interaction without an occupied target}
+
+Consider equal-helicity gravitational waves with
+binding scale $m_*$ and $m_*^2\ll s\ll G^{-1}$.
+At tree order the elementary outlet into two gauge
+waves vanishes. The first nonzero hard reaction in
+the new sector has three outgoing gauge waves.
+For the all-outgoing assignments $a^+,b^+$ for the
+gravitons and $1^-,2^-,3^+$ for the gauge waves we use
+the Du--Teng--Wu
+selection rule~\cite{r160806040} and
+mixed helicity
+amplitude~\cite{r160800883}. In a fixed spin frame it is proportional
+to $\langle12\rangle^4\varepsilon(1,2,3,a)/
+(\langle ab\rangle\prod_i\langle ia\rangle\langle ib\rangle)$.
+Here $\varepsilon$ is $4i$ times the oriented
+four-volume of the four momenta. Define $g_3$
+by the on-shell cubic gauge amplitude with its
+spinor factor and $f^{ABC}$ stripped off.
+
+Project the incident directions to angular momentum
+zero before taking a norm. A useful way to perform
+the integral is to project the incoming unit sphere
+onto the plane of the three outgoing momenta.
+Writing each of the three linear denominators as a
+Laplace integral gives barycentric coordinates on
+the triangle $\mathcal T$ of the outgoing unit
+vectors. Its area Jacobian cancels the oriented area
+factor in the numerator. The result is
+\begin{align*}
+ |\mathcal M^{(0)}_{12|3}|&=
+ 2|g_3 f^{ABC}|(\kappa/2)^2
+               \frac{s_{12}^2}{s^{3/2}}{\cal F},\\
+ {\cal F}&=\int_\mathcal T
+     \frac{\dd^2p}{|p|(1+|p|)^2}
+ =\sum_{i<j}2\cot\alpha_{ij}\log\frac1{\cos\alpha_{ij}},
+\end{align*}
+where $s_{ij}=2k_i\cdot k_j$ and $2\alpha_{ij}$ are
+the opening angles. The unit disk bounds the integral
+by $\pi$. With $x=s_{12}/s,\ y=s_{23}/s,\ z=1-x-y$,
+the real cut on the positive simplex is
+\begin{equation}
+ P_{0,3}=\frac{g_3^2 N(N^2-1)}{48\pi^2}(Gs)^2
+    \int (x^4+y^4+z^4){\cal F}^2\dd x\dd y
+ \le\frac{g_3^2 N(N^2-1)}{480}(Gs)^2 .
+ \label{short:hard}
+\end{equation}
+The three assignments supply the three fourth powers.
+For example take a hierarchy $L_B=\log(s_B/m_*^2)\gg 1$
+at a comparison energy $G s_B\asymp L_B^{-3/2}$. With
+$g_3^2(s_B)=O(L_B^{-1})$ from asymptotic freedom
+\cite{rPhysRevLett301343}, this cut is $O(L_B^{-4})$.
+Only the resolved fields are counted in this band. Adding a
+second inclusive sum over elementary massive versions of their
+neutral resonances would count their energy twice.
+
+The result has a gravitational check. Let
+$M_j=\sum_i E_i e^{ij\varphi_i}/\sqrt s$ be the
+azimuthal moments of the energy in the plane
+reconstructed by weak focusing detectors.
+$M_1=0$ by recoil balance. For three rays,
+\[
+ |M_3|=1-|M_2|^2=
+                 \frac{8xyz}{(1-x)(1-y)(1-z)} .
+\]
+Indeed in the energy inner product the two residuals
+of $e^{2i\varphi}$ and $e^{-i\varphi}$ after projection
+off $1,e^{i\varphi}$ lie on the same line. Their
+norms give the equality. Thus the differential
+distribution in (\ref{short:hard}) predicts a
+distribution of gravitational moments even if the
+individual indices are unobservable. The comparison
+with neutral jets assumes inclusive duality at
+finite resolution. This calculation replaces a
+particular failed channel. The probability for
+all final states at strong common gravity is a
+separate question.
+
+
+% CLOCK AND MATTER
+\section{The volume Hamiltonian and the radiation clock}
+
+It is possible to keep the material constraint while
+quantizing all the modes of a \emph{specified} laboratory
+law. We give that law because the ordering of the
+energy in the constraint changes an observable.
+Take a compact space of rods, a smooth strictly positive
+receiving kernel $K_x(y)$ and a clock interval
+on which the coefficient $b$ of the CMC volume term
+is bounded away from zero. In the conformal chart put
+$Z_x=\psi_x^8$. The physical volume density is
+$V_x=Z_x^{3/4}$. One choice of quantum dynamics is
+\begin{align}
+ i\partial_T\Psi&=H_T\Psi,\qquad
+ H_T=\int V_x\,\dd v_x,\notag\\
+ L_0 Z_x+b Z_x^{3/2}
+ &=k_x+\sum_a G_{a x}^\dagger Z_x G_{a x}
+      +e E_x^{1/2}Z_x^{1/2} E_x^{1/2}\notag\\
+ &\quad +8\int t_{xy}^{1/2}
+       (Z_x\#_{1/8}Z_y)t_{xy}^{1/2}\dd v_y .
+ \label{short:volume}
+\end{align}
+Here $k_x$ is the received normal work including
+the total squared rod recoil and a positive reference
+load. The $G$ columns include ordinary gradients
+and the positive remainder from replacing the varying
+linear coefficient by its upper reference $L_0$.
+$E_x$ is the received energy of the transported
+radiation and $e$ its coupling in constraint units.
+The geometric mean is
+$A\#_r B=A^{1/2}(A^{-1/2}BA^{-1/2})^r A^{1/2}$.
+For commuting arguments the edge gives
+$\psi_x^7\psi_y$. With its diagonal subtraction
+in the linear coefficient it represents the
+conformal Laplacian sampled at a finite separation.
+The smoothed geometry of the body fixes $t_{xy}$.
+Other sources use their own conformal powers.
+
+Here is the reason to put the energy square roots
+on the two sides of the volume. A leg temporarily
+removed by an apparatus still gravitates in the
+apparatus until it has left. If the removal column
+is $D=U E^{1/2}$, the port carries the whole
+transferred state by $U$. Transporting the same
+geometry to the port gives $E^{1/2}Z^{1/2}E^{1/2}$
+on return. For sharp uniform loads the constraint
+contains $m_d V+\epsilon V^{2/3}$ for a small rest
+mass and an opposing pair of null clocks of total
+energy $\epsilon$. Hence
+\[
+   \frac{\partial_\epsilon V}{\partial_{m_d} V}
+                              =V^{-1/3}.
+\]
+Reading the residual particles alone at the intermediate
+time violates this redshift test for a single hard leg.
+
+For the radiation realization, put all modes on one
+Fock space. Resolve the part with spatial response
+$\mathcal P(k)$ above by active canonical fields.
+Pair it with the transported annihilation column
+$\sqrt{\omega}\sqrt{1-\mathcal P(k)^2}\,a_k$ including
+its physical polarization. The transported part
+carries energy and momentum, although its
+number-preserving energy cannot create pairs by
+itself. The active fields carry the vacuum stress.
+Taking the total momentum before squaring includes
+the correlations between the two readings.
+
+The operator construction proceeds by applying the
+increasing operator inverse of $L_0 z+b z^{3/2}$
+to the positive right side of (\ref{short:volume}).
+For a common graph bound let $\mathscr R$ dominate one plus the
+free radiation energy and $(1+\mathcal N)^{3/2}$ with $\mathcal N$
+the occupation number. Take smooth positive spatial samplings with
+bounded transport on the graph domains. The received current squared
+is bounded in form by a constant times $\mathscr R^2$.
+For $Z\preceq C\mathscr R^{4/3}$ the half-energy insertions cost
+at most this same graph power, and the inverse at large source has
+growth $s^{2/3}$. A sufficiently large upper barrier is preserved.
+The lower barrier comes from the positive reference load. Monotone
+form iteration gives a minimal root for this ordering. Its integrated
+volume is bounded as a form by a constant times $\mathscr R$.
+These are assumptions on a compact receiver with finite physical
+width. A distributional point metric is outside the argument.
+
+For two opposed sharp packets of momentum magnitude
+$p$, received at $y_0$, the sum of mean momenta
+cancels, leaving squared fluctuations of order $p$.
+The energy term is $2epK_x(y_0)V_x^{2/3}$ to leading
+order. Balancing against $bV_x^2$ gives, in norm on
+the packets of the radiation construction,
+\begin{equation}
+ p^{-3/4} H_T\ \longrightarrow\
+        (2e/b)^{3/4}\int K_x(y_0)^{3/4}\dd v_x .
+ \label{short:opposed}
+\end{equation}
+For fixed separated centers the residual impulse is
+of order $p$ in the receivers that can distinguish
+the centers. The volume then grows linearly. Both
+laws concern the rate of a physical York clock.
+The experiment can change that rate by translating
+one packet without changing the free propagation
+of either packet.
+
+
+
+\subsection*{Putting the reaction into the volume}
+
+When a reacting system is small compared with
+the exterior curvature scale, its total internal
+mass $M=\sqrt{\mathcal K}$ and center momentum
+$\mathbf P$ suffice at monopole order. They
+commute in the center representation. Put
+$E_0=\sqrt{M^2+\mathbf P^2}$, $U=M/E_0$,
+$V_i=P_i/E_0$. With $R_x=K_x(X)^{1/2}E_0^{1/2}$
+a localizing apparatus gives a positive term in the source of
+(\ref{short:volume})
+\[
+ e R_x^\dagger\left[Z_x\#_{1/2}
+    \left(\sum V_i^2+U Z_x^{1/2}U\right)\right]R_x .
+\]
+Use this in place of the energy of the interior
+particles. Count their center momentum once in
+the rods. On commuting sharp data this gives
+$e Z^{1/2}\sqrt{\mathbf P^2+M^2 Z^{1/2}}$ before
+spatial weighting. It interpolates between the
+previous rest and null measurements. This term
+is increasing and grows at most as the
+three-quarter power of a common scaling of $Z$.
+A real localization transfers stress to the rods.
+
+For a freely translating body this last qualification
+requires a change. The previous term reads the
+velocity \emph{after} acting with the spatial profile.
+At rest it would give the isolated body a spurious
+integrated pressure. We instead use the positive
+partition of $F_P(z)=\sqrt z\sqrt{V^2+U^2\sqrt z}$
+with $V^2=\mathbf P^2/E_0^2$,
+\[
+ {\cal L}_x=e E_0^{1/2}\int_0^\infty
+        d_t^{1/2}\varphi_x\frac{Z_x}{Z_x+t}
+                      \varphi_x d_t^{1/2}\dd t\,E_0^{1/2},
+ \quad d_t=\frac{\Im F_P(-t+i0)}{\pi t},
+\]
+where $\varphi_x=K_x(X)^{1/2}$.
+Integration over the cells for uniform $z$
+now gives $e E_0 F_P(z)$ for any aperture by
+the dispersion formula for $F_P(z)/z$. The
+velocity is measured before partition. For an unbounded rest spectrum the graph weight must include $E_0$ as well.
+
+This is a monopole prescription. If the same
+profile were also interpreted as the intrinsic
+stress of an isolated extended body, a test in
+two frames would find an extra spatial pressure
+$Q^2 W(Q)/(4E)$ for static transferred momentum
+$Q$, energy $E$ and profile transform $W$.
+For a broad profile $w$ and a massive band this defect can be
+removed in the static experiment. Write $\ell=t/(1+t)$ and let
+$r,v$ be its mean and variance in $d_t\dd t/(1+t)$ at energy $E$.
+Use the normalized profile $w-(\ell-r)\Delta w/(16 E^2v)$
+at that resolvent weight. Its first moment in $\ell$ acquires
+$Q^2 W(Q)/(16E^2)$ while its mean is unchanged. These are
+precisely the changes needed in the derivative and the energy,
+respectively. A sufficient positivity condition is
+$|\Delta w|\le M^2w$. That choice assumes the same normalized
+energy profile in both frames. A measurement
+of finite-wavelength clock excitation tests it.
+
+Every volume iterate commutes with the spectral
+projections of $M$ in this approximation. The
+resulting joint amplitude is
+\begin{equation}
+ {\cal A}_{B,f\leftarrow A,i}
+   =\int \langle f|\dd{\sf P}_M(m)|i\rangle
+           \langle B|U_m(T_2,T_1)|A\rangle .
+ \label{short:joint}
+\end{equation}
+Here $i,f$ are reaction states and $A,B$ include
+the exterior geometry, center, matter and clocks.
+$U_m$ is the solved exterior evolution at mass
+$m$. The measure is that of the interacting
+internal mass. The formula combines the complex
+reaction amplitude and the gravitational record.
+The detector retains the overlaps between the
+different exterior histories.
+
+In a uniform rest experiment with reference load
+$k_0$, $bV^2=k_0+emV$ gives
+$f_T(m;k_0)=V=(em+\sqrt{e^2m^2+4bk_0})/(2b)$.
+A coherent pair of loads $k_A,k_B$ and two dressed
+masses $m_1,m_2$ give the relative phase
+\[
+ -\int \big[
+ f_T(m_2;k_A)-f_T(m_1;k_A)
+ -f_T(m_2;k_B)+f_T(m_1;k_B)\big]\dd T .
+\]
+Separate rephasings of either degree of freedom
+cancel. Near the avoided crossing the difference
+$m_2-m_1$ is calibrated by the emitted spectrum.
+
+\subsection*{When the outgoing state is called radiation}
+
+On a cut where the products are massless but
+still in the same receiving volume, take $K$ to
+be their comoving invariant energy at rest.
+Their constraint is $bV^2=k_0+e K V^{2/3}$.
+The two sources agree exactly, including
+backreaction, when
+\[
+ K=\Phi_T(m)=m f_T(m)^{1/3}.
+\]
+The map is increasing. In half-density coordinates
+its unitary action is
+$u_{\rm out}(K)=u(m)/\sqrt{\partial_m\Phi_T}$.
+Apply it to the full outgoing spectral transform
+of $M$ with all reaction labels retained. At large
+mass $K\sim(e/b)^{1/3}m^{4/3}$. Thus a clock
+linear in a heavy body's proper mass is precisely
+the clock of (\ref{short:opposed}) on the emerging
+opposed radiation, for the uniform receiver.
+This identification cannot be made with a
+different clock on each leg.
+
+When the clock evolves, the instantaneous change
+of data $R_T$ contributes $-iR_T^\dagger\dot R_T$
+to the interior representation of the free outgoing
+evolution. Retaining it removes the effect of moving
+the intermediate labeling cut. For fixed $k_0,e$ assume that $S$ has no explicit $T$ dependence
+at fixed $m$. On the incoming space the drift is the outgoing
+connection minus the incoming connection, namely
+\[
+ \left.\frac{\dd m}{\dd T}\right|_K
+       (-i S^\dagger\partial_m S),\qquad
+ \left.\frac{\dd m}{\dd T}\right|_K
+   =\frac{\dot b\,m f_T}{2(3 b f_T-e m)} .
+\]
+This gives a physical test. A scattering delay
+measured in the proper mass variable predicts
+the phase drift in a fixed exterior energy band
+when the geometry actually changes. The statement
+uses an overlap region and a common clock.
+Evolution while the material support is breaking
+apart on a nonuniform spacetime is a harder
+question.
+
+
+% TWO BRANCHES
+\subsection*{A resolved phase independent of the force calibration}
+
+The crossover in (\ref{short:opposed}) contains
+another prediction. Use fixed reference units,
+centers $y_0\pm p^{-1/4}D/2$ and directions
+$\pm n+p^{-1/4}\alpha/2$ normalized to unit length,
+with $n\cdot\alpha=0$. The two receivers now read
+a net momentum $p^{3/4}v_x+O(\sqrt p)$ with
+$v_x=n(D\cdot\nabla K_x)+K_x\alpha$, evaluated at
+$y_0$. The energy still starts at $2pK_x$.
+In an interval $\tau p^{-3/4}$ the geometric phase
+approaches $-\tau\int w_x\dd v_x$, with $w_x$ the
+positive root
+\[
+ b w_x^2=\gamma |v_x|^2+2eK_x w_x^{2/3}
+\]
+and $\gamma$ the price of rod recoil. For the packet limit we assume concentration on this positive root while retaining the indicated operator ordering. Expand about $D=\alpha=0$.
+For a unit displacement direction $d$, the ratio
+of the displacement and angular phase curvatures is
+\[
+ \frac{\int K_x^{-3/4}|d\cdot\nabla K_x|^2\dd v_x}
+      {\int K_x^{5/4}\dd v_x}.
+\]
+All three work coefficients cancel. With a
+translational Gaussian of variance $\sigma^2$ per
+coordinate in a large flat laboratory this ratio
+is $4/(5\sigma^2)$. A different profile uses the
+same formula with its own measured $K_x$.
+
+This is a measurement in a compact region with finite spatial
+resolution. The clock can respond to a joint impulse even when
+the net momentum vanishes. To separate the response from a mere
+choice of clock, the next experiment measures an outgoing wave
+as well.
+
+\section{Temporary storage and the graviton signal}\label{core:signals}
+
+There is a further test of the same mass line.
+Free radiation of total energy $E$ and momentum
+$\mathbf P$ has integrated pressure trace $E$.
+A stored stationary line of proper mass $M$ with
+the same energy and momentum has pressure trace
+$\mathbf P^2/E$ after including its binding
+stresses. This follows by integrating stress
+conservation twice on its confined support.
+The difference $M^2/E$ changes the derivative of
+the volume constraint even when its value agrees
+at entry.
+
+Use two matched receiving regions and a slow
+quantum mode changing their logarithmic stretches
+by $\pm\lambda_c(c+c^\dagger)$. In the exterior
+clock let its free frequency be $\nu_c$. On
+storage the mode Hamiltonian becomes
+$\nu_m c^\dagger c+g_c(c+c^\dagger)$.
+Both the force $g_c$ and the line width $\gamma$
+in this clock acquire the same implicit lapse
+factor, so $g_c/\gamma=\lambda_c M/\Gamma$
+for a measured proper width $\Gamma$.
+For the bright incoming wave on a narrow resonance,
+the probability of exciting one clock quantum is
+\[
+ P_{0\to1}\simeq
+       \frac{16\lambda_c^2 M^2/\Gamma^2}
+               {1+4\nu_m^2/\gamma^2}.
+\]
+This leading weak-displacement result follows
+from the two successive resolvents at detunings
+zero and $-\nu_m$. The radiation loses the
+\emph{free} frequency $\nu_c$. The clock and
+the outgoing particles therefore test different
+parts of the same evolution. This signal requires
+real temporary storage, an open final band and a
+physical mode of the geometry. Merely changing
+which cut is used to label free rays gives zero.
+\subsection*{A ratio independent of the resonance width}
+
+There is a second way to observe the same dwell.
+Convert two incoming waves into massless products
+along the same two axes through a narrow scalar
+line. Observe a much softer graviton of momentum
+$q$ as well. Work in the joint rest frame with
+$\omega=q\cdot P/M$. Let the intermediate motion
+carry four-momentum $P$ for proper time $\tau$.
+Writing $L_p^{\mu\nu}=p^\mu p^\nu/(p\cdot q)$,
+the two conserved leading currents are
+\[
+ J_F=L_P-\sum_{\rm in} L_p,\qquad
+ J_R=\sum_{\rm out}L_p-L_P .
+\]
+Their sum with the propagation phase is
+$J_F+e^{i\omega\tau}J_R$. The part proportional
+to $L_P$ comes from integrating the intermediate
+stress. It cancels at a displaced intermediate
+cut and is required for gravitational gauge
+invariance. The exterior factors use
+Weinberg's soft coupling~\cite{rPhysRev140B516}.
+
+Let $A(\Delta)$ be the hard line at incident
+proper detuning $\Delta$. Emission before
+formation lowers the intermediate mass by
+$\omega$. On equal axes $J_R=-J_F$ to leading
+order, so the graviton amplitude is
+\[
+ \tfrac\kappa2\epsilon^*_{\mu\nu} J_F^{\mu\nu}
+                [A(\Delta-\omega)-A(\Delta)] .
+\]
+The instantaneous leading soft terms cancel.
+With a simple pole and $\Delta=0$, the rate
+relative to the hard conversion is
+\[
+ \frac{\dd P_g}{\dd\log\omega\,\dd\Omega_q}
+      =\frac{G M^2}{4\pi^2}
+                   \frac{\omega^2}{\omega^2+\Gamma^2/4}.
+\]
+This prediction is for narrow directional bins,
+$\Gamma,\omega\ll M$, a short formation event
+and the isolated pole with no comparable
+unsubtracted background.
+
+In fact one need not assume the simple line
+shape to test the relative coupling. Compare
+one emitted graviton to one quantum of the
+clock, with the same converted hard channel,
+the same spectator records and
+$\omega=\nu_m\Gamma/\gamma$. At leading order
+in each detector coupling the ratio of the two
+absolute probabilities is
+\begin{equation}
+ \boxed{\displaystyle
+ \frac{\dd P_g/(\dd\log\omega\,\dd\Omega_q)}
+      {P_{\rm clock}}=
+             \frac{G\omega^2}{4\pi^2\lambda_c^2}}
+ \label{short:ratio}
+\end{equation}
+when the event form factor is one. As in (\ref{core:leadingratio}),
+the incoming and outgoing hard axes coincide in the rest frame.
+Use distinct detectors or orthogonal projections in a common open
+band with nonzero rates and slowly varying hard acceptance and
+branching fractions. In this ratio the clock
+probability is also restricted to the specified
+converted port. Let $B$ be the normalized vector of channel amplitudes of the
+resonance, $B^\dagger B=1$. For incident channel $i$ and
+selected final channel $f$, the clock probability is
+\[
+ P^{i\to f}_{0\to1}=|B_i B_f|^2 P^{\rm bright}_{0\to1}.
+\]
+Here $P^{\rm bright}_{0\to1}$ is the probability for the incident
+state $B$ summed over outgoing hard channels. The identity has
+zero $0\to1$ matrix element. The gravitational rate in the ratio
+uses the same channel selection.
+
+The cancellation has a dynamical explanation.
+With any spectator graviton Hamiltonian held
+in common, a weak oscillator of frequency
+$\omega$ and force $g$ inserts
+$(g/\omega)[G_b(\Delta-\omega)-G_b(\Delta)]$
+for each spectator matrix element of the
+resolvent. Both probes insert the same difference.
+The clock has $g=\lambda_c M$ in proper units.
+For the graviton the TT projection of the
+formation current has summed squared norm
+$M^2/(2\omega^2)$. Multiplying by
+$\kappa^2/4$ and the one-quantum measure gives
+(\ref{short:ratio}).
+
+For example a linear soft band displaced by that
+current with squared event profile
+$e^{-\omega/\Lambda_s}$ changes the quiet dwell
+amplitude by $(1+i\Lambda_s\tau)^{-G M^2/\pi}$.
+There is no stationary coherent displacement
+vector in the original infinite-volume Fock
+space, but every finite dwell gives a unitary
+displacement. The spectral line becomes a
+convolution with a positive gamma distribution.
+The ratio above survives this change, with
+the measured event profile included. Strong
+recoil, nonlinear soft radiation or distinct
+internal forces would invalidate the common
+resolvent calculation.
+
+
+% RETURN AND TURN
+
+\section{Positive intermediate states in all three pairings}\label{core:cross}
+
+A soft form factor on a single channel can give
+a wrong-sign residue in a crossed partial wave.
+A viable response must have positive physical states in each pairing. The tensor test below applies this condition directly to the proposed matter interaction. Here is
+our candidate leading law for the tensor reaction,
+and a restriction on its subsequent evolution.
+
+Keep the measured massless poles and write
+\begin{equation}
+ \frac{\mathcal M_{--++}}{
+       (\kappa^2/4)\langle12\rangle^4[34]^4}
+  =\frac1{stu}+
+       \int\frac{\dd\Pi(w,a,b)}{(w-s)(a-t)(b-u)} .
+ \label{short:cycle}
+\end{equation}
+Take a positive measure over the three ways of
+joining four ends, with $a,b$ exchangeable.
+The equal-mass kernel is the infinite-spin
+amplitude considered by
+Berman and
+collaborators~\cite{r260714230}. A related construction is due to
+Huang and
+Remmen~\cite{r220300696}. Our additional hypotheses concern the
+joint masses, their helicity weights, the way they
+take up energy and their relation to measured
+tidal pressure. Cancelling the leading Einstein
+power at comparable large invariants away from
+the cuts requires $\int\dd\Pi=1$ in this ansatz.
+The low-energy coefficient after pole subtraction
+is then
+$\lambda=(\kappa^2/4)\int\dd\Pi/(wab)$.
+It is independently measurable.
+
+A positive spectral weight alone is insufficient.
+At $s=w$, the singlet projection of the other two
+denominators is
+\[
+ A_0(w;a,b)=
+ \frac{\log(1+w/a)+\log(1+w/b)}{w(w+a+b)} .
+\]
+In the fully symmetric version, averaging $w^2 A_0$
+over the three assignments and using convexity
+bounds it below by $2\log2/3$. If the discontinuity
+were an exact tagged probability $P_0$ in
+$g=Gs$, its normalization would require
+\[
+ \int_0^\infty P_0(g)\frac{\dd g}{g^2}
+                       \ge\frac{2\pi\log2}{3}.
+\]
+An arbitrarily heavy first tag is impossible.
+This normalization test assumes full permutation symmetry of the gravitational spectral measure.
+
+\subsection*{One evolution for the reduced reaction}
+
+Use a continuous external squared-mass operator $S$
+and intermediate squared-mass operator $W$.
+In one angular block take external and internal
+wavefunctions $f,u$. Define a squared-mass form and a norm by
+\begin{align*}
+ {\mathfrak k}&=\|\sqrt S f\|^2+
+      \|\sqrt W u+W^{-1/2}V f\|^2 ,\\
+ {\mathfrak n}&=\|f\|^2+\|u\|^2+\langle f,B f\rangle .
+\end{align*}
+Let $\mathcal K$ denote the self-adjoint mass-squared operator
+associated with the form $\mathfrak k$ in the metric defined by
+$\mathfrak n$. The mass is $M=\sqrt{\mathcal K}$.
+The operator $V$ couples the measured partial-wave residues.
+Here $B$ is the positive transit operator, distinct from the
+resonant channel vector in Section~\ref{core:signals}.
+
+Here is an explicit choice. Denote by $K_J(s)$
+the projected product of the other two denominators
+multiplied by $s^2$ and the physical helicity weights
+of one bundle. Let $\mathsf E_J(s)$ denote the
+corresponding dimensionless Einstein projection
+at fixed infrared reference, $c=\kappa^2/(128\pi^2)$,
+$\xi=s/w$ and $R(\xi)=[4\xi/(1+\xi)^2]^2$. Use
+\begin{align*}
+ V_J(w,s)&=\sqrt c\,s\,K_J(w)^{1/2}R(\xi),\\
+ b_J(s)&=c\left[d\,1+\mathsf E_J(s)+
+     \int \frac{\xi}{1-\xi}
+       \{K_J(s)-\xi R(\xi)^2 K_J(w)\}\dd\Pi\right].
+\end{align*}
+The apparent singularity is removable. The positive
+transit kernel $B(s',s)$ is
+$b_J(s')^{1/2}\widehat h(s'-s)b_J(s)^{1/2}$ for a
+nonnegative smooth time profile of unit integral.
+For a diagonal mass distribution a sufficient condition is
+$\int (1+w/w_0)(1+|\log(w/w_0)|)^3\dd\Pi<\infty$ for some
+$w_0>0$, together with a common delay $d$ large enough to cover
+the finite negative part of the angular projections. It cannot fix a negative on-shell $K_J(w)$.
+
+On eliminating $u$ the leading real and absorptive
+response is
+\[
+ s b_J(s)+s\int\frac{V_J(w,s)^\dagger V_J(w,s)}
+                         {w(w-s-i0)}\,\dd\Pi .
+\]
+The $R^2$ terms cancel, leaving the projection of
+(\ref{short:cycle}) with the common forward clock.
+The positive form in this metric specifies the physical mass through its positive square root.
+The reduced evolution uses its positive relativistic
+energy. In each allowed angular block the comparison
+of resolvent squares gives complete scattering on
+the continuous channels. Thus even a large transition
+has a probability law with explicit accepting states.
+This is an all-orders evolution of a reduced space.
+Higher iterations depend on the physical clock and
+on $R$. Crossing at those orders, the completeness
+of multiparticle channels and the equality of this
+mass operator with evolution by (\ref{short:volume})
+are open.
+
+\subsection*{Recording directions in the outgoing state}
+
+An on-shell scalar resonance by itself cannot
+carry all the spins of (\ref{short:cycle}).
+There is an elementary alternative. Let $Q$ select
+a circulating singlet on one opposed pair and
+let $P$ exchange its positive end with another.
+The partial trace of the exchange gives
+$QPQ=Q/N$, including arbitrary spectator
+entanglement when the same inverse connector
+is used on return. Route the singlet back to
+the junction and send the orthogonal component
+to a neutral outlet. Each full exchange then
+continues with amplitude $1/N$.
+A closed repetition with no such outlet would
+give $P^2=1$ instead.
+
+Suppose each continued pass lets the two sides
+write one vector each into relative motion.
+A normalized vector on a freely emitted direction
+$u$ has wavefunction $\sqrt3\, n\cdot u$ for
+incident axis $n$ and isotropic normalized measure.
+For two axes with cosine $c$ one vector has
+overlap $c$, so two have overlap $c^2$.
+They can be realized at fixed total momentum by sequential
+two-body phase-space factorization. Each additional massless
+quantum leaves a timelike remainder. Its direction in the parent
+rest frame has normalized measure $\dd^2u/(4\pi)$.
+Transport the axes by rotation-free boosts. Ordered disjoint
+energy intervals identify the emissions before symmetrizing
+the identical-particle wavefunction. A seed of four hard quanta
+can carry the two mirror scalar states and a
+spin-four subspace. Two additional quanta
+in ordered energy intervals give the two vectors
+on each pass. If distinct stopping numbers remain
+orthogonal, the angular kernel is
+\[
+ {\cal K}_N(c)=\sum_{r\ge0}(1-N^{-2})N^{-2r}c^{2r}
+             =\frac{1-N^{-2}}{1-c^2/N^2}.
+\]
+At the pole $s=w=a=b$ the normalized kernel of
+the other two legs of (\ref{short:cycle}) is
+$8/(9-c^2)$. A complete exchange gives exactly
+this kernel for $N=3$. The selection uses the angular shape of the cut.
+It requires full turns, independent vector
+records and a common mass in the three pairings.
+The probability ratio of six to four quanta is
+then $1/9$ for a directed incident state and
+$1/27$ after a coherent singlet projection,
+because $\int_{-1}^1 c^2\dd c/2=1/3$.
+This test requires actual release into the
+specified scalar records.
+
+A single extended quantum displacement can have
+the same elastic response. For $X=L u$ in the
+marked length distribution,
+$\langle e^{iQ\cdot X}\rangle=\mu^2/(\mu^2+Q^2)$.
+The even incidence $\cos(k n\cdot X)$, $k=\sqrt w/2$,
+therefore has normalized Gram matrix
+$(1-p)/(1-pc^2)$ with $p=(1+2\mu^2/w)^{-2}$.
+This is also the angular kernel for equal spectator
+masses squared $\mu^2$. At small $\mu$ the radius
+and time required for this realization become
+large. A finite age common to all newly made
+supports cannot realize the exact pole. We favor
+a distribution of separations between moving
+currents for this long-distance correlation.
+A physical internal strand need not run the
+entire distance between the centers.
+
+For the symmetric triplet family there is an
+absolute normalization test. The angular-singlet
+projection gives $\sum_r 9^{-r}/(2r+1)=3\log2/2$
+times the strength of the first record. If the
+calibrated clamped seed releases completely into
+that record, its inverse one-helicity width is
+$\Gamma_{\rm seed}=w|v_h(\sqrt w)|^2/(16\pi)$.
+With $\dd\mu_{\rm seed}(w)$ the physical density
+of seeds, the first crossed cut fixes
+\[
+ \dd\Pi_{\rm diag}(w)=
+   \frac{9\,\Gamma_{\rm seed}(w)}{G w^{3/2}}\,
+                \dd\mu_{\rm seed}(w),\qquad
+ \lambda_{\rm diag}=8\pi G\int
+                      \frac{\dd\Pi_{\rm diag}(w)}{w^3}.
+\]
+The total weight must equal one if these states
+alone cancel the leading fixed-angle growth.
+This is an independent physical demand on the
+population and release strength. The two formulas
+use real on-shell data. Simply inserting a spatial
+Gaussian at imaginary momentum would have no
+such justification.
+\subsection*{The mixed helicity test}
+
+There is a stricter test than matching the first
+singlet. Take one neutral massless spin-one probe
+$f$ and cross a matter leg and a graviton.
+On a positive mass element of the diagonal family
+let $\rho=w u_f(w)/u_h(w)$, where $u_i(w)$
+is the measured clamped coefficient $U_i(\sqrt w/2)$
+for that probe. Suppress the common scalar product
+of propagators in (\ref{short:cycle}). Choose
+all-outgoing numerators and their Bose and parity
+images,
+\begin{align*}
+ h^-h^-h^+h^+&:\quad\langle12\rangle^4[34]^4,\\
+ h^-h^-f^+f^+&:\quad\rho\langle12\rangle^4[34]^2,\\
+ f^-f^-f^+f^+&:\quad
+   \rho^2\langle12\rangle^2[34]^2[1+\eta(1-s/w)^2],\\
+ h^-f^+h^+f^-&:\quad
+    -d_m(\rho/w)\langle14\rangle^2[23]^2
+                      \langle1|p_2|3]^2 .
+\end{align*}
+The first three have the calibrated singlet
+residues for any $\eta$. The fourth is a separate
+tensor response required if the crossed mixed
+pair has a diagonal physical amplitude. This
+test uses one probe with the measured reaction
+and independent chiral records. It makes no
+assumption about identifying the internal
+triplet with observed particle color.
+
+Here is the obstruction in a few steps. Put
+$a=(1+\cos\theta)/2$ and $K=1/(9-\cos^2\theta)$.
+The mixed $hf$ channel has spin-three reversal
+proportional to $(1-a)^3$ and diagonal proportional
+to $d_m a^3$. Positivity after projection requires
+$d_m\ge1$. At $\eta=0$, crossing back to $hh,ff$
+and testing spin four gives
+$HF\ge28d_m^2 I^2$, where the integrals from zero
+to one in $a$ are
+\[
+ H=\int a^8K,\quad I=\int a^6(1-a)^2K,\quad
+ F=\tfrac12\int a^6(1-a)^2K''.
+\]
+These follow by projecting the helicity rotations
+and integrating twice by parts. But
+$K''/(2K)\le3/4$ and $28I/H\ge8/9$, which
+contradict that determinant condition.
+
+We choose $d_m=1$ and a single common spin-four
+direction before the orbital overlap is applied.
+The extra matter polynomial in the opposite
+channel is
+\[
+ a^2(1+a)^2=\tfrac{71}{21}d^2_{22}
+         +\tfrac7{12}d^3_{22}+\tfrac1{28}d^4_{22}
+\]
+in rotation functions. The spin-four coefficient
+matrix has entries $1,d_m/\sqrt{28},\eta/28$.
+It is positive of rank one at $\eta=1$. All
+the remaining coefficients are positive and
+tensoring with the orbital Gram kernel preserves
+this at every spin. We adopt that completion.
+Other physical choices of the angular states
+are possible.
+
+Let $\dd L_c=8\pi G\,\dd\Pi_{\rm diag}(w)/w^3$.
+The low-energy coefficients after removing
+the displayed helicity tensors become
+\[
+ C_{hh}=\int\dd L_c,\qquad
+ C_{hf}=\int \rho\,\dd L_c,\qquad
+ C_{ff}=2\int\rho^2\,\dd L_c .
+\]
+Thus $2|C_{hf}|^2\le C_{hh}C_{ff}$ with equality
+at constant $\rho$. At one mass the matter
+response doubles compared with the simpler
+rank-one contact, although the measured pole
+remains unchanged. A genuine matter measurement
+can reject this choice. The construction requires a finite force norm and nonnegative remaining forward propagation in all three channels. Only the first connected
+response has been crossed this way.
+\subsection*{How much gravitational work can these states supply?}
+
+One tempting choice fails. Suppose that the
+internal arm providing the clamped force also
+carries the entire angular displacement. Then
+at large $k$ its Gaussian aperture selects
+$1-|n\cdot u|=O((Sk^2)^{-1})$ before the
+incident angular projection. The ratio of
+spin-two and singlet strengths approaches one.
+The triplet kernel requires $13-9/\log2$
+instead. We therefore distinguish the internal
+baseline from the separation of the two moving
+centers. The latter may be long without stretching
+an internal strand across the entire region.
+
+An absolute strength test gives a second reason.
+Consider one normalized bright preparation,
+one physical seed volume no larger than the
+mean marked volume $2n_b a_c/M$, a unit gain
+$\xi_{\rm sw}$, and a common length distribution
+with hazard $M$. The shape calibration gives
+$d_k(L)=\delta^{1/3}(kL)^2\mathcal P_b/
+[9(10\zeta)^{2/3}]$. Since the mean of $(kL)^2$
+is $3/2$ on the mass line, the total clamped
+gain is at most $1/[6(10\zeta)^{2/3}]$.
+Insertion in the width sum at $N=3,n_b=6$
+then gives
+\[
+       {\cal Z}=\int\dd\Pi_{\rm diag}
+              \le\frac1{30(10\zeta)^{1/3}}<\frac1{30}.
+\]
+This is a warning about the proposed cancellation.
+Coherence by itself cannot supply arbitrary
+missing work. The first spectral moment of a
+switch $X$ equals half the ground expectation
+of $[X,[H,X]]$. Even a quadratic increase in
+collective squared matrix elements can come with
+a compensating fall in accessible gaps. The bound
+on a single volume applies only under the stated
+assumptions.
+
+Our choice keeps the measured strength
+$0<\mathcal Z\le1$ and leaves the remaining
+Einstein propagation in the same positive
+transit. Concretely the transition in the
+normalized angular model is multiplied by
+$\sqrt{\mathcal Z}$ and the transit is
+$\mathcal Z b_J^{\rm unit}
+ +(1-\mathcal Z)c\,\mathsf E_J$.
+There is exactly one Einstein amplitude at first
+order. The transit can now grow logarithmically
+at large $s$. At fixed infrared reference the logarithm is integrable
+against $\dd s/(1+s)^2$. With a smooth finite transit and
+the finite radial moments specified above, the difference
+of the squares of the free and interacting resolvents is
+trace class in each angular block. The trace-class invariance
+principle \cite{rs1337301801215} then gives complete
+scattering on the reduced continuous channels. A growing first phase does not
+require a growing loss probability.
+
+This is a finite-clock scattering construction. It requires an
+actual physical time for propagation, and does not imply that
+a compact object can store a wave for arbitrarily long times.
+
+\section{The first test of repeated scattering}\label{core:loop}
+
+The operator can use the measured clamped force
+also away from its pole. Take $u_i(s)$ as above
+and write $\dd\Pi=(u_h(w)^2/w)\dd\nu(w)$.
+For the two singlet entrances choose
+$V_i(w,s)=\sqrt{c w c_0}\,u_i(s)$ on the measure
+$\dd\nu$, with $c_0=2\log2/3$. The transition
+has rank one in its radial variables. Its real
+transit is determined by subtracting its actual
+virtual pole contribution from the first crossed
+amplitude just specified. This replaces the
+illustrative radial function $R$ on those
+entrances. The normalized radial norm is proportional to
+$\int\dd\nu\int_0^\infty (u_h^2+u_f^2)\dd s/s$.
+At small $s$ the two entries have orders $s^2$ and $s$,
+respectively, and at infinity they fall as $s^{-1}$ and
+$s^{-3/2}$. Thus no high mass cutoff is needed if the physical
+seed measure $\nu$ has finite total weight.
+
+We can already disprove exact crossing of the
+simplest iteration. Isolate the square of the
+new pole-free four-vector coefficient $C=C_{ff}$
+with the other couplings separated, below the
+first massive threshold. The ordinary two-wave
+right cut of the physical equal-helicity
+interaction is a singlet. The crossed physical
+waves of opposite helicity carry spin two.
+Their two orderings and the integral of the
+squared rotation function give a factor of
+$2/5$. With $\ell(z)=\log[(-z-i0)/\mu_R^2]$,
+the required logarithmic term is
+\[
+ -\frac{C^2\langle12\rangle^2[34]^2}{32\pi^2}
+ \left[s^2\ell(s)+\frac25(t^2\ell(t)+u^2\ell(u))\right].
+\]
+The spin-two projection on the original equal
+helicities has a nonzero logarithm with coefficient
+$2/75$ in these units. The smooth right-channel
+iteration alone gives zero there. No local
+subtraction changes this result.
+
+Our amended physical rule is to include the
+dispersive work of the other two pairings using
+the same measured positive cuts, and let the
+timelike pair already in the evolution generate
+the right cut. For example each crossed vector
+term uses the spectral integral of
+$(2/5)C^2\sigma^2/(32\pi)$ with the measured
+range and denominator $\pi(\sigma-t)$ or
+$\pi(\sigma-u)$. This supplies the required
+logarithm. Its low-band contribution is compatible
+with the positive transit. The same unitarity
+and crossing calculation gives the next
+highest logarithm proportional to
+$C^3[19s^4/15+34(t^4+u^4)/75]$ after stripping
+the spinors and loop factors. This is a controlled
+test of one contact, not a loop solution of the
+coupled Einstein and matter system.
+
+A useful calibration survives when the same
+massless probe runs inside the gravitational and
+mixed reactions. On the physical singlet take
+$L_{hh},L_{hf},L_{ff}$ to multiply
+$-\log(s/\mu_R^2)/(32\pi^2)$ after removing
+$s^6,s^5,s^4$, respectively, at the order
+quadratic in the new interactions. Write
+$B=C_{hf}$ and $C=C_{ff}$. The right cut
+is the outer product of $(B,C)$ with itself.
+The crossed $hh$ channel would require a
+pair of opposite graviton helicities on a
+same-chirality vertex. In the mixed order $BC$
+the vector vertex cannot supply an external
+graviton. Hence at these powers only the
+four-vector response gets crossed logarithms,
+and
+\[
+ (L_{hh},L_{hf},L_{ff})=(B^2,BC,19C^2/15),\qquad
+           \frac{|L_{hf}|^2}{L_{hh}L_{ff}}=\frac{15}{19}.
+\]
+The ratio on the right discontinuities alone
+is one. This difference separates a two-channel
+unitary model from the required crossed answer.
+It assumes one massless neutral vector, nonzero
+couplings, no competing low-mass thresholds at
+this order, and separation of the ordinary
+gravitational terms.
+
+There is a first test with the Einstein amplitude
+included. On the gapped branch isolate interference
+of an Einstein tree with one new interaction of
+degree eight in momenta. Write
+$A=C_{hh}$ and $D=\int(\rho(w)/w)\dd L_c$ for
+the measured opposite-helicity conversion tensor.
+Keep exactly the same long-range angular reference
+in the two graviton helicity cuts. With
+$a=1-x$ and $I_j=\int_0^1 a^j\dd x/
+[(x+\epsilon)(a+\epsilon)]$ their forward imaginary
+parts divided by $G s^5$ are
+$A I_0/2$ and $A I_8+D/42$ at this order.
+The matter interference is finite because the
+minimal vector production tensor and its new
+partner give the product $x a^5$.
+Since $I_0/2=I_1$, the difference tends to
+\[
+        A\sum_{j=1}^7\frac1j-\frac{D}{42}
+\]
+as the resolution parameter goes to zero.
+The same coefficient controls a crossed single
+logarithm of the virtual four-graviton response
+after accounting for the common long-range
+terms. It links a matter line measurement to a
+gravitational phase without dropping the
+Einstein pole. It is a selected interference
+term in the two-particle cut. Full inclusive
+infrared cancellation and ultraviolet matching
+of all diagrams require additional work.
+
+\subsection*{Counting a common history once}
+
+At the next elastic iteration the same graph admits two
+physical cuts. One description cuts through two waves and
+another cuts through four. Write $a,b$ for the two pair masses
+squared on the four-particle cut of total squared energy $T$.
+Its two internal propagators have angular pole
+$z=(T-a-b)/\sqrt{(T-a-b)^2-4ab}$. Integrating over the shared
+direction of the two groups yields a branch at
+$1+2s/T=2z^2-1$. Starting with the two-wave cut and dispersing
+the two crossed legs gives the same upper branch,
+\[
+   T=a+b+2ab/s+2\sqrt{ab(1+a/s)(1+b/s)}.
+\]
+In fact, for the projected scalar denominator with pole positions
+$z_1,z_2>1$, the Feynman parameter $y>0$ places the angular
+singularity at
+$z_1 z_2+[(z_1^2-1)y+(z_2^2-1)/y]/2$.
+Minimizing this expression gives both forms of the boundary.
+Thus the joint spectral term must enter once. The production
+amplitudes of inequivalent pair assignments must still be added
+coherently.
+
+\subsection*{Real emission and the virtual change of the singlet}
+
+Now retain a finite band of gravitational radiation.
+In the leading soft limit for a nonresonant
+isotropic contact, put
+$\gamma_s=(Gs/\pi)\log(\omega_h/\omega_l)$.
+An incident axis $n$ supplies a soft angular
+factor $e^{\pm2i\varphi(n)}$ about each emission
+direction. The two physical histories give the
+difference of this factor on the final and initial
+axes. Its one-axis overlap averaged over the
+radiation directions is
+\[
+ K(c)=1+2[x\log x+(1-x)\log(1-x)],\qquad
+                    x=(1-c)/2 .
+\]
+It has zero angular mean and positive even
+eigenvalues $4(J-2)!/(J+2)!$ for $J\ge2$.
+
+Give the hard singlet scattering phase $s_0$
+unit modulus. Conjugate its unitary by a
+soft-wave displacement conditioned on the
+hard axis. The quiet block then has eigenvalues
+$1+(s_0-1)e_J$, where $e_J$ are the eigenvalues
+of the angular kernel
+$\exp[-\gamma_s(1-K(c))]$. The probability for
+at least one emitted quantum is exactly
+$|s_0-1|^2 e_J(1-e_J)$ in this reduced experiment.
+The $e_J$ lie between zero and one because
+the kernel is a compression of the dressed
+singlet projection.
+
+In units of the original hard reaction strength,
+real emission contributes $\gamma_s(P_0+K)$
+at first order and the virtual change to the
+elastic probability contributes $-2\gamma_s P_0$.
+Here $P_0$ is the scalar projection. The net
+change has a negative scalar eigenvalue but
+zero forward value. The same stress gives both
+terms. This check assumes a soft band with
+negligible total recoil and no rapid change
+of the hard amplitude across it. It does not
+justify removal of every infrared reference.
+\section{Spatial and temporal records of an encounter}\label{core:records}
+
+A change of partners can redistribute momentum in space.
+If the new region also stores internal information, releasing
+that information imposes a second constraint on the outgoing wave.
+
+\paragraph{A resolved split.}
+Consider neutral massive patches of fixed transverse area, with
+positive light-front momentum shares $x_i$ summing to one.
+Let $R$ be one quarter of the transverse second moment of the
+normalized momentum density. At a split of a patch of share $x$,
+keep the center and traceless quadrupole fixed. Its daughters can
+do this by converting intrinsic anisotropy into orbital motion.
+If each patch has the same positive covariance determinant, the
+increase in the effective covariance of the parent is $\lambda I$
+with $\lambda\ge0$. The change in the squared radius is
+\[
+                \Delta R=x\lambda/2 .
+\]
+It is strictly positive for separated daughters. Recombination
+reverses the shift. This is a prediction for the conditioned
+transition, even when the total charge and quadrupole agree.
+
+There is a positive squared-mass realization with no imposed maximum
+number of patches. It uses a positive lower mass $m_0$ per patch,
+bounded local incidence and bounded split strengths. For a state
+of finite mean squared mass $E_2$ the occupation satisfies
+$\Pr(n>K)\le E_2/[m_0^2(K+1)^2]$. The estimate follows from
+$\sum_i x_i^{-1}\ge n^2$ and positivity of the interaction.
+It places no mass threshold on the free graviton.
+
+\paragraph{One channel for the full record.}
+Suppose the $D_n$ orthogonal singlets counted in Section~2 are
+released at the same total rest energy $M_n$ into identical massless
+bosons. Allow every multiplicity, but only one angular profile at
+each set of energies, with no independent species label. Let $T_E$
+measure the relative spread of arrival times weighted by the emitted
+energies, with the common time origin removed. Take the equal-weight mean over outputs. With
+$A_n=16\pi G^2M_n^2$ and the calibration of Section~2, we obtain
+\begin{equation}
+  \liminf_{n\to\infty}
+   \frac{\sqrt{\overline{T_E^2}}}{G^2M_n^3}\ge 24 .
+  \label{core:duration}
+\end{equation}
+The key count is the number of independent symmetric radial
+wavefunctions below a given timing cost. On the enlarged energy
+simplex the count through $M_n^2T_E^2\le h(h-1)$ in the spectral
+sense is the integer partition number $p(h)$. Its logarithm is at
+most $\pi\sqrt{2h/3}$. This gives the coefficient in
+(\ref{core:duration}) because $\log D_n\sim4\pi GM_n^2$.
+The estimate concerns the duration of a record accessible to
+this analyzer. It does not determine a black hole's lifetime.
+Additional angular channels can carry information independently.
+
+\subsection*{Two tests of a common dynamics}
+
+A coincidence measurement can test what information a proposed
+connection retains. In the four-site paired-cap example
+of~\cite{paired51}, two normalized spin-one readings have means
+$1/3$ and joint mean $-3/5$. A pair of independent draws would
+give $1/9$. A more selective test uses a terminal Wilson insertion
+on the same path. For level $k$ and $r=k+2$, the unconditioned
+spin-one ratio obeys
+$\log r\,(Z_{r,W_1}/Z_r+1)\to4$~\cite{terminal51}.
+These values calibrate a preparation. They do not identify the
+level with incident energy or fix the degeneracies in a closed
+vacuum loop.
+
+The clock tests an ambiguity that angular probabilities cannot
+resolve. Let $S$ denote the scattering matrix at mass $m$, and
+let $\Pi$ be the integrated spatial stress trace. With a conserved
+total stress, asymptotically massless packets, a common centroid
+reference and convergent first moments, the pressure deficit and
+the scattering delay are related on those packets by
+\begin{equation}
+  \int (H-\Pi(t))\,\dd t
+       =-i m S^\dagger\partial_m S .
+  \label{core:pressuresum}
+\end{equation}
+Indeed the derivative of the first spatial moment of momentum
+density is $\Pi$. The difference of its incoming and outgoing
+intercepts gives (\ref{core:pressuresum}).
+A phase $e^{ip(s)}$ common to all participating outputs at
+$s=m^2$ leaves their relative probabilities unchanged, yet shifts
+the right side by $2s p'(s)I$. A calibration removes this change
+only if the same reference also enters the apparatus.
+
+Two physical choices remain after this pressure test. The first
+concerns the limit in which the interaction is calibrated. At a
+nonzero fixed coupling, multiplying the Einstein pole by a positive
+power of its invariant arguments can make the forward direction
+integrable at the price of suppressing the gravitational field at
+low energy. We instead use a logarithmic comparison on a smooth
+gapless spectrum. At each fixed noncollinear angle the numerator
+and denominator of the comparison have the same leading logarithm.
+The four-light amplitude obeys
+\[
+              {\cal A}=g{\cal E}+o_g(s),\qquad s\downarrow0 ,
+\]
+where $\mathcal E$ is the Einstein tree, $0<g\le\delta^8$ and
+$\delta$ is fixed and sufficiently small. Here $g$ is a coupling,
+distinct from the energy variable $Gs$ used in the partial-wave
+estimates. The forward singularity at fixed $s>0$ is of order
+$1/[x\log^2(1/x)]$, $x=-t/s$. A projection of fixed spin still
+detects a real term proportional to $s\log(1/s)$. Thus a wave
+packet and a fixed-angle detector resolve different limits.
+
+The second choice concerns the physical time. A positive delay
+may include a whole winding that disappears from the on-shell
+phase. Alternatively, a comparison can realize a target relative
+to a second arm with the same transported work. Absolute time
+and the pressure in (\ref{core:pressuresum}) distinguish these
+preparations. Nor can one freely rescale the positive loading of
+an entire many-particle system. With separated clusters and a
+common labeling of the momenta, a nonzero loading and a distinct
+positive multiple of it cannot both give the required cluster
+energies. With a positive-gap pair reference below energy
+$e_0$, coherent loading data through five particles below $E>2e_0$
+at all momenta determine the two laboratory energy forms on
+pairs below $E-e_0$. The argument uses spatial cluster limits,
+including a free spectator. Intermediate states have no count
+limit. The two compressed energies do not determine the full
+scattering operator.
+
+\subsection*{What finite-time and asymptotic measurements fix}
+
+A positive evolution can be defined on the same radiation space
+for a family of incident preparations. In the regular compact
+model the quantum variables describing the center of a packet
+are included in the state. The operator acts on all remaining
+field modes. With $\epsilon=\sqrt{\hbar}$ in fixed units, two
+centers separated by $\epsilon w$ retain the overlap of a finite
+Weyl displacement. At fixed nonzero separation the matrix
+elements of smooth finite products of readings fall faster than
+any power of $\epsilon$. The comparison is uniform on a compact
+smooth family with a growing set of center coordinates. It uses
+a specified stabilization at positive $\hbar$. Agreement to each
+fixed order does not uniquely determine that stabilization.
+
+An isolated positive rest mass also admits a unitary Poincar\'e
+action. A common realization can retain prescribed hard scattering
+and approximate the finite-time Maxwell and metric readings on
+the stated semiclassical preparations. The construction uses
+freedom in the interaction away from the mass shell. The large-time
+scattering limit and the finite-time approximation need not commute.
+
+There is a direct test on the metric. Let $X_t(f)$ be a real
+transverse, traceless position reading aimed at a graviton packet
+$f$ using its calibrated free phase. Write $S_{22}$ for the hard
+two-body block of the scattering operator. In the realization
+with a common identification on the vacuum and on one particle,
+the connected ordered fourth reading satisfies
+\begin{equation}
+ \lim_{u\to-\infty}\lim_{t\to+\infty}
+   \langle X_t(f)^2 X_u(g)^2\rangle_{\rm conn}
+      = 2\langle f^{\otimes2},(S_{22}-1)g^{\otimes2}\rangle .
+ \label{core:twoevents}
+\end{equation}
+This uses smooth momentum packets in the calibrated band and
+successive limits. For $g=f$, minus the real part is the squared
+norm of the total change of the incident pair, summed over all
+outgoing sectors. The same matrix elements can be read with
+two bounded pulses by varying their phases. Agreement of
+two-point measurements with a free Gaussian field would not
+predict this connected response. There is a related locality
+test. If a matter field creates only a massless singleton from
+the vacuum, relative locality with the metric and the same
+incoming and outgoing pole convention require equal projections
+of the metric vacuum vector onto the matter--spectator sector at
+the two time ends. The measured unequal projections exclude
+this combination of assumptions.
+
+With an exterior gravitational phase, even the definition of
+the quiet detector matters. In a specified coherent comparison,
+take the soft cutoff to zero at fixed nonzero gain and fixed
+invariant $s$. For a pair phase asymptotic to
+$-2G_Ns\log(J+1/2)$ up to a common constant, the probability
+of the soft vacuum after phase compensation tends to
+\[
+                  \frac{\pi G_Ns}{\sinh(\pi G_Ns)} .
+\]
+Two measured soft quadratures account for the missing probability.
+This is a result for the long-range comparison. It cannot be
+added to the hard inelastic probability in (\ref{core:twoevents}).
+
+A complementary local measurement uses a tunnelling contact.
+For positive contact parameter, fixed nonzero tunnelling, zero
+bias and nonzero optical coupling, let $\rho_z$ be the spectral
+measure of the branch sign on its dressed ground state. Let
+$\mathsf M$ denote the second static response of this sign to
+a source conjugate to the physical dipole. With the source
+derivatives taken before the long-time limit, the contact model gives
+\[
+         \rho_z([0,E])\sim
+            \frac{\operatorname{tr}(\mathsf M^2)}{40320\pi^4}E^8 .
+\]
+This fixes an absolute cumulative coefficient. It applies to the
+held contact in its interacting ground state. A sudden exchange between two
+held optical Hamiltonians is a different measurement.
+
+\paragraph{Changing a clock surface.}
+A frame transported with the physical state gives path-independent
+evolution on the spatial and frame constraint kernel in a regular
+chart. The ordered constraint products on tilted surfaces remain
+present before reduction. A finite physical timing record can
+reproduce every fixed derivative of the unfiltered transport at
+a prescribed finite set of cuts. Equality at those cuts leaves
+the intervening evolution undetermined. For a single mark, symmetric
+transport of the wave half-density also gives a unitary evolution
+without the timing window. With two marks a common positive source
+alone does not guarantee uniqueness. The counterexample concerns a
+class of sources and has not been established for the specific
+three-field pressure of this model.
+
+\subsection*{Which part of a collapsing system can return a record?}
+
+The duration bound (\ref{core:duration}) assumes that the chosen
+outlet receives the whole record. The detector also matters for the
+capacity. In a free continuous-mass model with sufficient
+spectral weight and access to all local field tests, the
+logarithm of the transmissible dimension grows as $E^{1/2}$
+at one spatial point and as $E^{4/5}$ in a fixed open laboratory
+at fixed duration and success. A nonlinear detector algebra
+requires a separate bound.
+
+A collapse experiment can test whether the outlet receives
+the record. In a one-ended positive-dust solution, choose
+a compact shell in the weak exterior on a slice without trapped
+surfaces. Encode a $d$-state input in an inward-moving radial
+scalar perturbation. Its central rays meet a later trapped material
+cut. At linear order in the scalar about zero background scalar,
+the canonically conjugate pair defining the input can be approximated
+to arbitrary inverse power of its carrier frequency by data
+on that cut.
+
+In this comparison the state restricted to the escaping scalar
+observables at the original infinity becomes arbitrarily close
+to one independent of the input, even with an entangled reference.
+If the error in state norm is at most $\eta$, any deterministic
+decoder using only that outlet has Bell overlap at most
+$d^{-2}+\eta$ on a maximally entangled input. The evolved
+material observables recover the same input to error $\eta$.
+The full state evolves isometrically.
+
+The shell geometry and the proper-clock readings in this argument
+require a joint macroscopic and spatial-resolution limit on
+regular intervals before the first shell crossing. A fixed-width
+law can fail the same comparison. The scalar result establishes
+neither complete evaporation nor loss of information from the
+full gravitational state. It does not exclude information in
+other asymptotic data or in higher orders of backreaction.
+
+\section{Discussion}
+\label{core:conclusions}
+
+A contact can be visible in three different ways. While it is held,
+a measurement of strain resolves the displacement and its inertia.
+As it opens it draws on the opposite null derivatives of the incident
+waves. After release it leaves pressure and radiation records. These
+measurements coincide only under special preparations. In particular,
+the overlap of two quiet regions gives neither the phase of a short
+stroke nor the probability of a reaction in empty space.
+
+The hypothesis with the most immediate experimental content is the
+order of events. Let the incoming stress change the impedance before
+the displaced internal coordinate responds. This fixes the relative
+strength of a vector and a gravitational entrance at a measured line.
+The clock comparison in Section~\ref{core:signals} tests whether that
+line has actually supported bound energy. Under the stated acceptance
+conditions, changing either port's overall coupling does not change
+(\ref{core:leadingratio}). A signal at the right energy with the wrong
+frequency dependence would point to an additional force or an
+independent physical record in the receiving region.
+
+The angular test gives a complementary way to distinguish theories
+which agree on emission. If the orbital state is common to the crossed
+channels, a scalar coupling by itself is insufficient. In the
+minimal tensor realization of Section~\ref{core:cross}, measuring
+$C_{hh}$ and $C_{hf}$ for a single mass predicts
+$C_{ff}=2|C_{hf}|^2/C_{hh}$. The factor of two comes from a contribution
+which vanishes at the original pole. At low energy, the coefficient
+of the first matter logarithm is proportional to $C_{ff}^2$.
+A comparison of this logarithm with the pole measurement can
+therefore test a real part of the dynamics which a width alone
+cannot determine.
+
+The sign of the radius change and the duration bound in
+Section~\ref{core:records} are conditional on different physical
+records. A finite region can preserve the input completely while
+a specified radiation detector recovers very little. The choice
+of outlet is a physical part of the experiment.
+
+\subsection*{Scope of the construction}
+
+The definition of the reacting vacuum retains a nonzero transverse
+area. In the quadratic sector a finite change of energy exists on
+a common Hilbert space for the admitted loadings. This statement
+survives the average over short internal lengths with the stated
+mass law. On that reference, a quantum superposition of alternative
+connections evolves at finite strength. The moving rest energy, the
+positive mass operator and the York source have been specified for
+a localized reaction. They remain sensitive to the physical clock,
+the occupation of the electric ends and the distribution of coherent
+centers. A massless asymptotic graviton and a short-lived internal
+shape are different degrees of freedom in these predictions.
+
+There are two important limits to the inference. First, the
+ordered Einstein action and a regular material clock supply the
+long-wavelength constraint. Recovering that constraint on arbitrary
+strongly varying quantum regions requires a microscopic stress
+also at finite four-momentum transfer. Second, a positive Hamiltonian
+that evolves the timelike channels can miss a real contribution
+fixed by another pairing. Section~\ref{core:loop} exhibits such a
+failure and gives the part of the correction fixed by the measured
+discontinuities. The four-particle calculation shows why a
+prescription that simply adds three dispersive responses would
+count a physical history twice.
+
+The unresolved problem is to obtain the complete real and absorptive
+work of the same channels in every pairing, with a common gravitational
+reference and a conserved local stress through formation and release.
+The model provides explicit finite-region tests of that objective.
+It does not establish ultraviolet completeness of four-dimensional
+quantum gravity.
+
+\paragraph{Provenance.}
+This paper presents a theoretical construction of the York Quantum
+Geometry Project. The manuscript was prepared with OpenAI Codex.
+Two exchanges with Gemini Neon contributed to the treatment of
+overlapping spectral contributions and the distinction between
+emission and the inclusive optical sum. The present edition incorporates the QG78 analyses of coherent
+returns, quantum dynamics, collapse and crossed scattering. The results are analytical
+and the stated experiments are predictions of the model.
+\clearpage
+\phantomsection\addcontentsline{toc}{section}{References}
+\begin{thebibliography}{99}
+\small\raggedright\setlength{\itemsep}{0.5em}
+\bibitem{york} J.~W. York, Jr., Role of conformal three-geometry in the dynamics of gravitation, \emph{Phys. Rev. Lett.} \textbf{28}, 1082--1085 (1972). \href{https://doi.org/10.1103/PhysRevLett.28.1082}{doi:10.1103/PhysRevLett.28.1082}.
+\bibitem{roser} P. Roser, \emph{Gravitation and cosmology with York time}, doctoral dissertation (2016). \href{https://arxiv.org/abs/1609.03942}{arXiv:1609.03942}.
+\bibitem{bh} S.~W. Hawking, Particle creation by black holes, \emph{Commun. Math. Phys.} \textbf{43}, 199--220 (1975). \href{https://doi.org/10.1007/BF02345020}{doi:10.1007/BF02345020}.
+\bibitem{r9505012} Jacob D. Bekenstein and V. F. Mukhanov, Spectroscopy of the quantum black hole (1995). \href{https://arxiv.org/abs/gr-qc/9505012}{arXiv:gr-qc/9505012}.
+\bibitem{rS00029947196201375046} David Shale, Linear symmetries of free boson fields, \emph{Transactions of the American Mathematical Society} \textbf{103}, 149--167 (1962). \href{https://doi.org/10.1090/S0002-9947-1962-0137504-6}{doi:10.1090/S0002-9947-1962-0137504-6}.
+\bibitem{r160806040} Yi-Jian Du, Fei Teng and Yong-Shi Wu, Characterizing the solutions to scattering equations that support tree-level $\text{N}^{k}\text{MHV}$ gauge/gravity amplitudes (2016). \href{https://arxiv.org/abs/1608.06040}{arXiv:1608.06040}.
+\bibitem{r160800883} Yi-Jian Du, Fei Teng and Yong-Shi Wu, Direct Evaluation of $n$-point single-trace MHV amplitudes in 4d Einstein-Yang-Mills theory using the CHY Formalism (2016). \href{https://arxiv.org/abs/1608.00883}{arXiv:1608.00883}.
+\bibitem{rPhysRevLett301343} David J. Gross and Frank Wilczek, Ultraviolet Behavior of Non-Abelian Gauge Theories, \emph{Physical Review Letters} \textbf{30}, 1343--1346 (1973). \href{https://doi.org/10.1103/PhysRevLett.30.1343}{doi:10.1103/PhysRevLett.30.1343}.
+\bibitem{rPhysRev140B516} Steven Weinberg, Infrared Photons and Gravitons, \emph{Physical Review} \textbf{140}, B516--B524 (1965). \href{https://doi.org/10.1103/PhysRev.140.B516}{doi:10.1103/PhysRev.140.B516}.
+\bibitem{r260714230} Justin Berman, Simon Caron-Huot, Aditi V. Chandra, Henriette Elvang, Aidan Herderschee, Loki L. Lin and Roger Morales, Gravitational Effective Theories with Maximal Supersymmetry and a Peculiar Parity (2026). \href{https://arxiv.org/abs/2607.14230}{arXiv:2607.14230}.
+\bibitem{r220300696} Yu-tin Huang and Grant N. Remmen, UV-Complete Gravity Amplitudes and the Triple Product (2022). \href{https://arxiv.org/abs/2203.00696}{arXiv:2203.00696}.
+\bibitem{rs1337301801215} Barry Simon, Tosio Kato's work on non-relativistic quantum mechanics, Part 2, \emph{Bulletin of Mathematical Sciences} \textbf{09}, 1950005 (2019). \href{https://doi.org/10.1007/s13373-018-0121-5}{doi:10.1007/s13373-018-0121-5}.
+\bibitem{paired51} \emph{Singular semiclassical sewing for paired-cap
+Witten--Reshetikhin--Turaev invariants}, Paper 51, angular observables and
+four-site normalization.
+\href{https://github.com/g3173028019-beep/ai-automated-quantum-gravity-research/tree/2688910ecd8d5ce0391b85819e259b5cc113aa76/papers/51-singular-wrt-semiclassical-sewing}{Versioned manuscript and source}.
+\bibitem{terminal51} \emph{An ungated centered Wilson law for paired-cap
+WRT sewing}, Paper 51B, terminal Wilson coefficient.
+\href{https://github.com/g3173028019-beep/ai-automated-quantum-gravity-research/tree/2688910ecd8d5ce0391b85819e259b5cc113aa76/papers/51b-wrt-ungated-wilson}{Versioned manuscript and source}.
+
+\end{thebibliography}
+\end{document}
