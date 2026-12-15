@@ -1,0 +1,494 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=27mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,bm,microtype,booktabs,xcolor,fancyhdr}
+\usepackage[unicode,bookmarksnumbered=true]{hyperref}
+\definecolor{ink}{HTML}{183954}
+\definecolor{teal}{HTML}{08605E}
+\hypersetup{colorlinks=true,linkcolor=ink,citecolor=teal,urlcolor=teal,
+pdftitle={When a finite quantum system returns all its information to radiation},
+pdfauthor={York Quantum Geometry Project}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}A finite quantum system coupled to radiation}
+\fancyhead[R]{\small\color{ink}SAQG\quad 15 December 2026}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\FF}{\mathcal F}
+\newcommand{\DD}{\mathcal D}
+\newcommand{\SSS}{\mathcal S}
+\newcommand{\hfr}{\mathfrak h}
+\newcommand{\rr}{\mathbb R}
+\newcommand{\cc}{\mathbb C}
+\newcommand{\id}{\mathbf 1}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\dom}{\operatorname{Dom}}
+\newcommand{\ee}{\mathrm e}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\cplus}{\mathrm{out}}
+\newcommand{\vac}{\Omega}
+\newcommand{\st}{\text{*}}
+\newcommand{\pa}{\partial}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\setlength{\emergencystretch}{1em}
+\title{\color{ink}When a finite quantum system returns all its information to radiation\\[5pt]
+\large Frequency packets, emission at every order and a common material clock}
+\author{York Quantum Geometry Project}
+\date{15 December 2026 \quad$\cdot$\quad SAQG working paper}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A body can return its energy while an internal degree of freedom still carries the phase of the incident state. We ask when the outgoing fields alone recover the full state of a finite quantum system coupled to massless radiation. We give a proposed proof for a family of spin--boson Hamiltonians at finite coupling, without a small-coupling condition. Two steps separate the physical issues. First, a smooth frequency decomposition permits an exchange of the distant radiation with a vacuum space at an error controlled by energy. This gives completeness relative to the point spectrum without assuming a uniform photon-number bound. Second, a lower spectral slice of the multiple-annihilation identities tests emission of every order. Fourier inversion separates the different time orderings. For one connected coupling with no common spectral zeros, excited eigenstates are excluded. A connected finite chain with negative hopping has a unique dressed ground state. In that case the joint radiation algebra recovers arbitrary reference entanglement. We give a strain coupling selected by the travel times and stress fluctuations of two material currents. Interpreting these currents as observable radiation at a gravitational boundary requires additional physics.
+\end{abstract}
+
+\section{The question and the scope of the argument}
+Consider a finite register which has already interacted with an unknown incident wave. A distant observer has access to both outgoing quadratures of every open channel. The register may still be entangled with a system outside the experiment. When does the observation at late times suffice to reconstruct the joint state, including phases between different energies?
+
+There are two ways this can fail even when the total Hamiltonian is positive and unitary. A localized excited state can be invisible at infinity. Alternatively all excitations can disperse while several orthogonal final vacua retain the record. To address both issues we study the \emph{outgoing algebra} on the original Hilbert space. The decisive property is that its commutant be trivial. The physical evolution itself then supplies an isometry onto the outgoing space. We work on a fixed physical sector. A superselection charge stored at an inaccessible end is a separate system.
+
+Our motivation is an area register whose strain changes the traversal time of matter and of a channel carrying geometric information. Section~\ref{sec:clock} derives the resulting radiation spectrum in a fluctuation theory. The main mathematical argument needs only the Hamiltonian and assumptions in Section~\ref{sec:system}. This separation permits an independent check of the scattering argument without adopting a model of gravity.
+
+\section{System and principal claims}\label{sec:system}
+Let $\DD$ have finite dimension $d\ge2$ and let $\hfr=\bigoplus_{j=1}^{J_0} L^2(\rr_+,\dd\omega)$ with finite $J_0$. Write $\FF=\Gamma_s(\hfr)$ for symmetric Fock space. On $\HH=\DD\otimes\FF$ take
+\begin{equation}\label{eq:H}
+ H=H_d\otimes\id+\id\otimes H_f+X\otimes\phi(g),\qquad
+ H_f=\dd\Gamma(\omega),\qquad
+ \phi(g)=a^\dagger(g)+a(g).
+\end{equation}
+Here and below $a(f)$ is antilinear in $f$, $H_d$ and $X$ are Hermitian matrices and $g=(g_1,\ldots,g_J)$. The coupling strength is included in $g$. Our units have $\hbar=1$. In the example $X$ is a dimensionless displacement, $g_j$ has units of the square root of energy and the static counterterm $\|g/\sqrt\omega\|^2 X^2$ is already in $H_d$.
+
+We use the following assumptions separately.
+\begin{description}
+\item[Regularity.] Each $g_j$ is smooth inside the positive axis. For some $\gamma>1/2$, in fixed frequency units, for $\lambda=2^l,\ l\in\mathbb Z$, and $1/2\le u\le2$,
+\begin{equation}\label{eq:IR}
+ |\pa_u^m g_j(\lambda u)|\le
+ \begin{cases}
+   C_m\lambda^{\gamma},&\lambda\le1,\\
+   C_{m,b}\lambda^{-b},&\lambda>1
+ \end{cases}
+\end{equation}
+for all nonnegative integers $m,b$. These are sufficient conditions. In particular a finite response width is allowed.
+\item[Full spectrum.] $\sum_j |g_j(\omega)|^2>0$ for every $\omega>0$.
+\item[Internal access.] $X$ has simple spectrum. In this basis the edges with $(H_d)_{ab}\ne0$ for $a\ne b$ connect all vertices.
+\item[Sign.] The phases of this basis can be chosen so that the off-diagonal entries of $H_d$ are real and nonpositive.
+\end{description}
+
+The field bounds
+\[
+ \|a(f)\xi\|\le\|f/\sqrt\omega\|\,\|H_f^{1/2}\xi\|,\qquad
+ \|a^\dagger(f)\xi\|^2=\|a(f)\xi\|^2+\|f\|^2\|\xi\|^2
+\]
+make $H$ self-adjoint on $\dom H_f$ and bounded below under regularity. Write $U_t=\exp(-itH)$ and $\HH_{\rm pp}$ for the closed span of all eigenvectors. For test functions smooth with compact support inside the open positive axis, let $W(f)=\exp(i\phi(f))$. Define
+\begin{equation}
+ W_\pm(f)=\operatorname*{s-lim}_{t\to\pm\infty}
+               U_t^*W(e^{-it\omega}f)U_t .
+\end{equation}
+
+\begin{theorem}[Radiation and point states]\label{th:AC}
+Under regularity these limits exist. For either sign the map
+\[
+ \Psi\otimes W(f)\vac\ \longmapsto\ W_\pm(f)\Psi,\qquad
+                   \Psi\in\HH_{\rm pp},
+\]
+extends to a unitary $\HH_{\rm pp}\otimes\FF\to\HH$. It intertwines $H$ with the sum of its restriction to $\HH_{\rm pp}$ and $H_f$ on the two factors.
+\end{theorem}
+
+\begin{theorem}[Emission at every order]\label{th:point}
+With regularity, full spectrum and internal access, every eigenvector is a ground vector. With the sign condition as well, the ground space has dimension one.
+\end{theorem}
+
+\begin{corollary}\label{cor:return}
+Under all four assumptions the joint outgoing fields generate $\mathcal B(\HH)$. For every density operator on the physical system and an arbitrary reference, a single inverse isometry recovers their joint state from the outgoing representation and the untouched reference. This is a statement at asymptotic times with coherent access to all outgoing modes. If any free linear combinations are allowed unknown initial states, their outputs have to be included too.
+\end{corollary}
+
+The first theorem already implies that the point subspace is nonzero. The second identifies it. The corollary follows by irreducibility of the free Weyl algebra on Fock space and by tensoring the unitary in Theorem~\ref{th:AC} with the identity on the reference.
+
+The problem belongs to the scattering theory of massless spin--boson models. De Roeck, Griesemer and Kupiainen \cite{dgk} establish completeness under infrared and golden-rule assumptions in a small-coupling regime. Their analysis uses bounds on soft radiation and relaxation. We impose explicit regularity in the energy variable. Instead of a uniform bound on total occupation we estimate the error of exchanging distant modes, with a cost per particle weighted by energy. Our graph condition is imposed in the basis of the coupling operator $X$. In particular we need no decreasing sequence of bare energies with nonzero first-order emission matrix elements. The argument below is offered for scrutiny on its own hypotheses.
+
+\section{Frequency packets and the outgoing space}\label{sec:packets}
+Suppress tensor identities. For a normalized finite-energy vector $\psi$, infinitesimal form boundedness gives
+\begin{equation}
+ E_f=\sup_{t\in\rr}\langle H_f\rangle_{U_t\psi}<\infty .
+\end{equation}
+For a test function as above, weak differentiation on energy-regular vectors, followed by the field bound, gives
+\begin{align}
+ a_+(f)&=\lim_{t\to\infty}U_t^* a(e^{-it\omega} f)U_t=a(f)+D_f, \label{eq:aout}\\
+ D_f&=-i\int_0^\infty
+       \langle e^{-it\omega} f,g\rangle U_t^* X U_t\,\dd t .\nonumber
+\end{align}
+In fact the free translation cancels in the derivative. The remaining correlation is absolutely integrable by smoothness on the test band. The bounded perturbations of the two bare quadratures converge in norm. Their exponentials give the strong Weyl limits, a regular representation on every finite set of modes. For the differentiation one can take the common core of all energy powers. The graph estimates at the beginning of Section~\ref{sec:emission} justify this choice.
+
+On a fixed compact band above $a>0$ the map $f\mapsto a_+(f)\psi$ is antilinear Hilbert--Schmidt. Indeed for any finite orthonormal set of smooth test functions in the band,
+\begin{equation}
+ \sum_i \|a_+(f_i)\psi\|^2
+ =\lim_{t\to\infty}\sum_i\|a(e^{-it\omega}f_i)U_t\psi\|^2\le E_f/a .
+\end{equation}
+The inequality follows from orthogonality before taking the limit. Time covariance and weak decay of $e^{it\omega}f$ now give
+\begin{equation}\label{eq:localdecay}
+ \|a_+(f)U_t\psi\|=\|a_+(e^{it\omega}f)\psi\|\longrightarrow0.
+\end{equation}
+For any eigenvector the left side is constant, so that eigenvector is an outgoing vacuum. On the span of the eigenvectors the matrix elements of $W_+(f)$ are the free vacuum characteristic function times the inner product. This follows by the annihilation equations on any finite family of modes and polarization. Consequently the map in Theorem~\ref{th:AC} is an isometry onto a subspace $\SSS$. Its range reduces the outgoing fields and $U_t$, with the stated intertwining. Write $P$ for the projection onto $\SSS^\perp$. If $P\ne0$, by density we can choose a unit vector $\psi$ with finitely many particles and smooth compact frequency supports for which $\mathfrak p=\langle\psi,P\psi\rangle>0$. We keep this preparation without projecting it. We will use its finite initial occupation $B_0^2=\langle\psi,\dd\Gamma(1)\psi\rangle$ only at time zero.
+
+\subsection{A smooth decomposition with a direction of travel}
+Choose a smooth real $\chi$ supported strictly inside $(1/2,2)$ with $\sum_l\chi(\omega/2^l)^2=1$ on $\rr_+$. One may normalize a positive covering bump by the square root of the sum of its dilated squares. For $\lambda=2^l$, $b>2$ fixed, set in the $j$th field
+\[
+ f_i(\omega)=\frac{1}{\sqrt{b\lambda}}\chi(\omega/\lambda)
+           \exp[-2\pi i n\omega/(b\lambda)],\qquad i=(j,l,n),
+                      \quad l,n\in\mathbb Z .
+\]
+
+Parseval on $(0,b\lambda)$ for each band gives an isometry $J:\hfr\to\ell^2$, $(Jf)_i=\langle f_i,f\rangle$, and
+\begin{equation}\label{eq:weighted}
+ \sum_i\lambda\|a(f_i)\xi\|^2\le 2\langle H_f\rangle_\xi .
+\end{equation}
+The latter follows by second quantizing
+$\sum_i\lambda|f_i\rangle\langle f_i|\le2\omega$ in the form sense.
+
+Set $d_l=\lambda^{\gamma-1/2}$ for $\lambda\le1$ and $d_l=\lambda^{-3}$ for $\lambda>1$. In the correlation integral in \eqref{eq:aout} substitute $\omega=\lambda u$. Integrating by parts and using \eqref{eq:IR} gives, for arbitrarily large fixed $m$,
+\[
+ |\langle e^{-it\omega} f_i,g\rangle|
+ \le C_m\lambda d_l(1+|\lambda t+2\pi n/b|)^{-m-1}.
+\]
+Write $n_+=\max(n,0)$, $n_-=\max(-n,0)$, $e_i^\pm=C'_m d_l(1+n_\pm)^{-m}$. With $C'_m$ large enough this yields the two inequalities
+\begin{align}
+ \|D_{f_i}\|&\le e_i^+,\label{eq:outtail}\\
+ \|a(f_i) U_t\psi\|&\le
+   \|a(e^{it\omega}f_i)\psi\|+e_i^-,\qquad t\ge0.\label{eq:intail}
+\end{align}
+The first integrates the future part of the correlation. For the second use the finite-time identity in \eqref{eq:aout} with test $e^{it\omega}f_i$. The scalar integral then runs over the past interval $[-t,0]$.
+
+On each fixed packet the free term in \eqref{eq:intail} tends to zero by the ordinary band Hilbert--Schmidt estimate. Using \eqref{eq:localdecay} as well gives
+\begin{equation}\label{eq:min}
+ \limsup_{t\to\infty}\|a(f_i)U_t\psi\|
+      \le\min(e_i^+,e_i^-).
+\end{equation}
+The right side is square summable over all packets. This limit alone cannot be summed on the left. Occupation can drift to arbitrarily large $n$ after any fixed test has emptied.
+
+\section{An exchange estimate uniform in the number of distant modes}
+Adjoin the vacuum in the orthogonal complement of $J\hfr$ in $\ell^2$. Identify the enlarged one-particle space with $\ell^2$ via $J$ on the original factor. Let $c_i$ be the annihilator at $(1-JJ^*)e_i$ on the complement, where $e_i$ is the coordinate vector. The two families
+\[
+        A_i=a(f_i)+c_i,\qquad A_i^+=a_+(f_i)+c_i
+\]
+have the canonical commutators of orthonormal modes within each family. The projection $\widehat P=P\otimes\id_c$ commutes with the second family. For unbounded operators the sums denote the annihilators obtained from the canonical quadratures. On the common finite smooth core each outgoing quadrature differs from the corresponding bare one by a bounded perturbation. The core remains a core under this perturbation. Therefore $A_i^+=A_i+D_{f_i}$ on the common annihilator domain, which is the intersection of the two quadrature domains. In particular $\widehat P$ preserves it and $\|[\widehat P,A_i]\|\le2e_i^+$. On $\xi_t=U_t\psi\otimes\vac_c$ the occupation of the first family in mode $i$ is $\|a(f_i)U_t\psi\|^2$.
+
+For a finite $D\subset\{i:n>R\}$, $R>0$, introduce an independent vacuum of auxiliary annihilators $b_i$. An angle $\pi/2$ rotation generated by
+\[
+ G_D=\sum_{i\in D}(b_i^\dagger A_i-A_i^\dagger b_i)
+\]
+transfers the states of those modes into the auxiliary factor. The auxiliary space will be traced out. It is a mathematical device for comparing two decompositions of the same physical radiation.
+
+\begin{lemma}\label{lem:swap}
+Let $\Phi_s=\exp(sG_D)(\xi_t\otimes\vac_b)$ and extend $\widehat P$ by the identity on the auxiliary modes. Then, uniformly in $D$ and $t$,
+\begin{align}
+ \big|\langle\Phi_{\pi/2},\widehat P\Phi_{\pi/2}\rangle-\mathfrak p\big|
+ &\le 4(d_R B_0+b_R)=:\epsilon_R\longrightarrow0,\label{eq:eps}\\
+ d_R^2&=\sum_{i:\ n>R}(e_i^+)^2,\qquad
+ b_R=\sum_{i:\ n>R} e_i^+e_i^- .\nonumber
+\end{align}
+\end{lemma}
+
+\begin{proof}
+The initial probability is $\mathfrak p$ because $P$ commutes with $U_t$. Differentiate the probability along the bare rotation, moving creation operators to the bra. The result is
+\[
+ \frac{\dd}{\dd s}\langle\Phi_s,\widehat P\Phi_s\rangle
+  =2\Re\sum_{i\in D}
+       \langle b_i\Phi_s,[\widehat P,A_i]\Phi_s\rangle .
+\]
+Only annihilation norms occur. For domains, truncate first the joint bare occupation of the finitely many modes in $D$. The joint cutoff including the auxiliary modes persists on the path. The two terms after differentiation need only the indicated individual annihilator domains and commutation of the projection with the auxiliary operators. Remove the truncation by approximation in the form norm of the finite sum of bare number operators.
+
+We have $\|b_i\Phi_s\|=\sin s\,\|a(f_i)U_t\psi\|$. Equation~\eqref{eq:intail} and Parseval for the freely translated frame imply
+\[
+ \sum_{i\in D}e_i^+\|a(f_i)U_t\psi\|
+ \le d_R\Big(\sum_i\|a(e^{it\omega}f_i)\psi\|^2\Big)^{1/2}+b_R
+ =d_R B_0+b_R .
+\]
+Integrate the probability derivative from zero to $\pi/2$. Both tails converge to zero by the dyadic square summability of $d_l$ and the decay in $n$. This is where $\gamma>1/2$ matters.
+\end{proof}
+
+Let $D$ increase to the entire tail $n>R$. The bare rotations converge strongly by second quantization of their one-particle rotations. Trace out the auxiliary $b$ modes after the bare rotation. The resulting density operator $\rho_{t,R}$ on the enlarged physical space has the tail $n>R$ exactly in vacuum. It keeps all expectations on the remaining modes and the internal register unchanged. By Lemma~\ref{lem:swap},
+\begin{equation}\label{eq:complement}
+ \big|\Tr[\widehat P\rho_{t,R}]-\mathfrak p\big|\le\epsilon_R.
+\end{equation}
+
+\section{Two compactness limits and stationarity}\label{sec:limits}
+First fix $R$. For an initial vector $\psi_0$ with finitely many particles,
+\begin{equation}\label{eq:freeesc}
+  \lim_{t\to\infty}\sum_{i:\ n\le R}
+     \|a(e^{it\omega}f_i)\psi_0\|^2=0 .
+\end{equation}
+For a smooth one-particle wave supported in a compact positive band this follows by integration by parts in the Fourier coefficients. There are only finitely many scales and the center of the translated coefficients moves to $n=+\infty$. Use Parseval and density to pass to general one-particle states and then to each finite sector. Our chosen initial vector meets these conditions.
+
+For fixed $R$, $\sum_{i:\ n\le R}(e_i^-)^2$ is finite. Equations \eqref{eq:freeesc} and \eqref{eq:intail} make the probability of any occupancy outside a sufficiently large finite subset of the unswapped modes small at late times. On that finite subset the total occupation can itself be truncated using its uniform expectation bound. Together with $\dim\DD<\infty$ this gives a finite-rank projection with arbitrarily small omitted probability.
+
+Average $\rho_{t,R}$ over $0\le t\le T$. On a common subsequence $T\to\infty$ these averages converge in trace norm for every positive integer $R$, to $\rho_R$. Indeed the finite-rank estimates imply trace norm precompactness, since omitting probability $\delta$ by a projection costs at most $2\sqrt\delta$ in trace norm for compression. Initial bounded time intervals have vanishing weight.
+
+Now send $R$ to infinity. For every $R$ the limiting expectation of each mode number in $\rho_R$ is at most $\min(e_i^+,e_i^-)^2$, by \eqref{eq:min} applied first with bounded number truncations. This bound is summable on \emph{all} modes. It gives a second finite-rank compactness estimate, uniform in $R$. Pass to a further trace norm limit $\rho$. It is a normalized state. Equation~\eqref{eq:complement} gives $\Tr(\widehat P\rho)=\mathfrak p>0$.
+
+\subsection{Returning to the original observables}
+Expectations of any internal matrix times a Weyl operator on finitely many frame coordinates converge to those in $\rho$ along the original time-average subsequence. For sufficiently large $R$ these coordinates are unaffected by the exchange. To pass to all relevant tests, an energy estimate is essential. The Weyl operators are not norm continuous in their argument.
+
+First consider a physical test $f$ in a compact positive band. Approximate $Jf$ by finitely many frame coordinates. Only finitely many dyadic scales occur. The projections by $J^*$ of the errors are supported in a compact enlarged positive band. Their annihilation norms on $U_t\psi$ tend uniformly to zero by the energy bound. The complementary modes start in vacuum. The Weyl relations and the estimate $\|(W(h)-1)\xi\|\le\|\phi(h)\xi\|$ give convergence of the tested expectations. For general $f$ with $f,f/\sqrt{\omega}\in\hfr$ use compact frequency cutoffs and the same energy estimate. On the limiting state use normality. We have proved convergence against these tests to the original marginal $\rho_{\rm ph}=\Tr_c\rho$.
+
+For a fixed time $u$, conjugate one of these observables by $U_u$. Expand only the bounded $H_d$ interaction in the Dyson series around $H_f+X\phi(g)$. In the $X$ basis each unperturbed evolution on a time interval $v$ is a free rotation times a phase and a Weyl displacement with argument proportional to
+\[
+                         (1-e^{-i\omega v})g/\omega .
+\]
+This follows by completing the translated square, since $g/\omega\in\hfr$. The argument and its division by $\sqrt\omega$ are square integrable. In each integrand the total free rotations from the two sides of the conjugation cancel. It is therefore a finite sum of the tested observables. Dominated convergence at each order, followed by the exponential Dyson bound, gives convergence against the conjugated observable too.
+
+Shifting a time average by a fixed $u$ changes its value by at most $2|u|/T$ times the observable norm. Thus $\rho_{\rm ph}$ is invariant. The extension to all bounded observables uses the weak density of the internal matrix and Weyl algebra and normality. Each nonzero eigenvalue of the positive trace class operator $\rho_{\rm ph}$ has a finite-dimensional eigenspace invariant under the unitary group. Diagonalizing the group there shows that $\rho_{\rm ph}$ is supported on $\HH_{\rm pp}\subset\SSS$. This contradicts \eqref{eq:complement} and normalization. The incoming proof exchanges the signs of time and the two packet tails. This proves Theorem~\ref{th:AC}.
+
+\paragraph{Why use the projection?}
+A direct comparison of the two rotations on finite-energy states would introduce an auxiliary creation norm, and a per-mode energy estimate could cost $\lambda^{-1/2}$. Instead the probability derivative pairs every outgoing error with a bare occupation. The growing number of low-frequency quanta at late times does not enter as a hypothesis. The sufficient power $\gamma>1/2$ is for the frequency measure $\dd\omega$, with the radial density of states included in $g$.
+
+\section{Can an excited state escape every emission process?}\label{sec:emission}
+At each frequency rotate $g(\omega)$ onto its positive norm $g_{\rm b}(\omega)$. This measurable one-particle rotation commutes with $\omega$. Its orthogonal complements are free fields. A nonvacuum sector of the latter has absolutely continuous total energy by integration over the sum of its frequencies. Tensoring it with any spectral measure cannot create an eigenvalue. We may therefore restrict the point-spectrum argument to the one coupled field and write $g$ for $g_{\rm b}$. The packet proof above used the original components to avoid taking derivatives at near-coincident zeros of different form factors.
+
+Let $H\Psi=E\Psi$ with $\|\Psi\|=1$, $D=H-E$, $\Pi=\id_{[0,\infty)}(D)$, and $D_+$ the restriction to $\Pi\HH$. Define on the open frequency orthant
+\begin{equation}
+ W_n(\omega_1,\ldots,\omega_n)=
+     \frac{(-1)^n a(\omega_1)\cdots a(\omega_n)\Psi}{\prod_i g(\omega_i)},
+ \qquad W_0=\Psi .
+\end{equation}
+Here $W_n$ denotes a vector density, unrelated to a Weyl operator. It is locally square integrable. Indeed put $B=1+H_f$. The field estimates and commuting integer powers past the field give bounded $B^s\phi(g)B^{-s-1/2}$ for nonnegative integers $s$, using the same estimates for $\omega^j g$. Interpolation gives the intervening powers. Starting with $\Psi\in\dom B$, use
+\[
+ B\Psi=(E+1-H_d-X\phi(g))\Psi
+\]
+to improve its regularity by one half power at a time. The same bounds show that vectors of bounded spectral support for $H$ have all these powers by applying this argument successively to their $H$ derivatives. In the other direction a vector in all free energy domains is in all interacting energy domains. The integrated squared norm of the unscaled annihilation product over $\omega_i\ge a>0$ is bounded by $a^{-n}\langle H_f^n\rangle_\Psi$. The denominators are bounded away from zero on compact boxes by full spectrum.
+
+Commutation gives, almost everywhere,
+\begin{equation}\label{eq:pull}
+     (D+\textstyle\sum_i\omega_i)W_n
+       =\sum_{i=1}^n X W_{n-1}(\omega_{\widehat i}).
+\end{equation}
+To justify \eqref{eq:pull}, first test the commutator on a finite-particle graph core with smooth compact frequency smearing. Move $H$ onto the test vectors. The local bounds give the weak identity almost everywhere for a countable graph core at once. Self-adjointness identifies the vector equation.
+
+\begin{lemma}\label{lem:shell}
+For every $n\ge1$ and all $t_j\ge0$,
+\begin{equation}\label{eq:ordered}
+ X e^{-t_{n-1}D_+}\Pi X\cdots e^{-t_1D_+}\Pi X\Psi
+                              \ \in\ \Pi\HH .
+\end{equation}
+For $n=1$ the left side is $X\Psi$.
+\end{lemma}
+
+\begin{proof}
+Use the direct integral of $D$ on the negative spectral subspace, with value $-b$ on the fiber $b>0$. At $n=1$, equation \eqref{eq:pull} says
+\[
+                (\omega-b)W_1(\omega;b)=(X\Psi)(b).
+\]
+For almost every $b$ in the spectral measure, the left solution must be locally square integrable in $\omega$. Thus $(X\Psi)(b)=0$. This argument includes lower eigenvalues and singular measures.
+
+Assume \eqref{eq:ordered} through order $n-1$. The source in \eqref{eq:pull} through that order belongs to $\Pi\HH$ by the Laplace representation of the successive positive resolvents. A homogeneous solution on a lower fiber vanishes almost everywhere by Fubini, since the hyperplane $\sum\omega_i=b$ is Lebesgue null for fixed $b$. Hence those equations can be solved on $\Pi\HH$ alone.
+
+At order $n$ the full source is a sum over permutations $\pi$ of
+\begin{equation}\label{eq:permutation}
+ X(D_++\Omega_{n-1})^{-1}\Pi X\cdots
+    (D_++\Omega_1)^{-1}\Pi X\Psi,\qquad
+ \Omega_j=\sum_{a=1}^j\omega_{\pi_a}.
+\end{equation}
+Each summand is holomorphic for $\Re\omega_i>0$. The following choice of representatives matters when restricting a spectral fiber to an energy shell. Write $V_b(t)$ for a jointly measurable version of the lower-fiber projection of the vector on the left in \eqref{eq:ordered}. Before projection its global Hilbert norm at fixed $t$ is bounded by $\|X\|^n$. Thus for almost every $b$,
+\[
+    \int_{\rr_+^{n-1}}\|V_b(t)\|^2
+                   e^{-\epsilon\sum t_j}\,\dd^{n-1}t<\infty
+\]
+for all positive rational $\epsilon$, by Fubini. Its Laplace transform with exponent $-\sum_j\Omega_j t_j$ defines a holomorphic representative of \eqref{eq:permutation} on each such fiber. Testing first on compact frequency boxes verifies agreement with the source of \eqref{eq:pull} in product measure.
+
+The sum of these representatives must vanish on the whole positive real simplex $\sum_i\omega_i=b$ on almost every lower fiber. A continuous nonzero value would make the inverse squared normal distance nonintegrable in \eqref{eq:pull}. We have only restricted the continuous \emph{source} to the shell. We need no trace of $W_n$ there. Uniqueness of holomorphic continuation in the $n-1$ independent variables on the connected slice therefore gives vanishing also for
+\begin{equation}
+           \omega_i=b/n+i\xi_i,\qquad
+            \sum_i\xi_i=0,\qquad \xi_i\in\rr .
+\end{equation}
+
+\paragraph{Separating the time orderings.}
+For the permutation $\pi$ introduce positions
+\[
+ y_{\pi_a}=\sum_{j=a}^{n-1}t_j,\qquad y_{\pi_n}=0 .
+\]
+The oscillatory factor of its Laplace transform is $e^{-i\xi\cdot y}$. Subtract the mean from all $y_i$ to place them on $\sum_i y_i=0$ without changing this factor. The transformation from positive gaps to this hyperplane is linear with nonzero constant Jacobian. Its image, up to sets of measure zero, is the chamber
+\[
+                       y_{\pi_1}>\cdots>y_{\pi_n}.
+\]
+The chambers have disjoint interiors. On the complex slice the sum is therefore the Fourier transform of one integrable vector function on the hyperplane. In the chamber of $\pi$ the function is the nonzero Jacobian factor times
+\[
+               e^{-(b/n)\sum_{j=1}^{n-1}j t_j}V_b(t).
+\]
+No distributions on the walls arise, because the original transforms integrate ordinary functions of Lebesgue measure. Uniqueness of Fourier transforms forces $V_b(t)=0$ almost everywhere. Undoing the direct integral and using strong continuity of the positive semigroups proves \eqref{eq:ordered} for every choice of gaps.
+\end{proof}
+
+\subsection{Internal access}
+Form the closed span of $\Psi$, the vectors in \eqref{eq:ordered}, and their images under any final $e^{-sD_+}$, $s\ge0$. It lies in $\Pi\HH$, is invariant under $X$, and reduces the self-adjoint semigroup on $\Pi\HH$. Hence its projection $Q$ commutes with $X$ and every spectral projection of $H$. In particular it commutes with the bounded commutator $[H,X]=[H_d,X]$. The spectral projections of $X$ and the edge matrix elements of this commutator generate all internal matrix units by the connected graph assumption. Thus $Q=\id\otimes Q_f$.
+
+For two different eigenvalues $x,y$ of $X$, $Q_f$ then commutes with both forced free Hamiltonians $H_f+x\phi(g)$ and $H_f+y\phi(g)$ on their common domain. Multiplying their time evolutions with opposite time signs gives, up to phase, displacement operators with argument
+\[
+                   (x-y)\frac{1-e^{-i\omega t}}{\omega}g .
+\]
+Here the displacement convention is $\exp(a^\dagger(h)-a(h))$. To infer commutation with the displacement by any real multiple of the derivative, take differences of the arguments at $t+a/m$ and $t$, followed by the $m$th power and then $m\to\infty$. Weyl phases do not affect commutation. This yields all real multiples of $ie^{-it\omega}g$. Their real span is dense in the coupled one-particle space. Indeed real orthogonality makes the Fourier transform of $\bar f g$ real on the real axis. This integrable product is supported on the positive half-line. Reflection then makes it zero almost everywhere, forcing $f=0$. Irreducibility of the Weyl representation gives $Q_f=\id$.
+
+We conclude that $\Pi=\id$, so there is no spectrum below $E$ on the coupled field. Adding the complementary free fields cannot lower its infimum. This proves the point-spectrum claim without the sign condition.
+
+\subsection{Uniqueness of the final vacuum}
+We include details of the sign argument. Choose the $X$ basis with the indicated hopping signs, and work in the real Gaussian representation of the coupled field, in which the Fock vacuum is the constant function. The free heat semigroup is positivity preserving by Gaussian averaging. A real displacement by $xg/\omega$ is a translation times a strictly positive Gaussian weight. Consequently $e^{-t(H_f+x\phi(g))}$ preserves positivity as well. After its ground energy is subtracted it converges strongly to a rank-one projection onto a strictly positive displaced vacuum. The shift exists since $g/\omega\in L^2$. The complementary fields have a unique vacuum and can be omitted.
+
+Expand the full heat semigroup in the bounded off-diagonal hopping. All terms preserve positivity. Given two nonzero nonnegative vectors, choose nonzero components and a path between their indices. The corresponding term has a strictly positive matrix element at some time. To see this, keep all but the final dwell intervals finite and positive. The preceding positive semigroups are injective, so their product leaves a nonzero nonnegative field vector. A sufficiently long final interval then gives positive overlap by convergence to the displaced vacuum. Continuity gives the term positive integration measure. The same reasoning with no hop applies in a single component.
+
+Theorem~\ref{th:AC} and the exclusion of higher eigenvalues already give a ground vector. In the real representation, the absolute value of a real ground vector is again a ground vector, since it saturates the norm bound on the positivity preserving semigroup. If the ground space were degenerate, it would contain two nonzero orthogonal nonnegative vectors. Indeed a sign-changing real vector gives its two parts, and orthogonal vectors of fixed sign suffice directly. Their heat-semigroup matrix element would always be zero, contradicting the preceding paragraph. This proves Theorem~\ref{th:point}.
+
+\paragraph{Why a decoupled memory fails the test.}
+If one appends a degeneracy space carrying the identity in both $X$ and $H_d$, the outgoing vacuum carries that entire space. Any two states in it have identical radiation. Protection of a quantum label during storage is compatible with recovery only if some physical operation eventually makes the label accessible. Theorems~\ref{th:AC} and \ref{th:point} locate the distinction in the actual Hamiltonian.
+
+\section{The coupling predicted by a shared material support}\label{sec:clock}
+We now construct one system to which both theorems apply. The basic field inputs are the stress-tensor normalization on a chiral line and its anomalous change under a time reparametrization \cite{fh,bs}. We unfold inward and outward propagation along each material path into one chiral field. Each path $j$ takes time $T_j$ at rest. A small common increase $x$ in logarithmic slowdown changes the translation energy inside by minus $x$ times its unperturbed value. Its conjugate force is therefore the energy present in the interval, which for a freely propagating incident stress $I_j$ is
+\[
+                \mathcal F_j(t)=\int_{t-T_j}^{t}I_j(v)\,\dd v .
+\]
+This work assumption fixes a spectral shape, with no independent choice of the relative amplitudes at different frequencies.
+
+Write $C_j$ for the chiral central charge and $k_j=C_j/(24\pi)$. With vacuum subtraction at rest, the incident stress correlation is
+\[
+ \langle I_j(t)I_l(t')\rangle
+ =\frac{\delta_{jl}C_j}{8\pi^2(t-t'-i0)^4}
+ =\frac{\delta_{jl} k_j}{2\pi}
+    \int_0^\infty\omega^3 e^{-i\omega(t-t'-i0)}\,\dd\omega .
+\]
+For a window rounded by a normalized real even kernel $w_j$, Fourier transformation gives a force spectral density
+\begin{equation}\label{eq:force}
+ |g_j(\omega)|^2=\frac{k_j\omega}{2\pi}
+               |1-e^{i\omega T_j}|^2|\widehat w_j(\omega)|^2 .
+\end{equation}
+Use the real amplitude $\sqrt{2k_j\omega/\pi}\sin(\omega T_j/2)\widehat w_j(\omega)$ after choosing the reference time at the center of the window. With Gaussian kernels of nonzero duration, \eqref{eq:IR} holds for $\gamma=3/2$. If two path lengths have irrational ratio the amplitudes have no simultaneous positive zero. This is a sufficient design, with a stronger condition than the one needed solely for Theorem~\ref{th:AC}.
+
+\subsection{Which approximation is quantized?}
+The spectral density of a force fixes its vacuum correlations of order two. To promote the force to a linear boson field we choose a collective fluctuation sector. In $n$ independent copies of a chiral current system the centered sum divided by $\sqrt n$ has connected vacuum moments of order $m$ proportional to $n^{1-m/2}$ at fixed smooth smearings. Thus its limiting ordered moments are Gaussian, with the displayed two-point function. This motivates a bosonic force with precisely \eqref{eq:force}. Postulate the linear force coupling at finite register size. Theorems~\ref{th:AC} and \ref{th:point} then concern that Hamiltonian at its actual interaction strength. We have not interchanged an infinite-time limit with the limit in $n$, or derived a Gaussian stress law for one microscopic current.
+
+Here is a finite nonlinear register. At strain values $x_a$ on a uniform mesh, $X_{aa}=x_a$, choose
+\[
+ H_d=\sum_a\big[V(x_a)+x_a^2\|g/\sqrt\omega\|^2\big]|a\rangle\langle a|
+       +\sum_{a=1}^{d-1}J_a(|a+1\rangle-|a\rangle)
+                                  (\langle a+1|-\langle a|),\qquad J_a>0 .
+\]
+This has the required signs and connected graph, even when $V$ has several wells. The counterterm follows by completing the forced field square at each fixed strain. For $V\ge0$ all three energy contributions, grouped in this way, are nonnegative. No bare strain eigenstate is presumed to be the final dressed vacuum. An example of the potential is provided by a collective energy relation $P=p(q)$, where $P$ is translation momentum and $q$ is relaxed physical energy. If $s=p'(q)>0$ increases strictly, set $r=\log s$, $x=r-r_0$ for a fixed rest value, and $V=q-P/s$. Then $V'(r)=P/s$. The stationary price of the same translation mode in the potential $V(r)+P e^{-r}$ is $p^{-1}(P)$ at its minimum. The finite register retains the potential but linearizes its coupling to fluctuations about rest.
+
+\subsection{A direct spectral test}
+At a given frequency the coupling selects one linear combination of the external fields. The orthogonal combinations are exactly free. Thus an incoming single quantum in channel $j$ of normalized profile $f$ can produce any genuinely inelastic output only through its coupled component. After subtracting the common free propagation, the integrated probability in all sectors with particle number different from one is bounded by
+\begin{equation}\label{eq:brightprob}
+ \mathcal P^{(j)}_{\ne1}\le
+     \int_0^\infty |f(\omega)|^2
+     \frac{|g_j(\omega)|^2}{\sum_l|g_l(\omega)|^2}\,\dd\omega .
+\end{equation}
+This follows by the frequency rotation and unitarity on the coupled channel. It includes all particle multiplicities. More precisely, there is a measurable probability $0\le B(\omega)\le1$ common to the different entrances, such that equality holds in \eqref{eq:brightprob} with $B(\omega)$ inserted in the integrand. Indeed the pullback of this inclusive effect to the coupled one-particle line commutes with multiplication by energy, whose multiplicity there is one. Independent measurements at the same energy therefore have a fixed ratio wherever $B(\omega)>0$:
+\[
+ \frac{\mathcal P_{\ne1}^{(j)}(\omega)}
+      {\mathcal P_{\ne1}^{(l)}(\omega)}
+ =\frac{k_j\sin^2(\omega T_j/2)|\widehat w_j(\omega)|^2}
+        {k_l\sin^2(\omega T_l/2)|\widehat w_l(\omega)|^2}.
+\]
+This equation uses spectral densities at resolved frequencies with nonzero denominator. For finite bandwidth the common function must remain under the integral. The same relation holds for a fixed inelastic effect supported outside the one-particle sector that commutes with energy. It can fail if different internal operators couple to different channels. The radiation quanta here are stress fluctuations of the chosen current algebra. A transfer function to an astronomical detector would require the exterior metric and the physical converter.
+
+\subsection{Reading a growing finite array of bare packets}
+\label{sec:array}
+The inverse in Corollary~\ref{cor:return} is defined on an
+asymptotic algebra. Here is a concrete approximation to that
+algebra on each fixed input. Write $G_d$ for the unit dressed
+ground of energy $E_g$, and $\Omega_+:\FF\to\HH$ for the
+identification with that ground in Theorem~\ref{th:AC}. For
+compact smooth test packets, the definition of $W_+$ gives
+\[
+ U_t\Omega_+ W(f)\vac
+    =e^{-itE_g}W(e^{-it\omega}f)G_d+o(1)
+\]
+in norm. The interacting ground need not be close to a bare vacuum.
+
+Use the analysis isometry $J$ of Section~\ref{sec:packets} in
+every channel. With times and energies expressed in fixed
+reciprocal units, let $L\to\infty$ with $L/t\to0$. Select a
+finite coordinate projection $F_L$ by
+\[
+  L^{-1/3}\le\lambda\le L^{1/3},\qquad
+                  |2\pi n/b|\le \lambda L/2 .
+\]
+This takes $O(L^{4/3})$ coordinates. The vacuum complement of the
+frame lets the receiver use ordinary independent output modes.
+Two different strong limits enter:
+\[
+       F_LJ\longrightarrow J,\qquad
+       F_LJ e^{it\omega}\longrightarrow0.
+\]
+The first follows by exhaustion. In the second, a compact smooth
+test function away from zero meets finitely many scales. Each
+integral has phase derivative of magnitude at least $t-L/2$.
+Repeated integrations by parts beat the number of selected
+coordinates. Density extends the limit to the full one-particle
+space.
+
+Apply $\mathcal J_t=\Gamma(J e^{it\omega})$ to the field, leaving
+the material factor unchanged. The selected modes of
+$\mathcal J_tG_d$ approach vacuum in norm after projection,
+first for ground approximants with finitely many particles and
+then by density. Write $g_t$ for the normalized unselected
+factor, including the material, after this projection. The
+displacement of the translated test packet is $Jf$. Its unselected
+part tends to zero. The associated Weyl error is small uniformly
+on the moving ground because second quantization preserves its
+number tails and the small-displacement estimate is uniform on
+bounded number sectors. Consequently, in the indicated order of
+tensor factors,
+\[
+ \left\|\mathcal J_t U_t\Omega_+\xi-
+         e^{-itE_g}g_t\otimes\Gamma(F_LJ)\xi\right\|\to0 .
+\]
+On coherent vectors the scalar from projecting the unselected
+part onto vacuum tends to one. The two maps are contractions, so
+these vectors suffice. No bound on the first moment of total
+number in an unknown input has been used.
+
+Discard the unselected factors, pad the omitted coordinates with
+vacuum and invert the fixed frame dilation, tracing out its
+complement. The channel converges in trace norm on every fixed
+density operator to the outgoing state
+$\Omega_+^*\rho\Omega_+$. The argument extends to an untouched
+reference by density and is uniform on any fixed finite input
+code by bounding the errors on a basis. The final inverse
+$\Omega_+$ is independent of the incident state. This construction
+does not estimate a collection time uniform in code size.
+
+For instance, if two identical nonzero contacts meet our full
+spectrum hypothesis, the antisymmetric field is free. Place the
+qubit in either of two orthogonal wave packets of that field, with
+the remaining system in its ground state. A receiver of the
+symmetric field alone sees the same state in both cases. A
+restriction to the coupled modes requires a preparation fixing
+the free factor or another reason that it is recoverable. A
+receiver of energy coherences also needs a coherent time reference.
+
+\section{Scope of recovery}
+For the finite connected chain all internal information reaches the joint outgoing fields in the asymptotic representation. The interacting ground state is common and the inverse works on arbitrary superpositions. The result is a statement about a complete algebra in one asymptotic end. It gives neither a uniform decoding time nor an efficient reconstruction circuit. A dark linear combination of incident channels propagates freely, whereas an exactly dark internal register would invalidate the conclusion.
+
+The distinction is consequential for gravity. If the microscopic region is a finite material system with these outlets, it is possible to discuss information release without guessing a classical clock trajectory for each component of an incident state. Whether collapse actually prepares such a region, how a signal reaches those outlets in a curved geometry, and whether the interaction remains of the form \eqref{eq:H} beyond the fluctuation sector are additional questions. The proof assumes access to all coupled continuous modes and does not provide a channel through a permanent event horizon. Its use in a theory with unbounded material area would also require estimates uniform in the material Hilbert space and a physical prescription for the response width.
+
+\paragraph{Provenance.}
+The York Quantum Geometry Project developed this argument with
+OpenAI Codex. The packet and emission estimates are analytical.
+The projection identities in the accompanying Lean development
+do not certify either scattering theorem.
+\begin{thebibliography}{9}
+\bibitem{dgk}
+W.~De Roeck, M.~Griesemer and A.~Kupiainen,
+\emph{Asymptotic completeness for the massless spin-boson model},
+\href{https://arxiv.org/abs/1301.2357}{arXiv:1301.2357}.
+\bibitem{fh}
+C.~J.~Fewster and S.~Hollands,
+\emph{Probability distributions for the stress tensor in conformal field theories},
+\href{https://arxiv.org/abs/1805.04281}{arXiv:1805.04281}.
+\bibitem{bs}
+E.~Bianchi and M.~Smerlak,
+\emph{Entanglement entropy and negative energy in two dimensions},
+\href{https://arxiv.org/abs/1404.0602}{arXiv:1404.0602}.
+\end{thebibliography}
+\end{document}

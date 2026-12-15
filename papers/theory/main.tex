@@ -64,6 +64,14 @@ We distinguish the continuum and finite-resolution claims,
 the choices of quantum ordering and the assumptions still
 needed for unrestricted four-dimensional gravity.
 
+An active area measurement recovers local data missed by a
+passive metric history. On a chosen non-Abelian chart we follow
+magnetic energy into an electric response at fixed resolution.
+For a charged opening, two states of the same mean energy
+give spectral jump ratios $11/6$ and $1/3$. The proposed
+two-field receiver requires a prepared material phase and
+coherent access to its radiation.
+
 \end{abstract}
 
 \section{A region created by its incident waves}
@@ -307,6 +315,36 @@ Appendix~\ref{ext:quantum} is an explicit stabilization.
 The isolated mass in Appendix~\ref{ext:isolated} can implement
 a prescribed hard scattering law. Neither fact identifies
 all three prescriptions at nonzero Planck constant.
+
+\subsection{Three ways to interrogate the same source}
+
+One can change an area and measure an induced response, read the
+clock of a distant body, or wait for an oriented pair to reach
+an opening. The first procedure measures a derivative of the
+constrained energy. The second measures the actual clock dynamics,
+including the solution of an elliptic equation. The third tests
+which states can carry the charge left behind by an emission.
+For the first procedure Appendix~\ref{new:area} distinguishes a
+local inverse with controlled pulses from an inference based on
+a movie of the area. The spatially separated test in
+Appendix~\ref{new:cones} uses an ordinary matter clock. The
+support argument in Appendix~\ref{new:point} instead concerns
+bounded quantum readings. Appendix~\ref{new:sensor} explains
+why an arbitrarily faint scalar signal makes the physical
+measurement more costly.
+
+The volume law has two independent limits. At the end of a clock
+branch its kinetic term can become too small to read through a
+bounded family of operations (Appendix~\ref{new:clock}). At
+finer spatial resolution even two arrays calibrated to the same
+single-site reading can generate different evolutions
+(Appendix~\ref{new:receiver}). A finite-time non-Abelian test
+between these limits appears in Appendix~\ref{new:gauge}.
+Appendix~\ref{new:legacy} asks what is determined after finite
+calibration. Finally Appendix~\ref{new:record} prices the
+reference needed to carry an intermediate charge and computes
+a spectral test of the outgoing alphabet. Its assumptions about
+the junction are additional to those of the field theory.
 
 \clearpage
 
@@ -19479,6 +19517,28 @@ full higher-point crossing and the identification of all
 regular and trapped charts in one quantum theory open.
 
 
+The area response sharpens this distinction. Controlled
+Poisson measurements on a smooth material slice can recover
+quantities invisible in a passive history. A full quantum
+apparatus must also pay the cost of retaining its correlations
+with the field. In the positive-width comparison, merely removing
+the visibility threshold can turn an implementable binary rule
+into one with infinite outgoing cost on a finite-moment input.
+This is why the classical inverse in Appendix~\ref{new:area}
+and the instrument in Appendix~\ref{new:sensor} have different
+domains of application.
+
+The charged opening gives a further test. A common orientation
+and an extensive inertia make the work of the remaining ends
+finite in the same mass law that gives the neighboring gaps.
+Once the specified two fields are open, an arbitrary word can
+be tested by a receiver sensitive to phase. Its line spectrum
+(\ref{new:record:jumps}) distinguishes correlations that the
+initial mean mass misses. The derivation of the opening in a
+history with gravitational backreaction, including the fate of
+every uncollected mode, remains the missing step between this
+result and a general claim about information in collapse.
+
 \section*{Provenance}
 The authorship designation refers to the York Quantum Geometry
 Project. This article synthesizes analytical work developed with
@@ -19493,6 +19553,19 @@ The earlier dust comparison in Appendix~\ref{ext:collapse}
 retains its original exterior. The additional radial model
 specifies a different material response. The evidence for
 the proposed mechanisms is analytical.
+
+The finite calibration and cut tests draw also on the earlier
+Fable and TOE~2.0 calculations and archived versions of the
+project. Their uses and hypotheses are given at the relevant
+steps. The companion
+\href{https://github.com/g3173028019-beep/SAQG/tree/v2026.12.15.3/formal}{Lean development}
+checks sixteen implications. These include the loss under an
+orthogonal projection, the work and evaluated pressure identities,
+the matrix step in the simple-zero clock estimate, the
+line-balance obstruction and discrete concavity on a phase
+orbit. The analytical estimates leading to these statements,
+including the construction of the forms, the propagation
+estimates and the scattering argument, have not been formalized.
 
 \clearpage
 \appendix
@@ -22975,6 +23048,2641 @@ complete evaporation.
 
 
 \clearpage
+\section{What an area experiment measures on one classical slice}
+\label{new:area}
+
+A passive movie of a metric, six directional area densities and the
+response to a canonical pulse give different data. The third experiment
+can separate sources invisible to the first two. Use a regular smooth
+material chart with three winding rods of stiffness matrix $K>0$,
+neutral scalars and the ordered gauge field in
+(\ref{eq:cusconstraints}). The operations below are classical Poisson
+responses at a fixed clock value. They do not presume that sharp
+quantum instruments can implement them at finite cost.
+
+Write $m=M_4^2$, $w=\sqrt{\det q}$ and $\gamma=w^{-2/3}q$.
+The conormals $e_i,e_i+e_j$ for $i<j$ measure
+$\mathcal A_u^2=w^2 u^t q^{-1}u$. Polarizing recovers
+$C=w^2q^{-1}$, so $w=(\det C)^{1/4}$ and $q=w^2C^{-1}$.
+The reduced symplectic potential up to a differential is
+\[
+ \int\big[\tr(\Sigma\gamma^{-1}\dd\gamma)+
+            E^i\cdot\dd A_i+p\cdot\dd\chi\big]\,\dd^3x .
+\]
+Use brackets of gauge invariants at Gauss zero. The mixed momentum
+$\Sigma$ is trace-free and self-adjoint in $\gamma$. Put
+\begin{align}
+ d_i(L)&=-2\partial_j L^j{}_i+\tr(L\gamma^{-1}\partial_i\gamma),\\
+ J_i&=d_i(\Sigma)+\mathcal F_{ij}\cdot E^j+p\cdot\partial_i\chi,\qquad
+ \Phi_{ij}=\partial_i\chi\cdot\partial_j\chi .
+\end{align}
+The rod momentum is $-J$. Its kinetic cost includes the displacement
+of unobserved matter. Set $\mathcal B^i=\epsilon^{ijk}\mathcal F_{jk}/2$
+and denote a scalar potential by $V$. Define
+\begin{align}
+ H&=\frac{3F^2}{4m^2}-\frac{V}{m},&
+ D&=\frac{q^{ij}(K_{ij}+\Phi_{ij})}{2m},\\
+ R&=\frac{q_{ij}(E^i\cdot E^j+\mathcal B^i\cdot\mathcal B^j)}
+              {2mw^2},&
+ S&=\frac{2\tr\Sigma^2}{m^2w^2}
+          +\frac{J^tK^{-1}J+|p|^2}{2mw^2}.
+\end{align}
+Here $H$ is a coefficient of the constraint and $R$ a radiation
+coefficient. Write $\mathcal R$ for intrinsic scalar curvature.
+The constraint is $\mathcal R/2-D+H-R-S=0$.
+
+\subsection*{A cubic and a local calibration}
+Translate $\Sigma$ by $tL$ using a linear smearing of the five shape
+coordinates. Write $S_t=S+tS_1+t^2S_2/2$. The solution $q_t=\psi^4q$ obeys
+\[
+ -4\Delta_q\psi+(\mathcal R/2-D)\psi+H\psi^5-R\psi^{-3}-S_t\psi^{-7}=0 .
+\]
+Multiply by $\psi^7$ and eliminate $\mathcal R/2-D$ at zero pulse.
+The relative change $z=\psi^4-1$ of each directional area gives
+\begin{align}
+ 4\psi^7\Delta_q\psi&=a z+b z^2+c z^3-t S_1-t^2 S_2/2,
+                 \label{new:area:cubic}\\
+ a&=H+R+2S,\qquad b=2H+R+S,\qquad c=H .
+\end{align}
+For a distant pulse $S_1=S_2=0$ at the observation point. Some such
+pulse has first nonzero order $r=1$ or $2$ in $z$. Choose
+$L=L_0\cos(n\xi\cdot x)$ on a separate chart with nonzero divergence
+symbol. The source $S_1$ is bounded in $H^{-1}$ by integration by parts,
+so the first variation is bounded in $H^1$ and smooth near the test.
+In the second variation the derivative square of the pulse gives
+$c_x n^2+o(n^2)$ in the Green integral, $c_x>0$, by positivity of
+the constraint Green kernel. The cross term costs $O(n)$ and the
+rest is bounded. Thus a sufficiently large finite $n$ suffices.
+
+At orders $r,2r,3r$ the three columns of
+(\ref{new:area:cubic}) form a triangular matrix with nonzero diagonal.
+At most six nested responses give
+\[
+ H=c,\qquad S=a-b+c,\qquad R=2b-a-3c,\qquad
+ D=\mathcal R/2+H-R-S .
+\]
+
+Now use local pulses. The momentum coefficients obey
+\begin{align}
+ S_1&=\frac{4\tr(\Sigma L)}{m^2w^2}
+                 +\frac{J^tK^{-1}d(L)}{mw^2},\\
+ S_2&=\frac{4\tr(L^2)}{m^2w^2}
+                 +\frac{d(L)^tK^{-1}d(L)}{mw^2}.
+\end{align}
+The value of $L$ and its divergence can be chosen independently.
+Indeed a column of a symmetric trace-free tensor at a point can be
+prescribed freely. Choose first the value, then the appropriate jet,
+and extend with a bump. Setting $d(L)=0$ determines $m>0$ from the
+second equation. Setting $L=0$ at the point then determines the
+inverse rod stiffness by polarization. The first equation determines
+$\Sigma,J$. Subtraction in $S$ gives $p\cdot p$.
+
+Define the Hermitian matrix
+$W^{ij}=(E^i+i\mathcal B^i)\cdot(E^j-i\mathcal B^j)$.
+One knows $2mw^{4/3}R=\gamma_{ij}\operatorname{Re}W^{ij}$
+and $2mw^{2/3}D=\gamma^{ij}(K_{ij}+\Phi_{ij})$. The recovered
+momenta generate shape changes at fixed matter. Each contraction
+and its five tangent derivatives determine the corresponding
+symmetric tensor. Its missing scale direction is supplied by the
+contraction itself. At the test point take $f=0$, $\partial_i f=1$.
+The bracket
+\[
+  \left\{\Phi_{ii},\tfrac12\int f\,p\cdot p\right\}
+       =2\partial_i\chi\cdot\partial_i(fp)
+\]
+gives the scalar part of $J_i$ without summing over $i$. Finally
+$J_i-d_i(\Sigma)-p\cdot\partial_i\chi
+=-\epsilon_{ijk}\operatorname{Im}W^{jk}/2$.
+This separates the gauge and scalar quadratic data. It leaves a
+vacuum constant inseparable from $3F^2/(4m)$ in $H$, and does not
+fix global gauge holonomies from local Gram matrices. Every chosen
+pulse is held fixed in computing further brackets.
+
+\subsection*{Finite observations and the role of the preparation}
+For comparison one may read a single parallel family
+$I(x)=f(x,\mathcal A_{e_1})$ with unknown calibration. This
+experiment requires spatially modulated response coefficients, not
+a lone value of $I$. On a compact smooth class in gravitational
+units, with sensitivity $|\partial_{\log\mathcal A} f|$ bounded
+below, uniformly invertible lapse and positive stiffness, one can
+bound the error of recovering $q$ at an interior point by
+\[
+             C(\lambda^{-2}+\epsilon\lambda^3).
+\]
+Here $\epsilon$ bounds an error on each \emph{response coefficient}
+through fourth order. A useful count is 38 real coefficients for
+unknown common stiffness and 42 for unknown matrix stiffness. The
+reason for the noise amplification is that two real second-order
+quadratures on seven directions (nine in the matrix case) are
+supplemented on three directions by two third-order quadratures
+and two plus four fourth-order quadratures. The highest frequency
+is of order $\lambda^3$. After taking the even or odd part in
+each modulation, the fourth-order triple of frequencies
+$(\lambda^3,\lambda^2,\lambda)$ contains two unwanted terms
+of joint degree zero at order $\lambda^{-3}$. Subtract its common
+doubling. The retained degree $-2$ term is multiplied by $3/4$.
+Rescaling the difference by $4\lambda^3/3$ gives the noise factor
+above, while the next allowed term has bias $O(\lambda^{-2})$.
+For calibrated common stiffness the three doubled differences and
+third-order data are unnecessary. Twenty coefficients suffice with
+error $C(\lambda^{-2}+\epsilon\lambda)$. Balancing the terms gives
+orders $\epsilon^{2/5}$ and $\epsilon^{2/3}$ respectively. These are
+sufficient resolutions. They do not count the trials needed to
+estimate a fourth derivative in noise.
+
+None of these inversions amounts to unrestricted reconstruction
+from a time history. For example the stress of counterpropagating
+waves in two commuting color directions can be held fixed while
+rotating their independent polarizations. A passive metric history
+cannot in general distinguish the rotations. The active test uses
+additional data. Conversely a time derivative of a scalar potential
+or a global comparison of color transport around a noncontractible
+loop is not one of the six area readings.
+
+\clearpage
+\section{A clock outside the collision cone}
+\label{new:cones}
+
+The tidal test in Section~\ref{obs:causal} raises an immediate
+objection. Could an ordinary matter clock, with no direct
+coupling to the auxiliary clock, see the difference? The following
+calculation uses the original classical equations. It also distinguishes
+the effect from a change of the principal cone of the Maxwell field.
+
+Use $m=M_4^2$ and denote $(FF')'-1$ by $B$ and the mean curvature
+by $K=-3FF'/(2m)$. Work at a regular time with $F>0$, $B\ne0$
+on a flat torus with three equivalent winding rods and a homogeneous
+rolling free scalar $\chi$. In background proper time $\tau$ let
+$a(0)=1$, $H=\dot a/a=K/3$ and $v=\dot{\bar\chi}>0$. Define
+\[
+ A=\frac{3F^2}{4m^2}+\frac{v^2}{m},\qquad
+ L=-a^{-2}\Delta+A .
+\]
+The lapse constraint and the free scalar equation give
+$\dot T=2mA/3$, $\dot v=-Kv$, $\dot K=-(1+B)A$ and
+$\dot L=-2HL-2Kv^2/m$.
+
+\subsection*{A relative sign with identical initial gravity}
+At conformal time zero launch, in a common Cartan direction,
+$A_x=\epsilon(U_1\pm U_2)$ with electric density
+$E^x=\epsilon\partial_\eta(U_1\pm U_2)$, $\dd\eta=\dd\tau/a$.
+Choose
+\[
+ U_i=d\,h(y)F_i(z/d),\qquad
+ \partial_\eta U_1=-h F_1'(z/d),\qquad
+ \partial_\eta U_2=h F_2'(z/d) .
+\]
+The smooth bumps have respective supports $[-3,-1]$ and $[1,3]$.
+Choose their derivatives positive just inside the adjacent edges
+and use a transversely localized $h$. Gauss holds since there is
+no $x$ dependence and the colors commute. Fix flat conformal shape,
+zero shear and the same scalar momentum. The rod momenta
+$-\mathcal F_{ij}E^j$ satisfy the displacement constraint. At zero
+amplitude the scalar constraint has invertible linearization
+proportional to $L_0$. Its smooth nearby solution is common to
+the signs because the supports are disjoint. Until first overlap
+the entire gravitational stress history agrees. A parallel comparison
+of the two field strengths along a path transverse to $x$ distinguishes
+the preparations.
+
+Let $\delta$ denote the coefficient of $\epsilon^2$ in the difference.
+At fixed $T$ set $t=\delta\chi/v$, $r=\delta(n\chi)/v$,
+$l=\delta N/N_0$, with $n$ the unit normal and $N_0$ the background
+lapse. The perturbation of $\log\sqrt{-\nabla\chi\cdot\nabla\chi}$
+at fixed $(\chi,X)$ is $C=r+Kt$. Matching the event by $\chi$
+contributes the second term. The background has no spatial gradient.
+Denote the gauge energy-density difference at this order by $\rho$.
+The closed linear subsystem is
+\begin{align}
+ Ll&=-(2v^2 r+\rho)/m,\qquad
+ \dot r=a^{-2}\Delta t-Kl,\qquad \dot t=C+l,\\
+ \dot C&=KC-(1+AB L^{-1})P,\qquad
+ \dot P=(L-2v^2/m)C-2HP-\rho/m,\qquad P=Lt .
+ \label{new:cones:sys}
+\end{align}
+The Laplacian variation on the constant background lapse vanishes.
+The shear and rod normal energies start at quadratic order in the
+perturbation, and the rod gradient cancels from the active trace.
+Substituting the first line and differentiating $L$ gives the second
+line. It isolates the term depending on the inverse elliptic operator.
+
+\subsection*{Why the first nonzero term is a pressure term}
+A plane-wave calculation of the energy interference would give zero.
+To evaluate the finite beam choose a smooth nonnegative nonzero
+receiver $g(y)$ separated from the support of $h$. Write $P_g=L_0^{-1}g$.
+On the beam supports $P_g''=A_0P_g$ and $P_g>0$. At this order
+$\rho=a^{-4}\widetilde\rho$ with a flat Maxwell stress.
+Conservation, integrated twice and tested against any smooth $p(y)$,
+gives
+\[
+ \int p\widetilde\rho(\eta)=
+   \int_0^\eta(\eta-s)\int p''\widetilde T_{yy}(s)\,\dd^3x\,\dd s .
+\]
+Both initial differences vanish. The adjoint test propagating
+from $C$ to $P$ in (\ref{new:cones:sys}) is
+$-(\tau_*-\tau)(g+A_0 B_0P_g)+O_{C^2}((\tau_*-\tau)\tau_*)$.
+The term containing $g$ is zero on the waves.
+
+Set $\eta_*=d s_*$ just after first overlap. With $z=dZ$,
+$\eta=du$ the scaled wave equation differs from its plane
+counterpart by $d^2\partial_y^2$. For the fixed smooth profiles,
+\[
+ \widetilde T_{yy}=-4h(y)^2 F_1'(Z-u)F_2'(Z+u)+O(d^2).
+\]
+The time integration contributes
+$\int_s^{\eta_*}(\eta_*-\eta)(\eta-s)\dd\eta=(\eta_*-s)^3/6$.
+The $L^1$ norm of the flat stress is $O(d)$ by the initial
+energy bound. This controls the remainder after derivatives have
+been put on the test. Thus, writing $L_x$ for the first period,
+\begin{align}
+ \mathcal I&=\int_0^{s_*}(s_*-u)^3
+              \int F_1'(Z-u)F_2'(Z+u)\,\dd Z\,\dd u>0,\\
+ \int g\,\delta\log\sqrt{-\nabla\chi\cdot\nabla\chi}\,\dd^3X
+    &=-\frac{2 L_x A_0^2 B_0}{3m}\,d^5\mathcal I
+                         \int h^2P_g\,\dd y+O(d^6).
+\end{align}
+The sign is positive for $B_0=-2\sin^2(T_0/T_s)$ on the specified
+sine branch. The coefficient vanishes for $B_0=0$.
+Choose $d$ small at fixed receiver separation, then take
+$\epsilon$ sufficiently small. The discarded $O_d(\epsilon^4)$
+in the actual difference is controlled on that smooth short slab.
+No uniform amplitude limit as $d$ shrinks has been taken.
+The result is a spacelike dependence of a clock reading at an
+ordinary event. It does not construct a freely switchable signal
+after the initial data have been fixed.
+
+There is a related finite-duration test. On a plane-symmetric
+slice prescribe $\phi=0$, $n\phi=f(x)s_i(x/d)$ and use either a
+periodic train of disjoint equal smooth bumps or the same train
+with alternating signs. The common squared mean of the profiles
+is denoted by $E=\overline{s_i^2}$ and their means by $\mu_i$.
+Then $\mu_1\ne0$ and $\mu_2=0$. The initial metric, stress and lapse
+coincide. Take $f$ smooth, odd about the source center and supported
+in a proper band.
+
+In the averaged constraint let $q_*=\psi_*^4 I$,
+$a_0=3F_0^2/(4m^2)$, and $\kappa$ denote the common rod stiffness.
+Here
+\begin{align}
+ -8\psi_*''+(2a_0-f^2E/m)\psi_*^5-3\kappa\psi_*/m&=0,\\
+ [-\Delta_{q_*}+a_0+f^2(E+\mu_i^2)/(2m)]\bar N_i&=3/(2m).
+\end{align}
+The effective lapse $\bar N_i$ is a time-averaged comparison, not
+the common initial lapse. Splitting the scalar into the right and
+left characteristics gives the average $(E+\mu_i^2)/2$ of the squared
+normal speed: the two diagonal terms retain $E$ and the product
+of oppositely translated profiles retains the zero Fourier mode.
+Averaging over a proper time $s$ leaves a boundary error $O(d/s)$,
+and the slow metric change costs $O(s)$. On the exterior band the
+transverse acceleration takes the common initial value minus
+$B_0/(2mN)$ up to $O(s)$. Two integrations in proper time yield
+\[
+  \log \frac{R_{{\rm rod},1}(s)}{R_{{\rm rod},2}(s)}
+   =-\frac{B_0s^2}{4m}(\bar N_1^{-1}-\bar N_2^{-1})+O(s^3+ds).
+\]
+The maximum principle gives $\bar N_1<\bar N_2$. First fix a short
+nonzero duration within the geometric separation and then make
+$d$ small. The coefficient survives that order of limits. This is
+a second classical test with no extra measurement action.
+
+\subsection*{A radiation experiment with the same stress and different clock samples}
+
+A separate classical experiment uses gravitational waves alone
+to supply the radiation. It helps distinguish an energy
+calibration from a clock record even in the absence of an
+additional radiation field. We give the small-period argument
+on a homogeneous mean background. The two transverse tensor
+profiles in the cell can depend on all three coordinates.
+
+Use periods $2\pi$, a cell coordinate $y=x/\epsilon$ with
+$1/\epsilon$ integral, three winding rods of equal stiffness
+$\kappa$, and a positive regular branch. Write
+\[
+ W_0=3F^2/(4m^2),\quad
+ U=3[(FF')^2-F^2]/(4m),\quad K=-3FF'/(2m).
+\]
+Let $Q$ be the mean metric, $G_0=Q(0)$,
+$\mathcal V=\sqrt{\det Q}$, $M$ the mixed expansion with
+trace $K$, and $u=p/(\kappa\mathcal V)$ the normal rod velocity
+at fixed canonical momentum density $p$. For integer nonzero
+$\nu$ put $\omega_\nu(Q)=\sqrt{\nu^tQ^{-1}\nu}$.
+In the cell take the initial conformal metric
+$g=G_0+\epsilon H(y)$ and leading trace-free momentum
+$A(y)$ with mean $G_0(M_0-K_0I/3)$. Both varying profiles
+are transverse and trace-free at $G_0$. Write
+\[
+ C_\nu=A_\nu+i\omega_\nu(G_0)H_\nu/2,\qquad
+ \lambda_\nu=\nu/\omega_\nu(G_0),\qquad
+ \mu=\sum_{\nu\ne0}|C_\nu|_{G_0}^2\,\delta_{\lambda_\nu}.
+\]
+The independent complex tensors $C_\nu,C_{-\nu}$ give real
+$A,H$ by taking the sum and difference with the conjugate
+opposite mode. In the positive time-frequency convention the
+ray direction is $-Q^{-1}\lambda/z_\lambda$, where
+$z_\lambda=(\lambda^tQ^{-1}\lambda)^{1/2}$.
+The zero-mode constraints, with $E=\int\dd\mu$, are
+\begin{align*}
+ p&=-\frac{m\mathcal V_0}{2}\int\lambda\,\dd\mu,\qquad
+              G_0M_0=M_0^tG_0,\\
+ 2W_0(T_0)&=\tr[(M_0-K_0 I/3)^2]
+     +\frac{\kappa}{m}(\tr G_0^{-1}+|u_0|^2)+E .
+\end{align*}
+Here the unmarked norm of $u$ is in the rod target. Timelike
+rod observers also require $|u|_Q<1$.
+
+The momentum condition is important for directed waves.
+To see how it survives the exact constraint, use
+$q=\psi^4g$ and $k=K_0q/3+\psi^{-2}A_\epsilon$. The divergence
+equation for $A_\epsilon$ has the form
+\[
+ \epsilon^{-1}\partial_{y^j}
+ (\sqrt{\det g}\,g^{ja}A_{\epsilon,ai})
+ -\tfrac12\sqrt{\det g}\,A_\epsilon^{ab}\partial_{y^i}H_{ab}
+ =p_i/m .
+\]
+Project $A+t^i\partial_iH+\epsilon\mathcal L_{G_0}W$ onto
+the $g$-trace-free part, with $\mathcal L$ the trace-free
+symmetric gradient. The centered equation is invertible for
+mean-zero $W$ by the symbol of
+$\Delta W+\nabla\operatorname{div} W/3$. The remaining
+linearization in $t$ is proportional to the Gram matrix of
+$\partial_i H$ and is inverted only off its kernel.
+The displayed momentum balance cancels the zeroth-order
+residual there. Thus $t=O(\epsilon)$ and $W$ is bounded in
+fixed smooth cell norms. The scalar equation has principal
+term $-8\epsilon^{-2}\Delta_g\psi$. The linear curvature term
+of order $\epsilon^{-1}$ vanishes by transversality, and the
+leading mean curvature of $g$ is
+$-\overline{|\partial_y H|^2}/4$. The second zero-mode
+condition fixes the positive constant root at one. Inverting
+the centered Laplacian and the positive mean derivative
+gives the small-period conformal solution.
+
+Set $h_\lambda=\mathcal V_0 z_\lambda/\mathcal V$,
+$P_\lambda=Q^{-1}\lambda\lambda^t/z_\lambda^2$. On compact
+regular intervals the leading mean system in normal proper
+time $s$ is
+\begin{align*}
+ \dot Q&=2QM,\\
+ \dot M&=-KM+\frac{\kappa}{m}Q^{-1}
+       +\frac{U-B\dot T/2}{m}I
+       +\frac12\int h_\lambda P_\lambda\,\dd\mu,\\
+ \dot T&=\frac{2m}3\left(W_0+\tr[(M-KI/3)^2]
+            +\frac{\kappa}{m}|u|^2+\frac12\int h_\lambda\dd\mu\right).
+\end{align*}
+This reduction uses uniform smooth cell estimates for each
+fixed profile. In the transported transverse frame the squared
+amplitude redshifts by $h_\lambda$. Opposite Fourier modes
+survive the spatial average, and the kinetic and gradient
+energies add to the displayed massless stress. For the
+quadratic oscillatory terms, a noncollinear pair of lattice
+vectors has cross-product norm at least one before the
+bounded frame change. Rationalizing the frequency difference
+bounds its inverse by $C(1+|\nu|+|\nu'|)^3$. Integration by
+parts then suppresses nonresonant terms on smooth profiles.
+For collinear waves the resonant transverse trace-free
+projection of the symmetrized product vanishes, since in two
+transverse dimensions that product is pure trace. This
+calculation depends on propagation of the cell bounds and on
+the homogeneous mean. A sequence approximating a continuous
+angular measure must take the period sufficiently small for
+each successive smooth profile.
+
+There is one phase that the mean stress omits. In a standing
+pair it is the complex bilinear product $C_\nu:C_{-\nu}$.
+Consider an isotropic mean $Q=a^2 I$ with vanishing net
+momentum, using an exactly degenerate Fourier shell closed
+under signed permutations. Choose two equal-power symmetry
+orbits with trivial stabilizers, real unit polarizations
+transported by the symmetries and equal polarizations at
+opposite points. Multiply each tensor on one orbit by
+$e^{i(\pi/4+\alpha)}$ and on the other by
+$e^{i(\pi/4-\alpha)}$. All directional polarization density
+matrices are unchanged. Yet
+\[
+      \sum_\nu C_\nu:C_{-\nu}=iE\xi,\qquad
+                        \xi=\cos(2\alpha).
+\]
+The symmetry keeps the true mean metric isotropic, so every
+member has the same rapid phase $\theta$ with
+$\dot\theta=R/(\epsilon a_\epsilon)$ for shell radius $R$.
+With $h=(a_0/a)^4$, $v=2m(W_0+hE/2)/3$,
+$D=mhE\xi/3$ and $\mathcal S=3\kappa/a^2+4U-3Bv$, the
+kinetic part of the clock equation and the trace equation give
+\[
+ \dot T_\epsilon=v-D\sin(2\theta)+o(1),\qquad
+ m\,{}^{(4)}R_\epsilon=\mathcal S+3BD\sin(2\theta)+o(1).
+\]
+In a proper-time average the sine has zero mean and mean square
+$1/2$. In an average per physical tick the weight is
+$1-(D/v)\sin(2\theta)$. Thus the respective local weak means
+of $m\,{}^{(4)}R$ differ by
+\begin{equation}\label{new:cones:sky}
+ \langle m\,{}^{(4)}R\rangle_T-
+ \langle m\,{}^{(4)}R\rangle_s
+              =-\frac{3BD^2}{2v}=-\frac{m^2Bh^2E^2\xi^2}{6v}.
+\end{equation}
+The sign is positive for the interior of the sine branch with
+nonzero overlap. This difference vanishes at $B=0$.
+The radiation powers and the mean scale factor do not
+determine the phase-weighted curvature. This result uses
+exact directional degeneracy. A change in the constant shear
+which splits the frequencies need not leave the signal intact.
+
+\clearpage
+\section{A support test for bounded quantum readings}
+\label{new:point}
+
+Section~\ref{new:cones} tested solutions of classical constraints.
+There is a separate quantum obstruction that needs no beam data and
+makes no assumption about spatial dispersion. It is relevant to
+the point variables of Section~\ref{sec:jointfields}. We state the
+operator assumptions because ordinary local fields need not satisfy
+them.
+
+Shift the time generator so that $H(t)\ge1$ near a regular slice.
+Assume a common form domain $\mathcal Q$, locally Lipschitz forms
+in its norm and a strongly continuous unitary propagator $U(t)$
+from time zero, bounded locally on $\mathcal Q$ and solving the
+weak equation there. Write $Q=H(0)^{1/2}$. If $D$ is bounded and
+self-adjoint, then
+\begin{equation}\label{new:point:test}
+ \liminf_{T\downarrow0}\frac1{T^2}\int_0^T (1-t/T)^2
+               \|[U(t)^*D U(t),D]\|\,\dd t=0
+ \quad\Longrightarrow\quad [D,(H(0)+1)^{-1}]=0 .
+\end{equation}
+No invariance of an unbounded domain by $D$ is assumed.
+
+\subsection*{The weighted frozen comparison}
+In forms $H(t)=Q(1+B(t))Q$ with $B(0)=0$ and
+$\|B(t)-B(s)\|\le L|t-s|$. Put $U_0(t)=\exp(-itH(0))$ and
+$w(u)=(1-u)^2$. The weak equation integrated against the initial
+vector gives $\|(U(t)-1)g\|\le C\sqrt t\|Qg\|$. Unitarity gives
+the same estimate for $U(t)^*$, so
+$\|Q^{-1}(U(t)-1)\|\le C\sqrt t$. On $\mathcal Q$,
+\[
+ X(t)f=\int_0^t QU(s)f\,\dd s
+      =iQ^{-1}(U(t)-1)f-\int_0^t B(s)\,\dd X(s)f.
+\]
+Integration by parts bounds the final term by
+$2Lt\sup_{s\le t}\|X(s)f\|$. Thus $\|X(t)\|\le C\sqrt t$ by
+density, and directly $\|X(t)f\|\le Ct\|Qf\|$ on $\mathcal Q$.
+
+Consider
+\[
+ F_T(r)=\int_0^{T-r} w((r+z)/T)e^{-izH(0)}Q\,\dd z .
+\]
+The scalar bound at energy $E$ is $C\sqrt E\min(T,1/E)$ by one
+integration by parts. Applying the same estimate to $w'/T$ gives
+$\|F_T\|\le C\sqrt T$ and Lipschitz constant $C/\sqrt T$.
+The weak Duhamel formula, first against form tests, gives
+\[
+ \int_0^T w(t/T)(U(t)-U_0(t))\,\dd t
+         =-i\int_0^T F_T(r)B(r)\,\dd X(r).
+\]
+The integrand coefficient vanishes at both ends and has variation
+$O(T^{3/2})$. The integral has norm $O(T^2)$ and on $f\in\mathcal Q$
+costs $O(T^{5/2}\|Qf\|)$. Dividing by $T^2$ therefore gives strong
+convergence to zero on the full space.
+
+\subsection*{How the lower spectral bound enters}
+Take $f\in D(H(0))$, with the inner product linear in its second
+entry. The commutator controls twice the imaginary part of
+$\langle D U(t)f,U(t) Df\rangle$. In the first factor replace
+$U(t)f$ by $f$ and a remainder. The term with $f$, after weighted
+integration and division by $T^2$, is
+\[
+ -\int T^{-1}j(TE)\,\dd\mu_{Df}(E)+o(1),\qquad
+ j(y)=\int_0^1 w(u)\sin(uy)\,\dd u
+     =\frac1y-\frac{2(1-\cos y)}{y^3}\ge0 .
+\]
+The remainder tends to
+$\operatorname{Re}\langle H(0)f,D^2 f\rangle/12$.
+Indeed the norm of $(U(t)-1)f$ is $O_f(t)$, using the frozen
+evolution and the overlap estimate
+$\|(U(t)-U_0(t))f\|^2\le C t^2\|Qf\|^2$ from the form difference.
+The difference quotient converges weakly to $-iH(0)f$ by the weak
+equation and uniform form bound.
+
+Since $j(y)/y\to1/12$, Fatou's lemma on the subsequence in
+(\ref{new:point:test}) puts $Df$ in $\mathcal Q$ and yields
+$\|QDf\|^2\le\operatorname{Re}\langle H(0)f,D^2f\rangle$.
+Apply this to the cosine and sine of $\theta D$. Their commutators
+satisfy the same hypothesis by two uses of the integral formula
+for exponentials. For $W=e^{i\theta D}$ the sum gives
+\[
+               \|QWf\|^2+\|QW^*f\|^2\le2\|Qf\|^2 .
+\]
+Approximation extends this to $\mathcal Q$. Thus the sequence
+$\|QW^j f\|^2$ is nonnegative and concave on all integers.
+Any nonzero slope would eventually give a negative term in one
+direction. All slopes vanish, so $W$ preserves the form and
+commutes with the resolvent. Varying $\theta$ proves the claim.
+
+\subsection*{Why changing a frequency cannot cure this obstruction}
+Let $Y(x)$ be uniformly bounded point readings integrated with
+ordinary material volume. Suppose their commutators between two
+times vanish for separations exceeding a deterministic $R(t)$.
+For a bounded integrable test $g$, $D=\int gY$, integration over
+pairs gives
+\[
+   \|[U(t)^*D U(t),D]\|\le
+      C\|Y\|_\infty^2\|g\|_1\|g\|_\infty R(t)^3 .
+\]
+Even $R(t)^3=o(t)$ forces conservation if the assumptions hold
+on every regular slice. For the original massive scalar, write
+$\phi=\phi_\perp+c z$ with $z$ its independent standard Gaussian
+constant mode and $c\ne0$. Its paid derivative and the positive
+root give $H(0)\ge c_1(1+\partial_z^*\partial_z)^{1/2}$ in forms.
+For $Y=\Phi_*\sin(\phi/\Phi_*)$ and a nonnegative nonzero test,
+$D$ is sinusoidal in $z$, with nonzero amplitude on a set of
+positive probability in the remaining variables.
+
+On that set $e^{i\theta D}1$ tends weakly to zero in the constant
+coordinate as $|\theta|\to\infty$, by a change of variables on
+monotone arcs followed by Fourier decay. The probability above any
+fixed Hermite level in that coordinate consequently has a positive
+limiting lower bound. The energy cannot remain bounded. This
+contradicts conservation for the nontrivial reading.
+
+This argument uses a deterministic material distance and an
+ordinary integral of bounded point operators. It does not apply
+to a distribution-valued field just because some of its smeared
+functions are bounded, or to a fluctuating causal region without
+a uniform radius bound. The angular and radial comparison laws of
+Ref.~\cite{newclock} are open-channel experiments. Access to
+a retarded algebra in those laws does not imply the support
+property disproved here.
+
+\subsection*{How singular would a causal limit have to be?}
+
+There is a quantitative reason to consider distributions here.
+Let $A_j(m)$ be a sequence of self-adjoint readings linear in a
+smooth real spatial profile $m$, with initial unit vectors $f_j$
+and evolutions $U_j$. Define the measured response
+\[
+ C_j(t;m,n)=-2\operatorname{Im}
+ \langle A_j(n)U_j(t)f_j,U_j(t)A_j(m)f_j\rangle .
+\]
+Only the two indicated vectors are required. Assume convergence
+on fixed profiles at fixed small times. Suppose the limit
+vanishes for supports separated by more than $vt$, yet
+$C(t;m,m)=ct+o(t)$ for one $m$ with $c\ne0$.
+
+In fixed units put $t=r$. Partition $m=\sum m_i$ into smooth
+pieces on cells of diameter $O(r)$ with bounded overlap and
+bounded neighbor count at distance $vr$. Define a spatial mean
+of the variances of the normalized cells by
+\[
+ W_j(t,r)=r^3\sum_i
+        \operatorname{Var}_{U_j(t)f_j} A_j(r^{-3}m_i).
+\]
+Take the limit in $j$ first at fixed $r$. All distant pairs
+drop out of the response. Subtracting the two real means does
+not change the imaginary part of a remaining term. Thus its
+magnitude is bounded by twice the product of the two standard
+deviations. Summing over the neighbor graph gives
+\[
+ |C(r;m,m)|\le C_0 r^3\liminf_j
+                  \sqrt{W_j(0,r)W_j(r,r)} .
+\]
+The latter lower limit of the geometric mean must therefore
+grow at least as $c_* r^{-2}$. For stationary statistics this
+already constrains the initial variance. The argument works
+across distinct cutoff Hilbert spaces. It is a necessary
+fluctuation cost for a specified response and a deterministic
+cone. Neither a causal limit nor a signaling experiment at
+infinity follows from the estimate.
+
+\clearpage
+\section{How visibility changes the cost of the same scalar decision}
+\label{new:sensor}
+
+Consider the massive conditional scalar on the positive-width
+joint representation of Section~\ref{sec:jointfields}, with flat
+logarithmic shape inertia, three material currents and fixed
+$\hbar>0$ at a regular slice. On the unit torus read
+\[
+  Y=\Phi_*\sin(\phi/\Phi_*),\quad
+  U=\int e^{-2\pi i x_1}Y(x)\dd x,\qquad
+  \theta=\arg U/(2\pi)\pmod 1 .
+\]
+A visible signal and an arbitrarily faint one define two different
+experiments. Let $\tau(|U|^2)$ be smooth, zero for $|U|\le a$,
+equal to $\pi/2$ for $|U|\ge b>a$, with the latter region of
+positive probability. Set $\chi=\sin\tau$. The specified yes
+probability is
+\begin{equation}
+     p=\tfrac12(1-\chi^2)+
+                      \chi^2{\bf1}_{0<\theta<1/2}.
+\end{equation}
+In the other experiment take the sign of $\operatorname{Im}U$ at
+every nonzero amplitude, regardless of visibility.
+
+Require a normal instrument which, on discarding the outcome, preserves
+all equal-time configuration probabilities. Charge the outgoing
+moment of physical volume $V$ averaged over all outcomes, including
+unobserved disturbances. For a local $V$ use moment order
+$0<m\le2$. For the total or a nonzero positive finite average use
+$0<m\le1$. The unknown input has a bound on that moment with slack
+above the reference. Arbitrary reference entanglement is allowed.
+In this comparison the visible rule has an exact implementation
+preserving the specified moment domain precisely for $m<1$.
+At $m=1$ the minimum uniform outgoing mean volume at bit error
+$\epsilon$ is of order $(1+|\log\epsilon|)^2$. This order is
+the same for joint configuration and bit accuracy and for accuracy
+of the bit alone.
+
+\subsection*{Where the two logarithms come from}
+A constant material translation rotates the phase of the first
+harmonic. On a visible patch the physical derivative controls
+the circle Sobolev norm of order $\alpha=m/2$. Conversely a
+smooth localization in the other variables times a function of
+$\theta$ has graph norm bounded by its angular Sobolev norm.
+Differentiate using the paid uniform rod translation and the
+bounded derivative of the angle away from zero, then interpolate.
+The reverse estimate fails uniformly as $U\to0$.
+
+Choose smooth complementary amplitudes $\sin F_r,\cos F_r$
+which agree with the half-circle indicators outside intervals
+of radius $r$ around the jumps, with slopes $O(1/r)$. Four
+Kraus amplitudes are
+\[
+     \chi\sin F_r,\quad\chi\cos F_r,\quad
+                \cos\tau/\sqrt2,\quad\cos\tau/\sqrt2 .
+\]
+Their squared norm is one. The first and third give yes.
+The fractional derivative across a jump costs a local weight
+proportional to distance raised to $-2\alpha$. The subcritical
+Hardy bound gives an exact multiplier for $\alpha<1/2$, whereas
+the reference already has infinite cost at and above $1/2$.
+At the critical order the smoothed weight is bounded by
+$C/(r+\text{distance})$. The mass on an interval of length $u$
+in an $H^{1/2}$ unit ball is at most $Cu(1+|\log u|)$ by
+splitting the Fourier series at $1/u$. Summing on dyadic shells
+costs $O((1+|\log r|)^2)$. Taking $r$ of order $\epsilon^2$
+suffices for the upper estimate.
+
+For necessity, preservation of the entire commutative probability
+algebra forces a dilation to act fiberwise, by equality in the
+Schwarz inequality on its projections. Write $a(\omega)$ for its
+unit-vector amplitudes. A difference of yes probabilities costs
+at least half that difference in vector distance. On opposite
+intervals of size $r_j=2^{-j}$ beside a jump at distances
+comparable with $r_j$, the vector values across the two sides
+are separated in mean square down to $r_j\gtrsim\epsilon$
+at $\alpha=1/2$. For the bit-only criterion use the polarized
+quadratic-form error against the constant and smooth translates
+of a fixed bump at scale $r_j$. Their critical norms are bounded
+uniformly, so the error of each normalized average is
+$O(\epsilon/r_j)$. This uses slack in the input bound to test
+mixtures with the reference.
+
+Superpose $J$ such bumps centered on the jump, each with
+coefficient $J^{-1/2}$ and equal to one on its inner interval
+before normalization. Cross terms of the critical squared norm
+are bounded by $C2^{-|j-k|/2}/J$ by the first-derivative and
+$L^2$ bounds. The input cost is bounded. At shell $j$ the input
+amplitude grows as $j/\sqrt J$. The output seminorm therefore
+costs at least $c\sum_{j\le J}j^2/J\asymp J^2$.
+Choose $J\asymp1+|\log\epsilon|$.
+
+\subsection*{Resolving every weak signal}
+For an exact sign without visibility threshold, one pure input
+of finite \emph{second} volume moment forces every positive outgoing
+moment to diverge. This is an existence result for a particularly
+strained input. We specify the estimates used to obtain it because
+the quantifier cannot be replaced by a statement about all states.
+
+Translate the Gaussian shape by $R(3ee^t-I)$, with
+$e=(0,-\sin(2\pi nx),\cos(2\pi nx))$, $n$ sufficiently large
+and fixed. Let $w_R$ be the positive square root of the translated
+density relative to the original law. Its first graph norm is
+$O(1+R)$ by differentiating the Gaussian translation.
+The nontrivial analytic input in this construction is the
+transverse spectral estimate on sets of bounded residual shape
+norm. After removing the scalar mean $q_0$ the physical scalar
+derivative has squared gap at least $c e^{2R}$. For conditional
+expectation $\Pi$ given shape and $q_0$, functional calculus and
+the graph comparison imply, on these sets,
+\[
+        \int_{\rm good}\|(1-\Pi)u\|^2\dd\mu
+             \le C_m e^{-mR}\|V^{m/2}u\|^2,\qquad 0<m\le1.
+\]
+The constants depend on the fixed bound on the residual shape.
+One cannot make this deduction for a constant strain axis with
+an unpenalized direction. Under the translated law the sign
+of the weak signal tends to that of the mean-zero Gaussian
+harmonic multiplied by $\cos(q_0/\Phi_*)$. Its conditional
+variance approaches $1/4$ in mean. For the input
+$w\propto\sum_{k\ge2} k^{-3} w_k$ the second volume moment is
+finite by the first graph estimate. Yet the dilation amplitude
+times $w$ has a conditional variance contribution at least
+$c k^{-6}$ on the good set for each large $k$: use
+$w\ge c k^{-3}w_k$, the fact that the weights depend on shape
+alone, and two independent conditional samples. The last display
+forces an arbitrarily large output cost for every $m>0$.
+
+The two tests require different treatment of small signals.
+For example, an additional input bound on
+$J^q$, $J=1+\|h\|_\infty+\log(1+[h]_{C^{1/3}})$,
+$q\ge\max(1,m)$, gives a quantitative comparison. At outgoing
+budget $L$ the orders of the minimax errors for the unthresholded
+sign under the same graph estimates are
+\[
+   e_{\rm joint}\asymp(\log L)^{-q},
+       \qquad e_{\rm bit}\asymp L^{-1/2}(\log L)^{-q}.
+\]
+
+Here the first error compares the law of the configuration and
+the bit. The second compares just the bit, possibly correlated
+with a reference. Both input bounds must have slack. The moment
+ranges are $0<m\le2$ locally and $0<m\le1$ for the total or
+a nonzero positive finite average, with the corresponding
+graph estimates. To see the separation of scales, give the
+translated state weight $\eta\asymp R^{-q}$ at
+$mR=\log L+q\log\log L+O(1)$. Even spending the available
+budget on this component leaves an order-one conditional
+classification error there, by the transverse estimate.
+To see that error in a marginal one must vary the incoming
+conditional distribution. A centered, sign-correlated
+fluctuation of amplitude $(\eta e^{mR})^{-1/2}$ still costs
+bounded incoming moment. Its two signs change the marginal
+test by order $\eta L^{-1/2}$. Matching these lower bounds
+requires the smooth conditional approximation estimates for
+this scalar, including control of small amplitudes. The rates
+are conditional on those estimates. The thermal appearance of
+a one-bit marginal therefore gives very little information
+about the cost of preserving its correlation with geometry.
+
+\subsection*{Measuring elapsed time with the same matter field}
+
+The measurement of a discontinuous sign can be costly. Can a
+continuous function of the same scalar measure an elapsed
+interval without first estimating the state? In any nonempty
+material open set one can design a bounded scalar reading $S$
+for which the principal speed is constant. This is a
+short-interval result at a regular time of the original
+positive-width theory. The measuring operation matters.
+
+Write $X$ for the full physical derivative row, with inertias
+included and the clock coefficient $b$ removed. Put
+$\Gamma_x(S)=\|\sqrt{K_x}XS\|^2$ pointwise in configuration.
+For a reading of the scalar alone this is the sum of the
+ordinary scalar derivative squared with coefficient $c_\phi$
+and the three advective derivatives squared with coefficient
+$\gamma_R$, sampled by $K_x$. The target is
+\begin{equation}\label{new:sensor:speed}
+      \int\sqrt{\Gamma_x(S)}\,\dd x=1,\qquad
+            0<c\le\Gamma_x(S)\le C .
+\end{equation}
+Simply averaging the folded field $q=\Phi_*\arcsin(Y/\Phi_*)$
+leaves a configuration-dependent advective cost. We describe
+the calibration that removes it.
+
+Take $z_X=z_0+\ell X$ in a small aperture, using $X$ only in
+this construction as a rescaled spatial coordinate. On the
+rescaled cube $[-3,3]^3$ let $Q_0(X)=q(z_X)$ and choose a real
+unit $L^2$ test $f$ supported in the open unit ball. For a
+smooth momentum $P$ supported inside the cube set
+\begin{align*}
+ \eta_a(y)&=-\sqrt{\gamma_R}\int Q(X)
+       \operatorname{div}_X[P(X)\zeta_{y,a}(z_X)]\,\dd X,\\
+ U_x&=c_\phi\int K_x(z_X)P(X)^2\dd X
+                   +\ell\int K_x(y)|\eta(y)|^2\dd y,\qquad
+ \mathfrak h=\int\sqrt{U_x}\,\dd x .
+\end{align*}
+Here $\zeta$ are the smooth rod displacement samplers.
+The dual kernel in the original coordinates scales as
+$\ell^{-3/2}P$, so its pairing with the advected field scales
+as $\sqrt\ell\,\eta$. Both contributions are retained.
+
+Use the auxiliary characteristic equations
+$Q_u=d\,\mathfrak h_P$, $P_u=-d\,\mathfrak h_Q$ for $0\le u\le1$,
+with $Q(0)=Q_0$, $P(1)=f$. Choose $d$ by
+$\langle f,Q(1)\rangle=0$ and set $S=-\ell^{3/2}d$.
+These equations construct a function on one slice. At $\ell=0$
+the endpoint is $\langle f,Q_0\rangle+d h_0$, where
+$h_0=\sqrt{c_\phi}\int\sqrt{K_x(z_0)}\,\dd x>0$.
+The fold bounds $\|Q_0\|_2$ uniformly, so it suffices to solve
+on a fixed bounded interval of $d$.
+
+Here are the estimates behind continuation to a small fixed
+$\ell$. Iterate the coefficients
+$\alpha(y)=\int K_x(y)U_x^{-1/2}\dd x$ and
+$w_a(y)=\sqrt\ell\,\alpha(y)\eta_a(y)$.
+For given coefficients the characteristics are backward density
+transport of $P$ and forward scalar transport of $Q$ with
+source $dc_\phi\alpha(z_X)P$. Their common advection term uses
+the vector field
+$d\sqrt{\ell\gamma_R}\sum_a\int w_a(y)\zeta_{y,a}(z_X)\dd y$.
+Bound $\alpha$ in the uniform norm and $w$ in the uniform-in-$u$
+spatial $L^2$ norm. The transported test differs from $f$ by
+$O(\sqrt\ell)$ in each fixed smooth norm, and its difference
+between trials is $O(\sqrt\ell\,\|\Delta w\|)$. Pair the
+transported $Q$ against the adjoint transport of each smooth
+test in $\eta$, so no derivative of $Q_0$ is required. This
+bounds $\eta$ and makes its difference at most
+$C(\|\Delta\alpha\|+\|\Delta w\|)$. The new $\alpha,w$
+then have contraction factor $O(\sqrt\ell)$ because $U_x$
+has a positive floor. The maps and these estimates extend to
+derivatives with respect to the tested input by the same
+smooth flows.
+
+Homogeneity in $P$ gives the endpoint differential
+$\langle P(0),\delta Q_0\rangle+\mathfrak h\,\delta d$.
+The coefficient $\mathfrak h=h_0+O(\ell)$ stays positive.
+Thus the root exists uniquely in the chosen interval, and
+the derivative of $S$ with respect to $q$ is
+$p_q(z_X)=\ell^{-3/2}P(0,X)/\mathfrak h$. The scalar derivative
+multiplies this by $\operatorname{sgn}\cos(\phi/\Phi_*)$.
+The displacement derivative is $-\int q\operatorname{div}
+(p_q\zeta)$. To pass to the physical domain, smooth the fold
+by replacing $Y$ by $(1-\nu)Y$ inside the arcsine, approximate
+the spatial input by cut-off Fourier projections and let
+$\nu\downarrow0$ last. The ordinary fold slopes are bounded by
+one. The exceptional turning values have zero measure under
+the conditional Gaussian. Smooth transported kernels converge
+with one spatial derivative, which suffices for the advective
+term. Graph closure gives the product rule and
+$\Gamma_x(S)=U_x/\mathfrak h^2$ at $u=0$. This proves
+(\ref{new:sensor:speed}) for the original samplers. Their tails
+can extend well outside the measured region.
+
+Let $\rho$ be the action unit. Measure twice with real
+normalized smooth rapidly decreasing amplitudes $m,n$ and
+resolution $\delta$. The first multiplication operator for
+outcome $c$ is $\delta^{-1/2}m((S-c)/\delta)$, and the second
+uses $n$ and outcome $d$. Wait $\Delta T=\rho\delta s$.
+For each fixed normal input the scaled difference
+$x=(d-c)/\delta$ has limiting density
+\begin{equation}\label{new:sensor:time}
+ p_s(x)=\int |n(y-x)|^2\,
+       |(e^{-is|D_y|/\sqrt b}m)(y)|^2\dd y,\qquad D_y=-i\partial_y .
+\end{equation}
+For clarity, the dynamical step used here is the strong limit
+\[
+ e^{-ipS/\delta}U(T+\rho\delta s,T)e^{ipS/\delta}
+                   \longrightarrow e^{-is|p|/\sqrt b}I .
+\]
+In the volume comparison of (\ref{eq:continuousroot}) the
+leading row after conjugation and rescaling is
+$\delta X+ip\,XS$. The remaining work in $bV_x^2$ is bounded
+in forms by $C(1+X^*X)^{2/3}$ up to the constant floor.
+It therefore costs $O_p(\delta^{2/3})$ in the rescaled form
+norm. On a fixed graph vector the term with $\delta X$ on
+the vector tends to zero. For a derivative on the test side,
+approximate the fixed row by vectors in the adjoint domain,
+then use the scaled dual bound. This gives strong resolvent
+convergence of the shifted $\delta^2 V_x^2$ to
+$p^2\Gamma_x(S)/b$ as well as convergence of its form value.
+Truncating the spectral first moment gives convergence of the
+square roots on graph vectors. Integrate in $x$ and use
+(\ref{new:sensor:speed}). Regular form comparison on the
+shrinking interval permits freezing $b$ in this limit.
+Fourier transformation of $y=(S-c)/\delta$ now yields
+(\ref{new:sensor:time}) in total variation by the isometry
+of the two operations. For centered real profiles the limiting
+variance is the sum of the profile variances and $s^2/b$.
+One may truncate the squared difference, take the limit and
+then remove the truncation. This order avoids a uniform
+moment assumption on unknown inputs.
+
+\subsection*{Can the intermediate clock error be independent?}
+
+Use three positive Gaussian amplitudes with dimensionless
+widths $a_0=a_1=1$, $a_2=1/32$, proportional to
+$\exp[-(S-c_j)^2/(2a_j^2\delta^2)]$. Put
+$X'=(c_1-c_0)/\delta$, $Y'=(c_2-c_1)/\delta$ and
+\[
+ C(q,r)=e^{(q-r)^2/4}\mathbb E\cos(qX'+rY'),\qquad
+ D(q,r)=\tfrac12[C(q,-r)-C(q,r)] .
+\]
+Suppose the three outputs had the form
+$(A_0,A_1+\delta Z,A_2)$ for any joint variables $A_j$ and
+independent $Z\sim N(0,1/2)$. The exponential removes precisely
+this noise. Writing $U,V$ for the two scaled differences of
+the $A_j$ gives
+\[
+ |D(q,r)-D(q,2r)/2|
+   =|\mathbb E\sin(qU)\sin(rV)(1-\cos(rV))|
+   \le1-C(0,r) .
+\]
+
+The experiment violates this inequality in the same limit.
+Write $R_j=s_j/\sqrt b$ and $d_q(p)=|p+q/2|-|p-q/2|$.
+For independent $P_0,P_1\sim N(0,1/2)$ the limiting statistic is
+\[
+ C(q,r)=e^{-(q^2+a_2^2r^2)/4}
+  \mathbb E\cos\big[R_1d_q(P_0)+R_2d_r(P_0+P_1)\big].
+\]
+Indeed the first two propagated amplitudes acquire the phases
+$-R_1|k_0|$ and $-R_2|k_0+k_1|$ in Fourier coordinates.
+Integration over the readings displaces the three bra momenta
+by $(q,r-q,-r)$. Completing their Gaussian squares gives the
+midpoint variables above. The Gaussian variables in this
+formula are momenta.
+
+Take $q=1/4$, $r=1$, $R_1=2\pi$, $R_2=\beta=1/16$.
+Condition on $P_0+P_1=y$. For $y>0$ the conditional mean of
+$\sin(2\pi d_q(P_0))$ is nonnegative. For $0<y<1$ it is at
+least $2\varphi(q)(y-y^3/6)$, where $\varphi$ is the standard
+normal density. This follows by retaining $|P_0|\ge q/2$ and
+integrating the difference of the conditional densities of
+opposite signs. Also
+$\sin(\beta d_1(y))-\sin(\beta d_2(y))/2$ is at least
+$\beta\cos\beta\min(y,1-y)$ on this interval and nonnegative
+above it. The attenuation of the subtracted term is stronger.
+Using $\varphi(y)\ge\varphi(0)(1-y^2/2)$ and
+$1-C(0,1)\le a_2^2/4+\beta^2/2$ gives
+\[
+ D(q,1)-D(q,2)/2-1+C(0,1)
+ \ \ge\ \frac{3\cos(1/16)}{256\pi}e^{-193/4096}
+                  -\frac9{4096}>\frac1{800}.
+\]
+The five cosine averages use the same three readings without
+postselection. This rules out the calibrated independent
+middle error. It allows a subsequent disturbance correlated
+with that error. No uniform finite resolution for all
+normal inputs was assumed.
+
+\clearpage
+\section{Choosing a volume branch and reading its endpoints}
+\label{new:clock}
+
+Return to the conditional scalar law of (\ref{eq:readkinetic})
+and (\ref{eq:continuousroot}), with its five shape components,
+three dynamical rods, positive kinetic floor and fixed positive
+spatial widths. This appendix uses the original logarithmic
+shape inertia. No free center or external radiation port is
+part of the following endpoint argument. We use $\hbar=1$.
+
+\subsection*{Selection in form order}
+Write $A\ge1$ for the reference kinetic operator and $Z_x$ for
+the solution comparable to $A^{2/3}$. Suppose another measurable
+positive solution $Z'_x$ uses the same exact form sums with densely
+defined sources. Extend the values of its closed forms by infinity
+outside their domains. For a geometric mean of order $0<r<1$ use
+\begin{equation}
+ (P\#_r Q)[v]=\frac{\sin\pi r}{\pi}\int_0^1
+ t^{r-1}(1-t)^{-r}
+ \inf_{a+c=v}\left(\frac{P[a]}{1-t}+\frac{Q[c]}{t}\right)\dd t .
+\end{equation}
+Normalization by $P$ in the bounded comparable case recovers
+the ordinary power by spectral calculus. The displayed formula
+makes order preservation visible even for unequal domains.
+Since the source of $Z'$ dominates $cA$, the increasing inverse
+$g_b$ gives a lower barrier $c' A^{2/3}$ below $Z'$. Start the
+original fixed-point iteration at a sufficiently small such barrier.
+Every iterate remains below $Z'$. Convergence on the comparable
+class and the inclusion of the primed domains in $D(A^{1/3})$ give
+\[
+     Z'_x\succeq Z_x,\qquad (Z'_x)^{3/4}\succeq Z_x^{3/4},
+                   \qquad H'\succeq H .
+\]
+Consequently a single faithful normal density matrix $\rho$ and a
+single $\Lambda>0$ suffice to select the least total volume by
+minimizing $\Tr\rho H(\Lambda+H)^{-1}$.
+
+Indeed equality implies equality of the bounded resolvents by
+faithfulness. Then equality of the ordered integrands on a countable
+form core, and closure using the common lower bound, give equality
+of the local forms almost everywhere. No irreducibility is used
+for a faithful preparation. The same argument would fail for a
+state orthogonal to the sector on which the candidates differ.
+For $b_2\ge b_1>0$, scaling the positive source and using the
+two powers in the inverse gives
+\[
+ (b_1/b_2)^2 Z_x(b_1)\preceq Z_x(b_2)\preceq Z_x(b_1).
+\]
+The scaled lower and upper barriers and contraction give a unique
+continuation \emph{within the chosen order class}. Finite mutual
+form ratios are required uniformly in the receiving center at
+each pair of regular times. Allowing arbitrary changes of domain
+would not be justified by this continuation.
+
+\subsection*{A physical inner product for a weighted history}
+An auxiliary history can use the response to a stationary mass
+as its weight. Let $N_f(T)=\partial_\mu H_T(\mu f)|_{0^+}$
+with a normalized nonnegative stationary profile in the regular
+comparison, and take the positive slow solution bounded away
+from zero. The first variation of the root gives the form bounds
+\[
+          c b^{-1}I\preceq N_f\preceq C_f\sqrt b\,H_T .
+\]
+For this construction take the common form estimates and local
+time differentiability for both forms, $b$ bounded above and
+positive within $I$, and $\int\dd T/b(T)$ infinite toward each
+end. Use the completion of compact smooth form-domain histories
+in $\int N_f(T)[v(T)]\dd T$. The weak constraint $C$ and source
+injection $J$ are defined by
+\begin{align}
+ \langle w,Cv\rangle_N&=\int_I
+    \big(\langle w,i v'\rangle-H_T[w,v]\big)\dd T,\\
+ \langle w,Jf_1\rangle_N&=\int_I\langle w,f_1\rangle\dd T .
+\end{align}
+This specifies the order without differentiating $N_f^{1/2}$.
+Use test histories on which the first pairing is continuous in
+the second history norm.
+
+A deficiency history at $+i$ has nondecreasing squared norm and
+one at $-i$ has nonincreasing squared norm. For the weak equation,
+one first regularizes the history on a compact subinterval by
+resolvents of the coercive pencil $H_T+zN_f$, for $z=\pm i$.
+The real part controls the original form. The derivative of the
+regularizing resolvent tends strongly to zero there by the resolvent
+identity and the bounded form derivative, first on the common
+form space and then in the Hilbert norm by uniform boundedness.
+In the norm derivative the surviving term is
+$2\operatorname{Im}z\,N_f[g]$ in the sense of the corresponding
+one-sided distributional inequality. Integrability in
+$\dd T/b(T)$ then kills either deficiency vector at its respective
+end. This is the reason the two infinite weighted lengths matter.
+
+For small real $\alpha$ let $U_\alpha(T,T_0)$ be generated by
+$H_T+\alpha N_f$. The spectral density near zero is
+\begin{align}
+ \mathcal P_\alpha f_1 &=\int_I U_\alpha(T,T_0)^* f_1(T)\dd T,\\
+ \langle Jf_2,E_C(\dd\alpha)Jf_1\rangle_N
+    &=\frac{\dd\alpha}{2\pi}
+                 \langle\mathcal P_\alpha f_2,\mathcal P_\alpha f_1\rangle .
+\end{align}
+This follows by subtracting the two boundary solutions of the
+inhomogeneous first-order equation. The forward and backward
+integrals join into the integral over the full interval. The Abel
+weight $2\epsilon/(\alpha^2+\epsilon^2)$ selects the density at
+zero. Its image is the entire slice space: for $v$ in that space
+use $f_1(T)=\chi(T)U_0(T,T_0)v$ with $\chi$ compactly supported
+of integral one. This physical inner product agrees with that on
+each regular slice. The auxiliary weight is a choice, and the
+argument does not identify different components across a zero.
+
+\subsection*{Two rates for the actual volume}
+Let $s=b^2$, $Y_s=b^{3/2}H_b$. The limiting multiplicative solution
+obeys
+\[
+ \begin{gathered}
+ m_xu_x+8\int t(x,y)(u_y-u_x)\dd y=u_x^5,\qquad
+ m_x=\sum_\alpha|G_{\alpha x}|^2-R_x,\\
+ 0<c\le u_x\le C,\qquad M=\int u_x^6\dd x .
+ \end{gathered}
+\]
+Here $R_x$ is the curvature term in the original slow row.
+The uniform lower bound on $u$ is part of the hypotheses.
+The rescaled operator is $Y_s=M+D_s$, $D_s\ge0$. Fix a monotone
+portion with $r=b/b_0\le1$. For a normalized preparation of finite
+initial mean volume propagated by the physical law let
+$E(b)=\Tr(\rho_T Y_s)$, $E_0=E(b_0)$.
+
+The key comparison on the common form domain is
+\[
+     -C Y_s^{1/3}\preceq sY_s'-Y_s/2\preceq C Y_s^{1/3}.
+\]
+It uses the full root, with the slow work retained. The response to
+scaling the kinetic source is obtained by implicit differentiation
+of the positive sandwiches. At large energy the inverse of the
+$3/2$ power followed by the volume power $3/4$ yields the half
+power in this estimate. We use the uniform remainder bound for
+the fixed apparatus. Along the true evolution
+$\partial_{\log s}E=\langle sY_s'\rangle$, since the instantaneous
+generator is proportional to $Y_s$. This identity follows first
+with resolvent cutoffs on regular intervals. Jensen's inequality
+on the spectral measure gives
+$|\partial_{\log s}E^{2/3}-E^{2/3}/3|\le C$.
+Multiplying by $s^{-1/3}$ and integrating yields
+\begin{equation}\label{new:clock:rates}
+ |E^{2/3}-r^{2/3} E_0^{2/3}|\le C(1-r^{2/3}),\qquad
+     \langle H_b\rangle\asymp b^{-3/2}(1+r E_0).
+\end{equation}
+
+For $rE_0\gg1$ the mean volume relative to its initial value is
+$r^{-1/2}[1+O((1-r^{2/3})(rE_0)^{-2/3})]$. Once $rE_0$ is bounded
+the uniform estimate is instead of order $b^{-3/2}$. The change
+is controlled by the preparation and the same positive lower floor.
+It is not a change of representation at a threshold.
+
+\subsection*{A sufficient simple-zero test}
+Use clock parameter $\dd\tau=b^{-3/2}\dd T$, with
+$b'(T_*)=-\kappa<0$ at a simple zero. Then
+$b\sim4/(\kappa^2\tau^2)$ and $-\tau s'/s\to4$ in this parameter.
+For the original positive smooth receiving kernel $K(x,z)$ set
+\[
+ \dd\pi(x)=\frac{u_x^{-6}\dd x}{\int u_y^{-6}\dd y},\qquad
+ h_*=\operatorname*{ess\,sup}_{z,\,\text{configuration}}
+                    \left(\int K(x,z)\dd\pi(x)\right)
+                    \left(\int\frac{\dd\pi(x)}{K(x,z)}\right).
+\]
+Under the regularity, tangent and scale-separation estimates
+specified below, a sufficient condition for the terminal comparison
+\[
+      \mathcal W=\operatorname*{s-lim}_{\tau\to\infty}
+           U_\tau^* e^{-i\tau M},\qquad
+      \|U_\tau v-e^{-i\tau M}\mathcal W^\dagger v\|\to0
+                    \quad\text{for all }v
+\]
+to be unitary in both directions is $h_*<49$.
+Here $U_\tau$ is the actual evolution from a regular time. We give
+the analytic estimates behind the constant to indicate the
+scope of this sufficient criterion.
+
+The low-excess comparison uses $D_s\asymp f(sA)$ with
+$f(x)=x/\sqrt{1+x}$, and $0\preceq L_s=s\partial_s D_s\preceq D_s$.
+These follow by comparison of the positive rescaled equation
+with its zero-kinetic solution and its scalar barriers. The derivative
+is in form order. The divided-difference kernel of
+$\mathcal D(a)=D_{as}$ is positive on any three scales.
+
+To check positivity, amplify the slow columns by a three-dimensional
+identity and the source $s k_x$ by a positive matrix $R$. Diagonalizing
+$R$ gives the three separate equations, by covariance and the
+direct-sum property of the positive means. Order of $R$ is preserved
+by the iteration. Differentiate at three distinct diagonal scales
+in the positive direction with all entries one. The resulting
+matrix consists of the diagonal derivatives and off-diagonal
+divided differences. No commutation among the individual kinetic
+rows is required.
+
+For clarity, the following is the low-energy comparison used in
+applying this observation. The zero-source tangent for a
+positive column weight $q$ has principal part
+\[
+ B^q[v]=\frac32\int\left(\int u_x^{-6}q(x,z)\dd x\right)
+                    |(\nabla v)(z)|^2\dd z\,\dd\mu
+          +O(\|v\|\|A^{1/2}v\|+\|v\|^2).
+\]
+Here $\nabla$ denotes the full paid row. The factor follows by
+varying $P_0u+s q u^{-7}=u^5$ at zero, where
+$P_0u=m u+8\int t(x,y)(u_y-u_x)\dd y$. Pair the equation with
+$u$ and use symmetry of $P_0$ to get $4\int u^5\delta u=\int u^{-6}q$.
+In the form iteration, terms in which a derivative strikes one
+of the bounded multiplier legs give the lower-order remainder.
+Take the common weight $\ell(z)=\int K(x,z)\dd\pi(x)$ in this
+comparison and use the corresponding kinetic reference $A$.
+
+For $v$ on the spectral band $D_s\le d$ normalize
+$D_s[v]+\sqrt{s}\|v\|^2=1$. Cut $v$ to $u'$ below an intermediate
+band of $X=sA+\sqrt{s}I$. Write $\eta=d+\sqrt{s}$ and divide
+$[\eta^{3/4},\eta^{1/4}]$ into $\lfloor\sqrt{|\log\eta|}\rfloor$
+equal logarithmic intervals. At least one carries $o(1)$ of
+the bounded $f(X)$ weight. Its endpoints have diverging ratio.
+With this cutoff, the estimate on the mixed term at scale one
+is $|D_s(v-u',v)|\le C\eta^{1/8}$ by the spectral bound on $D_sv$.
+
+Here are the precise additional estimates needed from the
+low-band comparison. For each fixed scale $a$ use the tangent
+upper bound $D_{as}[u']\le as B^\ell[u']+o(1)$ and the dual lower
+bound on joint tests $\alpha v+\beta u'$ with comparison argument
+$(\alpha+\beta)u'/h_*$. The latter uses the complementary weight
+$\ell^2/K$, whose weighted mean is at most $h_*\ell$. It requires
+vanishing pairing of the far band of $v$ with the low-band tangent
+after resolvent regularization. This is a scale-separation estimate
+on the physical kinetic graph. Positivity of three divided differences
+by itself does not give that estimate.
+
+In a subsequential low-excess limit put
+$e=\lim D_s[v]$, $t=\lim s B^\ell[u']$ and $l=\lim L_s[v]$.
+In the two-vector matrix on $(v,u')$ the estimates just stated
+give $\mathcal D(1)_{12}\to e$,
+$\lim\mathcal D(a)_{22}\le at$ and
+$\lim\mathcal D(a)\succeq at\,\mathbf 1\mathbf 1^t/h_*$ with
+$\mathbf 1=(1,1)^t$. Apply divided-difference positivity to the
+three vectors $\alpha v,\beta u',-\alpha v-\beta u'$ at
+scales $1,\rho,c$, $0<\rho<1<c$. After the spectral limit take
+$c\to\infty$. The diagonal derivative and mixed quotients at $c$
+have the same limit as $\mathcal D(c)/c$ by concavity, and their
+net effect is to subtract this limiting matrix. Sending
+$\rho\downarrow0$ then gives
+\[
+   \begin{pmatrix}l&e\\ e&t\end{pmatrix}
+              \succeq\frac{t}{h_*}\begin{pmatrix}1&1\\1&1\end{pmatrix}.
+\]
+Evaluation on $(1,-1/(1+\sqrt{h_*}))$ cancels the $t$ terms
+exactly. Hence $l\ge 2e/(1+\sqrt{h_*})$, also for $t=0$.
+
+For $h_*<49$ this coefficient exceeds $1/4$. Splitting off
+a fixed high-excess band, with the cross term absorbed by
+Cauchy--Schwarz in $0\le L_s\le D_s$, gives
+\[
+ L_s\succeq \nu D_s-C D_s^2/(1+D_s)-C\sqrt s I,\qquad \nu>1/4 .
+\]
+One way to see the role of the strict inequality is to choose a
+final scaled time $t$, $1<a<\min(4\nu,2)$, and compare the bounded
+observable $D/(D+e(r))$ with $e(r)=t^{a-1}r^{-a}$ on
+$t^{(a-1+\delta)/a}\le r\le t$. Use the positive power decay of
+the mean excess on finite initial energy vectors, choosing $\delta$
+small enough that the initial ratio vanishes. Differentiating the
+resolvent puts the two forms $aD-(4+o(1))L$ between the same
+resolvents, with factor $e/r$. The positive upper error is bounded
+by $C(e+\sqrt{s}/e)/r$. The commutator with the slow multiplier
+costs $Cb/\sqrt e$ by the paid product derivative estimate. Their
+integrals tend to zero. At the final time,
+$\langle tD/(1+tD)\rangle_t\to0$. Since $s t^4$ has a positive
+limit, the lower comparison with $f(sA)$ removes the kinetic tail
+$A>\epsilon t^3$ for each fixed $\epsilon>0$. This is the range
+condition for the terminal preparation isometry, using regular
+finite-energy preparation followed by density. The number 49 is
+a sufficient bound under these estimates. At equality, or for a
+receiver failing the test, the argument gives no obstruction to
+unitarity.
+
+\subsection*{A different experiment at a double zero}
+For $b\asymp (T_*-T)^2$ write $r=\log(\tau/\tau_0)$.
+Here the useful result concerns measurements over bounded lengths
+of $r$, rather than an onto limit of the full propagator.
+Keep the same positive slow branch. Allow bounded configuration
+couplings to a finite apparatus, with any finite sequence of kicks.
+Require a fixed upper bound $G$ on the sum of their physical
+product derivative norms plus the integral of those norms for
+continuous couplings. All three material currents enter this norm.
+
+Let $d(r)=\langle D_{b(r)^2}\rangle$ on the undisturbed trajectory,
+and $\Omega(t,\omega)$ the apparatus unitary obtained by evaluating
+all couplings on a single configuration $\omega$. With $L=t-s$ the
+comparison has the bound
+\[
+ \|\Psi_t-\Omega(t,\cdot)\psi_t\|
+ \le C(1+G)\left(\sqrt{(L+2)\int_{s-1}^{t+1}d(r)\dd r}
+                                  +b(s)^{1/5}\right).
+\]
+Use finite initial energy first. The excess is integrable in
+logarithmic time by the rescaled energy identity. The product
+estimate for bounded $F$ is
+\[
+ \sqrt{D[Fv]}\le \|F\|_\infty\sqrt{D[v]}
+       +C b\|\nabla_0 F\|_\infty(\|v\|+\sqrt{D[v]}).
+\]
+It follows by multiplying the minimizing kinetic assignment by
+$F$ and charging the derivative of $F$ on its paid rows. Apply
+this after filtering the observable on a narrow interval of
+$(1+Y)^{-1}$. The time derivative and commutator estimates for
+this comparison cost $C(1+G)(\sqrt d+b^{1/5})$. A product
+or a kick costs $C b^{3/5}$ times its slope. At the endpoints one
+bounds the discarded part by selecting a point of no greater than
+average excess in the adjacent unit interval and integrating the
+derivative of the filter back to the prescribed cut. Cauchy--Schwarz
+gives the displayed bound. Density extends convergence on fixed
+windows to arbitrary normal states, without a uniform rate.
+
+Tracing out the field gives a mixture of apparatus evolutions
+controlled by one draw from the final configuration law.
+Separated instruments initially independent, coupled only by these
+readings and acting as a product for each fixed configuration,
+cannot create nonvanishing entanglement in this limit.
+Momentum controls, a growing derivative budget, unbounded
+logarithmic windows and added radiation carriers are outside
+the argument. In particular this result does not negate the
+finite record protocol in Ref.~\cite{newreturn}.
+
+\clearpage
+\section{A common volume for the gauge field and its material frame}\label{new:gauge}
+
+Consider an initially magnetic, non-Abelian configuration with vanishing electric momentum. Can the same volume operator that supplies the clock also predict the subsequent conversion of magnetic into electric energy? We give a fixed-resolution construction with all spatial modes on a three-torus. The classical center of the finite-time test will be homogeneous. The allowed quantum fluctuations include the nonzero spatial modes of the geometry, rods, scalar matter and gauge field.
+
+The action (\ref{eq:orderedaction}) and constraints (\ref{eq:fluxconstraints}), (\ref{eq:cusconstraints}) fix the classical source. We make a further quantum choice below. It includes the reduced coordinates, the measure, the continuation of the chart, the order of the electric columns and the sampling of the spatial edges. In particular the rod motion here follows from solving the spatial constraint. This construction does not establish unitary equivalence to the joint representation in Section~\ref{sec:jointfields}.
+
+\subsection*{The two places where the gauge field enters}
+
+Use a unit coordinate torus, $M=M_4^2$, $b=3F(T)^2/(2M^2)>0$ on a compact regular interval, and a smooth clock profile. Write the spatial metric as $w^4\gamma$, $\gamma=\exp H$ with $H$ symmetric trace-free. The winding rods are $X=x+v$, with stiffness $f_R^2>0$, and $\varphi$ denotes any fixed finite number of neutral real scalars without a potential. Set $q=(H,v,\varphi)$, $\Psi=(f_R X,\varphi)$. Write $A_i$ for the $SU(3)$ connection, $E^i$ for its conjugate electric density, and
+\[
+  {\cal F}_{ij}=\partial_i A_j-\partial_j A_i+[A_i,A_j],
+  \qquad {\cal B}^i=\tfrac12\epsilon^{ijk}{\cal F}_{jk}.
+\]
+The Lie bracket includes the measured coupling. There is no independent color charge. For a displacement $u$ set
+\begin{align*}
+ G_A\xi&=\dd\xi+[A,\xi],\qquad (T_Au)_j=u^i{\cal F}_{ij},\\
+ D_qu&=\left(\dd\log_\gamma
+       [\,{\cal L}_u\gamma-\tfrac23(\operatorname{div}_0u)\gamma\,],
+                 \dd X\,u,\dd\varphi\,u\right).
+\end{align*}
+Here $\dagger$ denotes the spatial adjoint in the reference measure, whereas $*$ on a quantum column will denote its Hilbert-space adjoint. The identity $\mathcal L_u A=T_Au+G_A(u\cdot A)$ gives the two constraints
+\begin{equation}
+ G_A^\dagger E=0,\qquad
+ D_q^\dagger P+T_A^\dagger E=0,\qquad
+ (T_A^\dagger E)_i={\cal F}_{ij}\cdot E^j .
+ \label{new:gauge:two}
+\end{equation}
+Here $P$ comprises the mechanical momenta conjugate to $q$. The relative sign follows by pulling back the connection and the material fields together.
+
+Take a flat mechanical reference $q_*=0$ and a smooth reference connection $A_*$. Use the slices
+$q\in{\cal E}_m=\ker D_*^\dagger$ and
+$a=A-A_*\in{\cal E}_e=\ker G_*^\dagger$.
+With $\Pi$ the orthogonal projection onto $(\ker G_*)^\perp$, put
+\begin{align}
+ C_A&=1-G_*(\Pi G_A^\dagger G_*|_{(\ker G_*)^\perp})^{-1}
+                              \Pi G_A^\dagger,\qquad E=C_AW_e,\notag\\
+ B_q&=D_*(D_q^\dagger D_*)^{-1},\qquad
+ P=(1-B_qD_q^\dagger)W_m-B_qT_A^\dagger E .
+ \label{new:gauge:columns}
+\end{align}
+The independent momenta $W_m,W_e$ lie in the two slice spaces. At the reference point the rods remove the kernel of $D_*^\dagger D_*$. The covariant Laplacian has a gap on the indicated complement. A small $H^s$ chart, $s\ge12$, therefore preserves the two inverses from $H^{-1}$ to $H^1$. The projections of $P,E$ back onto the slice spaces are exactly $W_m,W_e$. Pairing with tangent variations gives the canonical one-form
+$\langle W_m,\dd q\rangle+\langle W_e,\dd a\rangle$.
+For $\xi\in\ker G_*$ the remaining condition is
+\[
+       0=\langle [a,\xi],E\rangle=\langle [a,\xi],W_e\rangle .
+\]
+Indeed $G_*^\dagger[a,\xi]=0$. At $A_*=0$ this retains eight global generators. In every chart we take invariants under the entire compact stabilizer, including any discrete part.
+
+Let $U_H$ be the inverse of $V\mapsto e^{-H/2}(\dd\exp_H V)e^{-H/2}$ and set
+\begin{align*}
+ R_m&=\operatorname{diag}\left(4U_H^2/M^2,1/(M f_R^2),1/M\right),\\
+ k&=P\cdot R_mP,\qquad W=\gamma^{ij}\partial_i\Psi\cdot\partial_j\Psi/M,\\
+ L&=\gamma_{ij}(E^i\cdot E^j+{\cal B}^i\cdot{\cal B}^j)/M .
+\end{align*}
+In the local classical equation the two densities scale differently,
+\begin{equation}
+ {\cal F}(w)=-8\Delta_\gamma w+(R_\gamma-W)w+
+          b w^5-k w^{-7}-L w^{-3}=0,\qquad H_{\rm cl}=\int w^6\dd^3x .
+ \label{new:gauge:scalar}
+\end{equation}
+The linearization $\mathcal L=\partial_w{\cal F}$ satisfies
+$\mathcal Lw=4bw^5+8kw^{-7}+4Lw^{-3}>0$. The lapse solves
+$\mathcal L(wN)=12w^5/M$. Thus the volume variation is
+$-(M/2)\int wN\,\delta_{\rm data}{\cal F}\,\dd^3x$. Direct variation of $L$ yields the electric term $Nw^{-2}\gamma_{ij}E^i\cdot\delta E^j$ and the corresponding magnetic curl. The variation of $k$ also differentiates the last term in (\ref{new:gauge:columns}). Keeping just the first contribution would omit the reaction of the rods and geometry to the momentum flux.
+
+\subsection*{An ordering which retains the residual charge}
+
+Restore $h=\hbar$ in this construction. We give details for the trivial connection and the constant irreducible reference used below. Use the orthogonal Fourier blocks of the two slices, with $\nu_j=1+|k_j|^2$ and $k_j\in2\pi\mathbb Z^3$. Group opposite nonzero momenta together. Each mechanical or electric block has independent standard real Gaussian coordinates $Q_{ij}$, $i=m,e$. Put
+\[
+ s_{ij}=\tau_i e^{-\ell_i\nu_j},\qquad
+ Y_{ij}=s_{ij}Q_{ij},\qquad
+ \lambda_{ij}=h^2/s_{ij}^2 .
+\]
+The widths $\tau_i,\ell_i$ are strictly positive and fixed before $h$ varies. The mechanical column is $W_{mj}=-ihs_{mj}^{-1}\nabla_{Q_{mj}}$. Use the actual mechanical field $q=f_m(\|Y_m\|_{H^s}^2)Y_m$, omitting the constant modes of the potential-free scalars from this compression and retaining their momenta. For example choose $f_m(t)=1$ for $t\le r^2$ and $f_m(t)=(1+t/\rho_m^2)^{-1/2}$ for $t\ge4r^2$ with a smooth Gevrey-two interpolation. Taking $\rho_m/r$ sufficiently large and then $r$ small keeps $t^{1/2}f_m(t)$ strictly increasing with image inside the desired chart. Fix it so that $W-R_\gamma\ge c_R>0$ by the winding energy.
+
+For a color block choose $r_j=\rho\nu_j^{-p}$, $p>(s+3)/2$, and $B_j=r_j/s_{ej}\ge2$. Take a smooth radial function $a_0$ equal to one on the unit ball and to $(1+|Q|^2/C^2)^{1/2}$ outside the ball of radius two, with $|Q|/a_0(Q)$ strictly increasing. Set
+\begin{equation}
+ a_j=\frac{s_{ej}Q_{ej}}{a_0(Q_{ej}/B_j)},\qquad
+ D_j=a_0(Q_{ej}/B_j)\nabla_{Q_{ej}},\qquad
+ W_{ej}=-ihs_{ej}^{-1}D_j .
+ \label{new:gauge:chart}
+\end{equation}
+The $a_j$ are the coefficients of $A-A_*$. Their $H^s$ norms are summable and the chart is the identity on $\|Y_e\|_{H^{2p}}<\rho$. In that ball a finite canonical phase shifts the actual momentum by its derivative in $Y_e$. Furthermore the radial factors in $[a_j,\xi]\cdot W_{ej}$ cancel everywhere, including outside the identity ball. Thus one constant stabilizer acts with the same angle in all blocks. At the trivial reference this means a single global $SU(3)$ singlet condition. Projecting separately onto a singlet in each block would remove physical states.
+
+The columns are Gaussian derivatives. Their squared norms use their adjoints in Gaussian measure. Giving each inverse-width derivative an additional half-density drift before forming the square would charge the constant vacuum a divergent sum. Form the electric square on the full reduced-coordinate space with the color index still present. Restrict the resulting invariant operator to physical vectors only afterwards.
+
+\subsection*{The positive root and its domain}
+
+Keep a heat kernel $K(x,z)$ at fixed positive time, doubly normalized, and a separate fixed spatial edge length $\delta>0$. For a compactly supported smooth radial $\chi$ with $\int u_i u_j\chi^2\dd^3u=2\delta_{ij}$ define
+\begin{align*}
+ {\cal T}(S)&=\int uu^t(u^t S u)\chi(u)^2\dd^3u,\qquad u=(y-x)/\delta,\\
+ t_{xy}&=\delta^{-5}\chi(u)^2
+  \left[1+u^t{\cal T}^{-1}\!\left(2\gamma^{-1}((x+y)/2)-2I\right)u\right].
+\end{align*}
+The first line defines a positive invertible map on symmetric matrices by the trace pairing. Choose short unique edges and a sufficiently small chart for the bracket to exceed $1/2$ on the support. This symmetric kernel has the second moment $2\gamma^{-1}$ at each fixed midpoint. Taylor expansion gives
+$\int t_{xy}(w_y-w_x)\dd^3y=\Delta_\gamma w_x+O(\delta^2)$ for fixed smooth data.
+
+Take $J_x^2=L_0-R_\gamma(x)-8\int t_{xy}\dd^3y\ge1$ by choosing $L_0$ sufficiently large. Write $G_{ix}$ for the components of $\partial\Psi\,\gamma^{-1/2}/\sqrt M$ at $x$, and define the columns
+\begin{align*}
+ C_{ex}&=\sqrt{K(x,\cdot)/M}\,\gamma^{1/2}E,\qquad
+ C_{bx}=\sqrt{K(x,\cdot)/M}\,\gamma^{1/2}{\cal B},\\
+ k_x[f]&=\int K(x,z)\|(R_m^{1/2}Pf)(z)\|^2\dd^3z .
+\end{align*}
+Here $P,E$ use (\ref{new:gauge:columns}) with the ordered derivatives above. Our extension of (\ref{eq:continuousroot}) is
+\begin{align}
+ S_x(Z)&=k_x+J_x Z_x J_x+\sum_i G_{ix}Z_xG_{ix}
+       +8\int\sqrt{t_{xy}}(Z_x\#_{1/8}Z_y)\sqrt{t_{xy}}\,\dd^3y
+                  \notag\\
+       &\quad+\sum_{i=e,b}C_{ix}^*(Z_x^{1/2}\otimes I)C_{ix},\notag\\
+ Z_x&=g_b(S_x(Z)),\qquad L_0g_b(v)+b\,g_b(v)^{3/2}=v,\qquad
+ H_h(T)=\int Z_x^{3/4}\dd^3x .
+ \label{new:gauge:root}
+\end{align}
+The $b$ on a magnetic column denotes its magnetic origin. In the clock function it denotes the positive parameter. For commuting data $Z=w^8$ the edge product is $w_x^7w_y$, and the color term carries $w_x^4$. Localizing the classical symbol on the identity chart recovers (\ref{new:gauge:scalar}) multiplied by $w^7$. This check alone says nothing about sending the two resolutions to zero at fixed $h$.
+
+The form domain depends on the relative price of a color excitation. The following construction avoids treating a nonlinear annihilation column as an exact Hermite lowering operator. For the mechanical Hermite numbers $N_{mj}$ put $A_m=1+\sum\lambda_{mj}N_{mj}$. In each color block write $L_j=D_j^*D_j$, $N_j=\nabla^*\nabla$ in Gaussian measure, and put
+\begin{align*}
+ m_j&=4+\left\lceil\log_3(2+\log(1+h_0^2/s_{ej}^2))\right\rceil,\quad
+ P_j={\bf1}_{N_j\le m_j},\\
+ M_j&=N_jP_j+(1-P_j)L_j(1-P_j)
+\end{align*}
+with a form compression on the second summand. In the joint spectrum, put $n_j=\lfloor M_j\rfloor$ and define the weight
+\begin{equation}
+ R(A_m;n)= A_m+\sum_{j:n_j>0}\lambda_{ej}n_j R(A_m;n-e_j)^{1/3},
+          \qquad R(A_m;0)=A_m .
+ \label{new:gauge:weight}
+\end{equation}
+These are estimates on all occupations, with $h_0$ a fixed upper bound on $h$. No $M_j$ is substituted for the physical column in (\ref{new:gauge:root}).
+
+We give the key comparisons since an estimate by a single power of the free energy would assign the wrong cost already at one high-frequency color quantum. Write $\mathcal D_\sigma=D(R^\sigma)$. One has, as extended forms,
+\begin{equation}
+        \sum_j\|R^{1/6} W_{ej}f\|^2
+                 \asymp \langle f,(R-A_m)f\rangle .
+ \label{new:gauge:graph}
+\end{equation}
+Indeed, freezing all other blocks, denote the weight at occupation $l$ by $r(l)$. Iteration of (\ref{new:gauge:weight}) gives for $l\ge i$
+\[
+ \frac{r(l)}{r(i)}
+ \le (1+(l-i)\lambda_{ej})^{(3/2)3^{-i}}
+       \prod_{u=0}^{i-1}\left(\frac{l-u}{i-u}\right)^{3^{-u}} .
+\]
+For $i\ge m_j-1$ this is at most $C[(1+l)/(1+i)]^{3/2}$. On $P_j$ the weighted derivative $\nabla$ gives the exact sum of $l r(l-1)^{1/3}$ times the squared norms in degree $l$. The errors from $D_j-\nabla$ and $L_j-N_j$ there are bounded by $C\exp(-c B_j^2)$ even with one additional half power of $1+M_j$ on the derivative error. They are supported on the Gaussian tail $|Q|>B_j$. The polynomial cost of degrees through $m_j$ is absorbed since $B_j^2$ dominates $m_j\log(2+m_j)$ and $\log(1+\lambda_{ej})$.
+
+For the high input, freeze the weight below $m_j$ at $r(m_j)^\sigma$. The resulting weight on $M_j$ has upper growth exponent $3\sigma/2<1/2$ for $\sigma<1/3$. It therefore preserves bounds valid on both $L^2$ and $D((1+M_j)^{1/2})$, by decomposing its square into dyadic increments times $\min(1,(1+M_j)/2^i)$. Equivalently use $(1+M_j)/(1+M_j+2^i)$ and its two-norm variational formula. Apply this to $D_j(1+M_j)^{-1/2}$ and $(1+M_j)^{1/2}L_j^+ D_j^*$, where $L_j^+$ is the inverse off constants. The endpoint bounds follow by Gaussian integration by parts,
+\[
+ \|\langle Q\rangle a_0(Q/B_j)f\|\le C(\|D_j f\|+\|f\|),\qquad
+ \|D_j^2 f\|\le C(\|L_j f\|+\|f\|).
+\]
+The second estimate follows by commuting the two derivatives past their adjoints, using the first estimate on $D_j f$ and the bounded first derivatives and bounded $a_0\partial^2 a_0$ of the scaled coefficient. The high derivative's component below $m_j$ is exponentially small by duality with low-degree Gaussian polynomials, since the ordinary derivative gives zero there. Thus the high and low contributions can be added without an uncontrolled cross term. Unfreezing, taking $\sigma=1/6$, and summing gives (\ref{new:gauge:graph}). The left inverse on the high modes gives the reverse domain inclusion as well.
+
+For completeness the corresponding multiplication bound, component by component, is
+\[
+ \|R^\sigma a_j R^{-\sigma}\|
+ \le C\big[r_j+s_{ej}(1+m_j)(1+m_j h_0^2/s_{ej}^2)^{3\sigma/2}\big] .
+\]
+On high modes use the preceding weighted estimate and $|a_j|\le C r_j$, $|D_ja_j|\le C s_{ej}$. On low modes use $a_0(Q/B_j)a_j=s_{ej}Q$ and the degree bound. At $\sigma=1/4$ and $1/6$ the right side is summable with spatial weight $\nu_j^{s/2}$. This controls the perturbed Gauss inverse in the column norm. For the mechanical multipliers, the dependence of $R$ on $A_m$ has scaling exponent at most one by induction. Hermite shifts therefore cost at most $C(1+\lambda_{mj})^\sigma$ after commuting $R^\sigma$ through $Q_{mj}$ for $\sigma<1/2$. The factor $s_{mj}$ makes the resulting tail summable. For $f_m$ above one uses the resolvent integral of $(1+t/\rho_m^2)^{-1/2}$ and Fourier inversion for the compact Gevrey remainder. In the latter estimate the dyadic degree sum for the phase in one Gaussian square has ratio $2^{-(1/2-\sigma)}$. At Fourier time $u$, only $O((1+\log(1+|u|))^{3/2})$ blocks have order-one or larger weighted phase cost, by the exponential widths. Polynomial growth per such block is absorbed by the Gevrey decay $\exp(-c\sqrt{|u|})$. Thus the small mechanical chart controls the mechanical coefficients on $\mathcal D_{5/12}$. Radii are chosen first and the strictly positive $\tau_i$ small afterwards.
+
+For $0<z\le1\le Z_*$ and $zR^{2/3}\le Z_x\le Z_*R^{2/3}$, the projections in (\ref{new:gauge:columns}), positivity of the heat kernel and (\ref{new:gauge:graph}) give
+\begin{align*}
+ S_x(Z)&\ge c\sqrt z\,(R-1)+z(L_0+c_R)I,\\
+ S_x(Z)&\le C(1+Z_*+\sqrt{Z_*})R .
+\end{align*}
+For the first line the slow columns contribute at least $z(L_0+W-R_\gamma)$, even at a flat gauge connection. For small $z$ the lower bound dominates $L_0 zR^{2/3}+b z^{3/2}R$, using $R\ge1$. The upper bound closes for large $Z_*$ since $g_b$ grows as the two-thirds power. The operator monotonicity and logarithmic slope argument following (\ref{eq:continuousroot}) gives a strict contraction on the invariant interval. Scaling $Z$ by a factor $c\ge1$ costs at most $c$ in $S$, and the logarithmic slope of $g_b$ is uniformly less than one above the positive floor of $S$. We used monotonicity of the positive root function only.
+
+The fixed point is unique in the uniformly comparable class. Its volume obeys
+\[
+      Z_x\asymp R^{2/3},\qquad
+      V_x=Z_x^{3/4}\asymp H_h=\int V_x\dd^3x\asymp R^{1/2}.
+\]
+Thus both volume forms have domain $\mathcal D_{1/4}$. For fixed $h>0$, $R\ge A_m+\sum_j\lambda_{ej}\lfloor M_j\rfloor$ has finite-dimensional bounded spectral intervals. The compact embedding gives compact resolvent for $H_h$. The resolvent integrals for $g_b$ and the geometric mean give analytic dependence on $b$ in the normalized form norm. Indeed a relative perturbation of a positive input $S$ enters $(S+t)^{-1}$ through a Neumann series whose outer factors obey $tS(S+t)^{-2}\le S(S+t)^{-1}$. The fixed-point derivative is invertible after subtraction from the identity by the contraction. The common-form-domain evolution theorem then gives the two-sided unitary propagator for $ih\partial_T\psi=H_h\psi$ on the regular interval. Equivariance and uniqueness preserve the physical stabilizer sector.
+
+\subsection*{An electric signal produced in a fixed amount of time}
+
+Choose an orthonormal irreducible spin-one $\mathfrak{su}(2)$ triple in $\mathfrak{su}(3)$, with $[T_i,T_j]=g\epsilon_{ijk}T_k$. Start the color chart at $(A_*)_i=a_*T_i$ for sufficiently small fixed $a_*>0$. Parallel stabilizers commute with the three curvature components. Irreducibility leaves just the center, which acts trivially on the adjoint. The constant color block now has 16 transverse coordinates and every nonzero pair of opposite Fourier modes has 32 real transverse coordinates. The preceding estimates still apply. The smallest singular value of $G_*$ on the constant block is of order $a_*$, while on the other blocks it is bounded below by a constant times $|k|$. Taking $\rho=c_2a_*$ with small $c_2$ before choosing the variances controls the normalized inverse uniformly.
+
+Set $H=v=\nabla\varphi=0$ at the center, with vanishing mechanical momenta, and consider
+\[
+        A_i=a(T)T_i,\quad E^i=p(T)T_i,\quad
+        {\cal B}^i=g a(T)^2 T_i,\qquad p(T_0)=0,\quad a(T_0)=a_* .
+\]
+Both the Gauss term and the spatial current vanish there. Let $\alpha=f_R^2/M$ and $X_c=w^4$ (a conformal factor, distinct from the three rods). The exact commuting root at these data gives
+\begin{align}
+ L_c&=3(p^2+g^2a^4)/M,\quad bX_c^2-3\alpha X_c-L_c=0,\notag\\
+ X_c&=\frac{3\alpha+\sqrt{9\alpha^2+4bL_c}}{2b},
+ \qquad H^\circ=X_c^{3/2},\qquad N=\frac{3X_c}{M(2bX_c-3\alpha)} .
+ \label{new:gauge:trajectory}
+\end{align}
+Constant data are unchanged by the normalized kernels. The symplectic term is $3p\,\dd a$, so
+\begin{equation}
+     a'=\Lambda p,\qquad p'=-2g^2\Lambda a^3,\qquad
+     \Lambda=N/\sqrt{X_c},\qquad
+     \dd s_4^2=-N^2\dd T^2+X_c\,\dd\mathbf x^2 .
+ \label{new:gauge:conversion}
+\end{equation}
+These equations solve the full first-variation problem. The spatial averages of nonconstant first variations vanish. For variations of the spatially constant shape the color stress is isotropic and pairs to zero with the trace-free variation. Varying the Gauss lift gives a vector orthogonal to the constant transverse electric momentum. The magnetic term uses
+$\sum_i{\cal B}^i\cdot\delta{\cal B}^i=2g^2 a^3\sum_i T_i\cdot\delta A_i$
+after spatial integration. Thus projecting first onto the homogeneous ansatz has lost no first-order force at this center. In particular $L_c$ is constant while $p'(T_0)\ne0$. Magnetic and electric strengths exchange in the conformal time determined by the same volume.
+
+\paragraph{The preparation and the limit.}
+Use the bounded configuration error and energy form
+\begin{align*}
+ d_q&=\|H\|_{H^1}^2+\|v\|_{H^1}^2+
+              \|\dd\varphi\|_2^2+\|A-A_*\|_{H^1}^2,\\
+ D[f]&=\langle f,(R^{1/2}-1+d_q)f\rangle .
+\end{align*}
+Let the normalized initial states satisfy $D[\psi_h(T_0)]\to0$. They exist by concentrating any fixed finite set of full Gaussian blocks at the origin with width $\sqrt h$, leaving the tails in the vacuum, then growing the set sufficiently slowly. Indeed the mechanical and color derivative energies on the fixed blocks are $O_J(h)$ in norm on such smooth squeezed states. For the color weight one uses
+$R\le\max(2A_m,(2\sum_j\lambda_{ej}M_j)^{3/2})$ on the joint spectrum, by (\ref{new:gauge:weight}) and monotonicity. Replacing $M_j$ by $L_j$ in the summed first moment costs $O(h^2)$ by the exponential tail bound. The omitted spatial variances are summable.
+
+On a two-sided interval $|T-T_0|\le\Delta$ with $\Delta>0$ independent of $h$, the configuration converges in the squared-mean norms above to the moving center. Volume measurements at every point and in total concentrate on $X_c^{3/2}$, also in mean. The two separate positive color readings concentrate in probability at
+\begin{equation}
+       \int\gamma_{ij}E^i\cdot E^j\,\frac{\dd^3x}{M}
+         \ \longrightarrow\ \frac{3p(T)^2}{M},
+ \qquad
+       \int\gamma_{ij}{\cal B}^i\cdot{\cal B}^j\,\frac{\dd^3x}{M}
+         \ \longrightarrow\ \frac{3g^2a(T)^4}{M}.
+ \label{new:gauge:readout}
+\end{equation}
+The electric reading denotes the closed column square. Any prescribed finite ordered product of bounded continuous functions of these Heisenberg readings has expectation tending to the corresponding product of classical values. We give the main estimates explaining why a finite-time statement can be made with the unresolved modes present.
+
+\paragraph{A bound in a frame following the center.}
+In the raw homogeneous color block $Y$, multiply by the phase for $p(T)(T_1,T_2,T_3)$ and translate by $(a(T)-a_*)(T_1,T_2,T_3)$. Cut off the phase function and the displacement smoothly inside the identity ball, taking the displacement small enough to give a diffeomorphism. Denote by $U_T$ this transformation including the Gaussian half-density. On eliminating the scalar phase let the moving Hamiltonian be
+\[
+ {\cal K}_h=U_T^*H_h U_T-ihU_T^*\partial_T U_T-
+                  (H^\circ-3a'p)I .
+\]
+The term from differentiating the displacement cancels the term linear in the homogeneous momentum, and that from differentiating the phase cancels the term linear in position by (\ref{new:gauge:conversion}). Write $P_c$ for a bounded nonnegative smooth function equal to $|Y|^2$ near zero and comparable to $|\int(A-A_*)|^2$ everywhere, constant beyond the small ball. It controls constant color directions with no quadratic magnetic restoring energy. Put $\mathcal K_h(s)=e^{-isP_c/h}{\cal K}_h e^{isP_c/h}$ in the following estimates. Here $s$ is a real test parameter. On $\mathcal D_{1/4}$ the estimates needed are
+\begin{align}
+ cD-o_h(1)I&\le {\cal K}_h(T_0)+P_c\le CD+o_h(1)I,\notag\\
+ |\partial_T{\cal K}_h|+|\partial_s{\cal K}_h(s)|_{s=0}
+    &\ \lesssim D+o_h(1)I .
+ \label{new:gauge:energy}
+\end{align}
+Absolute values here mean two-sided estimates of quadratic forms. The physical generator has no added $P_c$.
+
+For the upper estimates, first work on $R\le2$ and put $e^2=\langle f,(R-1+d_q)f\rangle+o_h(1)\|f\|^2$. Each source column in (\ref{new:gauge:root}) differs from its central value by $O(e)$ in the position-integrated norm weighted by $R^{\beta/2}$, where $\beta=0,2/3,1/3$ for the kinetic, slow and color columns. For the low spatial modes this follows by commuting the finite derivatives, which costs $O_J(h)$, and using (\ref{new:gauge:graph}). The high spatial tails are uniformly small by the summable multiplier bounds. In the curvature term use $v=2\operatorname{div}H$ on the mechanical slice, so the linear second derivative of $H$ is a first derivative of $v$. For the adjoint column paired with the central value the same argument works in $\mathcal D_{-1/2}$ by cutting off the central spatial vector before commuting the derivative. This avoids summing the squared norms of all vacuum adjoints. The estimates also hold after one differentiation of a moving parameter, since only the fixed homogeneous block is displaced.
+
+For a positive form $L$ compared with the positive number $l$, the elementary spectral estimate
+\[
+ \frac{\|F(L)^{-1/2}(F(L)-F(l))f\|}{\sqrt{F(l)}}
+ \le\theta\frac{\|L^{-1/2}(L-l)f\|}{\sqrt l},
+ \qquad 0\le\partial_{\log x}\log F(x)\le\theta\le1
+\]
+follows from $\sinh(\theta x)\le\theta\sinh x$ for $x\ge0$. For $Y=L\#_\beta Q$ with both inputs compared to the same $l$, the squared error in this relative norm is at most the $(1-\beta,\beta)$ average of the two squared errors. Apply Cauchy--Schwarz to the parallel-sum resolvent integral for the mean, using the scalar minimizing split $(1,t)/(1+t)$ on the central leg. This gives precisely the two weights. In the column sum, normalize the row by $S_x^{-1/2}$. Its norm is at most one. With $d_Z,d_S$ the resulting relative errors in $L^2(\dd^3x)$ one obtains
+\[
+               d_S\le d_Z+C e,\qquad d_Z\le\theta_* d_S,\quad \theta_*<1.
+\]
+The first bound uses the unit row and column averages of the homogeneous edge, the second the logarithmic slope of $g_b$. This controls the noncommuting root before any expectation is taken. Differentiation gives the same estimate using the inverse of the linearized contraction.
+
+For a positive function written as an integral of $L/(L+t)$, the Taylor remainder relative to $l$ in the quadratic form is the integral of
+\[
+   -\frac{t}{(l+t)^2}
+       \langle (L-l)f,(L+t)^{-1}(L-l)f\rangle .
+\]
+The corresponding remainder of the operator mean is the negative cost of replacing the actual minimizing split by the scalar split. The relative vector estimates control both integrated remainders by $C e^2$, also after one parameter derivative. Thus the only linear terms are the two central first variations already canceled. The complementary spectral part $f_>={\bf1}_{R>2}f$ obeys $\|R^{1/4}f_>\|^2\le C D[f]$. For cross terms use the $O(e)$ bound on the low vector for the volume difference in $\mathcal D_{-1/4}$. This proves the upper bounds on the volume form domain without making a spectral projection part of the dynamics.
+
+For the lower bound temporarily replace the magnetic column by the one formed from $\mathcal B(A)-\mathcal B(A_*)$. At zero momenta first take the static multiplicative root. Its excess above the flat three-rod value controls the squared mechanical displacement and the squared magnetic difference. Here the longitudinal conformal response is essential. In fact write $u=w/w_0$ with $w_0^4=3\alpha/b$ and $m_B$ for the averaged magnetic comparison divided by $w_0^4$. Dividing the static equation by $u$ and symmetrizing the edge gives
+\begin{align*}
+ 2\alpha\left(\frac{H_{\rm stat}}{w_0^6}-1\right)
+ &=\int(W-3\alpha-R_\gamma+m_Bu^{-4})\,\dd^3x\\
+ &\quad+4\iint t_{xy}\frac{(u_y-u_x)^2}{u_xu_y}\,\dd^3x\dd^3y
+          +\alpha\int(u^2-1)^2(2u^2+1)\dd^3x .
+\end{align*}
+The quadratic part of $\int(W-3\alpha-R_\gamma)$ is
+\[
+ \int\left[
+ \alpha(|H|^2/2+|\partial v|^2)+|\partial H|^2/4+
+ (4\alpha-1/2)|\operatorname{div}H|^2+|\dd\varphi|^2/M
+ \right]\dd^3x .
+\]
+The volume terms add at least $\langle S_1,(12\alpha-8\Delta_0)^{-1}S_1\rangle$ at quadratic order, $S_1=(4\alpha-1)\operatorname{div}v/2$. This follows by testing the scalar equation against $(12\alpha-8\Delta_0)^{-1}S_1$ and using $1-\cos t\le t^2/2$ in the flat edge form. Transverse and vector components are positive by inspection. In the longitudinal direction $H_{11}=h_1$, $H_{22}=H_{33}=-h_1/2$ with wave vector along axis one, the combined coefficient of $|h_1|^2$ multiplied by $12\alpha+8t$, $t=|k|^2$, is
+\[
+ 9\alpha^2+(9\alpha/2+48\alpha^2)t+(24\alpha+64\alpha^2)t^2+32\alpha t^3.
+\]
+The Taylor errors are bounded by a constant times the chart radius times the controlled squared norms. In the Coulomb slice the nonconstant color displacement is bounded in $H^1$ by the magnetic difference, using the curl-divergence identity and absorbing the terms small in $a_*$ and the chart radius. The remaining mean is controlled by $P_c$.
+
+
+To restore the kinetic energy, let $S_{*,x}$ be the static source after the temporary magnetic replacement, and set
+$s_0=L_0w_0^8+bw_0^{12}$ and $F_0=g_b^{3/4}$. Monotone iteration above the static root and the lower column bound give $S_x\ge S_{*,x}+c(R-1)$. The resolvent formula then gives
+\begin{align*}
+ \langle f,[F_0(S_x)-F_0(S_{*,x})]f\rangle
+ &\ge c'\langle f,[F_0(s_0+c(R-1))-F_0(s_0)]f\rangle\\
+ &\quad-C\|(S_{*,x}-s_0)f\|^2 .
+\end{align*}
+Indeed in the variational formula for the resolvent difference replace the minimizing center $(S_{*,x}+t)^{-1}f$ by $(s_0+t)^{-1}f$. The squared error in the resolvent metric is at most $C(1+t)^{-3}\|(S_{*,x}-s_0)f\|^2$ by uniform static bounds. Its integral with the extra factor $t$ converges. The positive term controls $R^{1/2}-1$ by scalar calculus. The integrated negative term is controlled by the static excess plus $P_c$, using the same static linearized equation as above. Taking a sufficiently small fraction of this bound and monotonicity for the remainder proves coercivity at the modified source.
+
+Interpolate back by adding $\theta{\cal B}(A_*)$, $0\le\theta\le1$. After subtracting the moving scalar and first variation, the estimate of the differentiated remainder costs $C a_*^2D+o_h(1)I$ since the inserted column is of order $a_*^2$. At $T_0$ the time derivative of the moving phase supplies precisely the term linear in position needed to cancel the force, and the velocity vanishes. This gives (\ref{new:gauge:energy}) for small fixed $a_*$. The time derivative bound extends the two-sided comparison to a common interval by reducing $\Delta$.
+
+Let $v_h$ denote the moving state. Differentiation as forms gives
+\[
+ \frac{\dd}{\dd T}\langle {\cal K}_h+P_c\rangle_{v_h}
+   =\langle\partial_T{\cal K}_h\rangle_{v_h}
+     +\left.\langle\partial_s{\cal K}_h(s)\rangle_{v_h}\right|_{s=0}.
+\]
+One may first take operator-domain data and then use continuity of the integrated identity on the form domain. Adding a uniform $o_h(1)$ to the energy and applying Gronwall in both directions bounds $\sup_T D[v_h(T)]$ by $C D[\psi_h(T_0)]+o_h(1)$.
+
+The relative root estimate now gives convergence to zero of the integral of $(t-w^6)^2/t$ against the spectral distribution of the volume. For the local readings it first gives this after integrating in $x$. The normalized forms $R^{-1/4}Z_x^{3/4}R^{-1/4}$ have a common spatial modulus of continuity. Each finite root iterate has this property by the fixed smooth kernels and uniform chart bounds, and the remaining error is uniformly geometric. Hence the convergence is uniform in $x$.
+
+For the unbounded electric reading let $C_T$ be the moving column corresponding to $\gamma^{1/2}C_AW_e/\sqrt M$, and $c_T$ its central value. Its closed domain is the transformed domain of $W_e$ by projection onto the color slice. For $v_l={\bf1}_{R\le2}v_h$, the column estimates imply
+\[
+ \|(C_T-c_T)v_l\|\longrightarrow0,\qquad
+ \|(1+C_T^*C_T)^{-1/2}(C_T^*-c_T^*)c_Tv_l\|\longrightarrow0.
+\]
+In the second estimate first remove $\gamma^{1/2}-I$ by mean-square shape concentration against vectors of bounded electric graph norm. The remaining constant $c_T$ lies in the transverse slice. Projection therefore leaves only the adjoint of the homogeneous momentum block. Together the bounds control the spectral error $(t-\|c_T\|^2)^2/(1+t)$ on $v_l$. The complementary vector has norm tending to zero, enough for every bounded spectral test on the full state. No bound on its electric second moment is required. Returning to the initial state, replace the factors of any ordered product from right to left. Each bounded continuous function differs from its limiting value on that state by a vector tending to zero in norm. This gives the joint finite-time assertion in (\ref{new:gauge:readout}).
+
+\subsection*{A spectrum that distinguishes choices away from the center}
+
+At the trivial color reference one can also see how the continuation of a quantum chart affects the density of states. Fix $b,h$ and all widths. For $d$ neutral scalars let $\mathcal N(E)$ count eigenvalues of $H_h$ below $E$ in the global singlet sector, with multiplicity and $E$ expressed in a fixed unit. The chart (\ref{new:gauge:chart}) gives
+\begin{equation}
+ \log\mathcal N(E)\sim\frac{(\log E)^{5/2}}{15\pi^2}
+ \left[
+ \frac{(5+d)2^{5/2}}{(2\ell_m)^{3/2}}+
+ \frac{16(1-2^{-5/2})(4/3)^{5/2}}{(2\ell_e)^{3/2}}\right].
+ \label{new:gauge:count}
+\end{equation}
+The color coefficient includes two transverse polarizations per adjoint index. It is sensitive to how the accessible color amplitude scales with spatial frequency.
+
+To see this, transform one $q_j$-dimensional color block to Lebesgue measure. Up to an additive constant the form of $L_j$ is uniformly comparable to
+\[
+ \int(1+|Q|^2/B_j^2)
+       (|\nabla f|^2+(1+|Q|^2)|f|^2)\,\dd^{q_j}Q .
+\]
+At cutoff $T\ge2$ set $z=\min(\sqrt T,B_j)$ and $K_j=\sqrt T z$. Neumann bracketing on dyadic shells of size $u\lesssim\sqrt T$ bounds the count by $C(1+\log T)K_j^{q_j}$. Each shell needs only boundedly many boxes, each contributing at most $C(1+u\sqrt{T/(1+u^2/B_j^2)})^{q_j}$. Conversely all polynomials of total degree at most $\lfloor K_j\rfloor$ times the same radial Gaussian of squared width $z/\sqrt T$ have Rayleigh quotient at most $CT$ by the scaled Hermite raising and lowering formulas.
+
+The volume comparison reduces the upper count to $R\le CE^2$. Iterating (\ref{new:gauge:weight}) along one occupied block with $l=\lfloor M_j\rfloor$ yields
+$R\ge c(l\lambda_{ej})^{(3/2)(1-3^{-l})}$. Above $m_j$ the correction $(l\lambda_{ej})^{3^{-l}}$ is bounded. The finitely many low degrees per block change the logarithm of the count by at most $O((\log E)^{3/2}\log\log E)$. Thus for $r=(4/3)\log E$ the leading color sum is
+\[
+ \sum_j q_j\left[(r-\log\lambda_{ej})_+
+       -\tfrac12(r-\log\lambda_{ej}-2\log B_j)_+\right].
+\]
+Here $2\log B_j=\log\lambda_{ej}+O(1+\log\nu_j)$ at fixed $h$. Counting torus modes gives a factor $2^{-3/2}$ for the second positive part and the displayed coefficient after the prefactor $1/2$. The same lattice integral for the mechanical modes uses $r=2\log E$ and $5+d$ components per real mode.
+
+For the lower bound replace $2,4/3$ in the two cutoffs by $2-\epsilon,4/3-\epsilon$. Reserve eight adjoint vectors $R_i$ in finitely many low blocks and replace each set of eight polynomial coordinates of every remaining adjoint $y$ by $\langle R_i,y\rangle$. These singlet monomials are independent by specializing the reference vectors to an orthonormal basis. Their total degree in the reference blocks is at most $\sum_jK_j\le E^{2/3-\epsilon/2}\sum_jr_j/h$, within the same Rayleigh bound on increasing the fixed reference-block constant. The product trial space has volume expectation at most $E$ for large $E$ by the bound on $R$ used for the initial states and spectral concavity. Letting $\epsilon$ tend to zero proves (\ref{new:gauge:count}).
+
+This argument also locates the dependence on the quantum law. In a separate narrow chart with $B_j=1$ and a volume form comparable to
+$A_m^{1/2}+(\sum_j\lambda_{ej} L_j)^{3/4}$, the same counting proof replaces $1-2^{-5/2}$ by $1/2$. That comparison is an independent domain hypothesis for the narrow chart. Its identity region need not contain an open Sobolev ball. The discrimination by the high-volume spectrum requires fixing $\ell_e$ independently. Both counts give a finite heat trace at every positive inverse temperature. Neither count establishes removal of the physical widths.
+
+\clearpage
+\section{Which measurements survive a change of spatial resolution?}\label{new:receiver}
+
+Two apparatuses can agree exactly on the time read by one localized excitation and on the first spatial harmonic of the receiving kernel, yet predict different evolution when a second excitation is present. We give a criterion for this ambiguity and an explicit pair of apparatuses. We then study a different experiment in which the velocity sampler, curvature measurement and links narrow together with the receiver. The clock in the second experiment depends on how the microscopic strain fluctuates.
+
+We return to the five logarithmic strains and single conditional scalar of Section~\ref{sec:jointfields}, with kinetic form (\ref{eq:readkinetic}) and ordered root (\ref{eq:continuousroot}). The quantum parameter is fixed and positive. Time is in units $i\partial_T=H_T$, with its conversion included in the derivative prices. We use a regular interval with $b$ positive and log-Lipschitz. No color contribution from Section~\ref{new:gauge} is included in these scaling laws.
+
+\subsection*{Independent fluctuation spaces and a common Hamiltonian}
+
+Let $X=(h,\phi)$ and let $\nu$ be the joint configuration law. At finitely many fixed distinct points $o_j$ on the unit material torus apply
+\begin{equation}
+ W_s(m)=\exp\left(\frac{i}{\sqrt s}
+   \sum_{j,i}\int X_i(o_j+sv)m_{ji}(v)\,\dd^3v\right).
+ \label{new:receiver:phase}
+\end{equation}
+Here $s$ is a preparation aperture and the $m_{ji}$ are real smooth compactly supported profiles. All physical widths are initially fixed. We state limits on vectors $W_s(m)f$ for fixed background vectors $f$. Convergence of a represented vector means convergence of its scalar products with this total family and convergence of its norm in the limiting representation. Equivalently it can be approximated to arbitrary accuracy in limiting norm by finite sums of packets representing the limit.
+
+At $H=h(o_j)$ set
+\begin{align*}
+ q_i(p,H)&=|p|^2,\quad C_i=a_*,\quad \alpha_i=\gamma_h
+                                      &&(i=1,\ldots,5),\\
+ q_6(p,H)&=p^\top e^{-H}p,\quad C_6=\kappa_\phi,\quad
+            \alpha_6=\gamma_\phi,\qquad
+ &\dd\pi(p)&=\frac{\dd^3p}{(2\pi)^3},\\
+ R_{ji}(m)&=\frac{\sqrt{C_i}\widehat m_{ji}(p)}{q_i(p,H)},\quad
+ Q_{ji}(m)=\widehat m_{ji}(0),\qquad
+ &\omega_{ji}&=\frac{\alpha_i}{C_i}q_i(p,H)^2 .
+\end{align*}
+The point label $Q_j$ records the integrated coefficient of a phase. For an equal-label difference $m-n$ the numerator of $R(m-n)$ vanishes linearly at zero, making it square integrable in three dimensions. In fact
+\begin{align}
+ \lim_{s\to0}\langle W_s(m)f,W_s(n)g\rangle
+ &= {\bf1}_{Q(m)=Q(n)}
+ \int\overline f g\,
+     \exp\left(-\tfrac12\sum_j\|R_j(m-n)\|^2\right)\dd\nu .
+ \label{new:receiver:gram}
+\end{align}
+An unequal label gives zero by convention. For the shape Gaussian, rescale its covariance by $p=sk$ in the equal-label difference. The denominator tends to $|p|^4$ and the different centers decouple by Fourier oscillation. For the scalar, condition on the strain and freeze the inverse metric at the point in the dilated elliptic inverse. On bounded H\"older sets its variation over a fixed dilated ball is $O(s^\eta)$, $\eta<1/2$. Outside that ball the Green-function difference from a zero-mass profile decays as the inverse squared distance, with square-integrable tail. The resulting white-noise vectors are weakly null against the smooth fixed tests, which proves the conditional formula. A nonzero label difference at one point has diverging white-noise norm. To see this, test against a bump of radius $u$, $s\ll u\ll\min_{j\ne k}|o_j-o_k|$, equal to one near that point. Applying the frozen second-order operator costs $O(u^{-1/2})$ in norm and reconstructs the bump up to $o(1)$ for the true inverse. The norm is therefore at least a constant times $\sqrt{u/s}$. Fourier decay against fixed Gaussian tests gives orthogonality. Conditioning on the scalar first permits the same argument for the shape labels.
+
+Choose a compact smooth unit-mass profile $\rho$ and set $j_{Q_j}=R_j(Q_j\rho)$. In each label sector and at each background the vectors in (\ref{new:receiver:gram}) are represented by
+\[
+ f\,\bigotimes_j\mathfrak e(R_j(m)-j_{Q_j}),
+\]
+where $\mathfrak e$ is a normalized coherent vector over six copies of $L^2(\dd\pi)$. Take the direct integral in the background and direct sum in the labels. Profiles of the form $-\Delta\chi$ span a dense real subspace after division by $q_i$, so the coherent vectors are total. Adding a pulse changes the label. There is no new superselection rule for the apparatus.
+
+The positive kinetic operator $\mathcal K_j$ on this space is specified by its heat contraction. Suppress $j$ and write $\omega$ for the diagonal multiplier. Then
+\begin{align}
+ e^{-u\mathcal K}\mathfrak e(v)
+ &=\exp\left(-\tfrac12
+    \|(1-e^{-2u\omega})^{1/2}(v+j_Q)\|^2\right)
+    \mathfrak e\big(e^{-u\omega}(v+j_Q)-j_Q\big).
+ \label{new:receiver:heat}
+\end{align}
+Although $j_Q$ itself can be singular at $p=0$, both expressions are finite. A momentum cutoff followed by its removal in coherent overlaps gives the positive self-adjoint semigroup. At zero label $\mathcal K=\dd\Gamma(\omega)$ in the usual notation for second quantization. Operators belonging to different centers commute strongly over the common background.
+
+For the physical kinetic and volume operators, the limiting rules are
+\begin{align}
+ s^4 k_x&\ \rightsquigarrow\ \mathcal T_x=\sum_jK(x,o_j)\mathcal K_j,\notag\\
+ s^2\sqrt b\,H_T&\ \rightsquigarrow\
+        \mathcal A_K=\int\sqrt{\mathcal T_x}\,\dd^3x .
+ \label{new:receiver:point}
+\end{align}
+Here and below the arrow includes bounded continuous spectral functions on the indicated representation. Physical waits $s^2 t$ from $T_0$ yield $\exp(-it\mathcal A_K/\sqrt{b(T_0)})$ in either time direction. The square root at a receiver is taken after summing the incident kinetic costs there.
+
+We outline the transfer to the physical operators. In the kinetic heat equation the profile multiplier at center $j$ is $e^{-uK(x,o_j)\omega_{ji}}$. The ordinary derivative of (\ref{new:receiver:phase}) is of size $s^{-2}$ in spatial $L^2$. Gaussian integration by parts produces its dissipative drift $K(x,o_j)\omega_{ji}$ and the covariance factor in (\ref{new:receiver:heat}). The conditional scalar uses the frozen elliptic inverse just as in the Gram calculation. For profiles evolved at positive heat time, replacing the metric and the receiving weights on their shrinking supports gives a vanishing error in the dual norm of $(1+s^4k_x)^{1/2}$. A fixed smooth frame velocity acts on an average by integration by parts against the dilated profile. After subtracting the central field its advective part costs $O(s^{-3/2+\eta})$, and its algebraic part $O(s^{-1/2})$. Both vanish after multiplication by $s^2$. Cross terms between separated centers vanish by localization. Integrating the heat residual on a compact positive time interval uses the integrable bound $C(1+u^{-1/2})$ for the heat operator out of the form dual. At the initial endpoint smooth profiles have bounded scaled kinetic expectation, giving a uniform $O(\sqrt u)$ norm error on the smooth packet core. This proves the first limit and extends it by density.
+
+At fixed widths the lower-order sandwiches in the source are bounded in form by $C(1+k_x)^{2/3}$. The identity $bV_x^2=S_x-L_0V_x^{4/3}$ for $V_x=Z_x^{3/4}$ makes their contribution negligible in the resolvent of $s^4 b V_x^2$. Spatial integration needs care because the finite-$s$ volumes can fail to commute. Put $A_x=s^2\sqrt b V_x$, $A=\int A_x\dd^3x$, and $f_R(t)=t/(1+t/R)$. On the vectors $v_s=e^{-u s^4 k_{x_0}}W_s(m)f$ with $u>0$, fixed-width comparison gives $\sup_x\|A_xv_s\|<\infty$ and $A\ge c A_x$. Consequently
+\[
+ \|(1+A)^{-1/2}(A_x-f_R(A_x))v_s\|
+       \le C R^{-1/2}\|A_xv_s\|.
+\]
+At fixed $R$ one can integrate the bounded images, computing norms by a double integral. Then let $R$ grow. The limiting inputs $(1+\mathcal A_K)e^{-u\mathcal T_{x_0}}$ have dense range by joint calculus. This yields the second resolvent limit in (\ref{new:receiver:point}). Relative form continuity in $T$ permits freezing $b$ on these shrinking intervals, first on bounded energy tests and then by unitarity. The argument gives finite ordered products of pulses, bounded background readings and waits.
+
+\subsection*{What survives one-point calibration}
+
+Now let the smooth strictly positive doubly normalized receiving kernel vary as $K_\eta$, taking (\ref{new:receiver:point}) first for each $\eta$. For $L$ distinct sites set
+\begin{align}
+ J_{\eta j}&=\int\sqrt{K_\eta(x,o_j)}\,\dd^3x,\quad
+ u_{\eta j}(x)=\sqrt{K_\eta(x,o_j)}/J_{\eta j},\notag\\
+ F_\eta(z)&=\int\left(\sum_{j=1}^L u_{\eta j}(x)^2z_j\right)^{1/2}\dd^3x,
+                  \qquad z_j\ge0 .
+ \label{new:receiver:cal}
+\end{align}
+The uncalibrated symbol is $F_\eta((J_{\eta j}^2 z_j)_j)$. For a translation invariant kernel the $J_{\eta j}$ agree. The calibrated evolution can then be measured with the single wait $s^2\sqrt{b(T_0)}\,t/J_\eta$. With unequal $J_{\eta j}$ the formula calibrates the individual inputs, and the experiment still uses one common time.
+
+Set $r_j=u_{\eta j}/\sum_k u_{\eta k}$ and let $\pi_\eta$ be the distribution of $r$ under $(\sum_j u_{\eta j})\dd^3x/L$. This is a probability measure on the closed simplex. It satisfies
+\[
+ \int r_j\dd\pi_\eta=1/L,\qquad
+ F_\eta(z)=L\int\sqrt{\sum_j r_j^2z_j}\,\dd\pi_\eta(r).
+\]
+The entire calibrated symbol converges exactly when $\pi_\eta$ converges weakly, and its limit determines that measure. Indeed push $\|r\|_2\dd\pi_\eta$ forward by $p_j=r_j^2/\|r\|_2^2$. The map is invertible and the weight bounded away from zero. Taylor coefficients at $z_j=1+t_j$ give all polynomial moments of the new measure, since every binomial coefficient of order $1/2$ is nonzero. Compactness and polynomial density give uniqueness and hence the equivalence. The bound $|F_\eta(z)-F_\eta(z')|\le\sum_j\sqrt{|z_j-z_j'|}$ gives convergence on compact sets. Joint spectral calculus then gives strong convergence of the limiting packet evolutions.
+
+The additive law $F(z)=\sum_j\sqrt{z_j}$ holds exactly when
+$\int\min(u_{\eta j},u_{\eta k})\dd^3x\to0$ for all distinct pairs. For necessity use only two nonzero inputs, each equal to one. The deficit $a+b-\sqrt{a^2+b^2}$ lies between $(2-\sqrt2)\min(a,b)$ and $\min(a,b)$. For sufficiency the total deficit is bounded by the sum of all pairwise minima weighted by the larger of the two amplitudes $\sqrt{z_j},\sqrt{z_k}$.
+
+\paragraph{Two exactly matched apparatuses.}
+Write $G_\sigma$ for the periodized centered normal density of covariance $\sigma^2 I$, $\rho_\sigma$ for its Euclidean version and $I_0=\int_{\mathbb R^3}\sqrt{\rho_1}$. Use
+\begin{align*}
+ K_\eta^A&=\tfrac{15}{16}G_{\eta/\sqrt2}
+                          +\tfrac1{16}G_{\sqrt{17/2}\,\eta},\\
+ K_\eta^B&=(1-w_\eta)G_{\sigma_\eta}+w_\eta,\qquad
+ I_A=\int_{\mathbb R^3}
+   \sqrt{\tfrac{15}{16}\rho_{1/\sqrt2}+\tfrac1{16}\rho_{\sqrt{17/2}}}.
+\end{align*}
+The broad summand alone gives $I_A\ge(17/2)^{3/4}I_0/4>I_0$.
+If $b_\eta$ is the common first Fourier harmonic of $K_\eta^A$, then
+$b_\eta=1-2\pi^2\eta^2+O(\eta^4)$. For $w=\lambda\eta^3$ take
+$\sigma^2=(\log(1-w)-\log b_\eta)/(2\pi^2)$ to match this harmonic exactly along every axis. Uniformly for bounded nonnegative $\lambda$ the two one-point clocks divided by $\eta^{3/2}$ tend to $I_A$ and $I_0+\sqrt\lambda$. For the second limit, the overlap of the square roots of the Gaussian and the uniform component is negligible. Bound the smaller one by $\sqrt w$ inside a ball of radius $\sqrt\eta$ and by the Gaussian tail outside. Continuity gives an exact match for small $\eta$, with
+\[
+ w_\eta\sim(I_A-I_0)^2\eta^3,\qquad
+ \sigma_\eta^2=\eta^2-\frac{w_\eta}{2\pi^2}+O(\eta^4).
+\]
+Both kernels act on smooth functions as $1+\eta^2\Delta/2+o(\eta^2)$. Yet the separated peaks and the uniform part give
+\begin{align}
+ F^A(z)&=\sum_j\sqrt{z_j},\qquad
+ F^B(z)=\theta\sum_j\sqrt{z_j}+(1-\theta)\sqrt{\sum_jz_j},
+ \quad \theta=I_0/I_A<1 .
+ \label{new:receiver:pair}
+\end{align}
+For two equal positive inputs $z$ the clock difference is $(1-\theta)(2-\sqrt2)\sqrt z$. Finite-width packets with joint spectral support near these inputs approximate that phase difference. A uniform tail with vanishing integrated weight has retained a finite share of the calibrated square-root response.
+
+\subsection*{Changing all physical widths together}
+
+The preceding order of limits kept every comparison constant at fixed $\eta$ until the packet calculation was complete. To study the one-length experiment of (\ref{obs:onewidth}) write $r$ for the common width there and retain $s$ for the preparation aperture. Thus $L_{0,r}=L/r^2$, the heat samplers have width $r$, and the link samples the saturated metric at the midpoint. The regular clock interval and all ordinary derivative prices are held fixed. We first use precisely the background of (\ref{obs:scale}), with
+\[
+  \mathcal V=\int\sqrt{\mathfrak m(h(x),\phi(x))}\,\dd^3x,
+  \qquad \mathcal D=I_0\sum_j\sqrt{\mathcal K_j}.
+\]
+The coefficient $\mathfrak m$ is (\ref{obs:coefficient}), including the two-center split. These two operators commute strongly in the packet representation, since $\mathcal V$ acts by background multiplication.
+
+Let $s=r^\gamma$, $\gamma\ge1$, and $\delta_r=\min(r^{59/18},s^2 r^{-3/2})$. For the finite preparations (\ref{new:receiver:phase}) the scaled volume is
+\begin{equation}
+ \delta_r H_{r,T}\ \rightsquigarrow\
+ \begin{cases}
+   b^{-5/6}\mathcal V,&\gamma<43/18,\\
+   b^{-5/6}\mathcal V+b^{-1/2}\mathcal D,&\gamma=43/18,\\
+   b^{-1/2}\mathcal D,&\gamma>43/18 .
+ \end{cases}
+ \label{new:receiver:balance}
+\end{equation}
+At $s=\lambda r^{43/18}$ with fixed $\lambda>0$, choosing the time unit $r^{59/18}$ multiplies $\mathcal D$ by $\lambda^{-2}$. These limits give the true propagators over $\delta_r t$ with $b$ evaluated at the starting time. A scalar subtraction cannot in general remove the first term, since it depends on the measured configuration.
+
+Here are the estimates behind the balance. At $x=o_j+rz$ the Gaussian kinetic sampler contributes $r^{-3}\rho_1(z)$ on the packet. The size of a local volume due to a packet is consequently $\Lambda=s^{-2}r^{-3/2}$. On the critical and smaller apertures,
+\[
+ \Lambda^{-1}\sqrt b V_{o_j+rz}
+       \ \rightsquigarrow\ \sqrt{\rho_1(z)}\sqrt{\mathcal K_j}.
+\]
+The same heat trial as in (\ref{new:receiver:heat}) uses $\rho_1(z)$ in the exponent. The rescaled ordinary row has limiting squared norm
+$\rho_1(z)\|f\|^2\sum_i\alpha_i\|m_{ji}\|_2^2$.
+Frame motion gives smaller terms of relative size bounded by
+$C(sr^{-3/2}+s^{3/2}r^{-5/2})$. The nonlinear comparison columns on this scale cost $O(r^{-2}\Lambda^{-2/3})$ relative to the squared volume. Thus the local spectral limit also has converging squared norms on smooth packet tests. Integrating over the preparation neighborhood supplies $r^3\Lambda=s^{-2}r^{3/2}$ per site. Equality with the exterior size $r^{-59/18}$ gives $s=r^{43/18}$.
+
+One must also account for the exterior and intervening annulus. The comparison can be made with finitely many source iterations. Write $S=k+\mathcal R(Z)$ for (\ref{eq:continuousroot}). Use the lower input $g_b(k)$ and an upper input $C(r^{-3}\mathsf A_r+r^{-22/3}I)^{2/3}$, where $\mathsf A_r$ is the unit-weight derivative operator with a unit floor. The upper bound follows from $k_x\le Cr^{-3}\mathsf A_r$ and the sampled multiplier bounds. Each fixed iteration reaches at most another $O(r)$ in the link variable. The bounds in the derivation of (\ref{obs:scale}) apply between the lower source and the upper source after eight steps. On smooth bounded cylinder tests with the phase inserted, all differentiated phase terms at distances $D(x)=\min_j|x-o_j|\ge r|\log r|^2$ are smaller than any power by the Gaussian tails. For graph estimates one can truncate the fields in the phase smoothly beyond $r^{-1}$. The discarded probability moments dominate every fixed power cost by the field supremum bounds. The exterior therefore retains the background limit including its first source moment.
+
+Near the sites the same upper comparison with the differentiated phase gives
+\[
+ \|V_x W_s(m)f\|\le C_f\left[
+ r^{-11/3}+(\Lambda+s^{-1}r^{-3}+s^{-1/2}r^{-4})e^{-cD(x)/r}\right]
+\]
+on the truncated tests. The three localized terms bound respectively the ordinary derivative, advection and frame derivative. For $R>1$ and small fixed $\ell$ this implies
+\[
+ \limsup_{r\downarrow0}\delta_r
+    \int_{Rr<D(x)<\ell}\|V_x W_s(m)f\|\,\dd^3x
+        \le C_f(\ell^3+e^{-c'R}).
+\]
+Indeed use the exterior bound beyond $r|\log r|^2$, and inside use
+$\delta_r r^3(\Lambda+s^{-1}r^{-3}+s^{-1/2}r^{-4})=O(1)$.
+The last two terms vanish and the first vanishes for $\gamma<43/18$. Together these estimates justify adding the limiting images on smooth packet tests. Density in the graph norm follows by heat smoothing the coherent profiles of (\ref{new:receiver:heat}) and cutting off the background multiplier. This yields the resolvent assertion and the bounded ordered tests. The $b$ variation on these physical waits vanishes by the uniform relative comparison along the regular clock.
+
+\subsection*{An alternative with the Einstein shear metric}
+
+In (\ref{new:receiver:balance}) the short-wave strain frequency involves $|p|^2$ while the scalar uses $p^\top e^{-H}p$. The distinction comes from the prior and the derivative row together. One can choose a different shape law in which the two spatial symbols agree. This also changes the power of the background clock. To specify that alternative, put
+\[
+ J_H U=e^{-H/2}\dd\exp_H[U]e^{-H/2},
+ \qquad \beta=\frac{\gamma_h\kappa_\phi}{\gamma_\phi},
+ \qquad q_H(p)=p^\top e^{-H}p .
+\]
+Use $\sqrt{\gamma_h}J_h^{-1}\partial_h|_\phi$ for the ordinary shape row, keeping the scalar and material frame rows. Choose smooth real radial annular windows $\chi_j(k)$ at frequencies $2^j$, $j\ge1$, with squared sum one outside a low-frequency ball and at most one everywhere. Start with a fixed heat-smoothed white strain $h_0$. For independent real white strains $\eta_j$ take
+\begin{align}
+ h_j(x)&=h_{j-1}(x)+
+  \sum_{k\ne0} e^{ik\cdot x}\chi_j(k)
+      \frac{\sqrt\beta\,J_{H_j(x)}^{-1}}{q_{H_j(x)}(k)}\eta_{j,k},\notag\\
+ H_j(x)&=\vartheta(|h_{j-1}(x)|/\sqrt j)\,h_{j-1}(x),\qquad
+ h=\lim_j h_j .
+ \label{new:receiver:prior}
+\end{align}
+The smooth cutoff $\vartheta$ equals one up to one and zero beyond two. Evaluate the coefficient at $x$ after applying the Fourier multiplier at a fixed matrix. The shape law is the distribution of $h$ and the scalar retains its conditional elliptic law. The additional noises represent the measure, with no random force introduced into time evolution. The variance of each band at fixed shape is $O(2^{-j}e^{C\sqrt j})$ by counting modes. The Gaussian supremum estimate including the bounded matrix parameter contributes at most a factor $C\sqrt{1+j+p}$ to the $L^p$ norm of the band relative to its standard deviation. Hence the sum converges uniformly almost surely and the large-field controls eventually disappear on each sample. Differentiating a band once in space costs $O(2^j)$, giving H\"older regularity below $1/2$ by splitting the sum at the observation scale.
+
+For the tangent covariance and the kinetic heat rate the replacements in (\ref{new:receiver:heat}) are
+\begin{align*}
+ R_j(m)&=\frac{1}{q_H(p)}
+    \operatorname{diag}(\sqrt\beta J_H^{-1},\sqrt{\kappa_\phi})
+            \widehat m_j(p),\\
+ \omega_j(p)&=\frac{\gamma_\phi}{\kappa_\phi}\,q_H(p)^2 I_6 .
+\end{align*}
+Indeed freezing the coefficient on the short scales gives the squared inverse of $q_H$ times $\beta J_H^{-2}$ in the shape covariance. Division of the shape derivative price $\gamma_h J_H^{-2}$ by this covariance cancels $J_H^{-2}$. The six frequencies are equal for this choice. These are shape and scalar increments measured relative to a material frame. The number six has no interpretation as a count of graviton polarizations.
+
+\paragraph{The source that fixes the other exponent.}
+We describe the additional tangent estimates required by this alternative. The original coefficient (\ref{obs:coefficient}) cannot be reused with only $|p|^2$ replaced. At the scale $r^9 S_x$ the dilated material derivative of a dimensionless column divided by $\sqrt r$ is of order one after multiplication by $r^{9/2}$. Part of this derivative can be compensated at vanishing cost using scalar variations. For a smooth compact test $f$, let $f_r$ be its normalized dilation at $x$, let $\eta=r^{3/2}$ and choose $\psi=\Delta^m\psi_0$ with $m\ge4$ and $\psi_0$ real even smooth compactly supported, $\psi\ne0$. Set
+\begin{align*}
+ Z_\eta(z)&=\eta^{-1/2}\int\psi(w)\phi(z+\eta w)\,\dd^3w,\quad
+ c(H)=\kappa_\phi\int\frac{|\widehat\psi(p)|^2}{q_H(p)^2}\,\dd\pi,\\
+ U_r(f)&=3r^{-1/2}\int f_r(z)\big[Z_\eta(z)^2/c(h(z))-1\big]\,\dd^3z .
+\end{align*}
+The variance of the centered average before the $r^{-1/2}$ factor is $O((\eta/r)^3)$ by conditional Gaussian contraction of the short differences. The bias from freezing the coefficient is $O(\eta^\xi)$ for any fixed $\xi<1/2$ sufficiently near $1/2$. Thus $U_r(f)$ vanishes in norm. Each ordinary derivative row multiplied by $r^{9/2}$ also vanishes. For instance the scalar row is bounded by $Cr^{9/2}r^{-1/2}\eta^{-1/2}r^{-3}=O(r^{1/4})$ by convolution. Yet on a sampled frame velocity $v_r=r^{-3}v((\cdot-x)/r)$ the scaled derivative tends to
+\[
+       r^{9/2}\mathscr D_{v_r}U_r(f)
+                  \longrightarrow \int f(w)\operatorname{div}v(w)\,\dd^3w .
+\]
+At frozen shape the trace-free affine distortion cancels the corresponding change of $c(H)$. The residual isotropic dilation rescales the increment variance with exponent one, giving the trace divided by three before the factor three in $U_r$. The same conditional contraction suppresses centered fluctuations. These limits generate pressure gradients. A compact curl test annihilates all of them.
+
+The complementary estimate uses the adjoint on divergence-free velocities. Write $L_H(p)=\beta^{-1/2}q_H(p)J_H$. On bounded local tests the leading adjoint of $r^{9/2}\mathscr D_{v_r}$ is the unit-scale white strain paired with
+$L_H(-i\nabla)\Gamma_H(\nabla v)$, with $\Gamma_H$ as in (\ref{obs:cell}). This estimate requires the shape-dependent covariance in (\ref{new:receiver:prior}). Its origin is the affine transport of the high-frequency symbol. Under a trace-free velocity gradient $M$ the inverse metric varies by $-Me^{-H}-e^{-H}M^\top$, canceling the change of $q_H$ under pullback of the covector. In the normalized trace metric the remaining change of the shear basis is skew and preserves the white law. The inhomogeneous frame shift $\Gamma_H(\nabla v)$ remains and costs two derivatives in the white variables, giving $r^{-3/2-1-2}=r^{-9/2}$. For this reduction one needs the cancellation also in the adjoint, with coefficient errors small in the scaled graph dual. A calculation of the covariance at one point alone would leave that hypothesis untested.
+
+The resulting transverse problem is explicit. Let $P=\rho_1$, $P_i(z)=P(z-e_i)$ for $e_1=0,e_2=e$ and put
+\begin{align*}
+ \mathcal B_i&=L^2(P_i\dd^3z;\mathbb C^3)/
+                 \overline{\nabla C^\infty_c},\qquad
+ B(a)=-\sqrt{\gamma_R}\,P*\operatorname{div}\Gamma_H^*a,\\
+ T_i v&=[B(L_H(-i\nabla)v)]_i,\qquad
+ E_i(u)=\int_0^\infty\inf_v
+    \left(\|v\|_2^2+t\|T_i v+u\|_{\mathcal B_i}^2\right)\dd\nu(t).
+\end{align*}
+Here $v$ ranges over square-integrable white strains, $[\,\cdot\,]_i$ denotes the quotient class, and $\dd\nu(t)$ is the fractional-power weight in (\ref{obs:cell}). Compact pressure tests generate the full gradient closure because the Gaussian convolution has no Fourier zeros. Minimization gives $t\langle u,(1+tT_iT_i^*)^{-1}u\rangle$, hence $E_i(u)=\|(T_iT_i^*)^{-1/6}u\|^2$. For a smooth rapidly decreasing column derivative $a$, use $v=0$ at small $t$ and cancel $\widehat a$ by $L_H\widehat v$ above $|p|=t^{-1/9}$ at large $t$. The value cost is $O(t^{1/9})$ and the residual field is $O(t^{-4/9})$, sufficient for integrability.
+
+For the two ends of a link define
+\begin{align*}
+ \mathcal P_l^{\rm I}(a;e)
+ &=\inf_{\nabla\times(u_1+u_2)=\nabla\times B(a)}
+                     (E_1(u_1)+l E_2(u_2)),\\
+ \mathcal G_\theta^{\rm I}(a;e)
+ &=\frac{\sin(\pi\theta)}{\pi}\int_0^\infty
+         l^{\theta-1}\mathcal P_{1/l}^{\rm I}(a;e)\,\dd l .
+\end{align*}
+The curl equality in distributions is independent of representatives. The split occurs once for each $l$ outside the two fractional-power integrals. With the same dimensionless column derivatives as in (\ref{obs:coefficient}), the coefficient is
+\[
+ \mathfrak m_{\rm I}=\sum_i E_1([B(a_i)]_1)
+                +8\int\mathcal G^{\rm I}_{1/8}(a(e);e)\,\dd^3e,
+ \qquad \mathcal V_{\rm I}=\int\sqrt{\mathfrak m_{\rm I}}\,\dd^3x .
+\]
+The variational reduction uses the divergence-free adjoint for the lower estimate and white displacements with the pressure corrections above for recovery. A common smooth displacement $v_0$ realizes the split $T_1v_0,[B(a)]_2-T_2v_0$. Approximation in both prices can be obtained by first dilating the load $u(z)\mapsto u(\delta z)$ for $\delta<1$. Gaussian decay then gives a bounded map between the two weighted spaces, and the induced map on white strains is $\delta^{-3}P_{\sqrt{\delta^{-2}-1}}*(v(\delta\,\cdot))$, with Gaussian standard deviation indicated by the subscript. Spectral truncation in the range of $T_i$ followed by $\delta\uparrow1$ gives the common approximation.
+
+Saturation in (\ref{obs:onewidth}) matters for positivity. For instance take $H=\operatorname{diag}(d,0,-d)$, $d>0$, $p=(w,1,0)$, $u=(1,-w,0)$, and $\mathcal S(H)=\lambda H$. Then $p\cdot u=0$ and the variation of $p^\top e^{-\mathcal S(H)}p$ under $\Gamma_H(u\otimes p)$ is
+\[
+ 2w\left(\lambda-\frac{1-e^{-\lambda d}}{1-e^{-d}}\right)+O(w^3).
+\]
+This is nonzero for sufficiently small nonzero $w$ and $0<\lambda<1$. The curvature term carries two additional derivatives relative to the midpoint conductance and hence cannot be canceled at all wave numbers. Thus the transverse cost is nontrivial for the specified measured curvature. Changing to an unsaturated prescription would require a new test.
+
+Under this transverse reduction the fractional source scales as $r^{-7}$. Indeed a rapid variation sees $S\sim r^{-9}$ and $g_b(S)\sim b^{-2/3}r^{-6}$, while each dimensionless column fluctuation has squared size $r$ and its dimensional normalization contributes $r^{-2}$. The selected coefficient and clock are
+\begin{align}
+ r^7 S_x&\ \rightsquigarrow\ b^{-2/3}\mathfrak m_{\rm I}(h(x),\phi(x)),
+       \qquad r^{7/2}H_{r,T}\ \rightsquigarrow\ b^{-5/6}\mathcal V_{\rm I}
+ \label{new:receiver:intrinsic}
+\end{align}
+on fixed smooth background tests. On the packets the local cost remains $s^{-2}r^{3/2}$. Equation (\ref{new:receiver:balance}) consequently holds for this alternative with $59/18$ replaced by $7/2$, $43/18$ by $5/2$, and the background and point operators replaced throughout. These different powers distinguish two specifications of the quantum kinetic law. Matching just the low-frequency classical metric leaves this choice open.
+
+\subsection*{One site, a cluster, and a diffuse array}
+
+For a finite cluster let the separations be much larger than $s$ and let $(o_j-o_{\rm c})/r\to z_j$ about a common anchor $o_{\rm c}$. In the critical experiment with separated cluster anchors the local term for one cluster, omitting the common $b^{-1/2}$, is
+\[
+       \int_{\mathbb R^3}
+       \left(\sum_{j\ {\rm in\ cluster}}\rho_1(z-z_j)\mathcal K_j
+       \right)^{1/2}\dd^3z .
+\]
+The distinct fluctuation factors follow from separation in units of $s$. The common root follows from overlap in units of $r$. This distinguishes spatially coherent reception from overlap of the input wave functions.
+
+There is a further limit with a growing number of weak operations. Let $\sigma$ be a finite atomless distribution of material positions. Use partitions of vanishing mesh with masses $w_j=\sigma(E_j)>0$ and tags $y_j\in E_j$ satisfying
+\[
+          N\le C/r,\qquad
+          \min_{j\ne k}|y_j-y_k|\ge r|\log r|^3 .
+\]
+Replace $m_{ji}$ in (\ref{new:receiver:phase}) by $\sqrt{w_j}\,m_i(y_j,\cdot)$ for finite sums of continuous tag coefficients times smooth compact profiles. Use the critical $s$ and the background time unit of the chosen law. The tag variable belongs to the one-particle space
+$L^2(\dd\sigma(y)\dd\pi(p);\mathbb C^6)$. Write $\Omega_i=\sqrt{\omega_i}$, with the strain symbol chosen consistently with the prior. For a continuous integrated label $Q(y)$ define the shifted energy by its form
+\begin{equation}
+ D_Q(\Omega)[u]=\int\sum_i\Omega_i(y,p)
+   \|(a_i(y,p)+j_{Q,i}(y,p))u\|^2\,\dd\sigma(y)\dd\pi(p).
+ \label{new:receiver:array}
+\end{equation}
+Here $a_i$ is the annihilation density and $j_Q$ uses the same reference profile as before. The background integral is implicit. The displaced row is defined first on momentum annuli and then by the finite-energy norm. In particular $\sqrt\Omega j_Q$ is square integrable even at a nonzero label. On smooth array packets, with no additional macroscopic phase, the scaled generator in bounded spectral tests is
+\[
+ b^{-5/6}\mathcal V_{\rm law}+b^{-1/2}I_0D_Q(\Omega).
+\]
+Here $\mathcal V_{\rm law}$ is $\mathcal V$ or $\mathcal V_{\rm I}$, respectively. The limits also give first form expectations on smooth packets and bounded ordered operations at the corresponding scaled waits.
+
+The distinction from a finite cluster is seen already at zero label. In a coherent packet the probability of two excitations at one weak tag is $O(w_j^2)$. Their sum tends to zero since $\max_j w_j\to0$. Thus the surviving energy acts by $\sqrt{\omega}$ on one excitation at a time. The following estimates explain why the argument continues to work for the ordered physical root and the shifted sectors.
+
+For the original Gaussian law put $A_j=\sqrt b\, V_{y_j+rz}/\Lambda$, $P=\rho_1(z)$. In the heat integral for $A_j$ change only the $j$th profile to $m_\tau$ with Fourier multiplier $e^{-\tau\omega}$, $\tau=tP$. Multiply the packet by
+\[
+ \exp\left(-\tfrac12w_j\|(1-e^{-2\tau\omega})^{1/2}R(m_j)\|^2
+             +i\sqrt{w_j}\,Z_{j,s}(m_\tau-m_j)\right),
+\]
+where $Z_{j,s}$ is the real phase in (\ref{new:receiver:phase}) for that site alone before the weight. The finite-aperture profile uses a smooth local average of the shape at scale $s$. Integrate the difference from the initial packet against $(2\sqrt\pi)^{-1}t^{-3/2}\dd t$. The heat residual estimate on $|z|\le|\log r|^2$, split at $t=r^3$ and $t=r^{-21/10}$, gives a norm error per tag bounded by
+\[
+ C(1+|\log r|)(r^{21/20}+\sqrt{w_j}\,r^{3/5}).
+\]
+The first term includes the upper heat tail. At the lower endpoint one uses the form bound on $A_j$ against the integrated spectral multiplier
+$\lambda^{-2}\int_0^{r^3}(1-e^{-t\lambda^2})t^{-3/2}\dd t
+\le C\min(r^{3/2},1/\lambda)$.
+In the middle interval the ordinary derivative errors are localized to the dilated profile of radius $s(1+tP)^{1/4}$, while the source terms are estimated in the dual graph norms of $A_j$ and $A_j^{2/3}$. This distinction costs only a logarithm for the first norm and a factor $r^{59/54}t^{1/6}$ for the second after integration. Summability follows from $Nr^{21/20}=O(r^{1/20})$ and $\sum_j\sqrt{w_j}\le\sqrt{N\sigma(\mathbb T^3)}$. Expanding the heat trial gives a linear creation term and a quadratic scalar term. Together they give the action of (\ref{new:receiver:array}) on the coherent packets.
+
+For the dyadic law a form argument avoids summing separate estimates on the inverse of every localized shape map. At fixed $z,t$ consider
+\[
+ C_r(t,z)=\inf_{v_j}\sum_j
+      (\|v_j-u_r\|^2+t\|A_jv_j\|^2).
+\]
+The lower estimate pairs the ordinary derivative rows with a single sum of disjoint test profiles weighted by $\sqrt{w_j}$. If the cost is bounded, the displacements $v_j-u_r$ have bounded summed squared norm. Their limiting component in the extra coordinate $(y,p)$ changes the kinetic row from $\Omega B$ to $\Omega(B+l)$, with $B=(a+j_Q)u$. The adjoint contribution to the common test vector is the creation operator. The derivative of the phase adds the reference displacement. The fixed smooth low modes in this test cost $O(\sqrt{Ns})$ and vanish. Minimizing $|l|^2+tP\Omega^2|B+l|^2$ gives
+\[
+       \int\frac{tP\Omega^2}{1+tP\Omega^2}|B|^2 ,
+\]
+with all components and background variables integrated. The corresponding first-order packet correction $l=-tP\Omega^2 B/(1+tP\Omega^2)$ is approximable by smooth tests because the multiplier removes the small-$p$ singularity. This gives recovery on the smooth core.
+
+To control the large-$t$ integral, dilate just the selected profile at fixed mass by $(tP)^{1/4}$ when $tP>1$, leaving it unchanged otherwise. The norm cost on that tag is $O(w_j(tP)^{1/4})$ in the large regime by the increment variance. The ordinary derivative cost there is $O(tP w_j(tP)^{-3/4})$. Including the rods and comparison columns gives for $t\le r^{-21/10}$
+\[
+ C_r(t,z)\le C\frac{tP}{(1+tP)^{3/4}}
+                           +Ct(r^2+N r^{7/3}) .
+\]
+Against $t^{-3/2}\dd t\,\dd^3z$ the first term is integrable and the second vanishes on $|z|\le|\log r|^2$ in the stated range. Above it use $C_r\le N\|u_r\|^2$. Thus the identity
+$\pi^{-1}\int_0^\infty t^{-3/2}t x^2/(1+t x^2)\,\dd t=x$ for $x\ge0$ supplies $\sqrt P\,\Omega$. Integration in $z$ gives $I_0$. The exterior retains its background coefficient, since the combined receiving balls have volume $O(Nr^3|\log r|^6)$. The lower and recovery estimates on the form core give convergence of resolvents by minimization after adding squared distance to the input.
+
+For two neutral excitations narrowly concentrated at the same local frequency $\Omega$, the one-site contribution approaches $\sqrt2\,\Omega$ and the diffuse contribution approaches $2\Omega$, in units $I_0/\sqrt b$. Indeed one site has $\sqrt{\dd\Gamma(\omega)}$, whereas the diffuse array has $\dd\Gamma(\sqrt\omega)$. The momentum $p$ is conjugate to the displacement in units of the preparation aperture. Neither result describes motion of the macroscopic tag $y$ on this time scale. These are limits of specified operations and waits at fixed quantum parameter. An unscaled evolution for arbitrary states with every physical width removed would require further input.
+
+\clearpage
+\section{What a finite calibration determines}\label{new:legacy}
+
+A measured radius, a finite list of moments of a return spectrum
+and the probability of a clock outcome constrain different parts
+of the dynamics. We use earlier calculations of the Fable and
+TOE~2.0 projects and finite counterexamples from archived project
+versions to test what can be inferred from those data. We give
+the needed arguments here. In particular there is a sharper
+pressure bound if two measurements really refer to the same
+positive spectral weight.
+
+\subsection*{The lowest pressure allowed by a bound on tagged probability}
+
+Take the diagonal positive measure in (\ref{eq:cycle}), with
+$w=a=b>0$. Assume that this \emph{same} measure represents a
+fully normalized tag in (\ref{eq:costmoment}) and satisfies the
+finite active-radius budget (\ref{eq:firststrength}). These are
+extra hypotheses on the source. A bare pole weight, an interference
+term of either sign or an independently fitted optical response
+need not satisfy them together. Write
+\[
+ g=Gw,\qquad x=g^{-1},\qquad
+ c_0=\frac{2\log 2}{3},\qquad D=\frac{p_{\max}}{\pi c_0}.
+\]
+Here $0<p_{\max}<\infty$ bounds $P_0(g)$ pointwise.
+On the diagonal $w^2 A_0(w;w,w)=c_0$. Thus the pushforward
+of the measure to $x$ has a density
+\[
+ \rho(x)=\frac{P_0(1/x)}{\pi c_0},\qquad
+ 0\le\rho\le D,\qquad
+ \int_0^\infty\rho\,\dd x={\cal Z}>0,\qquad
+ \int_0^\infty \rho\,\frac{\dd x}{x}\le B_* .
+\]
+Let $0<B_*<\infty$. For a pressure measurement with this
+calibration the smallest possible value is
+\begin{align*}
+ \ell_x&=\frac{{\cal Z}}{D},\qquad
+ u=\frac{\ell_x}{\exp(B_*/D)-1},\qquad v=u+\ell_x,\\
+ \Lambda_{\rm diag}&=8\pi\int_0^\infty x^3\rho(x)\,\dd x
+       \ \ge\ 2\pi D(v^4-u^4).
+\end{align*}
+This is sharp for the three stated constraints. Existence of a
+unitary reaction saturating them is a separate question.
+
+Indeed the trial density $\rho_*=D{\bf1}_{[u,v]}$ spends all
+the available weight and has inverse moment $D\log(v/u)=B_*$.
+Set $\lambda=uv(u^2+uv+v^2)>0$ and $\alpha=(u+v)(u^2+v^2)$.
+The identity
+\[
+ x^3+\frac{\lambda}{x}-\alpha
+ =\frac{(x-u)(x-v)}{x}
+       \big[x^2+(u+v)x+u^2+uv+v^2\big]
+\]
+shows that multiplication by $\rho-\rho_*$ gives a nonnegative
+function, inside and outside the indicated interval. On integration
+the constant term cancels and the inverse-moment difference is
+nonpositive. This proves the stated pressure bound and gives
+uniqueness up to null sets. For finite $D$ the optimal distribution
+has a nonzero width, so the strictly convex comparison
+(\ref{eq:pressurefloor}) is strict. As $D\to\infty$ at fixed
+$B_*,{\cal Z}$ the interval contracts to $x={\cal Z}/B_*$
+and the former floor is recovered. A measured gap imposing
+$x\le1/g_{\min}<v$ would make the three constraints incompatible.
+Moving the same total weight as far right as the gap permits
+already costs more inverse moment than $\rho_*$, or there is
+insufficient room for that weight.
+
+Close to this extremum a pressure measurement constrains
+the entire tagged profile. Write $X=\int|\rho-\rho_*|\dd x$
+and $d(x)=\min(|x-u|,|x-v|)$. The absolute value of the factored
+function is at least $(v^2-u^2)d(x)/2$. The region $d(x)<t$ has
+length at most $4t$ and $|\rho-\rho_*|\le D$. Hence
+\[
+ \int d(x)|\rho-\rho_*|\,\dd x
+   \ \ge\ \int_0^{X/(4D)}(X-4Dt)\,\dd t=\frac{X^2}{8D}.
+\]
+Putting $\Lambda_*=2\pi D(v^4-u^4)$, the same comparison gives
+\[
+  \boxed{X^2\le\frac{2D}{\pi(v^2-u^2)}
+                      (\Lambda_{\rm diag}-\Lambda_*)}.
+\]
+For any selected mass interval the absolute error in its
+weight relative to this unique prediction is at most $X/2$,
+by equality of the total weights. Thus calibrating the
+pressure near its minimum can predict the response of a
+second, spectrally resolved measurement.
+
+\subsection*{Two spectra after the same calibrations}
+
+The converse fails away from saturation. A useful finite test
+from the earlier Fable calculation is a Gauss--Radau construction.
+Take an irreducible real symmetric Jacobi matrix of size $m\ge3$
+with positive off-diagonal entries $b_i$. Retain its positive
+leading $(m-1)$-square block $J$ and vary the last diagonal.
+For $0<z<\min\sigma(J)$ choose
+\[
+  J_z=\begin{pmatrix}
+   J&b_{m-1} e_{m-1}\\
+   b_{m-1}e_{m-1}^{\,t}&a_z
+  \end{pmatrix},\qquad
+ a_z=z+b_{m-1}^2\langle e_{m-1},(J-z)^{-1}e_{m-1}\rangle .
+\]
+The zero Schur complement of $J_z-z$ makes $z$ its lowest
+spectral point. Every path in $(J_z^k)_{11}$ that uses the
+changed diagonal must travel to the last site, stay there for
+one step and travel back. Consequently the probability measure
+of $e_1$ has the same moments through order $2m-2$ for every
+choice of $z$. The next moment changes by the change in $a_z$
+times $\prod_{i=1}^{m-1}b_i^2$. At $z=0$ the lowest eigenvector
+has nonzero first entry by the tridiagonal recursion. Its
+spectral weight therefore has a positive limit, so the logarithmic
+moment tends to minus infinity as $z\downarrow0$. This concerns
+a finite list of moments. The atoms themselves cannot realize
+the bounded probability density used above.
+
+There is a version of this ambiguity \emph{with} the probability
+bound and an unchanged inverse moment. In reciprocal mass units
+take $0<c<\min(1,D)$, an even integer $L=2m$, and let $P_L$ be the
+Legendre polynomial normalized by $P_L(1)=1$. Choose
+$0<2\epsilon<\min(c,D-c)$ and put
+\[
+ \rho_\pm(x)={\bf1}_{[1,2]}(x)
+               \big[c\pm\epsilon x P_L(2x-3)\big].
+\]
+Both have $\mathcal Z=c$ and inverse moment $c\log 2$, so take
+$B_*\ge c\log 2$. They use only $1/2\le g\le1$, which must
+be in the admitted mass range. Orthogonality gives equal moments
+$\mu_k=\int x^k\rho\,\dd x$ for $-1\le k\le L-2$.
+Integrating the expression in Rodrigues' formula by parts
+$L$ times gives the first differing moment
+\[
+  \mu_{L-1}^+-\mu_{L-1}^-=
+          2\epsilon\int_1^2 x^L P_L(2x-3)\,\dd x
+          =2\epsilon\frac{(L!)^2}{(2L+1)!}.
+\]
+For a direct physical comparison take just the massive return
+in (\ref{eq:cycle}) after separating the massless pole. At
+zero transfer and $|Gs|<1/2$ its convergent series is
+\[
+     G^{-3}{\cal G}(s,0,-s)
+     =\int_1^2\frac{x^3\rho(x)}{1-(Gs)^2x^2}\,\dd x
+     =\sum_{j\ge0}(Gs)^{2j}\mu_{3+2j}.
+\]
+The calibrated pressure and all lower terms agree. The
+coefficient of $(Gs)^{2m-4}$ resolves the two profiles.
+This is a comparison of candidate diagonal inputs. Neither
+the full set of crossed channels nor their simultaneous
+unitarization follows from a bound on one tagged partial wave.
+
+\subsection*{A clock phase missed by two moments}
+
+An exact finite test in an archived version uses four
+equispaced readings $t_j=j\,\Delta t$, $1\le j\le4$, on
+the same oriented branch. Take probabilities
+\[
+  p=(1,0,3,0)/4,\qquad q=(0,3,0,1)/4 .
+\]
+Both give first and second moments $5\Delta t/2$ and
+$7(\Delta t)^2$. Their supports are disjoint. The third
+moments differ by $-3(\Delta t)^3/2$ in the order $p-q$.
+The archived Lean proof establishes coincidence of the
+integer-weight records including the branch bit, disjoint
+supports and separation by the third moment. A
+physical way to expose the distinction uses a spectator
+coherence of angular frequency $\omega$ with free relative
+phase $z=\exp(-i\omega\Delta t)$ per tick. If the reading
+controls this phase and is then ignored, the two multipliers
+of the off-diagonal density matrix element differ by
+\[
+       \sum_j(p_j-q_j)z^j=\tfrac14 z(1-z)^3 .
+\]
+At $\omega\Delta t=\pi$ they have opposite signs and unit
+modulus. The port populations after recombination can thus
+be opposite even though both mean and variance of the time
+are fixed. This is an experiment with a prescribed discrete
+clock. No such histogram is inferred for an arbitrary York
+history.
+
+\subsection*{The reference measure also belongs to the calibration}
+
+One can check the point at zero spectral value without
+introducing a material potential. The earlier TOE~2.0
+affine example has one positive coordinate $q$ and the
+dilation generator $D=-i(q\partial_q+1/2)$ on
+$L^2(\mathbb R_+,\dd q)$. The unitary change to $x=\log q$
+is $Uf(x)=e^{x/2}f(e^x)$. It sends $D$ to $-i\partial_x$
+on the image of the smooth compact core. More generally
+the regular half-density calculation in the earlier
+geometric volume work gives, for $q'=j>0$,
+\[
+ \partial_x[\sqrt j\,f(q(x))]
+   =\sqrt j\left[j\,\partial_q f+
+                         \frac{\partial_x j}{2j} f\right].
+\]
+Here the Jacobian is scalar, and the derivative is taken
+on the regular core. A fixed-source operator in the fiber
+must commute with $j$ for the same reparametrization of
+that term. The formula concerns the auxiliary norm in
+the indicated measure. Multiplying a physical state of
+unit norm by an extra factor $\sqrt j$ would instead
+change the normalization.
+
+The formal zero solution $q^{-1/2}$ has divergent
+kinematical norm. The spectral window $|D|\le\delta$ in
+the logarithmic coordinate has kernel
+\[
+  K_\delta(x,y)=\frac{\sin(\delta(x-y))}{\pi(x-y)},
+      \qquad K_\delta(x,x)=\delta/\pi .
+\]
+The projections tend strongly to zero, whereas the
+normalized kernel $K_\delta(x,y)/K_\delta(x,x)$ tends
+to one. On any finite set of labels this limit has a
+positive Gram matrix of rank one. Thus a vanishing
+unscaled window and a nonzero normalized inner product
+are compatible. This calculation supplies no spectral
+density at zero for the nonlinear volume constraint.
+One must justify the reference normalization in the
+actual history space.
+
+\subsection*{Which outcomes of a finite clock are physical?}
+
+In the bright sector of (\ref{eq:recoilclock}), for a fixed
+eigenvalue $h$ of the stored Hamiltonian, put
+$k=\gamma/(z-h)$, now using $z$ for detuning as in that
+equation. The full constant-width amplitude is
+$(1-ik/2)/(1+ik/2)$. On a spectral interval away from the
+pole consider an additional apparatus whose conditional
+amplitude interpolates this phase by the impulsive law of
+\href{https://arxiv.org/abs/2308.10967}{Hausmann, Schmidhuber
+and Castro-Ruiz, \emph{Measurement events relative to temporal
+quantum reference frames}}. The following outcome completion
+is an earlier TOE~2.0 calculation. With self-adjoint
+dimensionless interaction $K$ and a real scalar reading $f$,
+functional calculus gives
+\begin{align*}
+ \mathsf A_f&=\big[1+i(1/2-f)K\big](1+iK/2)^{-1},\\
+ 1-\mathsf A_f^\dagger \mathsf A_f&=f(1-f)K^2(1+K^2/4)^{-1}.
+\end{align*}
+The rational functions are bounded even when $K$ is unbounded.
+At $0\le f\le1$ set
+\[
+   \mathsf L_f=\sqrt{f(1-f)}\,|K|(1+K^2/4)^{-1/2},\qquad
+   {\mathbb V}_f=\begin{pmatrix}\mathsf A_f&-\mathsf L_f\\ \mathsf L_f&\mathsf A_f^\dagger\end{pmatrix}.
+\]
+The two operators commute with each other and their adjoints.
+Thus $\mathbb V_f$ is unitary and a two-state memory suffices
+to retain the omitted outcome. The squared norm of $\mathsf L_f$ is
+$4f(1-f)$ for unbounded spectrum, reaching one at the midpoint.
+
+To test the completion, choose on a two-dimensional input
+$K$ with eigenvalues $\pm2\sqrt2$ and take $f=3/4$.
+One may use two calibrated detunings
+$z-h=\pm\gamma/(2\sqrt2)$ in the ideal narrow-line comparison.
+The first outcome acts by $\mp i/\sqrt2$ and the second
+by $1/\sqrt2$ on the two eigenvectors. Both alternatives
+give equal outcome probabilities. Nevertheless discarding
+the outcome erases their entire off-diagonal coherence.
+Keeping it and undoing the appropriate relative sign restores
+the state, including its coherence with a reference.
+This experiment requires the stated interpolation between
+the endpoints. The measured full resonance alone does not
+imply that interpolation.
+
+The restriction on $f$ is consequential. With the uniform
+clock spectrum $[-E,E]$, $E>0$, and the rank-one covariant
+time measurement, the overlap of normalized time states is
+$\sin(Et)/(Et)$. The resolution of the identity multiplies
+this by $E/\pi$. For an impulse at time zero the integral
+of this weighted overlap
+from the past is
+\[
+   f(t)=\tfrac12+\frac{\operatorname{Si}(Et)}{\pi},
+   \qquad \operatorname{Si}(x)=\int_0^x\frac{\sin s}{s}\,\dd s .
+\]
+At $Et=\pi$ the alternating series gives
+\[
+ \frac{\operatorname{Si}(\pi)}{\pi}>
+ 1-\frac{\pi^2}{18}+\frac{\pi^4}{600}-\frac{\pi^6}{35280}
+ >\frac12 .
+\]
+The displayed cubic in $\pi^2$ decreases on $[0,10]$ and
+exceeds $1/2$ even at ten. Hence $f(\pi/E)>1$ and
+$f(-\pi/E)<0$. At either reading the defect
+$1-\mathsf A_f^\dagger \mathsf A_f$ is negative on every nonzero
+spectral component. No extra positive probability can complete
+that branch as written. In a nondegenerate band the covariant
+identity resolution fixes the spectral modulus of the seed,
+and changing its phase leaves the overlap unchanged. The
+two-outcome construction is local in the admissible range of
+readings. A physical realization must also account for the
+stress of its memory and the switching apparatus.
+
+\subsection*{The work of switching on a scalar probe}
+
+The same distinction between calibration and implementation
+appears in the pressure. Section~\ref{sec:stresschoice}
+requires a conserved insertion on the actual propagating
+object. An earlier Fable calculation provides a local check
+on the sign, the normalization and the effect of a finite
+switch. Use signature $(-+++)$, a fixed background $\bar g$,
+zero background scalar and a minimal real test scalar with
+constant mass parameter $m_\phi^2$. Write
+$g=\bar g+\kappa h$, with $\kappa^2=32\pi G$, and take
+compactly supported variations. Expanding
+\[
+ S_\phi[g]=-\tfrac12\int
+        \big(g^{\mu\nu}\partial_\mu\phi\,\partial_\nu\phi
+                           +m_\phi^2\phi^2\big)\,\dd\mu_g
+\]
+gives the following coefficient of $\kappa$ and off-shell identity.
+\begin{align*}
+ V&=\tfrac12\int h_{\mu\nu}T^{\mu\nu}\,\dd\mu_{\bar g},
+       \qquad P_\phi=\bar\Box-m_\phi^2,\\
+ T_{\mu\nu}&=\bar\nabla_\mu\phi\,\bar\nabla_\nu\phi
+      -\tfrac12\bar g_{\mu\nu}
+                 \big((\bar\nabla\phi)^2+m_\phi^2\phi^2\big),\\
+ \bar\nabla^\mu T_{\mu\nu}&=(P_\phi\phi)\bar\nabla_\nu\phi .
+\end{align*}
+The factor $1/2$ follows from the inverse-metric and volume
+variations with their opposite signs. For the field change
+$\delta h_{\mu\nu}=2\bar\nabla_{(\mu}\xi_{\nu)}$, the
+integrated variation of $V$ is
+$-\int (P_\phi\phi)\xi^\nu\bar\nabla_\nu\phi\,\dd\mu_{\bar g}$.
+It cancels the first-order change in the free scalar action
+from $\delta\phi=\kappa\xi^\nu\bar\nabla_\nu\phi$.
+If the metric vertex and the scalar transformation are
+both weighted by a smooth switching function $f$, the
+remaining coefficient is exactly
+\[
+      -\int(\bar\nabla_\mu f)T^{\mu\nu}\xi_\nu\,\dd\mu_{\bar g}.
+\]
+Consequently an exchange measured entirely on the plateau
+is compatible with the first-order identity. A comparison
+that includes the switching layer must supply its force.
+This calculation recovers the classical matter part of the
+identity. In the antifield convention where the free
+differential of the scalar antifield is the Euler derivative
+of the scalar action, the added first-order term is
+$\int\phi^\ddagger c^\nu\bar\nabla_\nu\phi$ with the
+antifield a density and $c$ the diffeomorphism ghost.
+Its free variation supplies the same cancellation for
+compact support. This verifies only the first-order matter
+term, with no conclusion about quantum anomalies or the
+nonlinear constraint algebra.
+
+There is a specific reason to resolve the spatial pressure
+as well. The two coefficient lists
+$(b,v,r)=(1,2,0)$ and $(1,4,-1)$ from an archived finite
+test encode a background datum, a fluctuation vertex and
+a residual. No function of $b$ can tell whether $r=0$ on
+both. This is an integer counterexample to a proposed
+inference. To see a related physical ambiguity without
+assigning any meaning to those integer coefficients, allow
+the additional generally covariant term
+\[
+       -\frac{\xi_R}{2}\int {\cal R}_g\,\phi^2\,\dd\mu_g .
+\]
+On a flat metric the scalar propagation is unchanged. In
+the metric variation on that same background the extra stress
+is $\xi_R(\eta_{\mu\nu}\Box-\partial_\mu\partial_\nu)\phi^2$.
+It is identically conserved, hence invisible to the
+longitudinal check, and its contraction with a transverse
+traceless on-shell graviton vanishes. A static finite-wave-number
+comparison with $q^0=0$ instead has
+\[
+       \Delta T_{00}(q)=\xi_R|\mathbf q|^2(\phi^2)(q).
+\]
+This realizes the free contact in the discussion following
+(\ref{eq:workward}). At fixed probe and rod couplings such a
+measurement can distinguish the actions. The curvature term
+would also alter the scalar equation on a curved background.
+The example does not add it to the minimal theory.
+
+\clearpage
+\section{The physical cost of handing a record to radiation}
+\label{new:record}
+
+Consider the following test of the proposal in
+Section~\ref{intro:region}. A collision leaves energy on shared
+area. Suppose that, after the collision, the ends meet a common
+material junction and that their order of arrival is retained.
+Can one use the same work that sets their frequencies to pay
+for the orientation left behind at an intermediate release?
+This requires more than a large degeneracy at fixed area. It
+requires a state to which each intermediate transition can lead.
+We give the construction of Ref.~\cite{newclock} in the variables
+needed to compare it with the preceding material and gauge laws.
+Reference~\cite{newreturn} specifies the different preparation
+required if the wave has actually crossed a trapping surface.
+
+\subsection*{An opening which can take a charge}
+
+One pair has $U=\mathbb C^3\otimes\overline{\mathbb C^3}$ and
+area $2a_c$, $a_c=4G\log3$. The multiplicity in the invariant
+space of $n$ marked pairs is
+\[
+ D_n=\int_{SU(3)}|\tr g|^{2n}\dd g,\qquad
+             \log D_n=n\log9-4\log n+O(1).
+\]
+The Gaussian integral uses the eight transverse directions at
+each central maximum of the character. Requiring a singlet at
+the end before removing it gives rank $D_{n-1}$ and a kernel
+of dimension $D_n-D_{n-1}$. An average probability approaching
+$1/9$ does not imply a lower bound on a particular state.
+
+Give the opening an orientation $g$ with normalized Haar
+measure. Write $R(g)$ for the pair representation. Under the
+diagonal constraint a material wave function has the form
+$\Psi(g)=R(g)^{\otimes n}v$, since removing the indicated
+rotation leaves a left-invariant function. Thus the physical
+space at this count is isometric to $U^{\otimes n}$. Contract
+the last pair with $\langle a|R(g)^\dagger$ for $0\le a<9$.
+In the coordinates $v$ these contractions are $L_{na}$, with
+$\sum_a L_{na}^\dagger L_{na}=\Pi_n$, the count projection.
+This is an exact resolution of a geometric obstruction to a
+singlet-only deletion. It presupposes a physical orientation
+at which the currents can meet. It does not identify that
+orientation with the spatially constant mode of the independent
+Yang--Mills chart in Appendix~\ref{new:gauge}.
+
+For concreteness give the currents of each sign at the junction
+a proper kinetic matrix $I_0(1+\mathbf e\mathbf e^t)$, with
+$\mathbf e$ the vector of $n$ ones. The second term charges the
+return current. Give the reference inertia $(n+1)I_0$.
+The inverse of the dimensionless leg matrix is
+$1-\mathbf e\mathbf e^t/(n+1)$. For total generators $Q_+$ and
+$Q_-$ on the two sets of ends, Gauss balance fixes the squared
+reference momentum to $(Q_++Q_-)^2$. After absorbing the
+one-body Casimirs into the paid gap, the remaining work in
+units of this gap has the form
+\begin{equation}
+ Z_n=n+\frac{\kappa B_n}{n+1},\qquad
+ B_n=(Q_++Q_-)^2-Q_+^2-Q_-^2=2Q_+\cdot Q_- .
+ \label{new:record:charge}
+\end{equation}
+Here $\kappa$ is a positive dimensionless inertia parameter.
+In the product basis a fundamental and a dual generator give
+$2T_i\cdot T_{\bar j}=1/3-3P^{\rm sing}_{i\bar j}$, with the
+usual trace normalization $1/2$. This explains the sign of
+the off-diagonal entries. The largest single-tree Casimir is
+$n(n+3)/3$, so small fixed $\kappa$ keeps $Z_n$ comparable to
+$n$. Changing the return currents would change this result.
+
+\subsection*{One energy and two realizations of its clock}
+
+Postulate the support work at trial inverse clock ratio $Y>0$
+and proper load $\Omega z$ to be
+\[
+ U(z,Y)=V_0(Y+Y^{-1}-2)+\Omega z/Y,\qquad V_0,\Omega>0.
+\]
+For $y_z=\sqrt{1+\Omega z/V_0}$ and $M_z=2V_0(y_z-1)$ one has
+\begin{align}
+ U(z,Y)-M_z&=V_0(Y-y_z)^2/Y,\label{new:record:work}\\
+ \frac{\dd M_z}{\dd z}&=\Omega/y_z,\qquad
+ \Delta_n=M_n-M_{n-1}=\frac{2\Omega}{y_n+y_{n-1}}.
+\end{align}
+Use spectral calculus for $K_n=M_{Z_n}-M_n$. There is no
+second additive energy for the already counted reference.
+At large $n$, fitting the entropy coefficient
+$\log D_n\sim4\pi G{\cal I}M_n^2$ requires
+$4\pi G{\cal I}=\log3/(2V_0\Omega)$. This is a calibration,
+and leaves the profile of the radiation coupling unfixed.
+
+One realization has an unloaded rest mass $\mu=2V_0$ and
+invariant squared mass $\mu^2+2\mu H_{\rm int}$. The positive
+mass with the unloaded value subtracted gives $M_z$ for
+$H_{\rm int}=\Omega z$. Differentiating the square gives
+$\delta M_{mn}=2(\delta H_{\rm int})_{mn}/(y_m+y_n)$ in the
+neutral basis. A single intrinsic step of strength $j_*\Omega$
+therefore has amplitude $j_*\Delta_n$. A comparison of the
+second derivative in a commuting load to that in the empty
+system gives the fractional change $X_n=1-y_n^{-3}$ in its
+magnitude. The unloaded mass gravitates in this realization.
+The ratio is an internal clock relative to proper time.
+
+There is a distinct static solution with an empty ball $r<b$,
+a material annulus $b<r<a$, and a Schwarzschild exterior.
+Its zero radial traction and stationary radial Einstein
+equation give, with $F=1-2Gm/r$,
+\begin{align}
+ m&=(r-b)/(3G),& \rho&=(12\pi G r^2)^{-1},\\
+ N&=\sqrt F\,(r+2b)/(a+2b),&
+ 2p_t&=\rho(r-b)/(r+2b).
+\end{align}
+Indeed $r(\log N)'=Gm/(rF)$ and stress conservation gives
+$2p_t=r\rho(\log N)'$. The cavity clock relative to infinity
+has $y=(a+2b)/(3b)$. Taking the work of each pair at infinity
+to be $\Omega/y$ gives
+\[
+ n=\frac{(a+2b)^2-9b^2}{18G\Omega b},\qquad V_0=\frac b{2G}.
+\]
+With $\dd V=4\pi r^2\dd r/\sqrt F$ the two contributions to
+the stationary Komar integral are
+\begin{equation}
+ \int N\rho\,\dd V=\Omega n/y,\qquad
+ \int 2Np_t\,\dd V=V_0(y+y^{-1}-2).
+ \label{new:record:pressure}
+\end{equation}
+They sum to $(a-b)/(3G)=M_n$. The pressure supplies the support
+term. This is a gravitational realization of the stationary
+neutral energy. Equation~(\ref{new:record:work}) varies a
+clock ratio at fixed prescribed load. A compression can also
+change the strain and density law. The lower-energy comparison
+in Ref.~\cite{newclock} precludes inferring mechanical stability
+of the annulus from that square. This static body has $F>0$.
+It is not the trapped region of Appendix~\ref{ext:collapse}.
+
+\subsection*{What fixes the outgoing line and the collection time}
+
+In the material basis let $v$ be a word of length $n$ in the
+nine pair indices, $a(v)$ its terminal index and $p(v)$ its
+prefix. Introduce a terminal binding energy
+$\eta_a\Delta_n$, $\eta_a=a/64$, as a physical choice of opening.
+With $E_v=M_n+\eta_{a(v)}\Delta_n$ and $E_\emptyset=0$,
+\[
+ \delta_v=E_v-E_{p(v)}
+    =(1+\eta_{a(v)})\Delta_n-\eta_{a(p(v))}\Delta_{n-1}
+\]
+where the last term is absent at $n=1$. Siblings are separated
+by at least $\Delta_n/64$. The parent shift enters with a minus
+sign. Summing all steps returns exactly the initial bare energy.
+Although $\sum_a L_{na}$ has a kernel, the time-dependent phases
+of distinct siblings can separate its nine columns.
+
+On the direct sum of the material spaces and two Bose fields
+use $L_n=\sum_a L_{na}$, $K=\bigoplus K_n$,
+$H_f=\sum_{i=0,1}\dd\Gamma_i(\omega)$ and
+$\phi_i(f)=a_i^\dagger(f)+a_i(f)$. Choose the following
+autonomous dynamics after activation:
+\begin{align}
+ H={}&E+K+H_f-\epsilon X_{\hat n}\phi_0(g)
+       -\epsilon^2j_*\sum_{n\ge1}\Delta_n(L_n+L_n^\dagger)
+       \nonumber\\
+    &-\epsilon\sum_{n\ge1}(L_n+L_n^\dagger)\phi_1(g_n),
+ \qquad g_n(\omega)=\sqrt{\Delta_n}\,G_1(\omega/\Delta_n).
+ \label{new:record:two}
+\end{align}
+Here $j_*>0$, $g$ is a positive infrared-regular comparison
+profile proportional to $\omega^{3/2}$ times a Gaussian, and
+$G_1$ is smooth, real, nonnegative and supported in a compact
+subset of $(0,\infty)$. Require that it be positive throughout
+$[1-(1+\sqrt2)/8,9/8]$, which contains every bare line
+$\delta_v/\Delta_n$. The choices of $X_{\hat n}$ and of the
+coherent matrix element use the two sensitivities of the
+positive mass above. The form factors remain additional data.
+
+The norm $\|L_n\|=3$ is independent of $n$.
+The two field estimates use $\|g_n\|=\Delta_n\|G_1\|$ and
+$\|g_n/\sqrt\omega\|=\sqrt{\Delta_n}\|G_1/\sqrt{\cdot}\|$.
+At any count only the two neighboring bonds can contribute.
+It follows that the field interaction is infinitesimally bounded
+relative to $M_{\hat n}+H_f$. The small color correction is
+relatively bounded with bound less than one. On the domain
+of this free sum the generator is self-adjoint and bounded
+below. In particular a line-broadening prescription or a reset
+of the internal state after a photon is unnecessary.
+
+Reference~\cite{newproof} gives the argument that for a finite
+connected system the outgoing representation consists of free
+fields on the point subspace, and the extra assumptions that
+reduce this subspace to a single ground state. It exchanges
+frequency packets at a cost weighted by energy, then resolves
+successive emission shells. The proof for an unbounded word
+requires additional steps \cite{newclock}. An energy bound
+controls the high-count tail by $M_n\to\infty$. Field zero
+separates counts, the tip splittings distinguish the exposed
+columns, and the coherent hopping connects the tree. The sign
+of the color returns and nonnegative form factors enter the
+positivity argument for the ground state. Any freely propagating
+field outside the measurable union of the nonzero supports
+must be restored to the final representation. This reasoning
+does not extend the finite theorem by a dimension count.
+
+There are two operationally different conclusions.
+An asymptotic inverse needs joint access to the outgoing
+algebra, including any unknown free modes. For a timed test
+instead append bare vacuum to an arbitrary word state through
+count $N$ with its untouched reference. The packet bounds in
+Ref.~\cite{newclock} give, for a prescribed error, constants
+$A$ sufficiently large, $\epsilon>0$ sufficiently small and
+$0<\kappa\le c\epsilon^2$ independent of $N$. At sufficiently
+large $N$, in the time units of that calculation, the interval
+\[
+ (-T^{3/4},T+T^{3/4}),\qquad T=A(1+N)^{3/2}/\epsilon^2
+\]
+then suffices for the prescribed squared entanglement fidelity.
+The power is consistent with the sum
+$\sum_{n=1}^N 1/\Delta_n\sim M_N^3/[12(V_0\Omega)^2]$.
+That sum estimates a duration. Recovery of the phases also
+uses the packet comparison on both fields. This is an upper
+bound at fixed accuracy, with a prepared radiation vacuum.
+It is neither a lower bound on arbitrary decoding nor a
+prediction of a unique evaporation time.
+
+\subsection*{A test at unchanged energy and a test of balance}
+
+The same contact makes a prediction insensitive to its overall
+rate. On each block of six choose the antisymmetric color tensor
+on triples $(123),(456)$ for preparation A and $(135),(246)$
+for preparation B. Use their conjugates on the dual tree.
+Both preparations have $Q_+=Q_-=0$, maximally mixed one-pair
+states and the same mean terminal work. With $a=3i+j$ define
+$k$ as the exposed letter minus the next one and $r_k=1+k/64$.
+Independent neighbors give $\pi_k^I=(9-|k|)/81$. Neighbors
+in the same triple give
+\[
+ \pi_k^C=\sum_{3d+d'=k}p_dp_{d'},\qquad
+          p_{\pm1}=1/3,\quad p_{\pm2}=1/6,\quad p_0=0,
+\]
+because each ordered pair of different colors occurs equally
+often. Counting the edges including block boundaries gives
+$\pi^A=(2\pi^C+\pi^I)/3$ and $\pi^B=\pi^I$.
+
+The additional dynamical input in Ref.~\cite{newclock} is the
+weak-contact estimate of the integrated outgoing number.
+In the joint large-$N$, small-$\epsilon$ limit above, with
+$N$ a multiple of six, each count contributes its exposed
+distribution once to the limiting number per initial pair.
+This is an integrated flux statement, distinct from sampling
+the state at a random time. Put $x=n/N$. The scaled frequency
+$z=\omega/\Delta_N$ tends to $r_k/\sqrt x$ for the $k$th line.
+Pushing $\dd x$ forward gives, weakly on compact positive bands,
+\begin{equation}
+ \rho_P(z)=\frac{2}{z^3}\sum_{r_k\le z}\pi_k^P r_k^2,\qquad
+ \frac{[\rho_A]_{7/8}}{[\rho_B]_{7/8}}=\frac{11}{6},\qquad
+ \frac{[\rho_A]_1}{[\rho_B]_1}=\frac13 .
+ \label{new:record:jumps}
+\end{equation}
+The jumps are right minus left limits of resolved averages.
+At $k=-8$ the correlated and independent probabilities are
+$1/36$ and $1/81$. At $k=0$ they are $0$ and $1/9$.
+The integral of the density is one and its first moment is
+two, as required by $M_N/(N\Delta_N)\to2$. A terminal contact
+with nine degenerate independent channels would erase this
+contrast at this order.
+
+For an extensive uniformly sampled input alphabet of size
+$d=9$, the dwell analysis instead weights a pair $ab$ by
+$P_{ab}\propto1/F_{ab}$, where $F_{ab}$ is the positive
+relative intensity of its transition. Put $p_a=\sum_bP_{ab}$.
+At a resolved reciprocal probe detailed balance would require
+$P_{ab}=p_b e^{-x(1+\eta_a-\eta_b)}$ with
+$x=\beta\Delta_n$. Summing and substituting gives
+\[
+  x=\log d,\qquad p_a\propto d^{-\eta_a},\qquad
+          P_{ab}=p_a/d,\qquad F_{ab}\propto d^{\eta_a}.
+\]
+This selects a letter-dependent opening. If only $k=a-b$ is
+resolved and $F_{ab}=F_k$, write $h_k=1/F_k$. The summed
+balance equations imply
+\[
+ h_k=d\,e^{-x(1+k/64)}(Th)_k,\qquad
+ T_{kl}=\frac{\#\{b:0\le b,b+k,b-l<d\}}{d(d-|k|)}.
+\]
+The weights $\pi^I$ are stationary for $T$ by counting triples.
+Taking logarithms and averaging gives
+\[
+ x-\log d=\sum_k\pi_k^I\big[\log(Th)_k-(T\log h)_k\big]>0 .
+\]
+The zero row has full support. Equality would force a constant
+vector, impossible for positive $x$ and distinct lines.
+Thus even a spectrometer blind to the parent can reject the
+frequency-only law at $x=\log9$ under these sampling and
+reciprocity assumptions. This does not prove a thermal quantum
+state. The proof checks in \texttt{SAQGChecks} start from the
+line test and keep the preparation hypothesis explicit.
+
+\subsection*{What reaches the original exterior}
+
+A record arriving during trapping requires an additional
+energy-conserving write on a specified geometry. In the
+comparison of Ref.~\cite{newreturn} the early output is common
+on the logical inputs. A later opening converts the charged
+register into the two fields. The charge of the body, the
+work standard and any recoil have to be shared between stages.
+The opening, and the transfer to the material sector, are
+assumptions here. They do not follow from self-adjointness of
+(\ref{new:record:two}).
+
+For instance if two logical alternatives leave normalized
+unobserved pure states $s_0,s_1$, their accessible off-diagonal
+term acquires the factor $\langle s_1|s_0\rangle$.
+This includes work clocks and uncollected gravitational radiation.
+Equality of the two mean energies gives no lower bound on the
+modulus of this overlap. Rotational couplings which send
+angular information into tensor waves change the required
+receiver. They are alternative dynamics to the marked scalar
+tip used in (\ref{new:record:jumps}). A material return in an
+open phase, even with the prescribed cubic collection bound,
+does not establish the formation of that phase by collapse.
+
+\clearpage
 \markboth{References}{}
 \phantomsection\addcontentsline{toc}{section}{References}
 \begin{thebibliography}{99}
@@ -23055,5 +25763,15 @@ Sec.\ 3, root-lattice boson representation.
 \emph{An extended massless phase and the Haldane phase in a spin-1
 isotropic antiferromagnetic chain},
 \href{https://arxiv.org/abs/cond-mat/9605105}{arXiv:cond-mat/9605105}.
+\bibitem{newclock} York Quantum Geometry Project,
+\emph{A common clock for shared area and quantum radiation},
+SAQG companion paper, 15 December 2026.
+\bibitem{newproof} York Quantum Geometry Project,
+\emph{When a finite quantum system returns all its information to radiation},
+SAQG companion paper, 15 December 2026.
+\bibitem{newreturn} York Quantum Geometry Project,
+\emph{Black-hole information in shared-area quantum gravity},
+third edition, 15 December 2026.
+
 \end{thebibliography}
 \end{document}

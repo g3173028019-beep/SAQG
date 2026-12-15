@@ -1,29 +1,35 @@
-[SAQG](../README.md)　/　Reproduction
+[SAQG](../README.md) · Reproduction
 
 # Verify and rebuild
 
-The repository contains a PDF, a single LaTeX source and a reading guide for each paper. The PDFs may be read directly. No cloud access or local research archive is required to typeset them.
+Each of the five paper directories contains a PDF, a standalone LaTeX source with its bibliography, and a guide. The LaTeX sources compile independently of one another. The accompanying Lean development has a separate proof environment.
 
-### Check the distributed files
+## Check the distributed files
 
-From the repository root, using Python 3.9 or later:
+From the repository root, using Python 3.9 or later, run
 
 ```sh
 python tools/papers.py
 ```
 
-This checks all six PDF and TeX files against [SHA256SUMS](../SHA256SUMS). Use a Git checkout or the corresponding release files with their original bytes.
+The script checks the ten manuscript files, Lean source and formal guide against [SHA256SUMS](../SHA256SUMS). Use the original bytes of the release or checkout. A checksum identifies a file and says nothing about the soundness of a physical assumption. The checker does not invoke Lean.
 
-### Rebuild a paper
+## Rebuild one paper
 
-Install pdfLaTeX with Latin Modern, AMS, mathtools, mathrsfs, geometry, microtype, booktabs, xcolor, fancyhdr, hyperref and bookmark. A full TeX Live installation includes these packages.
+Use a full TeX Live installation with pdfLaTeX, Latin Modern, AMS, mathtools, mathrsfs, bm, geometry, microtype, booktabs, xcolor, fancyhdr, hyperref and bookmark. Choose one command below, or pass `--build all` for the entire edition.
 
 ```sh
 python tools/papers.py --build overview
 python tools/papers.py --build theory
 python tools/papers.py --build return
+python tools/papers.py --build clock
+python tools/papers.py --build scattering
 ```
 
-Use `--build all` to typeset the collection. The script runs three passes with shell escape disabled and writes to `build/<paper>/`. The PDFs under `papers/` are preserved. Use `--skip-check` for a local source edit.
+The script runs three passes with shell escape disabled and writes the results under `build/<paper>/`. It preserves the PDFs under `papers/`. For an intentional source change, use `--skip-check` together with the selected build. The final `main.log` identifies unresolved references or citations. PDF identifiers and timestamps can vary between builds.
 
-The release checksums identify the distributed files. A local rebuild may have a different checksum because TeX versions, PDF identifiers and timestamps can differ. If a reference is unresolved, check the final `main.log` in the corresponding output directory.
+## Check the formal statements
+
+Read the [Lean instructions and hypotheses](../formal/README.md) before running [SAQGChecks.lean](../formal/SAQGChecks.lean). Matching a formal conclusion to a physical application also requires checking that the model actually supplies the hypotheses.
+
+[Review questions](REVIEW.md) · [Provenance](PROVENANCE.md)

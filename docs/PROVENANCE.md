@@ -1,25 +1,29 @@
-[SAQG](../README.md)　/　Provenance
+[SAQG](../README.md) · Provenance
 
 # Research record
 
-The York Quantum Geometry Project uses **Shared-Area Quantum Gravity (SAQG)** as a working name for this line of research. The project byline identifies the research effort. It makes no claim of institutional affiliation or endorsement.
+The York Quantum Geometry Project uses **Shared-Area Quantum Gravity (SAQG)** as the working name for this line of research. The project byline identifies the research effort. It makes no claim of institutional affiliation or endorsement.
 
-## How the manuscripts were produced
+Human direction set the scientific objectives and publication scope. AI systems performed substantial parts of the construction, derivations, internal cross-checks and writing. The manuscripts were prepared using OpenAI Codex. They credit earlier exchanges with Gemini Neon where relevant.
 
-Human direction set the questions, priorities and selection of results. AI systems performed substantial parts of the theoretical construction, derivations, revision and internal review. OpenAI Codex was used throughout manuscript preparation. The papers record additional exchanges with Gemini Neon where relevant.
-
-This is an AI-assisted working-paper collection. We welcome independent examination of the proofs, physical assumptions, literature context and originality. Compilation and integrity checks establish which texts were distributed. They cannot validate the scientific conclusions.
+The papers are theoretical working drafts. Their derivations, physical assumptions, literature context and originality remain open to external assessment. The [build checks](BUILD.md) identify the distributed texts. The [Lean development](../formal/README.md) checks the stated formal propositions in its own environment. The wider physical identifications require independent scrutiny.
 
 ## Edition history
 
-[Second edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.15.2) · 15 December 2026
+### [Third edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.15.3) · 15 December 2026
 
-The 37-page overview, 285-page technical paper and 110-page information study include both analytical updates of 14–15 December and the common-area research round. Five AI collaborators assisted with writing and internal cross-reading. Each manuscript carries its own statement of provenance.
+The three main manuscripts are revised together with two new companions on a material clock and on quantum scattering. The five papers total 584 pages. The technical treatment separates different clock laws, fixed-width quantum constructions and limits of spatial resolution. The information studies distinguish storage on a cut, transmission through an open region and recovery from complete outgoing fields.
 
-The standalone PDFs were rebuilt from separate source directories. The writing team checked matching text, bookmarks and rendering across all 432 pages and checked 1,145 internal PDF destinations. [SHA256SUMS](../SHA256SUMS) identifies the distributed files.
+The finite source in the scattering paper and the register with unbounded occupation in the clock paper require different estimates. The latter also has an explicit receiver calculation at chosen accuracy. Neither result alone establishes how arbitrary collapsing matter forms that register or which gravitational records a physical observer can access.
 
-[First edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.15) · 15 December 2026
+[SHA256SUMS](../SHA256SUMS) identifies the files in the current checkout. For older versions use the files at the corresponding release.
 
-The earlier 30-page [Paper 78](https://github.com/g3173028019-beep/ai-automated-quantum-gravity-research/tree/0af433e022bc15724416f824bc0ea5dff4c2a29d/papers/78-shared-area-vacuum), its 211-page technical companion and the 48-page return paper remain available there.
+### [Second edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.15.2) · 15 December 2026
 
-Each paper compiles without access to the research archive. The three manuscripts describe several different physical choices. In particular, an ordinary gravitational calibration, a modified exterior with a trapped interval and a selected radiation code have distinct hypotheses. Their coexistence under one unrestricted quantum law remains open.
+The 37-page overview, 285-page technical paper and 110-page information study integrated the preceding analytical updates and common-area research. Five AI collaborators assisted with writing and internal cross-reading. The writing team compared text, bookmarks and rendering across all 432 pages and checked 1,145 internal PDF destinations in that edition.
+
+### [First edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.15) · 15 December 2026
+
+The earlier 30-page [Paper 78](https://github.com/g3173028019-beep/ai-automated-quantum-gravity-research/tree/0af433e022bc15724416f824bc0ea5dff4c2a29d/papers/78-shared-area-vacuum), its 211-page technical companion and the 48-page return paper remain available in this edition.
+
+[Review guide](REVIEW.md) · [Papers](../README.md)

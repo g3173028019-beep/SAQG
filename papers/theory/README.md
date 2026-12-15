@@ -2,44 +2,29 @@
 
 # Quantum geometry on shared area
 
-York Quantum Geometry Project · 15 December 2026 · 285 pages · 47 references
+York Quantum Geometry Project · 15 December 2026 · Third edition · 337 pages
 
 [Read PDF](manuscript.pdf) · [Standalone LaTeX](main.tex)
 
-The main text has 88 sections in twelve parts. For the new material, begin with Part IX on quantum observables and Part X on the common gravitational calibration. Parts XI–XII treat return, pressure and the quantum volume. The technical appendices retain the derivations for splitting and radial information capacity.
+This is the technical account of the shared-area proposal. It derives the dynamics on specified sectors and identifies the physical assumptions needed to compare them.
 
 ## Reading guide
 
-| Section | Page |
-| --- | ---: |
-| 1 A region created by its incident waves | 1 |
-| I Which degrees of freedom meet? | 9 |
-| II Motion of the two ends | 21 |
-| III Activation of a timelike reaction | 47 |
-| IV The angular states and their time evolution | 60 |
-| V The receiving geometry and the York generator | 89 |
-| VI What the clock and the outgoing waves record | 114 |
-| VII The cuts required by the same matter and gravity amplitudes | 127 |
-| VIII Evolution through a high-density clock phase | 151 |
-| IX Clock choice and the quantum observables on a material leaf | 161 |
-| X The ordinary gravitational branch and a shared calibration | 182 |
-| XI Information carried by the geometry and its radiation | 207 |
-| XII Signed stress, the quantum volume and physical time | 222 |
-| Technical appendices | 234 |
-| A A positive mass for splitting and recombining area patches | 234 |
-| B The duration of a complete singlet record in one radial channel | 237 |
-| C Correlated returns and the trace over internal states | 239 |
-| D The pressure read by the clock | 242 |
-| E Two tests of the scattering law beyond the first response | 245 |
-| F Changing the slice of a finite-aperture measurement | 252 |
-| G One quantum evolution for a family of preparations | 259 |
-| H The isolated mass and the metric measured in flight | 264 |
-| I What the loading determines about both energies | 269 |
-| J Scattering from two metric pulses and the capacity of a laboratory | 272 |
-| K A gravitational phase resolved by two soft modes | 276 |
-| L An exterior input and its recovery on a trapped material cut | 279 |
-| References | 283 |
+For the new calculations, Appendices M–P cover active measurements, clock samples, support and detector cost. Q treats endpoint dynamics. R and S treat the gauge chart and spatial resolution. T revisits calibration with finite spectral data. U traces the charge left by an emission from the work law to the two-field receiver.
 
-The mass and tensor comparison takes the spatial limits before recovering the homogeneous gas. The alternative material-frame ordering and the original one-leaf observables have distinct hypotheses. See §88 for the scope of the common evolution.
+| Question | Calculation to follow |
+| --- | --- |
+| What carries the energy of a collision? | Trace the deformation of the two ends, the vacuum comparison and the activation of a timelike reaction. |
+| Which source enters the York volume? | Compare the invariant mass of a patch with its pressure and the work of changing the material frame. |
+| Can area readings reconstruct spatial data? | Distinguish ordered equal-time Poisson responses from an area history. Each inverse uses particular controls, regularity and resolution. |
+| Which clocks can be compared? | Keep the ordinary York and sine-clock branches separate. Check the conditions on the volume root, the order of the zero of the clock coefficient and the time interval on which the bound holds. |
+| How does a detector change the answer? | Check what the detector resolves, which states are admitted and which outgoing volume moment is charged. A sign decision at arbitrarily weak signal has a different cost from a decision with a visibility threshold. |
+| How does a non-Abelian field affect volume? | Follow the fixed-width gauge construction on its specified chart. The finite-time semiclassical history uses a homogeneous classical center while retaining nonzero spatial quantum modes. |
+| What fails under a stronger locality demand? | Compare the classical distant-clock experiment and the quantum argument about bounded material point readings. Check each set of assumptions before drawing a spacetime conclusion. |
+| What remains of a record on a trapped cut? | Compare the material inverse and the escaping scalar in the same tangent experiment. Then read the [information paper](../return/) for a different exterior history. |
+
+The main scattering calculation also tests whether the same temporal iteration reproduces crossed contributions. In the neutral-vector comparison the logarithmic ratio $15/19$ relies on the stated spectral assumptions. The fixed-angle and fixed-spin limits probe different questions.
+
+The spatial resolution, operator ordering and observable algebra are physical inputs. Finite-width evolution and the stated shrinking-width limits leave unrestricted ultraviolet completion open. In the [common-clock model](../clock/), registration and emission are additional physical interactions.
 
 [Review status](../../docs/PROVENANCE.md) · [Build instructions](../../docs/BUILD.md)

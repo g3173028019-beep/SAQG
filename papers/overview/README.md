@@ -2,32 +2,24 @@
 
 # Scattering, recoil and quantum records in shared-area gravity
 
-York Quantum Geometry Project · 15 December 2026 · 37 pages · 21 references
+York Quantum Geometry Project · 15 December 2026 · Third edition · 43 pages
 
 [Read PDF](manuscript.pdf) · [Standalone LaTeX](main.tex)
 
-Start with the collision in §1. Sections 9–10 connect a massive probe to the tensor response. Sections 14–15 ask what can be stored, released and recovered.
+Two waves incident from different directions can define a rest frame together. The proposed interaction changes which ends of an oriented area are connected. The work of that change enters both the stress and a clock reading. This overview follows the mechanism from an incident pair to its outgoing signals.
 
 ## Reading guide
 
-| Section | Page |
-| --- | ---: |
-| 1 A collision with no external switch | 1 |
-| 2 Oriented area and the states of a connection | 3 |
-| 3 Free propagation and the vacuum of a comparison | 4 |
-| 4 The deformation carried by a meeting region | 6 |
-| 5 A common quantum state before and after formation | 7 |
-| 6 What fixes the shortest internal time scales? | 9 |
-| 7 A common force for gravitational and matter waves | 11 |
-| 8 The ordered Einstein phase and the first gauge reaction | 13 |
-| 9 The volume Hamiltonian and the radiation clock | 14 |
-| 10 Calibrating gravity with matter and a tensor wave | 18 |
-| 11 Temporary storage and the graviton signal | 19 |
-| 12 Positive intermediate states in all three pairings | 21 |
-| 13 The first test of repeated scattering | 25 |
-| 14 Spatial and temporal records of an encounter | 27 |
-| 15 Returning a record to the original exterior | 31 |
-| 16 Discussion | 35 |
-| References | 36 |
+| Question | Where to start |
+| --- | --- |
+| How can a pair of waves store energy? | Start with the collision and the states of a connection. Track which geometric degree of freedom changes at fixed area. |
+| When do two configurations share a vacuum? | Follow the comparison of the two ends, the short internal times and the work required to prepare the common state. |
+| How could the same force be measured twice? | Compare gravity calibrated by a massive probe with the tensor response of matter. Then check the matched clock and graviton measurements on a narrow line. |
+| Does the proposed scattering law survive iteration? | Compare the three pairings, the crossed logarithm and the two ordered metric pulses. |
+| How does information leave? | Compare a code protected against stress measurements with a contact that can resolve an exposed letter. Identify the outgoing modes the receiver must keep. |
+
+For the complete field and clock assumptions see [Quantum geometry on shared area](../theory/). For the cost of reaching the original exterior see [Black-hole information](../return/). The [common-clock companion](../clock/) develops a separate two-field law with a timed receiver. Its [mathematical basis](../scattering/) can be examined independently.
+
+The overview is also indexed as [Paper 78](https://github.com/g3173028019-beep/ai-automated-quantum-gravity-research/tree/main/papers/78-shared-area-vacuum) in the public paper collection.
 
 [Review status](../../docs/PROVENANCE.md) · [Build instructions](../../docs/BUILD.md)

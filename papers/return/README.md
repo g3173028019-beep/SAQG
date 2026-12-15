@@ -2,28 +2,26 @@
 
 # Black-hole information in shared-area quantum gravity
 
-York Quantum Geometry Project · 15 December 2026 · 110 pages · 16 references
+York Quantum Geometry Project · 15 December 2026 · Third edition · 132 pages
 
 [Read PDF](manuscript.pdf) · [Standalone LaTeX](main.tex)
 
-Compare the original dust continuation in §5 with the altered exterior in Part IV. Section 4 treats an optimal radial code. Parts VI–IX examine the extra conditions needed to protect a record against stress measurements and recover it at finite resolution. The last part explains which constructions can be joined.
+Prepare an infalling message entangled with a distant reference. The receiver must restore the joint state at the same exterior, including the relative phases. The paper studies how the proposed channels handle that test.
 
 ## Reading guide
 
-| Section | Page |
-| --- | ---: |
-| I The area and its gravitational work | 4 |
-| II The duration and destination of an infalling record | 12 |
-| III The energy required to reopen a trapped interval | 25 |
-| IV A transmission experiment at the original exterior | 35 |
-| V From a finite input to the full area record | 43 |
-| VI Radiation protected from stress measurements | 51 |
-| VII Preparing and collecting the signal | 62 |
-| VIII Quantum charges and a material wall | 70 |
-| IX Matching the clocks and testing the preparation | 82 |
-| X A single exterior history and its remaining assumptions | 102 |
-| References | 110 |
+Part XI follows a record that remains on the body during the first pulse. Its opening examples show why an intermediate projection can erase a real transition and why a joint decoder can succeed even when every single register has a fixed thermal marginal.
 
-Equation (16) on p. 13 and Eq. (89) on p. 57 use different sets of outgoing states. For three orientations, the first logarithmic corrections have opposite signs. A change of encoding changes the timing comparison. A complete record in one channel is an assumption of the capacity calculation.
+| Step | What to follow |
+| --- | --- |
+| Set the energy and recoil budget | Check the radial timing form after removing the common arrival time. Exact momentum closure restricts which energy shares are allowed. |
+| Locate the record | In the dust comparison, test the same scalar input against the escaping field and the material algebra on the trapped cut. |
+| Open a route | In the finite trapped interval, track the supplied change of expansion, the moving wall and the energy that remains available after the opening. |
+| Test protection | Identify which ordered stress products act as a scalar on the code. Keep the clock, source and any unused output modes in the comparison. |
+| Test the receiver | Check what field quadratures and charge references are needed, which system retains the early record, and whether any remaining support depends on the message. |
+
+The optimal one-profile radial code and the protected singlet construction use different state spaces. With three orientations their first logarithmic corrections to the timing comparison have opposite signs. The [clock paper](../clock/) instead analyzes the duration of collection from a specific interacting material register. Its terminal work can distinguish the exposed pair.
+
+The proposed handoff of an infalling qubit depends on an earlier opening and on the state of the support. It leaves a material remainder. General collapse, the complete gravitational radiation record and unitary evaporation of an arbitrary black hole remain open.
 
 [Review status](../../docs/PROVENANCE.md) · [Build instructions](../../docs/BUILD.md)

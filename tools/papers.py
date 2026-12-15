@@ -6,11 +6,12 @@ import re
 import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
-PAPERS = ("overview", "theory", "return")
+PAPERS = ("overview", "theory", "return", "clock", "scattering")
 
 
 def verify():
     expected = {f"papers/{p}/{f}" for p in PAPERS for f in ("main.tex", "manuscript.pdf")}
+    expected.update({"formal/SAQGChecks.lean", "formal/README.md"})
     for line in (ROOT / "SHA256SUMS").read_text(encoding="ascii").splitlines():
         checksum, name = line.split("  ", 1)
         if name not in expected:
