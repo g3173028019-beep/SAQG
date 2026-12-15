@@ -1,39 +1,45 @@
-[SAQG](../../README.md)　/　02　/　Technical manuscript
+[SAQG](../../README.md) · [Technical review guide](../../docs/REVIEW.md)
 
 # Quantum geometry on shared area
 
-*Vacuum selection, matter coupling and evolution in York time*
+York Quantum Geometry Project · 15 December 2026 · 285 pages · 47 references
 
-**14 December 2026**　·　211 pages　·　[Read PDF](manuscript.pdf)　·　[LaTeX](main.tex)
+[Read PDF](manuscript.pdf) · [Standalone LaTeX](main.tex)
 
-The eight parts trace a proposed reaction from the choice of microscopic degrees of freedom to possible measurements of the outgoing fields. The appendices develop specific extensions and alternatives. Some of them require different Hamiltonians or different limits.
+The main text has 88 sections in twelve parts. For the new material, begin with Part IX on quantum observables and Part X on the common gravitational calibration. Parts XI–XII treat return, pressure and the quantum volume. The technical appendices retain the derivations for splitting and radial information capacity.
 
-| Pages | Main text |
-| --- | --- |
-| 1–19 | Introduction, oriented areas, internal transport and the physical states of a connection |
-| 20–45 | Deformation, common vacuum and short segments |
-| 46–58 | How the incoming fields activate a reaction |
-| 59–87 | Positive mass, angular states and their evolution |
-| 88–112 | The receiving geometry, volume and York generator |
-| 113–125 | Clock and radiation measurements |
-| 126–149 | Scattering in different pairings, multiparticle cuts and soft radiation |
-| 150–160 | A conditional high-density extension and assessment |
+## Reading guide
 
-| Appendix | Starts on | Technical question |
-| --- | ---: | --- |
-| A | 161 | How can massive patches split and recombine while preserving a quadrupole? |
-| B | 164 | What duration is required to transmit the complete singlet record? |
-| C | 166 | Can preparations with equal power moments give distinct pressure readings? |
-| D | 169 | How do latency and the stress determine a clock reading? |
-| E | 172 | Which low-energy limits distinguish two crossing prescriptions? |
-| F | 179 | How does a change of slice differ from an intervening measurement? |
-| G | 186 | Can a family of coherent preparations evolve under one quantum operator? |
-| H | 191 | Which finite-time data are left free by the scattering matrix? |
-| I | 196 | When do pressure data determine the energy forms? |
-| J | 199 | What does a two-pulse experiment read from scattering? |
-| K | 203 | Where does probability go when a soft vacuum projection loses weight? |
-| L | 206 | Where can a quantum record be recovered in a model of collapse? |
+| Section | Page |
+| --- | ---: |
+| 1 A region created by its incident waves | 1 |
+| I Which degrees of freedom meet? | 9 |
+| II Motion of the two ends | 21 |
+| III Activation of a timelike reaction | 47 |
+| IV The angular states and their time evolution | 60 |
+| V The receiving geometry and the York generator | 89 |
+| VI What the clock and the outgoing waves record | 114 |
+| VII The cuts required by the same matter and gravity amplitudes | 127 |
+| VIII Evolution through a high-density clock phase | 151 |
+| IX Clock choice and the quantum observables on a material leaf | 161 |
+| X The ordinary gravitational branch and a shared calibration | 182 |
+| XI Information carried by the geometry and its radiation | 207 |
+| XII Signed stress, the quantum volume and physical time | 222 |
+| Technical appendices | 234 |
+| A A positive mass for splitting and recombining area patches | 234 |
+| B The duration of a complete singlet record in one radial channel | 237 |
+| C Correlated returns and the trace over internal states | 239 |
+| D The pressure read by the clock | 242 |
+| E Two tests of the scattering law beyond the first response | 245 |
+| F Changing the slice of a finite-aperture measurement | 252 |
+| G One quantum evolution for a family of preparations | 259 |
+| H The isolated mass and the metric measured in flight | 264 |
+| I What the loading determines about both energies | 269 |
+| J Scattering from two metric pulses and the capacity of a laboratory | 272 |
+| K A gravitational phase resolved by two soft modes | 276 |
+| L An exterior input and its recovery on a trapped material cut | 279 |
+| References | 283 |
 
-The reference list begins on page 210. The question in Appendix L motivates [Paper 03](../return/). The latter specifies a different continuation and its energy supply.
+The mass and tensor comparison takes the spatial limits before recovering the homogeneous gas. The alternative material-frame ordering and the original one-leaf observables have distinct hypotheses. See §88 for the scope of the common evolution.
 
-[Review guide](../../docs/REVIEW.md) · [Build instructions](../../docs/BUILD.md)
+[Review status](../../docs/PROVENANCE.md) · [Build instructions](../../docs/BUILD.md)

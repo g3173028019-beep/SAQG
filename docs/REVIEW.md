@@ -2,11 +2,13 @@
 
 # Three questions for a technical reader
 
-The manuscripts are working papers. The shortest route to an assessable claim is the first comparison below. Each question can be investigated independently.
+The manuscripts are working papers. The first comparison is a focused test that does not require adopting the full gravitational proposal. Each question can be investigated independently.
+
+For the common gravitational calibration, see [01, §10](../papers/overview/manuscript.pdf), [02, Eq. (297), p. 205](../papers/theory/manuscript.pdf) and [03, Eq. (13), p. 10](../papers/return/manuscript.pdf). Check the order of the spatial, homogeneous and short-time limits before comparing the two measurements.
 
 ## 1 · Can an outgoing record approach its timing bound with exact recoil?
 
-**Read** [02, pp. 164–165](../papers/theory/manuscript.pdf) · [03, pp. 9–11](../papers/return/manuscript.pdf)
+**Read** [02, pp. 237–238](../papers/theory/manuscript.pdf) · [03, pp. 12–13](../papers/return/manuscript.pdf)
 
 Consider $D$ orthogonal messages at rest energy $M$ with the same total energy envelope. The analyzer accepts one normalized angular profile conditional on the energy shares, with no additional readable species label. The observable $T_E$ measures relative arrival-time spread after removal of the common time origin. Use $c=\hbar=1$.
 
@@ -27,7 +29,7 @@ The coefficient 24 additionally uses the singlet degeneracy, entropy calibration
 
 ## 2 · Can the clock and radiation measurements be normalized independently?
 
-**Read** [01, Eq. (2) and §§9–10](../papers/overview/manuscript.pdf) · [02, §§48–52](../papers/theory/manuscript.pdf)
+**Read** [01, Eq. (2) and §§9–11](../papers/overview/manuscript.pdf) · [02, §§48–52](../papers/theory/manuscript.pdf)
 
 Follow the conversion of a pair at a narrow line. The conjectured mechanism assigns a common stress to the clock displacement and the additional graviton. The claimed ratio loses its dependence on the unknown lifetime when the two probes sample the same difference of resolvents.
 
@@ -35,9 +37,9 @@ Follow the conversion of a pair at a narrow line. The conjectured mechanism assi
 
 ## 3 · Can stress measurements miss an entire quantum record?
 
-**Read** [03, §§12–14](../papers/return/manuscript.pdf) · [02, Appendix L](../papers/theory/manuscript.pdf)
+**Read** [03, Parts VI–IX](../papers/return/manuscript.pdf) · [02, Appendix L](../papers/theory/manuscript.pdf)
 
-The multiplicity-space proposal in Eq. (77) requires every bounded element of the total stress algebra to compress to a scalar on the code. Equal mean energies alone would not establish this property.
+The multiplicity-space proposal requires every bounded element of the total stress algebra to compress to a scalar on the code. Equal mean energies alone would not establish this property.
 
 **Test the physical vertex.** Does the proposed release preserve this compression throughout the interaction? Which extra measurement would separate the codewords? Check separately whether the sequential protocol has the same protection and whether its supporting stress can belong to a closed autonomous evolution.
 

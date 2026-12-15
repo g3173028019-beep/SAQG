@@ -1,21 +1,33 @@
-[SAQG](../../README.md)　/　01　/　Overview
+[SAQG](../../README.md) · [Technical review guide](../../docs/REVIEW.md)
 
-# A shared-area model of gravitational scattering and recoil
+# Scattering, recoil and quantum records in shared-area gravity
 
-*Vacuum response, temporary binding and a quantum clock*
+York Quantum Geometry Project · 15 December 2026 · 37 pages · 21 references
 
-**14 December 2026**　·　30 pages　·　[Read PDF](manuscript.pdf)　·　[LaTeX](main.tex)
+[Read PDF](manuscript.pdf) · [Standalone LaTeX](main.tex)
 
-A single plane front has no counterpropagating partner. What changes when a second wave arrives? The opening calculation derives the work available to change a connection at fixed incident data. A clock and a radiation detector then give two independent ways of asking how long the energy was stored.
+Start with the collision in §1. Sections 9–10 connect a massive probe to the tensor response. Sections 14–15 ask what can be stored, released and recovered.
 
-| Pages | Follow the argument |
-| --- | --- |
-| 1–3 | The collision, the clock ratio in Eq. (2), and the overlap of two possible connections |
-| 4–11 | Propagating waves, the two ends of a comparison, the common state space and the short-length population |
-| 11–16 | Matter channels, recoil, and the quantum volume that generates evolution in York time |
-| 17–24 | A clock quantum, a graviton, crossed amplitudes and the first iteration |
-| 25–30 | A complete radial record, limits on information recovery, discussion and references |
+## Reading guide
 
-The clock ratio assumes matched proper frequencies and the same selected conversion channel. The paper treats a fixed physical transverse area and a specified ordered gravitational phase. [Paper 02](../theory/) develops the assumptions and alternatives.
+| Section | Page |
+| --- | ---: |
+| 1 A collision with no external switch | 1 |
+| 2 Oriented area and the states of a connection | 3 |
+| 3 Free propagation and the vacuum of a comparison | 4 |
+| 4 The deformation carried by a meeting region | 6 |
+| 5 A common quantum state before and after formation | 7 |
+| 6 What fixes the shortest internal time scales? | 9 |
+| 7 A common force for gravitational and matter waves | 11 |
+| 8 The ordered Einstein phase and the first gauge reaction | 13 |
+| 9 The volume Hamiltonian and the radiation clock | 14 |
+| 10 Calibrating gravity with matter and a tensor wave | 18 |
+| 11 Temporary storage and the graviton signal | 19 |
+| 12 Positive intermediate states in all three pairings | 21 |
+| 13 The first test of repeated scattering | 25 |
+| 14 Spatial and temporal records of an encounter | 27 |
+| 15 Returning a record to the original exterior | 31 |
+| 16 Discussion | 35 |
+| References | 36 |
 
-[Reproduce the PDF](../../docs/BUILD.md) · [Review a calculation](../../docs/REVIEW.md)
+[Review status](../../docs/PROVENANCE.md) · [Build instructions](../../docs/BUILD.md)

@@ -6,7 +6,7 @@
   <a href="papers/overview/manuscript.pdf"><strong>Start with the short paper</strong></a>　·　
   <a href="docs/REVIEW.md">Review a calculation</a>　·　
   <a href="README.zh-CN.md">中文导读</a>　·　
-  <a href="https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.15">Download edition</a>
+  <a href="https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.15.2">Download edition</a>
 </p>
 
 # Shared-Area Quantum Gravity
@@ -15,21 +15,21 @@
 
 ### The papers
 
+**15 December 2026 · Second edition**　The three papers integrate the December 14 evening and December 15 morning research updates with the new work on gravitational calibration and black-hole information.
+
 | | Manuscript | PDF | Source |
 | :-- | :-- | --: | :-- |
-| **01** | [**A shared-area model of gravitational scattering and recoil**](papers/overview/) <br> The physical proposal, its calibration and a clock–radiation test. | [30 pages](papers/overview/manuscript.pdf) | [TeX](papers/overview/main.tex) |
-| **02** | [**Quantum geometry on shared area**](papers/theory/) <br> The full technical manuscript, including assumptions, alternative dynamics and twelve appendices. | [211 pages](papers/theory/manuscript.pdf) | [TeX](papers/theory/main.tex) |
-| **03** | [**Shared area and the return of a quantum record**](papers/return/) <br> A black-hole information study on recoil, trapped regions and conditional recovery at the original exterior. | [48 pages](papers/return/manuscript.pdf) | [TeX](papers/return/main.tex) |
-
-**Edition scope** · Papers 01 and 02 cover the 14 December 2026, 09:15 Beijing research snapshot. Paper 03 is the 14-section working draft of 15 December, 11:47 Beijing. It draws on selected later results. The 14 December evening and 15 December morning research updates have not yet been integrated into Papers 01 and 02.
+| **01** | [**Scattering, recoil and quantum records in shared-area gravity**](papers/overview/) <br> The shared-area proposal and its most direct physical tests. | [37 pages](papers/overview/manuscript.pdf) | [TeX](papers/overview/main.tex) |
+| **02** | [**Quantum geometry on shared area**](papers/theory/) <br> The dynamics, choices of clock and technical derivations. | [285 pages](papers/theory/manuscript.pdf) | [TeX](papers/theory/main.tex) |
+| **03** | [**Black-hole information in shared-area quantum gravity**](papers/return/) <br> Recoil, protected records and conditional recovery at the original exterior. | [110 pages](papers/return/manuscript.pdf) | [TeX](papers/return/main.tex) |
 
 ### Three ways into the work
 
-**For gravitational physics** · Start on page 2 of [01](papers/overview/manuscript.pdf). Under matched detection conditions, the same line response enters a clock excitation and a graviton emission probability. Their ratio eliminates the unknown lifetime. Pages 17–18 give the derivation.
+**For gravitational physics** · Compare [01, §10](papers/overview/manuscript.pdf), [02, Eq. (297)](papers/theory/manuscript.pdf) and [03, Eq. (13)](papers/return/manuscript.pdf). Can the curvature sourced by a massive particle fix the leading tensor response in the surrounding gas?
 
-**For scattering theory** · Go to [02, §55](papers/theory/manuscript.pdf), pages 130–131. In a specified neutral-vector sector the ratio of three logarithmic coefficients changes from 1 to 15/19 when the crossed terms are included. Appendix E explains why a match at one order does not settle finite-coupling crossing.
+**For quantum information** · Compare [02, Appendix B](papers/theory/manuscript.pdf), pp. 237–238, and [03, §4](papers/return/manuscript.pdf), pp. 12–13. Can a radiation code approach its minimum relative time spread while obeying exact three-momentum closure?
 
-**For quantum information** · Compare [02, Appendix B](papers/theory/manuscript.pdf), pages 164–165, with [03, §4](papers/return/manuscript.pdf), pages 9–11. The first bounds the time spread of a complete record in one radial channel. The second constructs codes obeying exact momentum closure and asks how much the constraint costs.
+**For scattering theory** · Start with [02, §55](papers/theory/manuscript.pdf), pp. 131–132. In the specified neutral-vector sector the ratio of three logarithmic coefficients changes from 1 to 15/19 when crossed terms are included. Appendix E examines the order of the low-energy and weak-coupling limits.
 
 > **Research status**　These are AI-assisted theoretical working papers. The proposed return channel depends on the radiative carrier, the supporting stress and the energy supply. The manuscripts do not establish unrestricted ultraviolet completeness or unitary black-hole evaporation. Independent expert scrutiny is welcome.
 
