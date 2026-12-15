@@ -27,6 +27,10 @@
 \large Shared-area quantum gravity, material clocks and the return of a record}
 \author{York Quantum Geometry Project}
 \date{15 December 2026}
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd{\l@section}{1.5em}{2.35em}{}{}
+\makeatother
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -71,6 +75,17 @@ For a charged opening, two states of the same mean energy
 give spectral jump ratios $11/6$ and $1/3$. The proposed
 two-field receiver requires a prepared material phase and
 coherent access to its radiation.
+
+A compact transmitter strengthens the distant-clock test.
+A separate two-mark operation detects the finite-width quantum
+coupling across disjoint regions. We compare a replacement
+based on finite contacts with a second law that propagates
+through the interior of each cell. Their two measured
+frequencies can distinguish them at equal static calibration.
+The first model predicts a later gravitational response of a
+loaded receiver. A separate compact gauge test excludes a
+uniform propagation bound at unrestricted electric flux on
+frozen geometry.
 
 \end{abstract}
 
@@ -345,6 +360,37 @@ calibration. Finally Appendix~\ref{new:record} prices the
 reference needed to carry an intermediate charge and computes
 a spectral test of the outgoing alphabet. Its assumptions about
 the junction are additional to those of the field theory.
+
+\subsection{How fast can the information travel?}
+
+A transmission experiment distinguishes two meanings of shared
+area. The two ends of a state may be entangled over a long
+distance. Direct exchange of mechanical work requires an actual
+common face in the local models considered here. The distinction
+becomes consequential in a region that has to radiate a quantum
+record in a finite time.
+
+Appendix~\ref{causal:intervention} gives two reasons for changing
+the dynamics. The original sine pressure admits a distant
+classical response to a locally chosen setting. Independently,
+the original positive-width volume can couple two separated
+quantum readings at arbitrarily early times. We retain these
+calculations to specify what the proposed replacements must
+repair. Appendix~\ref{causal:cuts} asks how the generator of
+neighboring advances knows the same spatial metric that one
+can measure with areas.
+
+The proposal we can follow furthest through a single apparatus
+is the finite contact law X5 of Appendix~\ref{causal:x5}.
+Appendix~\ref{causal:receiver} compares an ordinary clock and
+a quantum exchange measurement, then asks what a different
+wave sent later sees of the receiving body. If exact support at
+finite physical area is required, the alternative X6 in
+Appendix~\ref{causal:x6} gives each cell internal propagation.
+Appendix~\ref{causal:flux} tests a separate compact color law at
+weak and large electric flux. Appendix~\ref{causal:choice} gives
+a two-frequency experiment to choose between X5 and X6 and
+identifies the cost of the fast compact signal.
 
 \clearpage
 
@@ -19539,6 +19585,28 @@ history with gravitational backreaction, including the fate of
 every uncollected mode, remains the missing step between this
 result and a general claim about information in collapse.
 
+The causality calculations change the choice of dynamics.
+We use the ordinary Einstein branch as the macroscopic
+reference. Replacing a clock alone leaves the finite-domain
+response (\ref{causal:marks}). The contact experiments also
+replace the way neighboring regions transmit work. X5 makes
+the most detailed connection between incident radiation,
+quantum storage and the mean gravitational reaction. It allows
+weak early tails. X6 supplies a mechanism for strict propagation
+of smeared linear fields on a given geometry by admitting
+internal modes all the way through a cell. Which of these
+choices applies is a physical question even if their static
+calibrations agree. Equation~(\ref{causal:poles}) tests it
+without fitting a second light speed.
+
+Neither the controlled mean reaction nor the finite graph at
+high electric flux describes a general superposition of
+responding geometries. In particular a proof of radiation
+recovery at an open junction cannot establish that the
+junction can be reached by a causal process in a collapsing
+spacetime. The separate information paper follows that
+distinction through to a test with a fresh reference qubit.
+
 \section*{Provenance}
 The authorship designation refers to the York Quantum Geometry
 Project. This article synthesizes analytical work developed with
@@ -19558,7 +19626,7 @@ The finite calibration and cut tests draw also on the earlier
 Fable and TOE~2.0 calculations and archived versions of the
 project. Their uses and hypotheses are given at the relevant
 steps. The companion
-\href{https://github.com/g3173028019-beep/SAQG/tree/v2026.12.15.3/formal}{Lean development}
+\href{https://github.com/g3173028019-beep/SAQG/tree/v2026.12.15.4/formal}{Lean development}
 checks sixteen implications. These include the loss under an
 orthogonal projection, the work and evaluated pressure identities,
 the matrix step in the simple-zero clock estimate, the
@@ -25682,6 +25750,2445 @@ tip used in (\ref{new:record:jumps}). A material return in an
 open phase, even with the prescribed cubic collection bound,
 does not establish the formation of that phase by collapse.
 
+\renewcommand{\thesection}{\ifcase\value{section}\or A\or B\or C\or D\or E\or F\or G\or H\or I\or J\or K\or L\or M\or N\or O\or P\or Q\or R\or S\or T\or U\or V\or W\or X\or Y\or Z\or AA\or AB\or AC\or AD\fi}
+\renewcommand{\theHsection}{causal.\arabic{section}}
+\clearpage
+\section{A local setting after a common preparation}\label{causal:intervention}
+
+Appendix~\ref{new:cones} varied the initial radiation. A stronger
+test starts with no radiation and lets the sender choose later.
+We construct such a classical transmitter. A second experiment
+tests the quantum volume on two finite regions. Both instruments
+are additions to the theory.
+
+\subsection*{Sending a sign to a dark aperture}
+
+Use the rolling scalar $\chi$, rods $X$, $m=M_4^2$ and
+$V=\sqrt{-\nabla\chi\cdot\nabla\chi}$ of the classical comparison.
+Calibrate $s(\chi)$ to the reference conformal time $\eta$.
+Pull all control profiles on $(s,X)$ back by the dynamical
+fields. Give each transmitter a neutral scalar doublet with
+kinetic term $-|DY_i|^2/2$, where $J$ generates plane rotations,
+\[
+ DY_i=\dd Y_i-JY_i\,\rho_i(X)\Theta_i'(s)\dd s,\qquad
+ Q_i=2Y_i^1Y_i^2 .
+\]
+Before the switch take $Y_i=0$, $nY_i=\lambda b_i(X)(1,0)$,
+$\mathcal F=0$ and
+$n\chi=(\bar v^2-\lambda^2\sum_i b_i^2)^{1/2}$ with compact smooth
+$b_i$. Here $n$ is the normal derivative and $\bar v$ the original
+rate. This kinetic transfer preserves the energy pointwise. The
+new momenta multiply zero spatial gradients. The gravitational
+data can be identical.
+
+Choose $\sigma_2=\pm1$ after preparation, with $\sigma_1=1$.
+The angles change from zero to $\sigma_i\pi/4$ during the local
+control. Take $\rho_i=1$ throughout the occupied region during
+rotation with the transition collar still empty. There
+$Y_i=R(\Theta_i)\widetilde Y_i$ removes the connection. The current
+$(JY_i)^tDY_i$ vanishes for the linear polarization. The kinetic
+stress and label forces agree between settings. In subsequent
+free flight $Q_i=\epsilon\sigma_i\psi_i^2+O(\epsilon^2)$,
+where $\epsilon=\lambda^2$ and $\psi_i$ is the normalized
+free wave launched by $b_i$.
+
+Add $\sum_i\int Q_i\,\mathcal F\wedge G_i(s,X)$ to Maxwell's
+action. The source $\dd *\mathcal F=\sum_i\dd(Q_iG_i)$ is
+closed even at the edges. The interaction has zero explicit
+metric variation, but the matter Euler derivatives
+$\mathcal E_Z$ obey the work identity
+\[
+  \sum_Z\mathcal E_Z\,\xi(Z)
+      =-\sum_i(\iota_\xi\mathcal F)\wedge\dd(Q_iG_i).
+\]
+This follows by varying all fields along $\xi$ and integrating
+the potential variation by parts. The apparatus pays the force.
+To load vacuum data $\mathcal F_i^0=\dd A_i^0$,
+$*_0\mathcal F_i^0=\dd C_i^0$, raise a shutter $\zeta$ smoothly
+from zero to one. On compact tubes where $\psi_i\ne0$ take
+\[
+ G_i=\psi_i^{-2}
+ \big[*_0(\dd\zeta\wedge A_i^0)-\dd\zeta\wedge C_i^0\big].
+\]
+The bracket equals $*_0\dd(\zeta A_i^0)-\dd(\zeta C_i^0)$.
+The unique leading retarded field is therefore
+$\epsilon\sum_i\sigma_i\dd(\zeta A_i^0)$. Only the fixed
+design uses $*_0$. Keep the two emissions causally disjoint
+through loading. Reflecting the second component of a doublet
+and its own field together preserves the coupling. Its
+order-$\lambda^3$ correction then gives the same stress
+through order $\epsilon^2$ before overlap.
+
+\subsection*{A distant clock and a positive control}
+
+Let $L$ be the distance from setting to aperture of width $w$.
+Take pulse length $d$ and transverse distance $R$ to the
+receiver with $d\ll w^2/L\ll w\ll L\ll R$. The retarded sphere
+changes its distance across the aperture by at most
+$w^2/(2L)+O(d)$. Positive initial velocity on a ball of radius
+$2w^2/L$ with a buffer supplies a nonvanishing $\psi_i$ on
+the compact loading tube on a sufficiently short regular slab.
+Use the longitudinal profiles of Appendix~\ref{new:cones} and
+stripped release data
+\[
+ A_i^0|_{\rm space}=d\,p(x)h(y)F_i(z/d)\dd x,\qquad
+ \mathbf E_i=e_i h(y)(pF_i',0,-d p'F_i),\qquad
+ (e_1,e_2)=(-1,1).
+\]
+The longitudinal term enforces Gauss' law. A spatial dual
+potential is $e_i d\,p h F_i\,\dd y$ in orientation
+$\dd\eta\wedge\dd x\wedge\dd y\wedge\dd z$. Backward vacuum
+propagation for less than $d/3$ suffices for the shutter.
+
+Use $P_g=L_0^{-1}g$ for a smooth nonnegative distant test $g$,
+with $L_0,A_0,B_0$ evaluated at release in
+(\ref{new:cones:sys}). At $\eta=du$, $z=dZ$ the leading
+stress difference in units of $\epsilon^2$ is
+$4p^2h^2 F_1'(Z-u)F_2'(Z+u)\operatorname{diag}(1,-1,0)+O(d)$.
+The leading energy interference cancels. Integrating stress
+conservation twice transfers both derivatives to the receiver
+weight. The adjoint contributes the remote term $A_0B_0P_g$,
+and the time convolution gives $(\eta_*-t)^3/6$. With
+$\mathcal I>0$ as in Appendix~\ref{new:cones}, the actual
+positive-minus-negative difference at matched $(\chi,X)$ is
+\begin{align}
+ \int g\,\Delta\log V\,\dd^3X
+ &=-\frac{2A_0B_0}{3m}\epsilon^2d^5\mathcal I\,\mathcal J_g
+       +O(\epsilon^2d^6)+O_d(\epsilon^3),\label{causal:active}\\
+ \mathcal J_g&=\int p^2h^2
+       (\partial_y^2-\partial_x^2)P_g(x,y,0)\,\dd x\,\dd y .\nonumber
+\end{align}
+For a compact receiver near $(0,R,0)$ small compared with $R$,
+and $R$ small on background and torus scales, $\mathcal J_g>0$.
+The Hessian difference of $e^{-\sqrt{A_0}r}/(4\pi r)$ has the
+sign of $r_y^2-r_x^2$ and grows as $R^{-3}$, whereas the smooth
+image term stays bounded. The sine law has $B_0<0$. First
+choose $d$ small, then choose $\epsilon$ at this $d$. The
+elapsed time is only $L+O(d)$. The receiver is outside the
+metric future of the setting itself. A smooth regular family
+for the augmented equations is assumed. Without this assumption
+the result is a coefficient of the Cauchy response equations.
+
+On the Einstein branch $B=0$ throughout. The doublet derivatives
+are an invertible triangular change of the scalar kinetic
+coframe and the form interaction adds at most first derivatives
+to the equations. In harmonic and Maxwell gauges the domain of
+dependence excludes this early response. For a positive control
+at the collision center take $p=1$, affine transverse profiles
+$1+\alpha_i y$ and potentials proportional to
+$f_i(\eta-d\mp z)$, zero before their leading edges.
+The longitudinal magnetic fields give interference density
+$2a^{-4}\alpha_1\alpha_2 f_1f_2$ at order $\epsilon^2$.
+The flat wave operator on the product of primitives
+$G_i^{\rm int}(u)=\int_0^u f_i(v)\dd v$ gives $4f_1f_2$.
+The ordinary retarded clock equation then gives at
+$\eta=d+\xi$ just after overlap
+\[
+ [\epsilon^2]\Delta\log V\big|_{\chi,X=0}=
+ \frac{\alpha_1\alpha_2}{2ma(d)^2}
+ G_1^{\rm int}(\xi)G_2^{\rm int}(\xi)[1+O(\xi)] .
+\]
+The transverse slopes supply this delayed signal.
+
+\subsection*{Two quantum marks at positive separation}
+
+Test the original positive-width scalar and strain volume
+$H(t)$ separately, at $b>0$. Take $A,B_1$ to be smooth real
+averages of $Y=\Phi_*\sin(\phi/\Phi_*)$ over two separated
+balls. $B_1$ is a reading independent of the clock law $B$.
+With the reference vector $f=1$ put
+\[
+ f_{\theta,\eta}=e^{i(\theta A+\eta B_1)}f,\qquad
+ \mathcal E(\theta,\eta)=H(0)[f_{\theta,\eta}].
+\]
+The derivative row obeys
+$D_x(e^{inF}v)=e^{inF}(D_xv+inB_x(F)v)$. Its bounded extra
+column includes the rod current. As in the scaled comparison
+of Appendix~\ref{new:sensor}, the leading local volume on
+this phase is $n|B_x(F)|/\sqrt b$. Indeed test
+$n^{-1}D_x$ against the dense adjoint domain for the weak
+lower bound, and use fixed graph vectors for the upper bound.
+The lower work of order $(1+D_x^*D_x)^{2/3}$ in the squared
+volume contributes $o(n)$ to the mean volume. Hence
+\begin{align*}
+ &\lim_{n\to\infty}\frac{\mathcal E(n,n)-\mathcal E(n,0)
+                     -\mathcal E(0,n)+\mathcal E(0,0)}{n}\\
+ &\qquad=-\frac1{\sqrt b}\int
+ \big(|B_x(A)|+|B_x(B_1)|-|B_x(A)+B_x(B_1)|\big)\,\dd x\,\dd\nu<0 .
+\end{align*}
+The scalar derivatives have disjoint nonzero supports almost
+surely. Every strictly positive receiver samples both before
+taking one square root, so they cannot be positively collinear.
+This finite-region obstruction is in the generator itself.
+
+Boundedness of the multipliers on the form domain makes the
+energy real analytic in the two phase strengths. The mixed
+derivative $K_*=\partial_\theta\partial_\eta\mathcal E
+=\langle[A,[H(0),B_1]]\rangle$ in forms is thus nonzero for
+some pair in every neighborhood of zero. Choose one such pair.
+In the reflection-symmetric example mix its state equally
+with its scalar parity image. The double commutator is even,
+so this preserves $K_*$.
+
+In each of two four-end singlet spaces let $Z_j$ be the swap
+and $X_j$ the orthogonal Pauli axis obtained from the direct
+pairing reflection $Z_{0j}$ by
+$X_j=(Z_{0j}-Z_j/N)/\sqrt{1-N^{-2}}$ for $N$ colors.
+Complete a right-handed frame with $Y_j$. Add local marks
+with the following generator, up to a constant:
+\[
+ \mathbb H(t)=H(t)+\sum_{j=1}^2\frac{\Omega_j}{2}(1-X_j)
+             -a_1 A Z_1-a_2 B_1 Z_2 .
+\]
+Prepare the two alternative eigenstates of $Z_1$ and the
+positive $X_2$ state. With even slow work and even kinetic
+law, scalar inversion times $X_1X_2$ preserves $\mathbb H(t)$
+and interchanges the preparations. They have equal energy
+distributions. The receiver probability for $(1+Y_2)/2$
+instead obeys
+\begin{equation}\label{causal:marks}
+       \Delta p_2(t)=-a_1a_2 K_* t^3/3+o(t^3).
+\end{equation}
+Indeed conjugate the negative run by $X_1$ to use common data.
+The generator difference is $-2a_1AZ_1$. In the Duhamel
+integral for $\Delta\langle B_1X_2\rangle_u$ the equal-time
+commutator vanishes. Its first weak derivative gives
+$i(u-s)K_*+o(u-s)$ at insertion time $s$, since the remaining
+mark terms drop out of the double commutator. Integrating gives
+$a_1K_*u^2+o(u^2)$. The receiver spin equations integrate this
+against $-a_2\cos[\Omega_2(t-u)]$, proving the coefficient.
+Only first weak derivatives on the common form domain are
+needed. This test uses finite gaps and fixed separated apertures.
+It assumes coherent local operation of each aperture and does
+not supply the gravitational stress of the marks. Unlike
+(\ref{causal:active}) it survives without a sine-clock pressure.
+
+There is also a point-contact implementation if the bounded point
+operators of Appendix~\ref{new:point} are physically available.
+Take the two smearing profiles to be probability densities.
+Independently sample one stationary position in each before
+choosing the bit, and couple the two marks to the respective
+point values. At second order in the bounded interaction
+expansion each contact appears once, so averaging positions
+recovers precisely the smeared calculation. The equal-time
+third-order terms vanish since point values commute and the
+two marks are independent at equal time. Strong continuity
+and the uniform operator bound make their residual $o(t^3)$.
+Higher orders cost $O(t^4)$. Thus the same coefficient holds
+on average, without assuming that a single point multiplier
+preserves the form domain.
+
+\clearpage
+\section{What two normal advances measure}\label{causal:cuts}
+
+Send one part of a cut forward, then a neighbouring part. Reverse
+the order. The first advance tilts the normal used in the second.
+If a rod, an electric flux and the geometry are carried by the same
+cut, they must register the same tangential motion, allowing a change
+of internal frame. We adopt this as a physical test of the work at
+contacts. It is particularly restrictive when the shape is sheared
+after the work has been calibrated.
+
+In material coordinates the squared area of a section of coordinate
+area covector $s$ is $s^t C s$. Six independent dyads determine $C$.
+On the metric branch
+\[
+ w=(\det C)^{1/4},\qquad q^{-1}=C/w^2,\qquad
+ b^i=q^{ij}(N\partial_j M-M\partial_j N).
+\]
+Indeed $w=\sqrt{\det q}$, and differentiating orthogonality of the
+future unit normal to the displaced tangents gives
+$\delta_M n|_{\parallel}=q^{-1}\dd M$. We use
+$[\delta_M,\delta_N]=\delta_M\delta_N-\delta_N\delta_M$ on
+configurations. Proper heights and rod motion fix the time and shift
+conventions. No travel time has entered this reconstruction.
+
+\subsection{What the continuous test selects}
+
+Here is a local version of the hypersurface deformation argument
+that allows curvature and matter to mix initially. In proper axes
+write $p=\pi/w$ for metric momentum, $G$ for the intrinsic Einstein
+tensor, $Y$ for scalar marks, $z$ for scalar and electric momenta per
+volume and $r=(D Y,B)$ for spatial gradients and magnetic fields.
+Take the smooth natural density $w h(q,p,G,Y,z,r)$, with no further
+derivatives, extra canonical pairs or preferred spatial tensor.
+Use interior lapses. Suppose four neutral marks have independent
+rows of normal velocities and three spatial derivatives, so their
+momenta solve the four constraints locally. Assume the regular
+constrained preparations admit open variations of the remaining
+local data, subject to Gauss. Even the weak test
+$\{H[N],H[M]\}=0$ on all these preparations has content.
+
+Choose a clock with nonzero velocity. Factor
+$h=Lh_*$, $h_*=z_T+\mathcal F(q,p,G,Y,z',r)$, eliminating its
+momentum before varying gradients. Orient the clock so $L>0$ on the
+root. There the smeared differential uses the frozen lapse $NL$.
+Put $V=(h_*)_p$, $P=-(h_*)_G$ and write $A\circ B$ for the polarized
+cofactor, so $A\circ A=\operatorname{cof}A$. Integrating the two
+derivatives of the metric variation once in the antisymmetric bracket
+leaves the geometric current $\sum_i\theta_{ij}(\nabla_i)$, with
+\[
+ \theta=V\circ\dd P-P\circ\dd V,\qquad
+ \theta\big|_{q,Y\ {\rm fixed}}=-2\beta_*\,\dd p+\gamma\,\dd G .
+\]
+To see the second equality, the displacement constraint fixes only
+the divergence of $p$. A gradient increment $s_i A$ with $As=0$
+is free for $p$ and, by the contracted Bianchi identity and metric
+third derivatives, for $G$. Thus either coefficient map sends every
+such $A$ to a matrix annihilating $s$. Intersecting the kernels for
+two directions shows it preserves each rank-one line, hence is scalar.
+Free scalar momentum gradients, symmetric scalar Hessians and
+transverse electric and magnetic gradients kill the other coefficients.
+For example, the adjoint of a transverse-field coefficient applied
+to $s\odot t$ must be parallel to both $s$ and $t$. These tests require
+realizable jets. Locally one can adjust second derivatives of $p$ to
+meet the differentiated displacement constraints and solve Gauss along
+one axis before solving for the neutral momenta. A rigid global sector
+need not allow these variations.
+
+For clarity, the key rigidity step on a regular positive branch is
+as follows. Divide $(V,P)$ by $f=\sqrt{\beta_*}$ to obtain $(u,v)$.
+On a chart with $u_p$ invertible, taking an exterior derivative along
+the six $p$ directions gives $A\circ T B=B\circ T A$ for
+$T=v_p u_p^{-1}$. Setting $B=bb^t$ and contracting with $b$ forces
+$T B$ proportional to $B$ for every $b$, hence $T=aI$. Commutation of
+mixed derivatives then gives
+\[
+ v=a u+C_0,\qquad u=2(C_0\circ\,\cdot\,)^{-1}(p-D_0),\qquad
+ 2\dd D_0+2u\circ\dd C_0+(u\circ u)\dd a=(\gamma/\beta_*)\dd G .
+\]
+Compare powers of the free $u$. There is no dependence of
+$a,C_0,D_0$ on $z',r$. In the curvature coefficient the quadratic
+term has rank at most one and the linear term for rank-one $u$ has
+rank at most three. Neither can be a nonzero scalar identity on six
+directions. Thus $D_0=cI+\kappa G$, $C_0=-mI$ by spatial covariance.
+Exactness of $f(u:\dd p-v:\dd G)$ at fixed matter requires
+$a=\kappa$ (otherwise the exterior derivative of the unscaled form
+has rank twelve, whereas an integrating factor permits at most two).
+The remaining current contains $(2G+u\circ u)\nabla\kappa$ and a term
+linear in $u$ times $\nabla m$. Vary trace-free curvature, then velocity
+at fixed geometric energy by adjusting scalar curvature. The matter
+current is unchanged, forcing $\kappa,m$ constant on this open chart.
+
+After the canonical shift generated by $\int w(2c(Y)-\kappa R)$,
+including its scalar momentum shift, the constraint surface is
+\begin{equation}\label{causal:cuts:root}
+ \frac{2}{m}\left(p:p-\tfrac12(\tr p)^2\right)
+       -\frac m2 R+h_{\rm m}(Y,z,r)=0 .
+\end{equation}
+Indeed the geometric differential above is $f$ times the differential
+of the first two terms, so one can solve for their sum on the root.
+The proper lapse is $NLf$. The positive sign of $\beta_*$ is an
+independent tilt test, and the shear work selects $m>0$. This argument
+classifies the local classical surface under the stated restrictions.
+It leaves a multiplier and its quantum ordering undetermined.
+
+Nor does closure alone set the sound speed under load. For example
+$h_{\rm m}=\sqrt{(1+z^2)(1+|y|^2)}-1$ obeys
+$h_z h_y=zy$ but has speed $(1+z^2)^{-1/2}$ at $y=0$. One additional
+criterion is nonnegative incremental energy for compatible short
+alternating perturbations on every regular tilted cut of the same
+phase. Under a tilt of signed speed $t$, a characteristic transforms
+as $(\lambda+t)/(1+t\lambda)$. Superluminal roots encounter a pole,
+and for a subluminal root the quadratic energy of its mode changes
+sign at $t=-\lambda$ on a regular, positive-inertia branch. Testing
+only $|t|<t_0$ can give $t_0\le|\lambda|\le1/t_0$, leaving a range.
+
+\subsection{From a relative boost to a deficit force}
+
+Consider a separate experiment retaining finite spacing. Use matched
+Euclidean tetrahedra on the spatial cut and canonical lengths
+$\ell_e,P_e$. Assume the bending impulse comes entirely from the
+relative boost work $\mu\sum_f a_f\,\dd\eta_f$ of the marked triangles,
+equivalent to $-\mu\sum_f\eta_f\,\dd a_f$ up to an exact variation.
+Here $\mu$ is the measured boost charge per area. Triangle areas alone
+need not span every length variation. We use a length phase space.
+For the continuous piecewise affine interpolant $M_h$ of the heights,
+write $\chi_f(M)=[\partial_\nu M_h]_f$ across a face. At flat rest
+this is the rapidity increment. Continuity makes the gradient jump
+normal, giving the distributional identity
+\[
+ D^2 M_h=\sum_f \chi_f(M)\nu_f\nu_f^t\,\dd a|_f .
+\]
+For a quadratic height of Hessian $H$ on a periodic mesh, the
+interpolation error is periodic because affine functions are exact.
+The mean Hessian is therefore $H$. Varying each area by
+$a_f(I-\nu_f\nu_f^t):\delta q/2$ gives the mean momentum impulse
+$\mu(H-I\tr H)/2$. Comparing with $\delta_M\delta_1 q=2H$ at rest
+in (\ref{causal:cuts:root}) fixes $m=\mu$ in this realization.
+Independent one-face laws $\chi_f=d_f H(\nu_f,\nu_f)$ would require
+a sum of fully symmetric fourth powers to equal the identity on
+symmetric tensors. Its $1122$ and $1212$ entries differ, ruling out
+even arbitrary signed weights.
+
+For a curved mesh define $\epsilon_e=2\pi-\sum_{T\supset e}\theta_{eT}$
+and $\bar N_e=(N_i+N_j)/2$ for the endpoints of $e$. The affine
+weighted variation of Regge curvature gives
+\begin{align}
+ \sum_e\ell_e\bar N_e\,\dd\epsilon_e&=-\sum_f\chi_f(N)\,\dd a_f ,
+ \nonumber\\
+ U[N]=-\mu\sum_e\ell_e\bar N_e\epsilon_e,\qquad
+ \delta_N P_e\big|_U&=-\mu\sum_{f\supset e}\chi_f(N)\partial_{\ell_e}a_f
+                      +\mu\bar N_e\epsilon_e .
+ \label{causal:cuts:potential}
+\end{align}
+For the first line, vary the constant metric of a tetrahedron by
+$b$. A face ray $t$ perpendicular to the hinge turns through
+$(Jt)^tbt/2$ in its normal plane, with $J$ a quarter turn. Summing
+the angle variations with weights $\int_e N\,\dd s$ and applying
+the triangle divergence theorem gives
+$-\sum_{f\subset T}a_f n_{Tf}^t b\nabla_f N/2
+=-\sum_{f\subset T}\dd a_f\,\partial_{n_{Tf}}N$ for outward normals.
+Negate and sum over tetrahedra, keeping tests away from the boundary.
+This is the flat-simplex case of the curvature variation of
+Gawlik and Neunteufel (\href{https://arxiv.org/abs/2301.02159}{arXiv:2301.02159},
+Theorem 3.6).
+
+The deficit coefficient is forced within a useful class. Replace
+$\epsilon_e$ in the last force by $F_e(\ell_e,\epsilon_e)$ and demand
+a potential for every lapse. Opposite edges of one tetrahedron have
+$\partial_{\ell_{e'}}\epsilon_e=-\ell_e\ell_{e'}/(6|T|)$ symmetrically,
+by differentiating the transverse cosine rule. Equality of mixed
+derivatives requires $\bar N_e(\partial_\epsilon F_e-1)$ equal to the
+same expression on $e'$. Their means are independent, so
+$F_e=\epsilon_e+C_e(\ell_e)$. Flat calibration can remove the last
+force. Neighbouring curvature couplings or a volume potential lie
+outside this diagonal test.
+
+\subsection{A finite dynamical comparison}
+
+The physical contacts are now the faces of nearest-mark cells,
+dual to the bending triangulation. At vertex $n$ let $r_i u_i$ be
+the vectors to its neighbours, $h_i=r_i/2$ the plane supports,
+$V$ the cell volume and $A_i$ the contact areas, distinct from the
+triangle areas $a_f$. In a nondegenerate chamber set
+\[
+ H_{ij}=\partial_{h_j}A_i=\partial_{h_i}\partial_{h_j}V,\qquad
+ x_i(M)=(M_i-M_n)/r_i,\qquad \delta_M P_n=-\mu Hx(M).
+\]
+For the last equality, a ridge of length $L_{ij}$ moves in face $i$
+by $d_{ij}(x)=(x_j-x_i u_i\cdot u_j)/|u_i\times u_j|$.
+Thus $(Hx)_i=\sum_jL_{ij}(h)d_{ij}(x)=\sum_jL_{ij}(x)d_{ij}(h)$
+by polarization of the quadratic area. With supports replaced by
+$x$, the vertices are exactly the affine gradients on adjacent
+tetrahedra, so signed ridge lengths are their jumps. Also
+$d_{ij}(h)=\partial_{r_i}a_{nij}$ at fixed other sides. This proves
+the impulse by (\ref{causal:cuts:potential}) at flat rest.
+
+Write $U_n$ for the matrix of rows $u_i^t$, choose a measured
+affine-exact gradient $g_n(M)=G_nx(M)$ with $G_nU_n=I$, and put
+$\Pi_n=I-U_nG_n$. On simple cells with $\ker H=\operatorname{im}U_n$
+(the three translations), take
+\[
+ B_n=\Pi_n(-\mu H)^+\Pi_n^t,\qquad
+ K[N]=\tfrac12\sum_n N_n P_n^t B_nP_n .
+\]
+The inverse is confined to one cell. Since $B_n(-\mu H)=\Pi_n$,
+the second unit advance at $n$ gives $x_i(M)-u_i\cdot g_n(M)$,
+the mixed change of the proper interval including its time component.
+Adding the other end and antisymmetrizing cancels the time term.
+For arbitrary arrays of heights at flat rest,
+\[
+ [\delta_M,\delta_N]r_i=u_i\cdot(b_i-b_n),\qquad
+ b_n=N_n g_n(M)-M_n g_n(N).
+\]
+Changing $G_n$ leaves the kinetic form on $U_n^tP_n=0$ unchanged.
+This permits the same receiver convention as for matter.
+
+\subsection{A shear prediction and its range}
+
+From here $b_i$ denote lattice vectors. Take one mark per period with basis $b_1,b_2,b_3$ and
+$b_0=-\sum b_i$ such that every distinct pair has negative dot product.
+The seven positive edges $a_S$ are nonempty subset sums of the three
+basis vectors. Inversion and the divergence theorem on the cell give
+\[
+ \beta_S=\frac{A_S}{V|a_S|},\qquad
+ \sum_S\beta_S a_S a_S^t=I,\qquad
+ L(k)=2\sum_S\beta_S(1-\cos k\cdot a_S).
+\]
+The last symbol is the scalar frequency squared for inertia $\rho V$
+and bond stiffness $\rho A_S/|a_S|$. To distribute this work locally,
+use $D\phi_n=\sum_T c_T\phi_{n+a_T}$ on $T=0,1,12,13,123$, with
+$a_0=0$ and reciprocal basis $l,u,v$ (no $2\pi$). For an allocation vector $w$ choose
+\[
+ (c_T)=(-l,l-u-v+w,u-w,v-w,w),\quad
+ (u-w)\cdot(v-w)=0,\quad l\cdot w=\beta_{123}.
+\]
+The first condition removes the unwanted difference $b_2-b_3$
+in $D^\dagger D$, the second fixes the longest subset coefficient.
+The remaining six dyads are independent, so affine exactness fixes
+the rest and the symbol $d$ of $D$ obeys $|d|^2=L$. This leaves
+microscopic allocation freedom. Use $g=-D^\dagger$ componentwise
+for received heights, holding the material ordering fixed.
+
+For a common local work $h(z,r)$ with $r=(D\phi,D\times A)$ and
+$z=(p,E)$ per volume, advance just $n$ and $n-a_T$ in opposite
+orders. On affine scalar and constant magnetic data the latter
+advance changes $z_n$ by $-U_{c_T}h_r(z',r)$ and leaves $r_n$
+unchanged because the stencil points forward. Here
+$U_c(y,B)=(c\cdot y,-c\times B)$. Requiring the measured displacement
+on both fields therefore gives
+\[
+ h_{zz}(z,r)U_{c_T}h_r(z',r)=U_{c_T}r .
+\]
+Assume independently variable momenta at the two sites, compatible
+with Gauss, and positive momentum Hessian at rest. Such electric
+variations can be made as adjoint curls on the two backward stencils,
+whose only common site is the second mark. Varying $z'$ near rest
+forces $h_r$ independent of momentum since the $U_c$ have trivial
+joint kernel. Varying $r$ then forces constant Hessians $K,W$ in
+momentum and strain, with $K U_c W=U_c$ for all $c$. Here $K$ denotes
+only the matter momentum Hessian. The ranges of
+$U_c$ contain the scalar sector and electric vectors perpendicular
+to $c$. Preserving every such range separates the sectors and makes
+electric inertia spatially isotropic. Thus each species matrix
+of inverse inertia pairs with its inverse in the strain work.
+In particular $(d\times)^\dagger(d\times)=L I-dd^\dagger$ gives
+two physical gauge modes of squared frequency $L$ away from zero.
+This fixed-shape constitutive test excludes other work assignments,
+momentum gradients and internal oscillators by hypothesis.
+
+There is a separate gravitational prediction. Set
+$Z=U[1]''=-\mu\,\partial\epsilon/\partial\ell$,
+$\mathcal B=K[1]_{PP}$ for the geometric kinetic energy,
+$(RM)_e=r_e\bar M_e$ and $(Sv)_{ni}=u_i\cdot(v_i-v_n)$.
+Define $\mathcal C=-ZR$. Moving vertices preserves flatness, and
+the advance identity at $N=1$ gives $ZS=0$ and $\mathcal B\mathcal C=Sg$.
+Thus $\dot\xi=\mathcal B P$, $\dot P=-Z\xi$ preserve
+$S^\dagger P=\mathcal C^\dagger\xi=0$ for length changes $\xi$.
+From $Hh=2A$ one gets $R^\dagger\mathcal C=2\mu V L(k)$.
+At nonzero wave number three displacements and one normal constraint
+leave three oscillator pairs out of seven. The sign matters.
+The support Hessian has one positive direction (dilation) modulo
+translations, with the others negative by concavity of $V^{1/3}$ and
+the stated kernel. In the incident-momentum representation the
+kinetic form therefore has a single negative direction. The nonzero
+normal impulse $\mathcal C$ is null and orthogonal to all constrained
+momenta since $\mathcal B\mathcal C=Sg$. Quotienting its line leaves
+positive kinetic work.
+
+For $E b$ the seven extensions $r_i u_i^t b u_i/2$ and
+$J(k)v=k\times v$, the quadratic-height impulse and the long-wave
+variation of the deficits give, in the inversion-symmetric representative,
+\[
+ E^\dagger\mathcal B(0)^{-1}E b=\tfrac{\mu V}{4}(b-I\tr b),\qquad
+ E^\dagger Z(k)E b=-\tfrac{\mu V}{4}J(k)bJ(k)^t+O(|k|^4).
+\]
+The first identity follows by applying $\mathcal B$ to the impulse
+of Hessian $b$, which gives $2Eb$. For the second, the leading
+integrated deficit variation is the linearized intrinsic Einstein
+tensor, whose double curl is $-JbJ^t/2$. On transverse traceless
+strains the coefficients cancel, giving $\omega^2=|k|^2+O(|k|^4)$.
+In material coordinates the leading term is $k^tq^{-1}k$.
+
+The extra pair matters for the front. At the body-centred cubic
+point take the three permutations of $(1,1,-1)$ as basis. Write
+$z_i=\cos k_i$, $p_z=\prod_i z_i$. The three physical eigenvalues
+of $\mathcal B Z$ are those of the matrix
+\[
+ M_{ii}=3-z_i^2/3-8p_z/9,\qquad
+ M_{ij}=z_l(1+z_i^2/9)+2z_i z_j/3\quad(i,j,l\ {\rm distinct}).
+\]
+One way to reproduce the reduction is to assemble the impulse
+inverse at all fourteen neighbours and differentiate the six
+tetrahedra $(0,b_i,b_i+b_j,b_i+b_j+b_l)$, inserting the phase
+of the difference of edge midpoints in each matrix entry. The
+first three power traces agree with those of $M$ and the four
+constraint roots vanish. Along $z=(1,1,t)$ the squared frequencies
+are $2(1-t),(1-t)(5+t)/3,(14+2t)/3$. The two soft modes already
+split at fourth order. The last has a nonzero gap.
+
+For a reproducible speed check set $S_{*ii}=1$, $S_{*ij}=z_l/3$
+for distinct indices and $V_i=\partial_{z_i}M-z_i[e_i e_i^t,M]/4$.
+Then $S_*>0$, $S_*M$ is symmetric and
+\[
+ \mathcal D=4S_*M-\sum_i(1-z_i^2)V_i^t S_* V_i\succeq0 .
+\]
+Here is a compact polynomial certificate. Set $Y=\operatorname{diag}(9+z_i)$.
+Expand $3888Y\mathcal D Y$ at $z=(x_1,x_2,\pm x_3)$ in products of
+$x^j(1-x)^{9-j}$, replacing each monomial $x^a$ by coefficients
+$\binom{9-a}{j-a}$ for $j\ge a$. All coefficient matrices have
+positive leading minors except the plus corner $(9,9,9)$ and
+permutations of $(9,9,8)$, respectively $4608000$ and $39628800$
+times the all-ones matrix. Even sign reversals act by conjugation.
+The commutator in $V_i$ drops out within each eigenspace. Cauchy--Schwarz
+thus bounds $|\partial_{\hat n}\omega^2|^2\le4\omega^2$ for each
+unit direction, strictly away from the reciprocal origin. The
+degree-two corner weights in $1-x_i$ give a uniform $|k|^4$ lower
+bound on $\mathcal D$ near zero. The resulting strict negative
+quartic soft correction persists for small constant shears by
+continuity on the two-polarization space. The isolated gapped
+mode has zero slope at zero. Away from zero compactness retains
+the strict margin. For scalar and gauge waves the frame identity
+directly gives $|\nabla L|^2\le4L$.
+
+This comparison concerns a macroscopic front in the linear theory.
+Finite-range symbols allow a small imaginary shift of wave vector
+in a prescribed direction. For any $\delta>0$ the growth exponent
+is at most $(1+\delta)$ times the shift for sufficiently small shifts,
+with polynomial prefactors at degeneracy. At a crossing one uses the
+whole cluster of real roots. Rescaling the spectral polynomial about
+the cluster by the shift gives limiting polynomials with real-axis
+slopes bounded by one. The largest imaginary part of their roots is
+subharmonic in the complex displacement. Comparison with the imaginary
+part of the displacement on expanding upper half-discs gives the
+same bound there. This gives exponential suppression for a fixed excess
+speed. Smeared deficits $Z\xi$ couple to both soft modes through
+the double curl above, so the limiting front is observable.
+Finite spacing still allows early tails. The calculation establishes
+neither nonlinear closure on a moving mesh nor a strict commutator
+cone for bounded point readings. A pressure that explicitly depends
+on a globally solved physical lapse would pose a separate problem
+even with these local wave laws.
+
+\clearpage
+\section{Finite shared contacts and an operational cone (X5)}\label{causal:x5}
+
+Can an observer predict a signal time from static work and area
+measurements alone?  We give one affirmative answer for an ordered
+material with passive propagation.  At fixed microscopic spacing its
+retarded response has a tail at arbitrarily short times.  The sharp
+prediction concerns the speed at which a finite experiment can maintain
+contrast over a long distance.  A second experiment distinguishes that
+speed from the speed at which a receiver can resonantly store energy.
+We set $\hbar=1$ and use local proper time on the static specimen.
+
+\subsection{Where the work goes}
+
+Postulate that direct mechanical work requires a shared physical face.
+An entangled pair of distant ends supplies no additional mechanical
+bond.  For a homogeneous contact, parallel patches add forces and
+successive depths add displacements.  With face area $A_f$, normal
+centre separation $d_f$, cell volume $V_i$ and displacement $u_i$, set
+\[
+ \kappa_f=K A_f/d_f,\qquad I_i=M V_i,\qquad Q_i=\sqrt{I_i}\,u_i,
+ \qquad c^2=K/M .
+\]
+Here $M$ is a density of inertia.  A microscopic realization makes the
+preferred common position follow the centre and retains its conjugate
+momentum.  For a common tangent of squared norm $\gamma$ and proper
+gap $\omega_l$, the kinetic energy $\omega_l y^2$ and canonical
+one-form $2\sqrt\gamma\,y\,\dd u$ give inertia $2\gamma/\omega_l$.
+The relative tangent $X+iY$ of gap $\omega_u$ has a different force
+matrix element $f_u$.  A comparison of weight $w$ and strain $e$ has
+\[
+ \Theta=2wY\,\dd X,\qquad
+ H_{\rm rel}=w\omega_u[(X-f_u e/\omega_u)^2+Y^2]
+                 +\tfrac12 w C_0e^2 .
+\]
+The relaxed stiffness $C_0>0$ is measured independently.  With
+$R=\sqrt{2w/\omega_u}\,X$, $\Pi=\sqrt{2w\omega_u}\,Y$ and
+$r=2f_u^2/(\omega_u C_0)$, the displaced square becomes
+$(\omega_u R-\sqrt{wr C_0}\,e)^2/2$.  We take $r>0$ and write $Z=1+r$.
+For example, assign each half-face the weight
+$A_fd_f/(6n_b a_c L_b)$, where $n_b$ counts responding positions,
+$a_c$ is the area unit and $L_b$ the comparison length.  With
+$\gamma=n_b/4$ and $e=L_b(u_j-u_i)/d_f$, summing the pyramids of
+volume $A_fd_f/6$ gives
+\[
+ M=(2a_cL_b\omega_l)^{-1},\qquad K=C_0L_b/(3n_ba_c).
+\]
+This allocation of inertia is an assumption.  Agreement of $K/M$
+with the squared speed in independent clock and rod units tests it.
+
+Combine the two half-face oscillators along their driven direction.
+The orthogonal combination is a free local oscillator.  For fixed
+isometries $U_{fi}$ transporting each end to the face frame, define
+$(GQ)_f=\sqrt{\kappa_f}(U_{fj}u_j-U_{fi}u_i)$.  The driven Hamiltonian
+in continuous time is
+\begin{equation}\label{causal:x5:work}
+ 2H=\|P\|^2+\|\Pi\|^2+\|GQ\|^2+
+               \|\omega_u R-\sqrt r\,GQ\|^2 .
+\end{equation}
+The two ends feel opposite incidences of the same traction
+$T_f=\sqrt{\kappa_f}[Z(GQ)_f-\sqrt r\,\omega_u R_f]$.
+Indeed, assigning half the face energy to each end gives the classical
+rate of gain at $i$ from this face as
+$T_f\cdot(U_{fi}\dot u_i+U_{fj}\dot u_j)/2$, with opposite rate at
+$j$.  The force vanishes as the face closes at bounded displacement
+and shape, for $A_f/d_f\to0$.  An excited oscillator still carries
+energy.  Deleting it would require a further physical process.
+
+\subsection{The two moving lines and the area test}
+
+For a singular value $\sigma$ of $G$, set $L=\sigma^2$,
+$z=\sigma/\omega_u$.  The stiffness in units of $\omega_u^2$ and its
+two positive frequencies are
+\begin{equation}\label{causal:x5:lines}
+\begin{gathered}
+ B(z)=\begin{pmatrix} Zz^2&-\sqrt r\,z\\-\sqrt r\,z&1\end{pmatrix},
+ \qquad\Omega_\pm=\omega_u w_\pm(z),\\
+ w_\pm(z)=\tfrac12\left(\sqrt{1+2z+Zz^2}
+               \ \pm\sqrt{1-2z+Zz^2}\right).
+\end{gathered}
+\end{equation}
+Indeed $\det B=z^2$ and $\tr B=1+Zz^2$.  The acoustic line obeys
+$\Omega_-^2=L-rL^2/\omega_u^2+O(L^3/\omega_u^4)$.  A sufficient
+bandwidth hypothesis for the whole specimen is
+\begin{equation}\label{causal:x5:band}
+       1<Z\le3,\qquad \|G\|/\omega_u<4/9 .
+\end{equation}
+Differentiating twice gives
+$w_\pm''=\tfrac r2[(1+2z+Zz^2)^{-3/2}\pm(1-2z+Zz^2)^{-3/2}]$.
+The acoustic slope decreases from one to zero.  The optical slope
+increases from zero and on this interval is largest at $Z=3,z=4/9$,
+where it is $(7\sqrt{3/67}+\sqrt{3/19})/2<1$.
+At unbounded $z$ it tends to $\sqrt Z$.  Thus taking a spatial
+continuum at fixed $\omega_u$ can change the fastest mode.
+
+On a neutral Bravais specimen let $\ell$ denote the proper step to a
+neighbour across its perpendicular Voronoi face.  Both signs occur in
+the following sum, with $\gamma_\ell=\kappa_\ell/I$:
+\begin{equation}\label{causal:x5:moment}
+ L(k)=\sum_\ell\gamma_\ell(1-\cos k\cdot\ell),\qquad
+ \tfrac12\sum_\ell\gamma_\ell\ell\ell^{\mathsf T}=c^2{\bf1}.
+\end{equation}
+Each face centroid is $\ell/2$ by inversion about the midpoint.
+Integrating $\partial_a x_b$ over the cell proves the moment identity.
+In material coordinates the right side is $c^2 q^{-1}$, where the
+independent squared area form $C=(\det q)q^{-1}$ gives
+$q=\sqrt{\det C}\,C^{-1}$ in three dimensions.  No flight times
+enter this construction.  Irregular cells need a separate moment test.
+
+\subsection{A nonzero tail and an exterior estimate}
+
+In the neutral scalar sector give a unit momentum impulse to node $i$.
+At node $j$ a graph distance $m$ away the leading displacement is
+\[
+ \frac{t^{2m+1}}{(2m+1)!}
+ \sum_{\text{shortest paths }i\to j}
+       \prod_{ab\ \text{on path}}\frac{Z\kappa_{ab}}{\sqrt{I_aI_b}}
+ +O(t^{2m+3}).
+\]
+This follows by expanding the sine propagator.  Traversing a face via
+its relative coordinate uses two stiffness factors, so it cannot
+cancel the displayed positive term.  Exact microscopic support fails.
+
+For the macroscopic statement put
+$\mathcal D=\omega_u^{-1}\left(\begin{smallmatrix}
+0&G^\dagger\\G&0\end{smallmatrix}\right)$ on nodes and faces.
+The evolution $\mathcal U(t)$ of $(Q,R,P/\omega_u,\Pi/\omega_u)$ is
+obtained by applying the scalar entries of
+\[
+ \cos(s\sqrt B),\qquad \frac{\sin(s\sqrt B)}{\sqrt B},\qquad
+ -\sqrt B\sin(s\sqrt B),\qquad s=\omega_u t,
+\]
+to $\mathcal D$ and taking the corresponding node or face blocks.
+On each singular pair this follows from the even diagonal and odd
+off-diagonal entries, and it includes the kernels.  On a narrow strip
+about $[-4/9,4/9]$ the signed extensions of \eqref{causal:x5:lines}
+and their squared-frequency projectors are analytic.  The derivative
+bound on the real interval gives a bound
+$C_1(1+|s|)\exp[(b+C_2 b^3)|s|]$ for those entries at
+$|\Im z|\le b$.  Integrating the cosine handles the zero mode.
+
+Weight sites and face midpoints by $W=\exp(\alpha\Phi)$, where $\Phi$
+is a unit proper linear coordinate.  For maximum step $h$ the two
+incidences of each face and \eqref{causal:x5:moment} give
+\begin{align*}
+ \|\Im(W\mathcal D W^{-1})\|^2
+ &\le \frac{2}{\omega_u^2}\max_i\sum_{f\ni i}
+     \frac{\kappa_f}{I_i}\sinh^2[\alpha(\Phi_f-\Phi_i)]\\
+ &\le \left(\frac{c\alpha}{\omega_u}
+           \frac{\sinh(\alpha h/2)}{\alpha h/2}\right)^2 .
+\end{align*}
+Here the imaginary part is the anti-Hermitian part divided by $i$.
+The real part changes by $O((\alpha h)^2)$ in fixed microscopic
+units.  The strict margin in \eqref{causal:x5:band} keeps the numerical
+range inside the vertical sides of the strip.  Choose
+$b=(1+\epsilon/4)c\alpha/\omega_u$ and $\alpha>0$ sufficiently small.
+The contour resolvent is bounded by the inverse distance to the
+numerical range.  Cauchy's formula and removal of the weights yield,
+for $D=\inf_{B_{\rm out}}\Phi-\sup_{A_{\rm in}}\Phi$,
+\begin{equation}\label{causal:x5:bound}
+ \|1_{B_{\rm out}}\mathcal U(t)1_{A_{\rm in}}\|
+ \le C_\epsilon(1+\omega_u|t|)
+     e^{-\alpha[D-(1+\epsilon)c|t|]} .
+\end{equation}
+This estimate also works for fixed noncommuting endpoint matrices
+obeying the same incidence and bandwidth bounds.  A shared dynamical
+spin in several bonds would have its own commutators.  At fixed
+spacing the estimate suppresses every fixed fractional advance as
+$D$ grows.  The same kernel controls canonical field commutators and,
+by the Weyl relations, their bounded exponential probes.
+
+\subsection{A quantum receiver that pays the work cost}
+
+Quantize two identical neutral copies on an infinite connected
+three-dimensional Bravais specimen.  Prepare the same local real
+coherent displacement in the sensing copy or in the uncoupled control
+copy.  The receiver is always coupled to the first copy through the
+finite force gradient along a proper unit axis $n$,
+\[
+ X=\tfrac12\sum_\ell\gamma_\ell(n\cdot\ell)(Q_\ell-Q_0),
+ \qquad X(k)=\tfrac i2\partial_n L(k)\,Q(k).
+\]
+The bounded reading is a projection on an orthogonal recoupled state
+$|b\rangle$, starting in $|a\rangle$.  With $S=|a\rangle\langle b|$,
+$P_b=S^\dagger S$ and internal dimension $N$, choose
+\begin{align*}
+ H_{\rm tot}&=H_F+E P_b-gXJ,\qquad
+ J=b_N(S+S^\dagger)-2P_b/N,\qquad b_N=\sqrt{1-N^{-2}},\\
+ E&=\sqrt{(M_A+U_c)^2+|\mathbf p|^2}-M_A
+        +\sqrt{M_B^2+|\mathbf p|^2}-M_B>0 .
+\end{align*}
+Here $H_F$ is the normal-ordered field energy of both copies and the
+selected transition carries opposite recoils $\pm\mathbf p$ and rest
+cost $U_c$.  The constant $g$ and this two-state transducer are
+additional physical choices.  A finite force stencil followed by a
+spin reading imposes no uniformly bounded continuum point field.
+
+Write $X_0(t)=a(h_t)+a^\dagger(h_t)$ for the free sensor.  With
+normalized Brillouin measure and node weights $p_\pm$ of the two lines,
+\[
+ |h_\pm(k)|^2=\frac{|\partial_n L|^2p_\pm}{8\Omega_\pm},\quad
+ A=\|h/\sqrt\Omega\|<\infty,\quad \sigma_X=\|h\|<\infty .
+\]
+The derivative cancels the infrared singularity.  The annihilation
+bound gives $|\langle XJ\rangle|\le2A\|J\|\sqrt{\langle H_F\rangle}$
+and defines a self-adjoint generator on the free domain.  Completing
+the energy square for the sensing copy in the control run gives
+$p_{\rm ctrl}(t)\le g^2A^2\|J\|^2/E$ at all times.  Conjugating the
+active run by the freely evolved displacement leaves only the bounded
+drive $-gq_X(t)J$, where $q_X=\langle X_0\rangle_{\rm act}$.
+Duhamel's formula gives the exact contrast bound
+\[
+ |p_{\rm act}(t)-p_{\rm ctrl}(t)|
+   \le 2g\|J\|\int_0^t|q_X(s)|\,\dd s .
+\]
+Thus \eqref{causal:x5:bound} applies to actual probabilities for
+sources of radius $o(D)$ and polynomially bounded canonical data.
+
+To exhibit positive contrast, the linear field equation gives
+$X(t)=X_0(t)+g\int_0^t D_X(t-s)J(s)\,\dd s$, with
+$D_X(t)=2\sum_\pm\int |h_\pm|^2\sin(\Omega_\pm t)\,\dd k$.
+Here $D_X\in L^1(\mathbb R_+)$.  Near acoustic zero the radial
+frequency density vanishes cubically, allowing two integrations by
+parts.  Elsewhere one factor $\partial_n L$ differentiates the
+oscillating phase, giving $1/t$ since $\partial_L\Omega_\pm>0$.
+The remaining smooth integral gains a positive inverse power by
+finite-order oscillation on a finite cover of the nonconstant analytic
+phase.  Put $B_0=\|J\|\|D_X\|_1$ and
+$C_X=\sup|q_X|+\sigma_X+gB_0$ on the observation interval.
+For a smooth probability window $w$, let
+$b_w^2=\int |w'|^2/w$ and $\bar p=\int wp$.  Integrating
+$\dot S+iES=igX[b_N(1-2P_b)-2S/N]$ against $w e^{iEt}$ gives
+\begin{equation}\label{causal:x5:lower}
+ \sqrt{\bar p_{\rm act}}\ge
+ \frac{g b_N\left(\left|\int w(t)e^{iEt}q_X(t)\,\dd t\right|
+                       -gB_0\right)_+}
+      {b_w+2gC_X(b_N+1/N)} .
+\end{equation}
+The window derivative costs at most $b_w\sqrt{\bar p}$ and each
+correlated term is bounded with $\|X(t)\Psi\|\le C_X$.
+
+For a short fixed window about a low-frequency peak, a sufficiently
+large finite amplitude followed by small fixed $g$ beats the control
+bound.  For storage, use $q_X(t)\simeq A_q\cos E(t-t_*)$ and a window
+of duration $T\gg1/g$ at fixed $A_q>0$.  The Fourier average tends
+to $A_q/2$ in modulus and $b_w=O(T^{-1})$.  The lower bound stays
+positive as $g$ decreases in this order of limits.  Equal initial
+mean energies and energy conservation then imply
+\[
+ \overline{\langle H_F\rangle}_{\rm ctrl}
+ -\overline{\langle H_F\rangle}_{\rm act}
+ \ge E(\bar p_{\rm act}-\bar p_{\rm ctrl})-2g C_X\|J\|>0 .
+\]
+This is finite-time transfer.  The short off-resonant test alone
+would allow borrowing from the interaction energy.
+
+Both tests admit compact upstream preparation.  Centre a smooth
+unit-integral Fourier bump of width $D^{a-1}$, $1/2<a<1$, on a
+nonzero acoustic carrier with velocity $v$ and $\partial_n L\ne0$.
+Use the full acoustic eigenvector and phase
+$k\cdot x-\Omega_-(k)(t-t_*)$, $t_*=D/|v|$, taking real data and
+velocities.  At $t=0$ truncate about $-vt_*$ at radius $C D^a$.
+For sufficiently large $C$ the rescaled phase gradient outside the
+ball is at least of order $D^{2a-1}$.  Repeated integration by parts
+makes the discarded norm smaller than any inverse power of $D$.
+The positive stiffness propagates this error by at most $O(1+t)$.
+The energy cost is $O(D^{3(1-a)})$ at fixed carrier and peak.
+Choosing a small nonzero carrier first makes $|v|$ arbitrarily close
+to $c$.  Together with the exterior estimate this locates the passive
+front in the stated class of experiments.
+
+\subsection{A common finite-frequency correction in six directions}
+
+Choose a primitive layer covector $\xi$ taking values $0,\pm1$ on all
+active material steps.  Its proper layer spacing is
+$d=(\xi^{\mathsf T}q^{-1}\xi)^{-1/2}$.  Along the proper normal the
+moment identity gives $L=4c^2 d^{-2}\sin^2(kd/2)$ and the group
+velocity is normal to the layer.  At the same work gap $E$ for all
+directions, solving the characteristic polynomial for $L$ gives
+\[
+ \sigma_E^2=E^2\frac{\omega_u^2-E^2}{\omega_u^2-Z E^2},\qquad
+ U_E=w_-'(\sigma_E/\omega_u),\qquad
+ \mathcal T_\xi(E)=\frac{d}{c U_E\sqrt{1-(d\sigma_E/2c)^2}} .
+\]
+Here $E<\omega_u/\sqrt Z$ and $d\sigma_E<2c$ are required.
+$\mathcal T_\xi$ is the resonant travel time per layer.  At any fixed
+fraction before $t_*$ the focused packet has nonstationary phase at
+the receiver, giving vanishing contrast.  Equation
+\eqref{causal:x5:lower} makes a fixed threshold attainable around
+$t_*$ for nonzero sensor overlap.  Consequently the six quantities
+\begin{equation}\label{causal:x5:flight}
+ R_\xi=\frac{1}{[c U_E\mathcal T_\xi(E)]^2}
+            +\frac{\sigma_E^2}{4c^2}
+       =\xi^{\mathsf T}q_{\rm flight}^{-1}\xi
+\end{equation}
+reconstruct the inverse flight metric when the three dual basis
+covectors and their three pair differences all meet the layer test.
+In particular $q_{\rm flight}^{ij}=(R_i+R_j-R_{i-j})/2$ for $i\ne j$.
+One pair of spectral corrections must give the area metric at every
+available energy.  For unit inverse diagonal and $q^{12}=-\rho$,
+the $(1,1,0)$ layer has $d=[2(1-\rho)]^{-1/2}$ in primitive units.
+Its leading time grows by $\sqrt2$ from $\rho=0$ to $1/2$.
+At fixed nonzero resonant energy the ratio is larger whenever both
+carriers exist, by the square root in $\mathcal T_\xi$.
+
+\subsection{What it takes to share the cone}
+
+For a linear gauge realization, put $c=1$, let $s_j=2\sin(\theta_j/2)$
+in primitive momentum coordinates, and let $\mathcal R=i s\times$
+be the staggered curl.  Sum the primitive one-form along a path to
+each contact, weight by $\sqrt{A_f/(Vd_f)}$ and average the squared
+work with the reversed step order.  The real positive one-form matrix
+$M_1$ then satisfies $s^{\mathsf T}M_1s=L$ by telescoping, provided
+the primitive directions are included as contacts.  With
+$M_2=\operatorname{adj} M_1$ the alternating tensor identity gives
+\[
+ \mathcal R M_2\mathcal R=L M_1-(M_1s)(M_1s)^{\mathsf T}.
+\]
+Assign relative motion to the circulation, an extra constitutive
+hypothesis.  With $v=\dot A-i s A_0$, take
+\[
+ 2\mathcal L=\|v\|_{M_1}^2-\|\mathcal R A\|_{M_2}^2+
+       \|\dot R\|_{M_2}^2-\|\omega_u R-\sqrt r\,\mathcal R A\|_{M_2}^2 .
+\]
+Gauss gives $s^{\mathsf T}M_1v=0$.  The curl divided by $\sqrt L$
+is isometric on both transverse directions, so each has exactly
+\eqref{causal:x5:lines}.  For the linear Einstein kinetic form use
+$v_{ij}=\dot h_{ij}-i(s_i b_j+s_j b_i)$ with shift $b$, and add to
+twice the Lagrangian
+\[
+ \|\dot Y+(\sqrt r/\omega_u)(\mathcal R\otimes{\bf1})v\|_{M_2\otimes M_1}^2
+       -\omega_u^2\|Y\|_{M_2\otimes M_1}^2 .
+\]
+The curl kills the double gradient from temporal gauge transformations.
+The lapse constraint is unchanged and the shift constrains the full
+momentum.  On the two transverse traceless metric components putting
+$R=Y+(\sqrt r/\omega_u)(\mathcal R\otimes{\bf1})h$ recovers the same
+two moving lines per polarization.  For an unconstrained nine-component
+$Y$, eliminating transverse shift reduces the kinetic coefficient of
+two vector components to $(1+rL/(2\omega_u^2))^{-1}$.  They have
+$\Omega_V^2=\omega_u^2+rL/2$, leaving five uncoupled optical lines.
+This count is for nonzero momentum on a frozen specimen.  Local
+magnetic circulation and double spatial curl of the metric test the
+two sectors without a transverse projection of a remote source.
+In temporal gauge the unrestricted linear generator contains $M_1^{-1}$
+but no $1/L$.  Positivity keeps this inverse analytic in a narrow
+momentum strip.  A shift $k\mapsto k+i\lambda n$ gives
+$|\Im\sqrt L|\le2\sinh(\lambda h/2)/h$ by writing $L$ as a sum of
+squared contact sines and applying \eqref{causal:x5:moment}.
+Thus all frequency imaginary parts are bounded by
+$\lambda+O(\lambda^3)$, including the vector line since $r\le2$.
+The pure gauge and constraint blocks have zero frequencies.
+Triangularizing the finite generator costs at most a polynomial in
+time in the exponential estimate, so these local brackets have the
+same passive exterior suppression.
+
+Path reversal symmetry can make the canonical inverse of $M_1$
+infinite range.  A distinct oriented prescription keeps even that
+inverse finite.  For the shear above, let $z_j=e^{i\theta_j}$,
+$\rho_\pm=\max(\pm\rho,0)$, and take the triangular one-form factor
+\[
+ F=\begin{pmatrix}
+ 1&-\rho_+z_1/z_2+\rho_-z_1&0\\
+ 0&\sqrt{1-\rho^2}&0\\0&0&1
+ \end{pmatrix}.
+\]
+Act on forward differences.  The squared norm of $F(1-z)$ gives
+weights $1-|\rho|,1-|\rho|,1,|\rho|$ on the three axes and
+$e_1-\operatorname{sgn}(\rho)e_2$, respectively.  The two-form factor
+is $\sqrt{1-\rho^2}\,F^{-{\mathsf T}}$ with the corresponding face
+locations.  Triangular substitution keeps the inverse local even with
+prescribed smooth variable shear $|\rho|\le\rho_*<1$.  Retain the
+relative coordinates across sign changes.  In the smooth Maxwell
+limit with $\omega_u$ scaling inversely with mesh size, zero shift
+and given positive lapse $\mathcal N$, the
+characteristic for $A_z(t,x+y)$ with coefficients depending only on
+$t,x+y$ obeys
+$\dd(x+y)/\dd t=\mathcal N\sqrt{2(1-\rho)}$ on the outgoing ray.
+This uses prescribed geometry.  The original sine clock changes
+physical pressure through its spatially collective response.  Fixing
+the lapse in this test leaves that distinct problem untouched.
+
+\subsection{The restriction to passive transport matters}
+
+On a cubic array of unit spacing the retarded force-to-force kernel
+at separation $l$ and time $\theta l$ has a precursor
+$a_l\sim C_\theta l^{-3/2}e^{-I_\theta l}$ for sufficiently small
+$0<\theta<1/c$, with $C_\theta,I_\theta>0$ in a consistent impulse
+orientation.  To see the scale, shift $k_x$ to $i\eta$ in the analytic
+node propagator.  At zero transverse momentum its large stiffness
+root is $-Z\gamma_\ell e^\eta+O(1)$.  The positive square root of its
+negative is $s(\eta)\sim\sqrt{Z\gamma_\ell}\,e^{\eta/2}$.
+The saddle $\theta s'(\eta)=1$ gives $I_\theta=\eta-\theta s(\eta)$
+and the three nondegenerate momentum directions give $l^{-3/2}$.
+The force factors are nonzero there.
+
+Set $l$ proportional to $\log D$ and prearrange a pulse
+$\exp(-iA|X|)$ every $l$ cells at intervals $\theta l$.
+Only the sender chooses a sign, through $\exp(\mp iAX)$.
+For $A a_l=C\sqrt{\log D}$ the gain is polynomial.  In a reference
+history of identical signed impulses, earlier hops contribute only
+$O(e^{-I_\theta l})$ relative to the last hop and the free Gaussian
+variance stays bounded.  For large $C$ the wrong-sign probability
+is smaller than $D^{-6}$ at each station.  On the correct half-line
+the actual pulse equals the reference pulse, so telescoping their
+state-vector errors over $O(D/\log D)$ stations gives $o(1)$.
+The sign of the last force reading distinguishes the bits at
+$\theta D$.  The energy and timing resources of the stations are
+essential.  This counterexample concerns driven matter on fixed
+geometry.  It rules out inferring an unrestricted causal bound from
+the passive spectrum or positivity alone.
+
+Even a bound on mean power per station needs a preparation condition.
+In a separate driven construction, use whole transverse layers of
+positive face-stiffness pulses at fixed separation.  Tune the gain
+to unit transfer at zero transverse momentum.  For a simple transfer
+pole with damping $\psi(p)\asymp |p|^2$ per layer, a source of radius
+$O(\sqrt n)$ retains finite mean contrast after $n$ layers.  Ordinary
+white noise would accumulate logarithmically.  A schedule-dependent,
+bit-independent Gaussian preparation squeezing the sensed quadrature
+by a variance factor $|p|$ instead gives an integrable noise cost
+$\int_{|p|<1}\dd^2p\, (|p|/\psi(p)+1/|p|)$.  This mechanism requires
+the tuned pole, correlated preparation and external drive over a
+growing volume.  The gravitational load of such an array is open.
+
+\clearpage
+\section{An ordinary clock, a quantum receiver and a later flight}\label{causal:receiver}
+
+Two finite beams cross a passive array of area pairs. Reversing one
+beam changes the probability of exchanging partners. What does an
+ordinary clock register in the same experiment? What changes if the
+pairs actually absorb energy? For the second question we launch a
+\emph{new} weak pulse after the beams have left the array. Its timing
+can be predicted from the earlier swap records. An important sign
+comes from the radiation returned to the field.
+
+\subsection{Preparation and the clock equation}
+
+Use the finite-contact dynamics X5 in its directly quantized wave
+sector, with signature $(-+++)$ and $\hbar=1$. On a spatially flat
+expanding reference let $\dd t=a\,\dd\eta$, $a(0)=1$, $H=\dot a/a$,
+$K=3H$ and $m=M_4^2$. The clock is a free rolling scalar $\chi$ with
+$v=\dot{\bar\chi}>0$. Three scalar rods $X^i$ have stiffness $j>0$.
+They are at rest in the reference, and take up the force exerted by
+the apparatus. Work on a finite periodic sample before any wrapped
+image arrives. Use translated samples to define smooth mean sources.
+The metric response below assumes the ordinary local Einstein and
+material equations at first order in the additional mean stress.
+
+For a reading at fixed $\chi,X^i$ write
+\[
+ V=\sqrt{-\nabla_\mu\chi\nabla^\mu\chi},\qquad
+ n_\mu=-\partial_\mu\chi/V,\qquad C=\delta\log V .
+\]
+Here $\delta$ retains the physical small factors in a difference of
+trials. The clock equation gives $n\log V=-K_\chi$, with
+$K_\chi=\nabla_\mu n^\mu$. Thus $\delta K_\chi=KC-\dot C$ since $n$
+acts on background functions at the relative rate $1+C$. The normal
+acceleration is $-D_i\log V$. The trace-reversed field equation gives
+$m\,\delta R_{nn}=2v^2 C+\delta\rho_{\rm a}$, where
+$\rho_{\rm a}=(\rho+S^i{}_i)/2$ uses the extra variational stress.
+The rod contribution $j\sum_i(nX^i)^2$ starts quadratically. Applying
+Raychaudhuri's equation about the shear-free reference gives
+\begin{equation}\label{causal:receiver:rate}
+ \left[\partial_t^2-a^{-2}\nabla_X^2-H\partial_t
+       -2\dot K-2HK-2v^2/m\right] C=\delta\rho_{\rm a}/m .
+\end{equation}
+The pressure is essential. For the $x$-invariant polarization $u=A_x$
+write $w=\sqrt{\det q}$, $I=w/q_{xx}$ and
+$d_r=\sqrt{I b_r(q)}\,D_r u$ with centered face difference $D_r$
+divided by $\ell$. Sum over one of each opposite pair of offsets,
+$\sum_r b_r rr^{\mathsf T}=q^{-1}$. Set $F_r=\omega_u R_r-\sqrt\lambda\,d_r$.
+The proper wave energy per coordinate volume is
+$p^2/(2I)+\sum_r(P_r^2+d_r^2+F_r^2)/2$. At $q=a^2{\bf1}$,
+$I=a$ and $d_r\propto a^{-1/2}$ at fixed canonical variables.
+Varying this energy with respect to $\log a$ at fixed proper
+$\omega_u$ gives
+\[
+ w\rho_{\rm a,wave}=\frac{p^2}{2a}
+  +\sum_r\left(\frac{d_r^2}{2}+\frac{P_r^2+F_r^2}{4}
+                 -\frac{\sqrt\lambda}{4}d_r F_r\right).
+\]
+In particular the relative oscillator cannot be counted as traceless
+radiation at finite spacing.
+
+Take initially disjoint smooth packets of amplitude $\epsilon$ moving
+toward each other in $z$, with finite transverse extent in $y$ and
+period $L_x$ in $x$. Initialize $R_r=\sqrt\lambda\,d_r/\omega_u$
+and its proper velocity from these data. The initial gap exceeds the
+contact reach. Independent signs $s_1,s_2=\pm1$ then give the same
+initial energy and momentum densities, including the face transfers.
+Use the common rod momentum and positive clock momentum compensation
+of the constraints with the \emph{full} energy $\rho$. Hence the sign
+difference has $C=\dot C=0$ initially. In what follows
+\[
+ \Delta A=(A_{++}+A_{--}-A_{+-}-A_{-+})/2 .
+\]
+For Weyl displacements of a common centered Gaussian on the finite
+sample, the covariance cancels from this difference of free quadratic
+stresses, even under expansion. The remaining source is precisely
+the classical displacement stress difference.
+
+\subsection{One force measured in two ways}
+
+At a receiving mark $D$ take a mounted pair initially in $\ket a$,
+with constant proper gap $E>0$ and aperture weight $f_D$ fixed to the
+rods. Different marks carry separate pairs. Put $\Pi=\ket b\bra b$,
+$b_N^2=1-N^{-2}$ and
+\[
+ H_D=E\Pi-g f_D X_D J,\qquad
+ J=b_N(\ket a\bra b+\ket b\bra a)-2\Pi/N .
+\]
+The measured swap is $J+{\bf1}/N$. With comoving cell volume $V_0$
+(including the invariant orbit), choose the measured gradient
+\[
+ X_D=\sqrt{V_0/a}\sum_r\frac{\beta_r r_z}{2\ell}
+   [u(D+\ell r)-u(D-\ell r)],\qquad \beta_r=a^2 b_r .
+\]
+For stress variation the corresponding local prescription sums over
+\emph{signed} offsets with prefactor $\sqrt{V_0 I}/2$, weight
+$b_r/\ell^2$, displacement projected onto the proper unit $z$ axis,
+and the forward field increment. The metric in this instrument is
+sampled at $D$. In particular $X_D\mapsto c^{-1/2}X_D$ under
+$q\mapsto c^2 q$. This geometric prescription supplies information
+that the value of a force on one background cannot fix.
+
+Let $Q_i$ be the contact from incident beam $i$, including $\epsilon$,
+and define the proper-time integrals
+\[
+ I_i(t)=\int_0^t e^{iEs}Q_i(s)\,\dd s,\qquad
+ L_i(t)=\int_0^t\sin[E(t-s)]Q_i(s)\,\dd s .
+\]
+The coherent part of the upper amplitude at first order is
+$ig f_D b_N\sum_i s_i I_i$. Centered contractions are common.
+The four signs select odd powers of each drive and the centered
+Gaussian has vanishing odd moments. At fixed apparatus and duration
+the excitation probability therefore satisfies
+\begin{equation}\label{causal:receiver:count}
+ \Delta P_D=4g^2 f_D^2 b_N^2\Re(I_1^* I_2)+O(g^4).
+\end{equation}
+For $u_2(y,z)=-u_1(y,-z)$ the oriented gradient gives $Q_1=Q_2$
+on the reflection plane. The contrast is positive whenever the pulse
+transform there is nonzero. For one test pair, even at finite $g$,
+two displaced evolutions differ by a bounded drive. Duhamel's
+formula bounds their probability difference by
+$2|g f_D|\|J\|\int|\delta Q|\,\dd t$, where $\delta Q$ is the
+difference of their incident contacts.
+
+A quantitative comparison with the free clock follows in the first
+overlap. Take unit aperture gain in separate test trials and define
+$\mathcal S_\ell=\lim_{g\to0}\Delta P_D/(4g^2 b_N^2 V_0)$.
+Set $Z=z/d$, $s=\eta/d$ and choose incident profiles
+$\epsilon d\,p_1(y,Z-s)$ and $\epsilon d\,p_2(y,Z+s)$, with initial
+longitudinal supports $[-3,-1]$ and $[1,3]$ in $Z$. These are the
+leading waves for short $d$ at fixed transverse scale. For
+$d<\eta_*<2d$ the overlap lies in
+$\mathcal T=\{d\le\eta\le\eta_*,\ |z|\le\eta-d\}$. There the two
+integrated positive $z$ derivatives give opposite signs,
+\[
+ \mathcal S_\ell=-\epsilon^2 d^2 p_1 p_2
+       +O(\epsilon^2 d^3)+\epsilon^2 O_d(\ell^2).
+\]
+Acting on the leading product with $\partial_\eta^2-\partial_z^2$
+gives $4\epsilon^2 p_{1,Z}p_{2,Z}$, the negative mixed transverse
+conformal Maxwell pressure to leading order. Stress conservation
+gives $\partial_\eta^2\widetilde\rho=\partial_i\partial_j
+\widetilde T_{ij}$ for the flat conformal stress. Integrating twice
+in time against a smooth transverse clock weight $b(y)$, then using
+the retarded kernel of \eqref{causal:receiver:rate}, yields
+\begin{equation}\label{causal:receiver:compare}
+ \begin{aligned}
+ \int b\,C_{\rm free}(\eta_*)\,\dd^3X
+ &=-\frac{L_x}{m}\int\dd y\, b''(y)
+   \int_{\mathcal T}(\eta_*-\eta)\mathcal S_\ell\,\dd z\,\dd\eta\\
+ &\quad+O(\epsilon^2 d^6)+\epsilon^2 O_d(\ell^2).
+ \end{aligned}
+\end{equation}
+Here $C_{\rm free}$ includes $\epsilon^2$ and the sign contrast.
+A positive overlap where $b''<0$ increases the weighted rate.
+The limits are weak sensing, fine contacts at fixed width, then
+short overlap at fixed $E$. A single pixel loses weight as $V_0$
+shrinks. The records are compared after independent trials.
+
+\subsection{Where the absorbed work gravitates}
+
+Now leave a smooth, finite aperture coupled throughout. It is
+initially separated from both beams. Subtract the same sign contrast
+at $g=0$. If $\zeta$ counts one insertion of the extra stress into
+the linear metric and material equations, the free signal was of
+order $\zeta\epsilon^2$. The receiver correction starts at
+$\zeta g^2\epsilon^2$ because $J_{aa}=0$. We suppress $\zeta$ below.
+Take this coefficient at each finite apparatus before refining.
+Neither vacuum dressing common to the trials nor an initial spin
+coherence is an incident signal in this preparation.
+
+The lower-state susceptibility
+$i\langle[J(t),J(s)]\rangle_a=2b_N^2\sin[E(t-s)]$ gives the linear
+mean $r_D=2g f_D b_N^2\sum_i s_i L_i$. Write $U_D,W_D$ for the
+mixed stored and interaction energies. Then
+\begin{align}
+ U_D&=4g^2 f_D^2 b_N^2 E\,\Re(I_1^* I_2),\nonumber\\
+ W_D&=-4g^2 f_D^2 b_N^2(Q_1 L_2+Q_2 L_1),\nonumber\\
+ \Delta\rho_{{\rm a},D}&=\frac{U_D+3W_D/2}{2w V_0}.
+ \label{causal:receiver:work}
+\end{align}
+Indeed $w V_0\Delta S^i{}_{i,D}=W_D/2$ by the dilation of $X_D$
+at fixed canonical fields. Differentiating the spin history as well
+would double count its response. The constant mounted gap has zero
+strain derivative. Different mounting or strain-dependent recoil
+energies require a different stress law.
+
+The same Hamiltonian drives radiation back into the wave. For
+$Y=(u,p,R,P)$ let $\mathcal U(t,s)$ be its free propagator and
+$Z_D$ insert $+\partial_u X_D$ into the cell-integrated momentum
+row. The induced displacement and the correction to each wave
+stress component $T$ are
+\[
+ Y^{\rm ind}(t)=g\sum_D f_D\int_0^t
+   \mathcal U(t,s) Z_D(s) r_D(s)\,\dd s,\qquad
+ \delta T_{\rm wave}=2\Delta T^{\rm pol}(Y^0,Y^{\rm ind}),
+\]
+where $T^{\rm pol}$ is the symmetric bilinearization of the free
+quadratic form. The first operator field sourced by a free spin
+has zero mean and its square is common. The next field carries
+the spin commutator above. Contracting with the incident wave
+leaves the product of displacements after sign subtraction. These
+facts justify the mean stress formula at this order.
+
+At a node $Y'$ the work rate into its kinetic energy is
+$K_{Y'D}=g f_D\dot u_{Y'}(\partial_{u_{Y'}}X_D)J_D$.
+The detector gains the opposite amount, so that
+\[
+ \partial_t\langle H_D\rangle=-\sum_{Y'}\langle K_{Y'D}\rangle
+       -g f_D\langle(\partial_q X_D:\dot q)J_D\rangle .
+\]
+In the contrast the last term is $-H W_D/2$. Include the directed
+power on each connecting segment in the shift current, with
+endpoint gains $+K_{Y'D}$ at $Y'$ and $-K_{Y'D}$ at $D$. This gives
+time-component conservation of the added stress $T^R$ including
+the polarized wave. In material coordinates $\chi=\bar\chi(t)$,
+$X^i=x^i$, the remaining force acts on the rods. With vacuum energy
+density $\Lambda$ the retarded equations for the metric difference
+$h^R$ are
+\begin{align*}
+ m\,\delta R_{\mu\nu}-\Lambda h^R_{\mu\nu}
+ &=T^R_{\mu\nu}-\tfrac12\bar g_{\mu\nu}\bar g^{\alpha\beta}T^R_{\alpha\beta},\\
+ \delta(\Box_g t-Kg^{tt})&=0,\qquad
+ j\,\delta(\Box_g X^i)=-\delta^{ik}\bar\nabla_\mu(T^R)^\mu{}_k .
+\end{align*}
+The scalar and rod gradients in the trace-reversed equations are
+fixed at these labels. The initial mixed source vanishes, giving
+zero retarded data. Dropping the support force would spoil the
+conservation needed for this reduction.
+
+Let $U,W$ be the aperture sums and $F=\int w\,\delta\rho_{\rm wave}
+\,\dd^3X$ the \emph{signed} radiation correction. In the smooth
+limit the polarized Maxwell stress is traceless. Integrating the
+work law on the torus gives
+\begin{equation}\label{causal:receiver:sum}
+ \begin{aligned}
+ D&=F+U+W,\qquad \dot D+HD=H(U+W/2),\qquad D(0)=0,\\
+ \mathcal A&=\int w\,\delta\rho_{\rm a}^{R}\,\dd^3X
+    =F+U/2+3W/4=D-U/2-W/4 .
+ \end{aligned}
+\end{equation}
+For example, choose mirror pulses with a nonzero transform at $E$
+and an aperture narrow enough about the symmetry plane that
+$\Re(I_1^* I_2)>0$ there after passage. Then $U=U_{\rm end}>0$
+is constant at this order and $W=0$ until returning waves intervene.
+For short loading of duration $d$, fix $Ed$ away from a transform
+zero and keep the aperture fraction fixed. The bounded pulse
+integrals give $\sup(|U|+|W|)=O(U_{\rm end})$ during loading.
+Thus for a subsequent interval of order $d$,
+\[
+ F=-U_{\rm end}[1+O(d\sup|H|)],\qquad
+ \mathcal A=-U_{\rm end}/2+O(d\sup|H|\,U_{\rm end}).
+\]
+The detector alone gives the wrong sign. More generally if $H>0$,
+$\mathcal A$ cannot vanish identically there, since $D=U/2$
+would imply $\dot D=HU/2>0$.
+
+\subsection{A separate pulse reads the changed geometry}
+
+For a null witness emitted at a fixed material reading $\eta_A$
+and received at $X_B=X_A+Ln$, $|n|=1$, the first variation is
+\begin{align}
+ \delta\eta_B&=\tfrac12\int_0^L a^{-2}h^R_{\alpha\beta}
+  (\eta_A+s,X_A+sn)\,l^\alpha l^\beta\,\dd s,\qquad l=(1,n),
+  \nonumber\\
+ \delta\tau_B&=a_B\delta\eta_B-\tfrac12\int_{t_A}^{t_B}
+                         h^R_{tt}(t,X_B)\,\dd t .
+ \label{causal:receiver:flight}
+\end{align}
+The first line uses conformal components and retains shift and
+strain. The spatial path variation integrates to zero at fixed rod
+endpoints. The second line times the receiving mark from the common
+initial material reading. Fixing emitter proper time instead would
+also move the launch event.
+
+A finite pulse in a free copy of the same polarization gives a
+sharper comparison. Average translated runs and opposite directions
+for each of two arms along $z$ and $y$. Set
+$\mathcal H=\overline{(h^R_{zz}-h^R_{yy})/(2a^2)}$, where the bar
+averages material labels of volume $\mathcal V$. Take the transverse
+plateau wide enough that its edges cannot reach the induced field
+during the comparison. After passage the incident wave on that
+support is independent of $y$. Integrating its cross term against
+the induced wave therefore selects the latter's zero transverse
+wave number. Outside the aperture strip the integrated return wave
+is outgoing on each side, as is the incident beam there. The electric
+and longitudinal-gradient products are equal and the transverse
+gradient product vanishes. Consequently
+$\int w[(T^R)^z{}_z-(T^R)^y{}_y]\,\dd^3X=F$.
+The held gap contributes no directional pressure. The spatial
+Einstein difference, including the variation of the mixed rod stress,
+now gives
+\begin{equation}\label{causal:receiver:shear}
+ \ddot{\mathcal H}+3H\dot{\mathcal H}
+      +\frac{2j}{ma^2}\mathcal H=\frac{F}{ma^3\mathcal V}.
+\end{equation}
+This fixes a source even when the shear accumulated during loading
+is unknown.
+
+Launch a weak real smooth pulse $u=\Phi(s)$, $p=-\Phi'(s)$ along
+each arm, with signed distance $s$, support radius below $L$,
+$\Phi'(0)=0$ and $\Phi''(0)\ne0$. Time the central zero of the
+oriented force gradient. For $\theta=\eta-\eta_A$, the reference
+pulse is $\Phi(s-\theta)$. Translation averaging selects the uniform
+metric variation at this order. Reversal cancels the shift and the
+two arms have identical variations of the kinetic coefficient.
+Their gradient coefficients differ by $-2\mathcal H$, so the field
+difference $v_{\rm arm}$ has zero initial data and obeys
+\[
+ (\partial_\theta^2-\partial_s^2)v_{\rm arm}
+       =-2\mathcal H(\eta_A+\theta)\Phi''(s-\theta).
+\]
+The retarded integral gives a forward and a reverse contribution.
+Differentiating at $s=\theta=L$ and dividing by the crossing slope
+with the opposite sign yields
+\begin{equation}\label{causal:receiver:pulse}
+ \frac{\langle\delta\tau_z-\delta\tau_y\rangle}{a_B}
+ =\int_0^L\mathcal H(\eta_A+t)
+     \left[1-\frac{\Phi''(2(L-t))}{\Phi''(0)}\right]\dd t .
+\end{equation}
+The explicit gradient normalization multiplies a zero there and the
+endpoint clock terms cancel between arms. A second weak pair can
+read this gradient through $(\partial_\tau^2+E^2)
+\partial_{g_{\rm r}}\langle J_{\rm r}\rangle|_0/(2E b_N^2)$
+at unit aperture gain, taking the part linear in the probe.
+For $\Phi(s)=\int\psi(x)\psi(x+s)\,\dd x$ with nonzero real smooth
+compact $\psi$, strict Cauchy--Schwarz on translates of $\psi'$
+makes the bracket positive for $t<L$. Thus a flight within a
+sign-definite interval of shear has a nonzero shift.
+
+\subsection{Three flights remove the unknown initial shear}
+
+In the post-passage interval $aF$ is constant by
+\eqref{causal:receiver:sum}. With primes now denoting conformal
+derivatives define
+\[
+ \mathcal L=\partial_\eta^2+2(a'/a)\partial_\eta+2j/m,\qquad
+ \mathcal L\mathcal H=\mathcal K a^{-2},\qquad
+ \mathcal K=\frac{aF}{m\mathcal V}.
+\]
+Choose independent homogeneous solutions $h_1>0,h_2$ on a short
+interval, with Wronskian $a^{-2}$, and $\mathcal L h_3=a^{-2}$
+with zero starting data. In three ordered disjoint flight windows
+integrate $h_1,h_2,h_3$ against the bracket in
+\eqref{causal:receiver:pulse} to form columns $A,B,D_3$.
+Let $M$ contain the three measured left sides. Then
+\begin{equation}\label{causal:receiver:det}
+ \frac{\det[A,B,M]}{\det[A,B,D_3]}
+ =\frac{\int_0^{t_*}\dot a\,(U+W/2)\,\dd t-a(t_*)U_{\rm end}}
+        {m\mathcal V}=\mathcal K ,
+\end{equation}
+for any $t_*$ in the interval. Indeed $M$ is a linear combination
+of $A,B$ plus $\mathcal K D_3$. The denominator is positive since
+$x=h_2/h_1$ increases and $\dd^2(h_3/h_1)/\dd x^2=a^2 h_1^3>0$.
+Integrating the three strictly ordered rows with positive weights
+preserves the determinant sign. Short loading gives $\mathcal K<0$,
+without specifying the sign of each individual delay.
+
+The primary swap histories determine the right side independently.
+From $\ddot L_i+E^2 L_i=E Q_i$,
+\[
+ U_D=\Delta\frac{\dot r_D^2+E^2r_D^2}{4b_N^2 E},\qquad
+ W_D=-\Delta\frac{r_D(\ddot r_D+E^2r_D)}{2b_N^2 E}.
+\]
+These are products of mean responses on repeated trials. No metric
+has been conditioned on a random click.
+
+For clarity about resolution, use a smooth positive-weight chamber,
+fixed profiles and $\ell\omega_u$ fixed in the X5 bandwidth regime.
+The driven momentum source is the adjoint contact difference applied
+to the smooth aperture times its sine memory. On smooth data the
+central difference has $O(\ell^2)$ error. The moving equilibrium
+corrector $-\dot P_r^{\rm eq}/\omega_u^2$ is $O(\ell^3)$, leaving
+$F_r=O(\ell^2)$ and $P_r=O(\ell)$ for the incident and induced
+solutions. Positive wave energy then controls the smooth stress
+comparison through $O(\ell^2)$. For the probe one may start with
+equilibrium shape and zero face velocity, costing $O(\ell)$.
+In varying its propagator, set $\alpha_r=\delta\log\sqrt{I b_r}$
+for the averaged arm difference and use
+$\delta R_r-\alpha_r R_r$ and
+$\delta P_r-\alpha_r P_r-\dot\alpha_r R_r$ as face errors.
+This cancels the large frequency times the varied equilibrium.
+The residual forcing from differentiating $\alpha_r$ is
+$-2\dot\alpha_r P_r-\ddot\alpha_r R_r=O(\ell)$.
+The same energy estimate with spatial derivatives controls the
+simple crossing and hence the ratio for fixed windows to $O(\ell)$.
+
+These estimates concern a passive apparatus and a fixed finite
+duration. The X5 weighted propagation bound gives exponential
+suppression at a fixed positive exterior margin, including the
+finite retarded insertions above. Weak tails remain at fixed spacing.
+Agreement of the smooth wave and independent metric cones in this
+test supplies neither exact microscopic support nor a continuum
+quantum stress limit at fixed coupling. The later flight measures
+a retarded mean reaction. It cannot advance the signal that loaded
+the receiver.
+
+\clearpage
+\section{X6. Transit through a shared area and the recoil of a contact}\label{causal:x6}
+
+What would a strict front cost at nonzero face area? In X6 a wave can
+enter a face at any point and must actually cross the material behind
+it. Even an unmarked cell has infinitely many transit modes. An
+unoccupied internal cut has matching traces and opposite tractions,
+with no new mark or surface reservoir. For example, in a homogeneous
+ordered specimen the face moment identity
+$\sum_f A_f d_f n_f n_f^{\mathsf T}=2V I$ assigns an affine scalar
+displacement the energy
+$\sum_f A_f d_f(n_f\cdot\nabla A)^2/4=V|\nabla A|^2/2$
+in proper axes and normalized stiffness units. We extend this work
+additively to arbitrary virtual subdivisions and allow independent
+interior profiles. Equating all velocities in a cell on the basis of a
+rigid translation experiment would remove this freedom. X6 changes the
+microscopic dynamics of X5 even with identical static calibration.
+
+We use the material metric $q$ reconstructed from
+$C_{\rm area}=(\det q)q^{-1}$ and the ordinary local clock. The latter
+choice matters separately. A front for the transmitting field would
+leave intact any earlier tidal response mediated by a nonlocal rule for
+clock pressure. Here the gravitational comparison uses local Einstein
+evolution. On the quantum side we give up a uniformly bounded volume
+reading at every continuum point. Bounded records belong to specific
+apparatus, and the fields between them are distributions.
+
+\subsection{How to choose the recoil without fitting a travel time}
+
+Use a scalar displacement or a spatial one-form $A$ of degree
+$p=0,1$, with strain $F=\dd A$, relative form $B$ of degree $p+1$
+and canonical momenta $P,\Pi$. Here $\dd$ is spatial and
+$\delta=\dd^\dagger$. For $p=1$ work modulo gradients with $\delta P=0$.
+Normalize the two uniform inertias to unity. In a tangent specimen
+let $c_0^2$ be the ratio of relaxed stiffness to common inertia,
+$a=\sqrt r>0$, $u=a c_0$, $Z_0=c_0^2+u^2$, and $\Omega>0$ the relative
+rest frequency. The calibrated point work is
+\[
+  2V_0=c_0^2|F|^2+|\Omega B-uF|^2 .
+\]
+Minimization over $B$ gives the relaxed stiffness, whereas clamping it
+gives $Z_0$. Using this comparison also for oriented circulation is a
+material hypothesis.
+
+Take the measured translation momentum of the entire isolated
+specimen to be $-D_i$, with
+$D_i=\int(\langle P,\partial_i A\rangle+
+\langle\Pi,\partial_i B\rangle)\,\dd^3x$. The sign describes profiles
+translated to the right. Assume a body at zero total momentum has a
+stationary center of energy, including a composite of separated
+preparations with cancelling momenta. Add a remote reference body
+whose momentum cancels that of the specimen. Its independently known
+energy moment obeys $E\dot x^i=p_i$ in proper units. Subtracting that
+moment gives, for $H[N]=\int N h\,\dd^3x$,
+\begin{equation}
+  \frac{\dd}{\dd t}\int x^i h\,\dd^3x=-D_i,
+  \qquad \{H[1],H[x^i]\}=D_i .
+  \label{causal:x6:recoil}
+\end{equation}
+Only compact preparations in a flat material frame enter this test.
+A hidden support taking up momentum, or a different local deposition
+of the energy counted by the rods, can invalidate it.
+
+Specify the quadratic class before applying the test. Use even time
+and space reflection parity, constant proper coefficients, and only
+exterior derivatives and divergences, at most one derivative per
+factor. Exclude independent symmetric gradients, extra carriers and
+gradients of the lapse. In units $\Omega=1$ take
+\begin{align*}
+ 2h={}&2V_0+|P|^2+|\Pi|^2+\alpha|\dd P|^2
+            +c|\delta\Pi|^2+f|\dd\Pi|^2\\
+ &+2(b-j)\langle P,\delta\Pi\rangle+2j\langle\dd P,\Pi\rangle
+            +e|\delta B|^2+g|\dd B|^2 .
+\end{align*}
+The $j$ term changes a first moment even when the total Hamiltonian
+cannot see it. Take profiles along $x$, common components along a
+constant transverse $p$-form $E$ and relative components along
+$\dd x\wedge E$. The mixed momentum terms become
+$-2bP\Pi'+2j(P\Pi)'$. For example the uniform equations give
+$\dot A=P-\alpha P''-b\Pi'$ and
+$\dot\Pi=u A'-B+eB''$. The local energy derivative is the derivative
+in $x$ of
+\[
+ \alpha P'\dot P+(-bP+c\Pi')\dot\Pi
+ +(Z_0 A'-uB)\dot A+eB'\dot B+j\,\partial_t(P\Pi).
+\]
+Its integral must equal $\int(PA'+\Pi B')\,\dd x$.
+Matching $PB,PA',P'A''$ gives $b=u+j$, $Z_0-ub+ju=1$ and
+$\alpha=0$, hence $c_0^2=1$. The other independent products give
+\[
+ ac=(b+j)(1+a^2),\qquad ab-c-e+ja=-1,\qquad
+ (2b-j)e=ce=0 .
+\]
+Thus $e=-2j/a$ and $c=(1+a^2)(1+2j/a)$. Nonzero $e$ would require both
+$j=-a/2$ and $2b=j$, which disagree. We obtain $j=e=0$,
+$b=a$, $c=1+a^2$. Wide compact transverse envelopes give the same
+identities per unit transverse area. For a gauge field one can take
+$P$ as the codifferential of an enveloped primitive to preserve Gauss.
+
+A relative form transverse to $x$ gives $f+g=1$, $fg=0$ by comparing
+$\Pi B'$ and $\Pi'B''$. Both choices give the same plane-wave
+frequencies. To separate them set
+\[
+ W=B-a\dd A/\Omega,\qquad P_* =P+a\delta\Pi/\Omega .
+\]
+This change preserves the canonical pairing by parts, with matching
+boundary terms cancelling across an internal face. Retain the work
+term at an exposed boundary. For $f=1,g=0$ interchange the relative
+pair to $U=\Pi/\Omega$, $R=-\Omega W$. Its doubled energy is
+$|R|^2+\Omega^2|U|^2+|\dd U|^2+|\delta U|^2$.
+With $A=P_*=0$ prepare
+$U=\varphi\,\dd x\wedge E$, $R=(\partial_x\varphi)\,\dd y\wedge E$,
+where $E=1$ or $\dd z$ and $\varphi$ is smooth and compactly supported.
+All translation momenta vanish. The energy derivative is the divergence
+of $L_i=\langle R,\iota_i\dd U\rangle-
+\langle\iota_iR,\delta U\rangle$. Hence
+$\partial_t\int y h\,\dd^3x=-\int|\partial_x\varphi|^2\,\dd^3x$,
+contradicting (\ref{causal:x6:recoil}) for a nontrivial profile.
+The surviving density, restoring $\Omega$, is
+\begin{equation}
+ 2h=|P_*|^2+|\dd A|^2+|\Pi|^2+
+       \Omega^{-2}|\delta\Pi|^2+\Omega^2|W|^2+|\dd W|^2 .
+ \label{causal:x6:energy}
+\end{equation}
+This selection uses the specified local work. Allowing general
+gradient improvements can require a further shear test. One such
+principle is $\partial_t\int s h\,\dd^3x=-D[\nabla s]$ for all translations
+and orientations of $s=(x^2-y^2)/2$, where
+$D[V]=\int(\langle P,\mathcal L_V A\rangle+
+\langle\Pi,\mathcal L_V B\rangle)\,\dd^3x$ transports the form
+indices as well as the centers. Subtraction at two origins recovers
+the dipole condition.
+
+\subsection{The two modes and the original shear measurement}
+
+For arbitrary lapse $N$ the derivatives with respect to $W,\Pi$ are
+$\Omega^2 NW+\delta(N\dd W)$ and
+$N\Pi+\Omega^{-2}\dd(N\delta\Pi)$. In the bracket of two lapses
+the product of the two differentiated terms integrates to zero by
+$\dd^2=0$. The other terms give, for $V=N\nabla M-M\nabla N$,
+\[
+ \{H[N],H[M]\}=\int\!\left(
+ \langle P_*,\iota_V\dd A\rangle+
+ \langle\Pi,\iota_V\dd W\rangle+
+ \langle\delta\Pi,\iota_V W\rangle\right)\dd V_q=D[V].
+\]
+Cartan's formula and Gauss give the Lie derivative pairing on both
+original forms since $\mathcal L_V$ commutes with $\dd$.
+For a variable metric the canonical momenta are contravariant
+densities. Their negative coordinate divergence precedes conversion
+to forms, so the shift introduces no metric velocity. With minimally
+coupled Einstein evolution the mixed metric bracket cancels by lapse
+antisymmetry. This is a classical statement.
+
+At unit lapse in a uniform specimen, taking the common field transverse
+in the gauge case,
+$\dot W=\Pi+\Omega^{-2}\dd\delta\Pi$ and
+$\dot\Pi=-\Omega^2W-\delta\dd W$. Thus
+\begin{gather*}
+ \ddot A+\delta\dd A=0,\qquad
+ \ddot W+(\Omega^2+\delta\dd+\dd\delta)W=0,\\
+ \mathcal T=\left.\frac{\partial h}{\partial F}\right|_{B,\dd B}
+                 =(1+r)F-a\Omega B=F-a\Omega W .
+\end{gather*}
+The common field has one scalar or two transverse photon modes.
+The relative form has three components with squared frequency
+$\Omega^2+q^{ij}k_i k_j$. The face transmits the original impulse,
+$\dot P=-\delta\mathcal T$. A probe coupled only to $F$ misses the
+relative mode.
+
+There is a precise relation to (\ref{eq:angleinertia}). On a
+contractible chart omitting global fluxes, write $*$ for the spatial
+Hodge dual and $\sigma=(-1)^p$. Set
+\[
+ \dd h_d=*P,\quad \pi_d=\sigma *F,\quad
+ Q=-\sigma *\Pi/\Omega,\quad \pi_Q=\sigma\Omega *B .
+\]
+Spatial integration by parts and a time boundary term give a canonical
+pairing. Substitution in (\ref{causal:x6:energy}) gives
+\[
+ 2h=|\pi_d|^2+|\pi_Q-a\pi_d|^2+\Omega^{-2}|\delta\pi_Q|^2
+       +|\dd(h_d+aQ)|^2+|\dd Q|^2+\Omega^2|Q|^2 .
+\]
+On each free transverse polarization this is the earlier shear work
+with $h_d=\sqrt\chi\,h_{\rm shear}$ and $\eta=a/\sqrt\chi$.
+In temporal gauge $\dot h_d=\sigma *\mathcal T$.
+The agreement is per allowed polarization. It supplies neither a
+tensor identification of a vector nor a new vacuum overlap. The
+longitudinal term remains essential for local forces.
+
+\subsection{A strict front and a bounded quantum reading}
+
+On a prescribed uniform geometry quantize the free positive pairs
+with $\hbar=1$. Write $\ell=q^{ij}k_i k_j$,
+$e_K=|\iota_{k^\sharp}K|_q^2$ for a unit traction orientation $K$,
+and $\omega=\sqrt{\Omega^2+\ell}$. A kick by
+$X_f=\int\langle f,\mathcal T\rangle\,\dd V_q$
+shifts $P_*,\Pi$ by $\delta f,-a\Omega f$ per unit strength.
+The second shift enters $\dot W$ with the factor
+$1+\dd\delta/\Omega^2$. Consequently the spatial Fourier kernel of
+$i[\mathcal T_K(t),\mathcal T_K(0)]$ for $t>0$ is
+\begin{equation}
+ D_K(t,k)=e_K\,\frac{\sin(\sqrt\ell\,t)}{\sqrt\ell}
+       +r(\Omega^2+e_K)\frac{\sin(\omega t)}{\omega}.
+ \label{causal:x6:kernel}
+\end{equation}
+For a centered stationary field initially independent of the sender,
+the mean field work of $\exp(\pm i\epsilon X_fJ_S)$ is
+\[
+ \Delta E=\frac{\epsilon^2\langle J_S^2\rangle}{2}
+       \left[(1+r)\|\delta f\|^2+r\Omega^2\|f\|^2\right] .
+\]
+Both choices cost the same finite work for a smooth compact aperture.
+
+In three flat proper dimensions the initial-velocity propagator is
+\[
+ G_m(t,R)=\frac{\delta(t-R)}{4\pi R}
+ -{\bf1}_{t>R}\frac{m J_1(m\sqrt{t^2-R^2})}{4\pi\sqrt{t^2-R^2}},
+ \qquad t>0 .
+\]
+The two terms of (\ref{causal:x6:kernel}) act on $G_0,G_\Omega$
+by local spatial derivatives and multiplication. The commutator
+vanishes exactly before the minimum proper separation of supports.
+For $R>0$ along a unit ray $n$ its highest singularity is
+$-(1+r)e_K(n)\delta''(t-R)/(4\pi R)$, where $n$ is identified
+with its unit covector. Thus a visible direction with $e_K(n)>0$
+admits smooth small apertures detecting the front. Smearing with two
+translated profiles differentiates their plane overlap twice, which
+cannot vanish identically for nonzero positive profiles.
+On a smooth globally hyperbolic specified metric, the corresponding
+massive spacetime form has operator $\delta_4\dd_4+\Omega^2$.
+Multiplication by $1+\dd_4\delta_4/\Omega^2$ gives the normally
+hyperbolic de Rham operator plus $\Omega^2$. Applying this local
+multiplier to its retarded inverse preserves support. The massless
+strain uses a conserved source $\delta_4 f$ and an exterior derivative
+of the wave solution. Local gates therefore cannot affect a receiver
+outside their causal chains. A shared memory must travel, and a joint
+operation is charged its entire physical support.
+
+For $f=f_0 K$, $g=g_0 K$ of fixed compact support in flat infinite
+space, the late reading $C_{gf}(t)=i[X_g(t),X_f(0)]$ is
+\[
+ C_{gf}(t)=r\Omega\left(\frac{\Omega}{2\pi t}\right)^{3/2}
+  \left(\int f_0\right)\left(\int g_0\right)
+  \sin(\Omega t+3\pi/4)+O(t^{-5/2}) .
+\]
+The null pulse has passed. The massive phase has Hessian
+$I/\Omega$ at $k=0$, where $e_K=0$, giving the stated coefficient
+by stationary phase. Temporal sampling must pass the frequency
+$\Omega$ to see this single-line prediction.
+
+Use $J=P_{\rm swap}-1/\mathfrak n$ at both stations. Prepare the
+sender orthogonal to the direct pairing, giving eigenvalues
+$j_\tau=\tau-1/\mathfrak n$ with probabilities
+$p_\tau=(1-\tau/\mathfrak n)/2$, $\tau=\pm1$.
+At the receiver use equal coherent permutation amplitudes, apply
+$\exp(i\lambda_R X_gJ_R)$ and read a sine quadrature. The two sender
+signs displace the receiver field by opposite multiples of the central
+commutator. In a centered Gaussian state of finite variance
+$V_g=\langle X_g^2\rangle$, the difference of binary probabilities,
+up to the chosen orientation of the quadrature, is exactly
+\[
+ \Delta p=e^{-2\lambda_R^2 V_g}
+       \sum_{\tau=\pm1}p_\tau
+           \sin(2\lambda_R\epsilon j_\tau C_{gf}(t)).
+\]
+The linear sensitivity is nonzero since $\sum p_\tau j_\tau=-2/\mathfrak n$.
+A bounded readout therefore detects both parts of the same traction
+signal without assigning a bounded generator to a continuum point.
+
+\subsection{A force prediction insensitive to the choice of resonance}
+
+Actuate a preferred relative offset by replacing $F$ with $F+z$ in
+the two static squares at fixed original $B$ and unchanged kinetic
+work. The energy increment has density
+$\langle z,\mathcal T\rangle+(1+r)|z|^2/2$. For positive Laplace
+frequency $\lambda$ put $U=\lambda^2+\ell$. The susceptibility of
+the Hamiltonian derivative with respect to $z$ is $1+r$ minus the
+Laplace transform of (\ref{causal:x6:kernel}), since the source
+enters the Hamiltonian with positive sign.
+
+Allow a positive probability measure $\dd\rho(s)$ of squared masses
+$s>0$ in place of the single line. Use one common momentum square,
+with shift $a\int s^{-1/2}\delta\Pi_s\,\dd\rho(s)$, and average the
+relative energies with $W_s=B_s-aF/\sqrt{s}$. This specified extension
+retains (\ref{eq:measuredpole}). It gives
+\begin{align*}
+ C_K(\lambda,k)&=1+r-\frac{e_K}{U}
+                -r\int\frac{s+e_K}{s+U}\,\dd\rho(s),\\
+ C_{\rm rest}(\lambda)&=1+r\lambda^2\int\frac{\dd\rho(s)}{s+\lambda^2}.
+\end{align*}
+Eliminating the integral gives two tests at positive real frequency,
+\begin{equation}
+ C_K(\lambda,k)=\left(1-\frac{e_K}{U}\right)C_{\rm rest}(\sqrt U),
+ \qquad
+ \frac{C_\parallel}{C_\perp}=\frac{\lambda^2}{\lambda^2+\ell}.
+ \label{causal:x6:ratio}
+\end{equation}
+The two force orientations have $e_K=\ell,0$ respectively. For a
+two-form the first contains the wave axis and the second is tangential.
+These are actuator choices, distinct from the helicities of a photon.
+With unit diagonal and only $q^{xy}=q^{yx}=-\rho_b$ off diagonal,
+$k_\pm=k_0(\dd x\pm\dd y)/\sqrt2$ and $\lambda=k_0$, the ratios are
+$1/(2\mp\rho_b)$. A shear $\rho_b=1/2$ predicts $2/3$ and $2/5$.
+Six independent quadratic probes reconstruct the inverse metric for
+comparison with the area readings. Redistributing positive resonance
+weight cannot change these ratios.
+
+This freedom in the spectrum still matters for other measurements.
+A populated transition can have $\Omega=m_u-m$ while the neutral
+vacuum threshold can be $m_u+m$. The single-line ringing requires the
+corresponding pole. A sharp-time kick also requires
+$\int s\,\dd\rho(s)<\infty$ for finite work. Smooth time smearing
+suppresses high masses and keeps the same causal support.
+
+\subsection{What the apparatus and its gravity can change}
+
+A finite face cannot be driven everywhere at once by a command at
+its center. For example, in a separate scalar apparatus equip each
+of two spherical detectors of radii
+$R_a,R_b$ with independent radial strings of proper speeds $v_a,v_b$
+joined by local springs to the surrounding scalar wave at the surface.
+At center separation $L>R_a+R_b$ in a uniform specimen the shortest
+transit time is
+\[
+ T=L-R_a-R_b+R_a/v_a+R_b/v_b .
+\]
+At unit speeds this equals $L$. Indeed a wave-energy estimate with
+weight $e^{2\mu\phi}$ for a unit Lipschitz distance $\phi$ gives
+$|\dot E_\mu|\le 2\mu E_\mu$ for $\mu>0$. Each surface spring cancels
+the adjacent fluxes at equal weight, and the central inertia cancels
+the string-end work. Taking $\mu$ large excludes any earlier signal.
+The detector material is an additional continuum. Changing the radii
+tests whether an apparent speed shift originates there.
+
+A separate, fully gravitating \emph{classical} comparison is possible.
+For $p=0$ extend $A,W$ to spacetime and couple a complex material
+doublet $\Psi$ by
+\[
+ D_\mu\Psi=(\nabla_\mu+i g_c J(\partial_\mu A-a\Omega W_\mu))\Psi,
+ \qquad \mathsf M^2=m^2I+\Delta\,\operatorname{diag}(0,1).
+\]
+Use its conventional covariant kinetic and mass terms, the scalar
+and massive one-form actions, and ordinary scalar clock $\chi$ and
+winding rods, all sourcing Einstein gravity. Take $\Delta>0$ and
+real $J$ in the direct and orthogonal basis, with off-diagonal
+$b=\sqrt{1-\mathfrak n^{-2}}$. Writing $\Xi=e^{i g_c A J}\Psi$
+moves $\partial A$ out of the doublet derivative into a rotated
+algebraic mass. The divergence of the massive vector is fixed by
+the divergence of the doublet current, proportional to
+$-i\Psi^\dagger[J,\mathsf M^2]\Psi$. These couplings leave the local
+wave characteristics unchanged on a regular constrained solution.
+
+For instance, on an initially flat periodic slice with unit normal $n$
+take $A=W=\dd_4 W=0$,
+$\partial_n A=\pm\epsilon f(\xi)$ for a smooth planar sheet,
+$\Psi=U_0(1,0)^{\mathsf T}$, $D_n\Psi=0$ and
+$\partial_n\chi=\sqrt{\nu_0^2-\epsilon^2 f^2}$ with
+$\nu_0>\epsilon\|f\|_\infty$ and uniform initial clock value.
+Initially stationary winding rods and the compensating clock give
+constant initial energy $\rho_0$ and zero momentum. Pure-trace
+extrinsic curvature $K_{ij}=-H_0q_{ij}$ solves the constraints for
+$3H_0^2=8\pi G\rho_0+\Lambda$. The symmetry
+$(\Psi,A,W)\mapsto(\bar\Psi,-A,-W)$ preserves the complete stress
+and metric and reverses the record
+$\mathcal Y=2\operatorname{Im}(\bar\Psi_1\Psi_2)$.
+
+For a nonnegative profile ending at $\xi=0$, set
+$F_s(u)=\int_{-u}^0 f(z)\,\dd z$ just behind the outgoing ray $u=0$,
+with null coordinates initially $(-\xi,\xi)$. Put
+$S=(\det q^\perp)^{1/4}$, $v_\xi=\sqrt{q_0^{\xi\xi}}$.
+Multiplication by $S$ removes the first derivatives in the planar
+scalar wave equation. Integration of the initial normal velocity
+gives $A_+=\epsilon S_0 F_s(u)/(2v_\xi S)+O(\epsilon u F_s(u))$.
+The odd sources of the rotated scalar equations are algebraic in
+$A,\operatorname{Im}\Xi,W$ with bounded coefficients on a short
+regular slab. Integrating the vector equation by parts in the null
+strip bounds these variables by $O(\epsilon F_s)$ by Gronwall's
+inequality. The extra strip integral then gives
+$\operatorname{Im}\Xi=O(\epsilon uF_s)$. Undoing the rotation yields
+\[
+ \mathcal Y_+-\mathcal Y_-=
+ -\frac{2g_c b U_{\rm e}^2}{v_\xi}\frac{S_0}{S_{\rm e}}\,
+     \epsilon F_s(u)+O(\epsilon u F_s(u)),
+\]
+where the subscript e denotes the exterior amplitude and transverse
+factor on the ray. The contrast vanishes ahead and has a definite
+sign immediately behind a positive smooth edge while $U_{\rm e}\ne0$.
+This compares two classical preparations with complete stress.
+The quantum probability above uses a specified geometry. Neither
+experiment supplies a fluctuating metric conditioned on an individual
+click, or an unrestricted high-electric-flux bound for a compact
+lattice gauge theory.
+
+\clearpage
+\section{Electric work, reconnection and the cost of a fast signal}\label{causal:flux}
+
+The coefficient that reconnects two physical lines can also drive a
+rapid response across many marks. We derive both effects from one
+compact Hamiltonian on a \emph{fixed} flat marked geometry. In between
+lies a regime where a change of a singlet source travels to a singlet
+receiver with the proper macroscopic front. The preparation and the
+order of limits matter. A separate experiment below asks how much of
+a transmitted disturbance is visible to just one pair of ends.
+
+\subsection{A local choice of compact work}\label{causal:flux:work}
+
+Let $b_i$ be the three primitive physical steps, $e_i$ the
+corresponding index steps, $V=|\det(b_1,b_2,b_3)|$, and
+$C=(l,u,v)=(b_1,b_2,b_3)^{-t}$. In the five-site factorization
+$|d(k)|^2=L(k)$ of the seven-contact work, fix an ordering of the
+rods. Write $\beta_{123}$ for the face area divided by
+$V|b_1+b_2+b_3|$ on the corresponding contact. Choose
+$w=\alpha l+\gamma v$ with
+\[
+ (u-w)\cdot(v-w)=0,\qquad l\cdot w=\beta_{123}.
+\]
+For $b_1=(1,1,-1)$, $b_2=(1,-1,1)$, $b_3=(-1,1,1)$ choose
+$\alpha=(1+\sqrt{13})/24$, $\gamma=(8-\sqrt{13})/12$ and continue
+this simple root under small shears. The construction below needs only
+this open family. Write $T_i$ for a shift and $\partial_i=T_i-I$. Then
+\begin{equation}\label{causal:flux:tri}
+ \begin{split}
+ J&=CQ,\quad D=J\partial,\qquad
+ Q=\begin{pmatrix}
+ 1&\alpha\partial_3T_1&0\\
+ 0&T_1&0\\
+ 0&\gamma\partial_3T_1&T_1
+ \end{pmatrix},\\
+ Q^{-1}&=\begin{pmatrix}
+ 1&-\alpha\partial_3&0\\
+ 0&T_1^{-1}&0\\
+ 0&-\gamma T_1^{-1}\partial_3&T_1^{-1}
+ \end{pmatrix}.
+ \end{split}
+\end{equation}
+This allocation retains the scalar dispersion and gives a finite
+inverse for the map from link potentials to physical components.
+
+Put $U_{i,n}\in SU(3)$ on each directed link of a periodic array.
+Use product Haar measure and impose invariance under
+$U_{i,n}\mapsto h_n^{-1}U_{i,n}h_{n+e_i}$. Replace $T_i$ in
+\eqref{causal:flux:tri} by
+$(\mathsf T_i X)_n=\operatorname{Ad}_{U_{i,n}}X_{n+e_i}$ in the
+order displayed. The two arrays still multiply to the identity in
+both orders. With $\mathsf P^A=-i\hbar\,\partial_s$ acting by
+$U\mapsto e^{is t^A}U$ at $s=0$ and
+$2\tr(t^At^B)=\delta^{AB}$, collect components in the basis $it^A$.
+Let $\mathcal F_i$ be the positively oriented $jk$ plaquette minus
+the identity for cyclic $ijk$. Retain the full matrix defect so that
+a nontrivial central plaquette costs energy. One covariant ordering is
+\begin{equation}\label{causal:flux:compact}
+ \begin{aligned}
+ \mathcal E&=V^{-1}(J_U^{-1})^\dagger\mathsf P,\qquad
+ \mathcal B=(\det C)\mathsf T_1^2 C^{-t}(Q_U^{-1})^{\rm tr}\mathcal F,\\
+ H_{\rm c}[N]&=\frac V2\sum_n N_n
+ \left(g^2\mathcal E_n^\dagger\mathcal E_n+
+                 g^{-2}\|\mathcal B_n\|^2\right),\qquad g>0 .
+ \end{aligned}
+\end{equation}
+Here $\mathrm{tr}$ transposes the array alone. The electric coefficients
+act after differentiation, the norm on matrices is from
+$2\operatorname{Re}\tr(X^\dagger Y)$, and $H_{\rm c}=H_{\rm c}[1]$.
+The magnetic ordering extends the commuting cofactor identity
+$D\times Ja=(\det C)T_1^2 C^{-t}(Q^{-1})^t(\partial\times a)$.
+It is a constitutive choice. Unitarity of the shifts bounds the
+electric form above and below by positive multiples of the sum of
+link Casimirs. The magnetic multiplication is bounded on each finite
+specimen. The closed positive form gives a self-adjoint evolution
+reduced by the exact Gauss constraints.
+
+\subsection{The sign and size of one reconnection}\label{causal:flux:ends}
+
+The following expansion will also locate the fast process. With
+$c_1=b_1+\alpha b_2$, $c_2=b_2$, $c_3=b_3+\gamma b_2$, define for
+link momenta $p$
+\begin{equation}\label{causal:flux:layers}
+ \begin{aligned}
+ L_n(p)&=c_1p_{1,n}+
+  \operatorname{Ad}_{U_{1,n}}(c_2p_{2,n+e_1}+c_3p_{3,n+e_1}),\\
+ Z_n(p)&=\alpha p_{1,n}+\gamma\operatorname{Ad}_{U_{1,n}}p_{3,n+e_1},
+ \quad W_n(p)=\operatorname{Ad}_{U_{3,n}^{-1}}Z_n(p),\\
+ V\mathcal E_n&=L_n(\mathsf P)-b_2W_{n-e_3}(\mathsf P).
+ \end{aligned}
+\end{equation}
+Take two closed straight fundamental lines in directions 2 and 3
+intersecting once at $v_0$, with periods greater than the stencil
+diameter. Denote their based holonomies by $U_2^\circ,U_3^\circ$.
+The normalized physical states
+$\psi_A=\tr(U_2^\circ)\tr(U_3^\circ)$ and
+$\psi_B=\tr(U_2^\circ U_3^\circ)$ have overlap $1/3$ by Haar
+orthogonality. Set $c=\sqrt{8/9}$, $\psi_\perp=(\psi_B-\psi_A/3)/c$.
+
+In the compression to these two contractions, derivatives along 1
+annihilate both states. Cross terms between $L$ and $W$ average to
+zero on an unused direction-1 link. The remaining two derivatives
+in $L$ share their transport and can act together only at the crossing.
+Diagonal Casimirs give a scalar. Integrating unused links out of
+each magnetic term leaves a gauge invariant on a forest, hence a
+constant by tree gauge fixing. The sole mixing term is therefore
+$g^2\chi_b\sum_A\mathsf P_2^A\mathsf P_3^A/V$ at $v_0$, where
+\[
+ \chi_b=b_2\cdot c_3=\frac{4-\sqrt{13}}4
+ \quad\text{at the displayed unsheared array}.
+\]
+Using $2\sum_A t^A\otimes t^A=S-I/3$ with $S$ the outgoing swap
+gives the initial amplitude
+\begin{equation}\label{causal:flux:swap}
+ \langle\psi_\perp,e^{-itH_{\rm c}/\hbar}\psi_A\rangle
+ =-it\,c\,\frac{\hbar g^2\chi_b}{2V}+O(t^2).
+\end{equation}
+Other representations can become occupied. Exponentiating the
+compression would discard them.
+
+A local sign test retains just the three fundamental link blocks of
+the two outgoing ends and the incoming end 2. Let $P$ project the
+two ends of line 2 onto their singlet. Then $PSP=P/3$, so
+$Y=i[S,P]/c$ has norm one, extended by zero off those blocks, and
+$Y\psi_A=i\psi_\perp$. The bounded effects $(I\pm Y)/2$ consequently
+have probabilities $1/2\mp t c\hbar g^2\chi_b/(2V)+O(t^2)$ at unit
+lapse. No remote projection or additional exchange gate enters this
+measurement.
+
+\subsection{How much can one pair read?}\label{causal:flux:pair}
+
+The three-end test measures the sign of a local matrix element.
+For a remote measurement of just $Z=P_{12}$ there is a useful
+criterion in a \emph{different}, continuous mechanical transmission
+experiment. We spell out the extra input. In units $\hbar=1$ take
+two stations $a,b$ with displacements $y_i$, recoil
+$G=\exp(i\sum_i\lambda_i y_i K_i)$, $K_i=-Z_i/2$, $Z_i^2=I$, and
+\[
+ H=G H_{\rm w}G^\dagger+\sum_{i=a,b}\big[B_i+V_i(y_i)\big],
+ \qquad [B_i,Z_i]=0 .
+\]
+Use a stationary Gibbs preparation of the coupled system, finite
+thermal trace, bounded internal trigonometric potentials and a free
+mechanical transfer vanishing through proper time $R$ with
+$D_{ba}(R+\delta)=C_{ba}\delta^3/6+O(\delta^4)$, $C_{ba}\ne0$.
+The transfer is the response of $y_b$ to a positive impulse at $a$.
+Our convention is $[y_b(t),y_a(0)]_{\rm free}=-iD_{ba}(t)$.
+These assumptions include a regular contact displacement and causal
+free propagation between stations. They do not follow from
+\eqref{causal:flux:compact}.
+
+At $a$ use an accessible Pauli doublet and drive
+$\kappa(t)(X_a X_d+Y_aY_d)/2$ against an isolated doublet $d$.
+Compare $K_d=+1/2$ minus $-1/2$ for a step $\kappa_0$.
+Write $M=(1+Z_b)/2$ and $O=\dot M=i[V_b,Z_b]/2$. In the wave
+frame, with tildes denoting conjugation by $G^\dagger$ and the
+prime a displacement derivative before evolution,
+\[
+ \widetilde O'=G^\dagger\left(
+ \frac i2[V_b',Z_b]-\frac{\lambda_b}2(Z_bV_bZ_b-V_b)\right)G .
+\]
+The reserve doublet eliminates odd orders of the drive. To see the
+first nonzero term, let $S_a$ denote the drive without $\kappa$.
+The first commutator of source and receiver at small excess time
+$\delta$ is $iD_{ba}\widetilde O'\widetilde S_a'$ to leading order.
+This follows by commuting the free displacement exponentials.
+A local bounded interaction inserted in the remaining causal
+interval costs an extra time integral, hence $O(\delta^4)$.
+The second source commutator uses
+$[\widetilde S_a,\widetilde S_a']=-2i\lambda_a(K_d-K_a)$.
+The ordered integrals for the change of $O$ give
+$-2\lambda_a\langle\widetilde O'\rangle C_{ba}
+\int_0^\tau\kappa_0^2 s(\tau-s)^3\,\dd s/6$ to leading order.
+Integrating once more gives the measurable contrast
+\begin{equation}\label{causal:flux:paircontrast}
+ \begin{aligned}
+ \Delta\langle M(R+\tau)\rangle
+ &=\lambda_a(\lambda_b W_Z-F_Z)C_{ba}
+       \frac{\kappa_0^2\tau^6}{720}+o(\tau^6),\\
+ W_Z&=\langle Z_b V_b Z_b-V_b\rangle,\qquad
+ F_Z=i\langle[V_b',Z_b]\rangle .
+ \end{aligned}
+\end{equation}
+The work and force are measured before sending. For example,
+$V_b=e^{i\mu y_b K_b}V_0e^{-i\mu y_b K_b}$ gives $F_Z=\mu W_Z$.
+At $\mu=\lambda_b$ a local change of frame decouples the internal
+receiver exactly even when $W_Z>0$.
+
+For displacement-independent work $V_b=\frac12\sum_{i<j}g_{ij}(I-P_{ij})$ on
+the full local singlet space of $n\ge3$ fundamental and dual ends,
+\[
+ Z_bV_bZ_b-V_b=\frac12\sum_{k=3}^n
+ (g_{1k}-g_{2k})(P_{1k}-P_{2k}).
+\]
+The direct pairing is a maximally entangled vector between the two
+sets of slots. Acting on it tests a left operator injectively.
+On a tensor whose only distinct colour is in slot $k$, just its
+own difference survives, moving that colour to slot 1 minus slot 2.
+Thus this operator vanishes exactly when every third end sees equal
+work with 1 and 2, even when $n>3$. At finite positive temperature,
+$\beta W_Z$ is the relative entropy of the transposed Gibbs state
+against the original one. It is strictly positive precisely when the
+transposition changes the Hamiltonian. For nonzero recoil strengths
+a single asymmetric neighbour therefore suffices for a signal in
+\eqref{causal:flux:paircontrast}. In the symmetric case $Z_b$ is
+conserved. Ground-state sensitivity requires a separate population
+test. This criterion does not equate the prescribed $g_{ij}$ with a
+nonlinear compact propagation law.
+
+\subsection{A weak signal on the exact compact Gauss space}\label{causal:flux:weak}
+
+Return to \eqref{causal:flux:compact} and restore $\hbar$. On a
+rooted spanning tree write $U_c^\circ=W_{s(c)}U_cW_{t(c)}^{-1}$
+for each chord, with $W$ the tree transport from the root.
+Tree links can be set to unity. A physical function of the chords is
+invariant under simultaneous conjugation and has product Haar norm,
+since changing the other links at fixed tree preserves Haar measure.
+There is no division by a singular orbit volume at the identity.
+In chord exponential coordinates $x=g a$, Haar density $j(x)$ and
+dimension $m$, embed invariant Schwartz packets by
+\[
+ J_g\psi=g^{-m/2}j(x)^{-1/2}\xi(x)\psi(x/g)
+\]
+with smooth invariant chart cutoff $\xi=1$ near zero. If $R_c$ is
+the signed chord-cycle matrix and $\iota$ extends by zero on the
+tree, then $R_c\iota=I$, $\ker R_c$ consists of gradients, and
+$R_c^t p$ reconstructs the divergence-free momentum. To lowest
+order one obtains eight copies of
+\[
+ H_0=\frac V2\left(
+ \|V^{-1}(J^{-1})^\dagger R_c^t p\|^2+
+ \|D\times J\iota a\|^2\right),\qquad p=-i\hbar\partial_a .
+\]
+The two nonzero transverse frequencies per colour are $\sqrt{L(k)}$.
+Use the common Gaussian vacuum for these oscillators and a real
+isotropic Gaussian of fixed width in normalized homogeneous modes.
+This is a near-flat preparation on the compact space after applying
+and normalizing $J_g$. Its use makes no assumption about the
+interacting ground state at fixed $g$.
+
+Choose smooth vector profiles $f,h$ in disjoint balls of macroscopic
+proper coordinates $X_n/R$, with $X_n=\sum_i n_i b_i$. Within
+each ball transport to its own centre along paths $W_n^{(f)}$ or
+$W_n^{(h)}$. Project onto the traceless anti-Hermitian algebra by
+$\Pi$ and define, using a separate path family for $h$,
+\begin{equation}\label{causal:flux:devices}
+ \begin{aligned}
+ X_g&=\frac{V}{gR}\sum_n f(X_n/R)\cdot
+         \operatorname{Ad}_{W_n^{(f)}}\Pi\mathcal B_n,\qquad
+ Y_g=X_g[f\mapsto h],\\
+ S_s&=e^{-is|X_g|^2/(2\hbar)},\qquad
+ F_u=\tfrac12\left(I+\int_{S^7}\cos(u\nu\cdot Y_g)\,\dd\nu\right).
+ \end{aligned}
+\end{equation}
+Use normalized sphere measure. These are separate singlet operations
+with no connecting line or common colour frame. Their supports
+include the paths and magnetic stencils. They are regional operations,
+with no claim of instantaneous assembly by point apparatus.
+
+For fixed specimen and bounded time, the compact evolution of the
+embedded packet differs in norm from the embedded quadratic evolution
+by $O(g)$. Indeed the electric first derivatives in flat measure
+have coefficients $A(ga)$ with $A(0)=V^{-1}(J^{-1})^\dagger R_c^t$
+and a Haar correction $i\hbar g\,\partial_x\log j/2$ inside the
+momentum. Taking the adjoint product costs $O(g)$ on Schwartz
+vectors, as does squaring the magnetic expansion with remainder
+$O(g|a|^2)$ in $\mathcal B/g$. Integrate the error in time and use
+bounded Schwartz seminorms under quadratic evolution. The source
+phase preserves this comparison class. In the auxiliary oscillator
+space write $[Y_A(RT),X_B]=i\hbar D_R\delta_{AB}$ for the linearized
+devices. The source shifts $Y_A$ by $sD_R X_A$. With $v_X,v_Y$
+the one-colour variances and $c_{XY}$ the symmetrized covariance,
+the weak-limit probability and a contrast bound are
+\begin{equation}\label{causal:flux:contrast}
+ \begin{aligned}
+ p_s&=\tfrac12\left[1+\exp\{-u^2(v_Y+2sD_Rc_{XY}
+                                +s^2D_R^2v_X)/2\}\right],\\
+ \max_\pm|p_{\pm s}-p_0|&\ge
+ \tfrac12 e^{-u^2v_Y/2}\left(1-e^{-u^2s^2D_R^2v_X/2}\right).
+ \end{aligned}
+\end{equation}
+Choose the sign with nonnegative cross term. Colour averaging cannot
+cancel the squared shift. In a torus with $L_{\rm box}$ cells per
+axis and $L_{\rm box}/R$ tending to a fixed large ratio, before
+images contribute the limiting commutator is
+\[
+ -\int\frac{\dd^3q}{(2\pi)^3}
+ \overline{\widehat h(q)}^{\,t}(|q|^2I-qq^t)\widehat f(q)
+             \frac{\sin(T|q|)}{|q|}.
+\]
+Indeed the two curl factors remove the longitudinal mode and the
+linear symbol tends to $iq$ after rescaling. Rapid decay controls
+aliases. This derivative of the light sphere vanishes at strict
+spacelike separation and is nonzero on suitable transverse tests
+meeting a ray. The variances have finite limits from the corresponding
+periodized weight $\hbar/(2|q|)$, with $v_X>0$ for those tests.
+
+For clarity put $l_0=L_{\rm box}$. A sufficient simultaneous limit
+for this same conclusion at $|t|=O(l_0)$ is
+\begin{equation}\label{causal:flux:bound}
+ \left|\Pr_{\rm c}(F_u)-p_s\right|
+ \le C_0(g l_0^{11/2}+g^2 l_0^9),\qquad
+ g l_0^{11/2}\longrightarrow0,\qquad
+ 0\le\Delta H_{\rm c}\le C_1/l_0 .
+\end{equation}
+Here $p_s$ still uses the finite torus. To see the powers, take
+axis-ordered tree paths and simple device paths of length $O(l_0)$.
+Each chord has rms $O(\sqrt{l_0})$ by Parseval along its bounded
+number of straight pieces and transverse integrability of the
+$1/|k|$ weight. Homogeneous modes contribute variance at most
+$O(l_0^2(1+t^2)/l_0^3)$. Individual chord momenta and physical
+electric rows have bounded rms, also after the linear shear of the
+source. For $n_\lambda$ affected chord columns in electric row
+$\lambda$, counting both root paths even where they cancel gives
+$\sum n_\lambda=O(l_0^4)$, $\max n_\lambda=O(l_0^3)$.
+Retaining the unperturbed row as a single Gaussian variable,
+one remainder costs $O(g\sqrt{l_0}\,n_\lambda)$ and two cost
+$O(g^2l_0 n_\lambda^2)$ by Gaussian moments. The magnetic error
+summed over sites is $O(g l_0^{9/2})$. Integration costs one more
+power of $l_0$. Telescoping the unitary paths bounds the device
+coordinate error in fourth moment norm by $O(g l_0^4)$.
+For the energy, the initial state is real so only the squared phase
+gradient contributes. The curl smearing has norm $O(l_0^{-1/2})$,
+with error $O(g l_0^4)$ even allowing every path to use one given
+link. This gives \eqref{causal:flux:bound}. The bound is sufficient,
+not a critical coupling law. The compact error need not share the
+exponential exterior suppression of the free problem. In this limit
+the reconnection rate in \eqref{causal:flux:swap} itself tends to zero.
+
+\subsection{Fixed coupling and an unrestricted electric load}\label{causal:flux:high}
+
+Now keep $g$, the geometry, $\hbar$ and all microscopic parameters
+fixed. Let $M$ be an electric action scale, $p=\mathsf P/M$,
+$\varepsilon=\hbar/M$, $\tau=g^2Mt/V$. The scaled generator is
+\begin{equation}\label{causal:flux:scale}
+ \begin{aligned}
+ \mathcal H_\varepsilon&=\frac{V H_{\rm c}}{g^2M^2}
+           =\mathcal K+\varepsilon^2\mathcal V,\qquad
+ A_n=b_2\cdot L_n(p),\\
+ \mathcal K&=\frac12\sum_n\big(|L_n|^2+|b_2|^2|Z_n|^2\big)
+                  -\sum_n\langle A_{n+e_3},W_n\rangle .
+ \end{aligned}
+\end{equation}
+The evolution is $\exp(-i\tau\mathcal H_\varepsilon/\varepsilon)$.
+The only electric work between distinct departure layers in
+direction 3 is the last sum. For any fixed positive odd $d$ take
+periods greater than $2d+6$, $n_d=d(e_1+e_3)$, and choose the
+local control and auxiliary receiver
+\[
+ G=\tfrac12|p_{3,0}|^2,\qquad
+ F=\langle W_{n_d},p_{3,n_d+e_3}\rangle .
+\]
+Both commute with all site gauges. At the classical point $U=I$
+take uniform $p_1=H$, $p_3=K$, $p_2=P$ with $[H,K]\ne0$.
+Gauss holds by cancellation of equal incoming and outgoing momenta.
+Set $Z=\alpha H+\gamma K$, $\mathcal L B=\{B,\mathcal K\}$
+and $\mathcal S B=\{B,G\}$. Then
+\begin{equation}\label{causal:flux:chain}
+ \begin{aligned}
+ \mathcal S\mathcal L^j F&=0\quad(0\le j<d),\\
+ (\mathcal S\mathcal L^dF)_0
+ &=(-\chi_b)^d\langle K,\operatorname{ad}_Z^{d+1}K\rangle
+   \equiv C_d\ne0 .
+ \end{aligned}
+\end{equation}
+Every bracket must descend one layer. To descend from $W_n$ one
+must overlap $A_m$ with $m=n$ or $n-e_1$. Reaching the origin
+requires the latter at every step. Varying $U_{3,m+e_1}$ in that
+bracket contributes $-\chi_b\operatorname{ad}_Z$ at the identity.
+The bottom variation is $\mathcal S W_0=[Z,K]$. The contraction
+is nonzero since $\operatorname{ad}_Z$ is skew and $d+1$ is even.
+The same $\chi_b$ as in \eqref{causal:flux:swap} now controls each
+step. Commuting colour momenta would miss this mechanism.
+
+\paragraph{Physical packets and bounded outcomes.}
+Choose $H$ imaginary diagonal with distinct entries, $K$ imaginary
+symmetric with all off-diagonal pairs nonzero, both traceless, and
+$P$ imaginary symmetric with $A_n=Z$ initially. Their joint
+stabilizer is the finite centre. In unscaled chord coordinates use
+the normalized invariant packet
+\[
+ \Psi_\varepsilon(x)\ \propto\
+ j(x)^{-1/2}\xi(x)e^{-|x|^2/(2\varepsilon)}
+ \int_{SU(3)}e^{i\langle\operatorname{Ad}_u p^\circ,x\rangle/
+                         \varepsilon}\,\dd u ,
+ \qquad R_c^t p^\circ=p .
+\]
+After cancellation of the ordinary Gaussian norm, the overlap
+integral is of order $\varepsilon^4$ by localization in eight
+group directions at the stabilizer. Scaled derivatives insert the
+orbit momentum up to terms involving $x$ or $\varepsilon$.
+Taylor expanding smooth coefficients through degree eight leaves
+an absolute remainder $O(\varepsilon^{9/2})$ before normalization.
+Gaussian integration of the lower monomials localizes at the same
+orbit, giving the classical value for each fixed invariant polynomial
+in scaled momenta. This argument also bounds derivative norms via
+adjoint products.
+
+For the short-time remainders put
+$T_\varepsilon=\sum_{e,A}(p_e^A)^2$ and use the norms
+$\|\psi\|_k=\|(1+T_\varepsilon)^{k/2}\psi\|$. Ellipticity gives
+$\|\psi\|_{k+2}\le C_k(\|\mathcal H_\varepsilon\psi\|_k+\|\psi\|)$
+uniformly on this fixed specimen. Indeed commuting a scaled
+derivative through the generator costs $\varepsilon$ times an
+operator of order at most two. Apply the lower form bound to
+derivatives of the vector and absorb lower orders by interpolation,
+iterating for each $k$. Thus finitely many conserved Hamiltonian
+moments control each Taylor remainder, also after a pulse
+$U_s=e^{-isG/\varepsilon}$ which commutes with $T_\varepsilon$.
+Scaled commutators have the Poisson brackets as leading symbols.
+Every earlier term containing the magnetic potential carries
+$\varepsilon^2$.
+
+\paragraph{Two distinct control experiments.}
+First prepare $U_{-s}\Psi_\varepsilon$ and do nothing or apply
+$U_{2s}$, then use the same evolution. The antiunitary
+$\Theta\psi(U)=\overline{\psi(\overline U)}$ fixes the packet with
+radial cutoff, exchanges the two alternatives and preserves each
+electric square and magnetic norm. Hence every $H_{\rm c}[N]$ for
+nonnegative weights has the same initial spectral distribution in
+the two alternatives. This is an individual statement for each
+test. It leaves odd currents unmatched. The later difference is
+\[
+ \Delta\langle F\rangle
+ =\frac{\tau^d}{d!}\big[2s(C_d+o_\varepsilon(1))+O(s^2)\big]
+             +O(\tau^{d+1})+O(\varepsilon^2).
+\]
+Choose $s>0$ small, then $\tau_d>0$ small and finally $M$ large.
+
+Alternatively start with an identical specimen and add $uG$, $u>0$,
+to the scaled Hamiltonian for the whole interval in the on setting.
+The physical addition is $ug^2|\mathsf P_{3,0}|^2/(2V)$ with a
+fixed positive coefficient. Only one word with a source insertion
+survives at the earliest electric order, giving
+\[
+ \Delta\langle F\rangle
+ =u\frac{\tau^{d+1}}{(d+1)!}(C_d+o_\varepsilon(1))
+       +O(\tau^{d+2})+O(\varepsilon^2).
+\]
+The same leading result holds in a common preparation
+$U_{\beta\tau}\Psi_\varepsilon$ for bounded $\beta$. This freedom
+can match the final mean energy of the original specimen. Indeed
+with $\mathcal L_\varepsilon=(i/\varepsilon)[\mathcal H_\varepsilon,\cdot]$
+and $\mathcal S_\varepsilon=(i/\varepsilon)[G,\cdot]$, expansion in
+the unpulsed packet gives
+\[
+ \frac{\Delta\langle\mathcal H_\varepsilon\rangle}{u\tau^2}
+ =\beta\langle\mathcal S_\varepsilon^2\mathcal H_\varepsilon\rangle
+ +\tfrac12\langle(\mathcal L_\varepsilon+u\mathcal S_\varepsilon)
+              \mathcal S_\varepsilon\mathcal H_\varepsilon\rangle
+ +O_\beta(\tau).
+\]
+The linear-in-time term of the unpulsed comparison vanishes by
+$\Theta$. The slope tends to
+$\|[K,Z]\|^2>0$ by rotating $W_0$ against $A_{e_3}=Z$.
+The intercept stays bounded, so continuity between two fixed opposite
+values of $\beta$ supplies equality. This finite-duration experiment
+does not assert equality of all energy distributions.
+
+In either trial compress $F$ by the local spectral projector $P_B$
+onto receiver Casimir sum at most $B$ in scaled units. The derivative
+bounds give $\|P_BFP_B\|\le C(1+B)$ and an expectation error
+$O(1/B)$ by Cauchy--Schwarz on the discarded tail. For $B$ large
+enough the binary effect
+$\tfrac12(I+P_BFP_B/[C(1+B)])$ retains a contrast bounded below by
+some $c_d>0$ at
+\[
+ t_M=\frac{V\tau_d}{g^2M}\longrightarrow0 .
+\]
+Only the readout has been compressed. The required initial loading
+is of order $M^2$ on a fixed specimen, the readout resolves scaled
+flux, and neither $c_d$ nor $\tau_d$ is uniform in distance.
+
+This excludes a state-independent strict metric domain for the
+unrestricted compact law on frozen geometry with these local
+controls. The speedup comes from rotation in a shared comparison.
+It does not require a distant contraction, a gauge inverse, a
+bounded point field or the sine clock. The experiment gives no
+distance-uniform violation at bounded energy density and supplies
+no solution of the gravitational constraints under this increasing
+load. Applying it to a material clock with a finite control budget
+or to a responding metric would require those dynamics. In
+particular this compact extension is an additional physical choice.
+Neither the finite-contact X5 experiment nor the continuous X6
+first-arrival law entails its unrestricted high-flux behaviour.
+
+\clearpage
+\section{Distinguishing two laws with the same static calibration}
+\label{causal:choice}
+
+A common tangent cone is a weak discriminator. The two work laws
+in Appendices~\ref{causal:x5} and~\ref{causal:x6} can agree
+on the measured acoustic speed, the relaxed elastic work and
+the gap of the relative coordinate at zero momentum. They give
+different answers to a question about a single shared face.
+When the common motion is removed, can the relative displacement
+itself carry energy across the cell?
+
+\subsection*{A two-frequency measurement}
+
+Here is a further consequence of the two displayed quadratic
+laws. Work on a stationary ordered specimen in proper time.
+Choose one moving common polarization and its driven relative
+polarization. Fix the positive gap $\Omega$ independently at zero
+momentum. At a nonzero wave covector $k$, measure the two positive
+frequencies $\omega_1,\omega_2$ in a traction experiment. The
+source and receiver must see both poles. A bare strain probe in
+X6 would fail this requirement. Form
+\begin{equation}\label{causal:poles}
+ {\cal D}(k)=
+ \frac{\Omega^2(\omega_1^2+\omega_2^2-\Omega^2)}
+      {\omega_1^2\omega_2^2}.
+\end{equation}
+This dimensionless ratio does not require assigning identities
+to the two peaks through an avoided crossing.
+
+For X5 put $\Omega=\omega_u$. The trace and determinant of
+(\ref{causal:x5:lines}) give, in physical units,
+\[
+ \omega_1^2+\omega_2^2=\Omega^2+(1+r)L(k),\qquad
+ \omega_1^2\omega_2^2=\Omega^2 L(k),\qquad
+             {\cal D}_5(k)=1+r .
+\]
+Even the lattice form of $L(k)$ cancels. This prediction uses
+a common relative oscillator gap and mixing strength on the
+driven faces, with no independent propagation term for that
+oscillator. For X6 set $s_k=q^{ij}k_i k_j$ in units of the
+calibrated common speed. The physical frequencies squared are
+$s_k$ and $\Omega^2+s_k$. Hence
+\[
+ {\cal D}_6(k)=\frac{2}{1+s_k/\Omega^2},\qquad
+ \frac{1}{{\cal D}_6(k')}-\frac{1}{{\cal D}_6(k)}
+                   =\frac{s_{k'}-s_k}{2\Omega^2}.
+\]
+Take two momenta of different proper length and keep the face
+calibration fixed. In X5 the last difference vanishes. In X6
+it measures a projection of the inverse metric. Its value is
+predicted by the area readings of Appendix~\ref{new:area}.
+Even $r=1$, where the small-momentum intercepts agree, leaves
+this difference. Equivalently a volume-preserving shear at fixed
+material $k$ changes the X6 inverse ratio by
+$k_i k_j\,\delta q^{ij}/(2\Omega^2)$ to first order, provided the
+gap stays fixed. This compares equilibrated specimens. It does
+not require a wave to travel through a changing metric.
+
+The test concerns isolated linear modes in the stated models.
+Extension to dressed peaks is a conjecture. Width, additional
+relative branches and frequency-dependent apparatus response
+must be separated before the peak locations can be identified
+with normal frequencies. Neither law fits an arbitrary pair of
+functions once the calibrations have been made.
+
+\subsection*{What may follow the area under load?}
+
+There is a cost to extending the calibration to arbitrary motion.
+For example let the wave work in the rest frame contain
+$-W_0 b\,\partial_\mu u\partial^\mu u/2$ in signature $(-+++)$,
+with $b$ an instantaneous transverse material density determined
+by the rod gradients. Denote the transported direction by $v$.
+An incremental rod deformation $\xi$ at covector $k$ changes the
+density by $\delta b=b\,k_\perp\cdot\xi_\perp$, with perpendicular
+components relative to $v$. At a metric-null $k$ the wave entry
+of the principal quadratic form vanishes, whereas the mixed
+contribution is
+\[
+  2W_0b(k_\perp\cdot\xi_\perp)
+             (k^\mu\partial_\mu u)\,\delta u .
+\]
+For nonzero background gradient one can make this entry nonzero.
+The corresponding two-dimensional minor then has negative
+determinant at the metric cone. With a positive time kinetic
+matrix the symbol becomes negative definite at large temporal
+frequency, so at least one characteristic lies outside the cone.
+A wave that is luminal on every frozen specimen need not remain
+luminal when coupled to such rods.
+
+An alternative is a carried scalar $\chi$ with finite inertia
+$I$ and work coefficient $W_0 e^\chi$. With $n$ the proper
+density of material lines and $D$ their proper derivative, a
+local candidate for the relaxation dynamics is
+\[
+ D\chi=p/I,\qquad
+ nDp=-\kappa n\tanh(\chi-\log b)
+     -\tfrac12 W_0 e^\chi\,\partial_\mu u\partial^\mu u .
+\]
+It uses the positive potential $\kappa n\log\cosh(\chi-\log b)$.
+In an unloaded static specimen it gives the same calibration.
+The wave coefficient is now an independent local variable.
+The preceding mixed principal term disappears. Hyperbolicity
+and the cone for the material modes remain additional conditions.
+In particular this proposal does not authorize an instantaneous
+readjustment of $r$, $\Omega$ or the rod inertia in the
+two-frequency test.
+
+\subsection*{The high-flux experiment has a different control parameter}
+
+The compact comparison of Appendix~\ref{causal:flux} loads
+a fixed specimen. A useful way to present its cost is to multiply
+the initial energy by the square of the reception time. For the
+prepared family with
+$\langle\mathcal H_\varepsilon\rangle\to K_0>0$ in
+(\ref{causal:flux:scale}), at fixed odd layer separation $d$,
+\[
+  E_M t_M^2
+   =\frac{V\tau_d^2}{g^2}\,
+       \langle\mathcal H_\varepsilon\rangle
+       \longrightarrow \frac{V\tau_d^2 K_0}{g^2}.
+\]
+Here $E_M$ is the initial specimen energy in the specified
+Hamiltonian, not the difference of the two control works.
+Equality of the setting energies cannot pay this common load.
+This relation describes one family. It is not a universal
+speed limit or an optimization over gauge states.
+
+A gravitational extrapolation would require measuring the
+lapse, actual separations and active stress anew as the flux
+increases. In a stationary comparison with a nearly uniform
+redshift $N_M$ over the test, the exterior duration is
+$t_M/N_M$. If the independently measured reference light time
+at infinity is $\mathcal T_M$, the ratio is
+$V\tau_d/(g^2 M N_M\mathcal T_M)$. A common redshift of the
+signal and light over the same path cancels from this ratio.
+Simply appealing to time dilation therefore cannot resolve
+the fixed-geometry objection. The accessible state space,
+the contact itself or the propagation geometry would have to
+change. We have no self-gravitating solution for this sequence.
+
+The distinction also bears on a recovery experiment. One cannot
+assign the compact system's high-flux speed to the low-energy
+contact, use the passive array bound for powered relays, or use
+the X6 continuum front to remove a finite-spacing precursor.
+The three calculations price different physical preparations.
+
 \clearpage
 \markboth{References}{}
 \phantomsection\addcontentsline{toc}{section}{References}
@@ -25771,7 +28278,7 @@ SAQG companion paper, 15 December 2026.
 SAQG companion paper, 15 December 2026.
 \bibitem{newreturn} York Quantum Geometry Project,
 \emph{Black-hole information in shared-area quantum gravity},
-third edition, 15 December 2026.
+fourth edition, 15 December 2026.
 
 \end{thebibliography}
 \end{document}

@@ -2,7 +2,7 @@
 
 # Verify and rebuild
 
-Each of the five paper directories contains a PDF, a standalone LaTeX source with its bibliography, and a guide. The LaTeX sources compile independently of one another. The accompanying Lean development has a separate proof environment.
+Each of the five paper directories contains a PDF, a standalone LaTeX source with its bibliography, and a guide. The LaTeX sources compile independently of one another. The fourth edition revises the overview, theory and black-hole paper. The clock and scattering companions and the Lean development are carried over unchanged. The Lean development has a separate proof environment.
 
 ## Check the distributed files
 
@@ -16,7 +16,7 @@ The script checks the ten manuscript files, Lean source and formal guide against
 
 ## Rebuild one paper
 
-Use a full TeX Live installation with pdfLaTeX, Latin Modern, AMS, mathtools, mathrsfs, bm, geometry, microtype, booktabs, xcolor, fancyhdr, hyperref and bookmark. Choose one command below, or pass `--build all` for the entire edition.
+Use a full TeX Live installation with pdfLaTeX, Latin Modern, AMS, mathtools, etoolbox, mathrsfs, bm, geometry, microtype, booktabs, xcolor, fancyhdr, hyperref and bookmark. Choose one command below, or pass `--build all` for the entire edition.
 
 ```sh
 python tools/papers.py --build overview

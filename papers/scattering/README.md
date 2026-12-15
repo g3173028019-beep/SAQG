@@ -2,7 +2,7 @@
 
 # When a finite quantum system returns all its information to radiation
 
-York Quantum Geometry Project · 15 December 2026 · Third edition · 13 pages
+York Quantum Geometry Project · 15 December 2026 · Third-edition text, unchanged in the fourth edition · 13 pages
 
 [Read PDF](manuscript.pdf) · [Standalone LaTeX](main.tex)
 

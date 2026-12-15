@@ -10,13 +10,19 @@ The papers are theoretical working drafts. Their derivations, physical assumptio
 
 ## Edition history
 
+### [Fourth edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.15.4) · 15 December 2026
+
+The revised [overview](../papers/overview/), [technical paper](../papers/theory/) and [black-hole study](../papers/return/) ask when a local setting can first affect a receiver. The original clock effect and quantum support obstruction remain comparisons. The finite-contact and continuous-transit proposals change different physical assumptions. A calculation of the apparatus stress tests a separate probe sent after reception.
+
+The [clock](../papers/clock/) and [scattering](../papers/scattering/) companions retain their third-edition texts. The five papers total 626 pages. The [Lean material](../formal/README.md) is unchanged and supplies no new formal verification of the causality calculations.
+
+[SHA256SUMS](../SHA256SUMS) identifies the files in the current checkout. For older versions use the files at the corresponding release.
+
 ### [Third edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.15.3) · 15 December 2026
 
 The three main manuscripts are revised together with two new companions on a material clock and on quantum scattering. The five papers total 584 pages. The technical treatment separates different clock laws, fixed-width quantum constructions and limits of spatial resolution. The information studies distinguish storage on a cut, transmission through an open region and recovery from complete outgoing fields.
 
 The finite source in the scattering paper and the register with unbounded occupation in the clock paper require different estimates. The latter also has an explicit receiver calculation at chosen accuracy. Neither result alone establishes how arbitrary collapsing matter forms that register or which gravitational records a physical observer can access.
-
-[SHA256SUMS](../SHA256SUMS) identifies the files in the current checkout. For older versions use the files at the corresponding release.
 
 ### [Second edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.15.2) · 15 December 2026
 

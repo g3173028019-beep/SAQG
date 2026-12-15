@@ -18,9 +18,22 @@ In the separate mass and tensor calibration, follow the order of the spatial, ho
 
 For the collision comparison, verify the equality of the initial ordinary stresses and the gravitational data before the pulses meet. Compare the distant clock at the same material event. Check the first surviving contribution from the transverse stress of finite beams. Replacing the finite beams by ideal plane waves can remove it.
 
-For the operator argument, inspect the lower bound on the generator, regularity of its forms, the use of bounded point readings integrated against an ordinary spatial measure, and the deterministic propagation bound in material coordinates. A local quantum field defined only after smearing need not have the assumed point operators. Neither calculation alone constructs a controllable laboratory signalling protocol.
+For the operator argument, inspect the lower bound on the generator, regularity of its forms, the use of bounded point readings integrated against an ordinary spatial measure, and the deterministic propagation bound in material coordinates. A local quantum field defined only after smearing need not have the assumed point operators. To pass from a response to a signalling test, specify the extra controls. For the classical sine clock, repeat the comparison with the proposed local transmitter switched after a common preparation. For the quantum argument, ask whether the bounded point readings can actually serve as local operations and whether a finite-energy state gives a nonzero rate for their average.
 
 Two additional comparisons are useful. In Appendix N of Paper 02 keep the directional powers of the gravitational waves fixed, change their relative phase, and compare the curvature averaged in proper time with the average per clock tick. In Appendix P use the same three physical meter operations for all five cosine averages. The independent Gaussian error model bounds their combination. The proposed violation exceeds $1/800$ in the short-interval limit for a fixed normal input. A disturbance correlated with the middle error lies outside that model.
+
+### Compare the proposed propagation laws
+
+[01 · Overview](../papers/overview/manuscript.pdf) · [02 · Technical paper](../papers/theory/manuscript.pdf) · [03 · Black-hole information](../papers/return/manuscript.pdf)
+
+1. **Set the geometric reference first.** Infer the metric from the stated area and clock data before measuring travel times. Check where the same shared-face work and recoil determine the long-wave response of the different probes. Independent adjustments of their speeds would remove this test.
+2. **X5, discrete contacts.** Keep the relative deformation dynamical. At nonzero spacing follow the first nonvanishing term joining the two devices. Then hold the macroscopic advance fixed while reducing the spacing in the specified passive scaling. Check the device restrictions behind exponential suppression. For the powered relay comparison identify the supplied work, the size of the apparatus and the state preparation. A change in the active response need not change any free wave speed.
+3. **X6, continuous transit within a cell.** Keep the measured static work. Identify the extra local degrees of freedom and the mechanical recoil condition needed to select the kinetic terms. Compare the first arrival of the massless and massive modes with the interior signal of the massive mode. A strict front here requires the new propagation law.
+4. **Compact gauge field.** Compare the weakly coupled, nearly flat preparation after imposing Gauss law with the unrestricted electric loading test at fixed coupling. The counterexample uses fixed marked geometry. Whether the geometry can stay fixed under those loads is a separate physical question.
+5. **What does absorption change?** Use the same two finite beams for the ordinary clock and the quantum receiver. For a receiver initially in the lower state, separate the stress of the incident field from the first receiver-dependent mean stress. Include interaction energy, reradiation and recoil of the material reference. The optical observable is the flight time of a later weak probe. This comparison uses a mean source and does not assign a geometry to an individual click.
+6. **When has a record arrived?** For the charged aperture, distinguish a change in a local observable of the outgoing fields from a decoder that recovers a state entangled with a reference. Count the accessible modes and the time available to collect them.
+
+Before fitting either propagation law, measure the zero-momentum gap and two nonzero-wavelength pairs of resonances. Appendix AB eliminates the lattice dispersion in X5. X6 instead predicts how the inverse frequency ratio varies with the spatial metric. A probe coupling to only one of the two modes cannot implement this test.
 
 ## 3 · Does an outgoing record approach its timing bound with exact recoil?
 
@@ -53,6 +66,6 @@ The area register in Paper 04 has unbounded occupation. Verify the added materia
 
 ## 6 · What was checked formally?
 
-The [Lean guide](../formal/README.md) identifies the formal statements, their hypotheses and the checking environment. Compare each statement with its proposed physical use. The analytical proofs of scattering and the claims about collapse require their own review.
+The [Lean guide](../formal/README.md) identifies the formal statements, their hypotheses and the checking environment. Compare each statement with its proposed physical use. The analytical proofs of scattering, the causality comparisons in this edition and the claims about collapse require their own review.
 
 Please [report a correction](https://github.com/g3173028019-beep/SAQG/issues/new) with the edition, paper title, equation or passage, and the specific assumption or step in question. [Build instructions](BUILD.md) and [provenance](PROVENANCE.md) are available separately.

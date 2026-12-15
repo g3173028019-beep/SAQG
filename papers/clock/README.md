@@ -2,7 +2,7 @@
 
 # A common clock for shared area and quantum radiation
 
-York Quantum Geometry Project · 15 December 2026 · Third edition · 59 pages
+York Quantum Geometry Project · 15 December 2026 · Third-edition text, unchanged in the fourth edition · 59 pages
 
 [Read PDF](manuscript.pdf) · [Standalone LaTeX](main.tex)
 
