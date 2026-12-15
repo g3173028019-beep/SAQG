@@ -21,6 +21,8 @@
 | **02** | [**Quantum geometry on shared area**](papers/theory/) <br> The full technical manuscript, including assumptions, alternative dynamics and twelve appendices. | [211 pages](papers/theory/manuscript.pdf) | [TeX](papers/theory/main.tex) |
 | **03** | [**Shared area and the return of a quantum record**](papers/return/) <br> A black-hole information study on recoil, trapped regions and conditional recovery at the original exterior. | [48 pages](papers/return/manuscript.pdf) | [TeX](papers/return/main.tex) |
 
+**Edition scope** · Papers 01 and 02 cover the 14 December 2026, 09:15 Beijing research snapshot. Paper 03 is the 14-section working draft of 15 December, 11:47 Beijing. It draws on selected later results. The 14 December evening and 15 December morning research updates have not yet been integrated into Papers 01 and 02.
+
 ### Three ways into the work
 
 **For gravitational physics** · Start on page 2 of [01](papers/overview/manuscript.pdf). Under matched detection conditions, the same line response enters a clock excitation and a graviton emission probability. Their ratio eliminates the unknown lifetime. Pages 17–18 give the derivation.
