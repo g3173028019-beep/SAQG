@@ -1,5 +1,7 @@
 # Lean checks for shared-area gravity
 
+**Scope.** This formal companion belongs to the [earlier editions](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.15.4). The fifth edition adds no Lean proofs. Its area sum rule, curvature matching and metric dynamics are analytical arguments for review.
+
 [SAQGChecks.lean](SAQGChecks.lean) contains 16 theorems in the `SAQGChecks` namespace. The file imports only mathlib. It checks individual implications in the papers, with every input to those implications stated in Lean.
 
 ## Running the checks

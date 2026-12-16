@@ -3,42 +3,38 @@
 </p>
 
 <p align="center">
-  <a href="papers/overview/manuscript.pdf"><strong>Read the overview</strong></a>　·　
+  <a href="papers/overview/manuscript.pdf"><strong>Read the framework paper</strong></a>　·　
   <a href="docs/REVIEW.md">Check a calculation</a>　·　
   <a href="README.zh-CN.md">中文导读</a>　·　
-  <a href="https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.15.4">Download this edition</a>
+  <a href="https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.16.5">Download this edition</a>
 </p>
 
 # Shared-Area Quantum Gravity
 
-**Where does a quantum record go when the body that holds it radiates?** In the shared-area model, a change in the connections between oriented ends can store energy. The arrangement of the ends can also store a message. The papers ask how that arrangement affects the stress, what an exterior clock can measure and which outgoing waves an observer must collect to recover the message.
+**Fifth edition · 16 December 2026 · Three working papers · 128 pages**
 
-**15 December 2026 · Fourth edition**　Three revised papers and two unchanged companions, 626 pages in all. Each has a complete LaTeX source and a reading guide.
+Can the quantum states that carry stress also determine how spacetime responds to it? Shared-Area Quantum Gravity (SAQG) studies a network of oriented ribbons that exchange energy through finite regions. At a meeting, the relative shape of the ends supplies a momentum conjugate to their common position. A local quantum model also lets the area of the meeting fluctuate.
+
+[Start on page 2](papers/overview/manuscript.pdf#page=2) with equation (1.2). It compares the curvature response of a quantum vacuum with the focusing of light by a source whose stress is measured independently. If the proposed returns account for the full Einstein term, the two determinations of its coefficient must agree.
 
 | | Manuscript | PDF | Source |
-| :-- | :-- | --: | :-- |
-| **01** | [**Scattering, recoil and quantum records in shared-area gravity**](papers/overview/) <br> Collision, recoil and the first signal at a receiver. | [47 pages](papers/overview/manuscript.pdf) | [TeX](papers/overview/main.tex) |
-| **02** | [**Quantum geometry on shared area**](papers/theory/) <br> Constraint dynamics, physical clocks and a comparison of two propagation laws with the metric inferred from area. | [373 pages](papers/theory/manuscript.pdf) | [TeX](papers/theory/main.tex) |
-| **03** | [**Black-hole information in shared-area quantum gravity**](papers/return/) <br> An infalling message, the cost of reopening a route and the difference between first arrival and recovery. | [134 pages](papers/return/manuscript.pdf) | [TeX](papers/return/main.tex) |
-| **04** | [**A common clock for shared area and quantum radiation**](papers/clock/) <br> An unbounded area register, two radiating fields and a finite receiver. | [59 pages](papers/clock/manuscript.pdf) | [TeX](papers/clock/main.tex) |
-| **05** | [**When a finite quantum system returns all its information to radiation**](papers/scattering/) <br> A proposed scattering theorem for a finite source and massless fields. | [13 pages](papers/scattering/manuscript.pdf) | [TeX](papers/scattering/main.tex) |
+|---|---|---|---|
+| **01** | [**Shared-Area Quantum Gravity**](papers/overview/) <br> Quantum geometry at a junction and conditions for an Einstein limit | [15 pages](papers/overview/manuscript.pdf) | [TeX](papers/overview/main.tex) |
+| **02** | [**Ribbons, junctions and the gravitational field**](papers/theory/) <br> Variation of the action, quantum dynamics, propagation and the curvature coefficient | [79 pages](papers/theory/manuscript.pdf) | [TeX](papers/theory/main.tex) |
+| **03** | [**What radiation can carry away**](papers/return/) <br> The energy cost of emission and the conditions for recovering a quantum state | [34 pages](papers/return/manuscript.pdf) | [TeX](papers/return/main.tex) |
 
-## Three questions to take into the papers
+## Three measurements
 
-**How soon can a receiver tell which switch was thrown?** [Paper 01](papers/overview/) compares a material clock and a quantum receiver exposed to the same pair of finite beams. [Paper 02](papers/theory/) distinguishes an early clock response in the original sine-clock dynamics from a quantum obstruction involving bounded point readings. A later probe measures the gravitational effect of the receiving apparatus.
+**Area.** The contact has a dynamical size. In the radial model the energy-weighted response of its area is fixed by the radial inertia and mean area. The identity in section 3 of Paper 01 states the domain assumptions.
 
-In the finite contact model **X5**, passive propagation suppresses the early signal exponentially at fixed macroscopic advance under the stated restrictions on devices. Dense powered relays can exploit the remaining tails. **X6** instead allows continuous propagation inside each cell. Its massless and gapped modes share a strict front in the specified local model. A separate high-flux test of compact gauge dynamics on fixed geometry rules out a speed bound uniform over unrestricted electric loading there.
+**Gravity.** A neutral quantum excursion can give a signed contribution to the curvature term. Section 4 identifies the weights of six orientations required for a scalar response. Section 5 asks when the same normal evolution produces the Einstein kinetic term. The microscopic vacuum weights and the general quantum implementation of changes of slice remain open.
 
-**How much of the radiation must be collected?** [Paper 03](papers/return/) tracks the message and its reference through different physical outlets. [Paper 04](papers/clock/) gives a collection interval of order $M^3$ in fixed microscopic units for a specified initial code, accessible field quadratures and sufficiently weak coupling chosen for the desired accuracy.
+**Radiation.** An observer can measure a waveform that distinguishes two source histories while the source retains their relative phase. Paper 03 follows both the energy and the information available to the receiver.
 
-**When does an inverse exist at all?** [Paper 05](papers/scattering/) separates completeness of scattering from absence of excited bound states and uniqueness of the final vacuum. Paper 04 supplies additional arguments for a register with no fixed upper bound on occupation.
+These AI-assisted theoretical drafts are open for technical review. The local quantization retains the physical contact width. General quantum metric evolution, unrestricted ultraviolet completeness and full black-hole evaporation remain research questions.
 
-### A prediction to check
+[Review guide](docs/REVIEW.md) · [Build and integrity checks](docs/BUILD.md) · [Earlier Lean results](formal/README.md) · [Edition history](docs/PROVENANCE.md)
 
-Prepare two strings of area pairs with the same mean energy and the same state on every individual pair. Change only the way triples of sites form singlets. In the specified large-count and weak-contact limit of [Paper 04](papers/clock/), the ratio of the two preparations’ spectral jumps is $11/6$ at the lowest threshold and $1/3$ at the central one. The relative binding of consecutive ends and the choice of accessible radiation modes enter the test.
+Two earlier companion papers on [clocks](papers/clock/) and [scattering](papers/scattering/) remain available with the [fourth edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.15.4). The fifth-edition download contains the three manuscripts listed above.
 
-These are AI-assisted working papers. The return experiment depends on the physical preparation and the available exterior channels. A derivation for generic collapse, complete black-hole evaporation and unrestricted ultraviolet completeness remain open.
-
-[Review guide](docs/REVIEW.md) · [Build and integrity checks](docs/BUILD.md) · [Lean statements and hypotheses](formal/README.md) · [Provenance and earlier editions](docs/PROVENANCE.md)
-
-For corrections, please [open an issue](https://github.com/g3173028019-beep/SAQG/issues/new) identifying the manuscript, the assumptions and the step in question.
+[Report a correction](https://github.com/g3173028019-beep/SAQG/issues/new) with the paper, equation and physical assumptions involved.

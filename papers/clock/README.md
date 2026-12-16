@@ -1,8 +1,8 @@
-[SAQG](../../README.md) · [Technical review guide](../../docs/REVIEW.md)
+[SAQG](../../README.md) · [Current review guide](../../docs/REVIEW.md)
 
 # A common clock for shared area and quantum radiation
 
-York Quantum Geometry Project · 15 December 2026 · Third-edition text, unchanged in the fourth edition · 59 pages
+York Quantum Geometry Project · 15 December 2026 · [Archived third-edition text](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.15.4), outside the fifth-edition collection · 59 pages
 
 [Read PDF](manuscript.pdf) · [Standalone LaTeX](main.tex)
 
@@ -21,6 +21,6 @@ A material frame carries the temporary gauge charge of a string of oriented ends
 
 The time estimate assumes access to both field quadratures and a specified initial preparation. It excludes the processing cost of an optimal decoder. Solving the inverse problem for the two fields leaves open whether an arbitrary four-dimensional collapse supplies the same aperture and all the necessary gravitational records.
 
-[Black-hole information](../return/) · [Technical theory](../theory/)
+[Information paper](../return/) · [Technical theory](../theory/)
 
 [Review status](../../docs/PROVENANCE.md) · [Build instructions](../../docs/BUILD.md)

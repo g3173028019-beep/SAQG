@@ -4,17 +4,21 @@
 
 The York Quantum Geometry Project uses **Shared-Area Quantum Gravity (SAQG)** as the working name for this line of research. The project byline identifies the research effort. It makes no claim of institutional affiliation or endorsement.
 
-Human direction set the scientific objectives and publication scope. AI systems performed substantial parts of the construction, derivations, internal cross-checks and writing. The manuscripts were prepared using OpenAI Codex. They credit earlier exchanges with Gemini Neon where relevant.
+Human direction set the scientific objectives and publication scope. AI systems performed substantial parts of the construction, derivations, internal cross-checks and writing. The manuscripts were prepared using OpenAI Codex. Earlier editions also acknowledge input from Gemini Neon.
 
-The papers are theoretical working drafts. Their derivations, physical assumptions, literature context and originality remain open to external assessment. The [build checks](BUILD.md) identify the distributed texts. The [Lean development](../formal/README.md) checks the stated formal propositions in its own environment. The wider physical identifications require independent scrutiny.
+The papers are theoretical working drafts. Their derivations, physical assumptions, literature context and originality remain open to external assessment. The [build checks](BUILD.md) identify the distributed texts. The [Lean development](../formal/README.md) applies to selected statements from the earlier editions. The wider physical identifications require independent scrutiny.
 
 ## Edition history
 
+### [Fifth edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.16.5) · 16 December 2026
+
+The framework paper introduces a gravitational matching condition, a local area operator and its energy-weighted response. The technical paper develops the common action, transport, recoil and the conditions for an Einstein limit. The information paper asks how the accessibility of radiation constrains recovery. Together they comprise 128 pages. Read them at the three main [paper links](../README.md). The two older companions and the Lean file remain historical material in this checkout. The fourth-edition tag preserves the longer derivations and publication history.
+
 ### [Fourth edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.15.4) · 15 December 2026
 
-The revised [overview](../papers/overview/), [technical paper](../papers/theory/) and [black-hole study](../papers/return/) ask when a local setting can first affect a receiver. The original clock effect and quantum support obstruction remain comparisons. The finite-contact and continuous-transit proposals change different physical assumptions. A calculation of the apparatus stress tests a separate probe sent after reception.
+The revised [overview](https://github.com/g3173028019-beep/SAQG/tree/v2026.12.15.4/papers/overview/), [technical paper](https://github.com/g3173028019-beep/SAQG/tree/v2026.12.15.4/papers/theory/) and [black-hole study](https://github.com/g3173028019-beep/SAQG/tree/v2026.12.15.4/papers/return/) ask when a local setting can first affect a receiver. The original clock effect and quantum support obstruction remain comparisons. The finite-contact and continuous-transit proposals change different physical assumptions. A calculation of the apparatus stress tests a separate probe sent after reception.
 
-The [clock](../papers/clock/) and [scattering](../papers/scattering/) companions retain their third-edition texts. The five papers total 626 pages. The [Lean material](../formal/README.md) is unchanged and supplies no new formal verification of the causality calculations.
+The [clock](https://github.com/g3173028019-beep/SAQG/tree/v2026.12.15.4/papers/clock/) and [scattering](https://github.com/g3173028019-beep/SAQG/tree/v2026.12.15.4/papers/scattering/) companions retain their third-edition texts. The five papers total 626 pages. The [Lean material](../formal/README.md) is unchanged and supplies no new formal verification of the causality calculations.
 
 [SHA256SUMS](../SHA256SUMS) identifies the files in the current checkout. For older versions use the files at the corresponding release.
 

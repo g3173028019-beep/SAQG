@@ -2,7 +2,9 @@
 
 # Verify and rebuild
 
-Each of the five paper directories contains a PDF, a standalone LaTeX source with its bibliography, and a guide. The LaTeX sources compile independently of one another. The fourth edition revises the overview, theory and black-hole paper. The clock and scattering companions and the Lean development are carried over unchanged. The Lean development has a separate proof environment.
+The fifth edition is the overview, technical manuscript and information study, in the stable directories `overview`, `theory` and `return`. The earlier clock and scattering papers remain at their original paths for archival use. All five folders are covered by the repository checksum tool.
+
+The 128 pages of the three new papers were rebuilt from standalone sources. The original PDF checks resolved 255 internal destinations and found no blank pages. External references have not been checked exhaustively. The downloadable fifth-edition ZIP contains its own three-paper manifest, build record and verification notes. The repository commands below operate on the full checkout.
 
 ## Check the distributed files
 
@@ -16,7 +18,7 @@ The script checks the ten manuscript files, Lean source and formal guide against
 
 ## Rebuild one paper
 
-Use a full TeX Live installation with pdfLaTeX, Latin Modern, AMS, mathtools, etoolbox, mathrsfs, bm, geometry, microtype, booktabs, xcolor, fancyhdr, hyperref and bookmark. Choose one command below, or pass `--build all` for the entire edition.
+Use a full TeX Live installation with pdfLaTeX, Latin Modern, AMS, mathtools, etoolbox, mathrsfs, bm, geometry, microtype, booktabs, xcolor, fancyhdr, hyperref and bookmark. Choose one command below, or pass `--build all` for the full checkout, including the two archival papers.
 
 ```sh
 python tools/papers.py --build overview
