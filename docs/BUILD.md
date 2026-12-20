@@ -2,9 +2,9 @@
 
 # Verify and rebuild
 
-The fifth edition is the overview, technical manuscript and information study, in the stable directories `overview`, `theory` and `return`. The earlier clock and scattering papers remain at their original paths for archival use. All five folders are covered by the repository checksum tool.
+The sixth edition is the overview, technical manuscript and information study, in the stable directories `overview`, `theory` and `return`. The earlier clock and scattering papers remain at their original paths for archival use. All five folders are covered by the repository checksum tool.
 
-The 128 pages of the three new papers were rebuilt from standalone sources. The original PDF checks resolved 255 internal destinations and found no blank pages. External references have not been checked exhaustively. The downloadable fifth-edition ZIP contains its own three-paper manifest, build record and verification notes. The repository commands below operate on the full checkout.
+The two revised papers (16 and 124 pages) were rebuilt from standalone sources. Their page text, outlines and link targets agree with the local review copies apart from the cover designation. Paper 03 retains its original 34-page PDF and source from the fifth edition. The release ZIP includes all three pairs, a guide and checksums. External links have not been verified exhaustively.
 
 ## Check the distributed files
 
@@ -18,7 +18,7 @@ The script checks the ten manuscript files, Lean source and formal guide against
 
 ## Rebuild one paper
 
-Use a full TeX Live installation with pdfLaTeX, Latin Modern, AMS, mathtools, etoolbox, mathrsfs, bm, geometry, microtype, booktabs, xcolor, fancyhdr, hyperref and bookmark. Choose one command below, or pass `--build all` for the full checkout, including the two archival papers.
+Use a full TeX Live installation with pdfLaTeX, Latin Modern, AMS, mathtools, tabularx, etoolbox, mathrsfs, bm, geometry, microtype, booktabs, xcolor, fancyhdr, hyperref and bookmark. Choose one command below, or pass `--build all` for the full checkout, including the two archival papers.
 
 ```sh
 python tools/papers.py --build overview

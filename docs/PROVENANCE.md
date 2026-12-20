@@ -10,9 +10,13 @@ The papers are theoretical working drafts. Their derivations, physical assumptio
 
 ## Edition history
 
+### [Sixth edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.20.6) · 20 December 2026
+
+The revised framework and technical papers share the same quantum junction, moving support and normalization of the gravitational response. The technical paper follows a proposed nonlinear extension through its failure in graviton scattering. The accompanying information study is unchanged from the fifth edition. These three PDFs total 174 pages. Papers 01 and 02 carry the public working-paper designation. Their scientific text is unchanged from the final revised manuscripts of 20 December.
+
 ### [Fifth edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.16.5) · 16 December 2026
 
-The framework paper introduces a gravitational matching condition, a local area operator and its energy-weighted response. The technical paper develops the common action, transport, recoil and the conditions for an Einstein limit. The information paper asks how the accessibility of radiation constrains recovery. Together they comprise 128 pages. Read them at the three main [paper links](../README.md). The two older companions and the Lean file remain historical material in this checkout. The fourth-edition tag preserves the longer derivations and publication history.
+The framework paper introduces a gravitational matching condition, a local area operator and its energy-weighted response. The technical paper develops the common action, transport, recoil and the conditions for an Einstein limit. The information paper asks how the accessibility of radiation constrains recovery. Together they comprise 128 pages. Read them at the [fifth-edition paper links](https://github.com/g3173028019-beep/SAQG/tree/v2026.12.16.5/papers). The two older companions and the Lean file remain historical material in this checkout. The fourth-edition tag preserves the longer derivations and publication history.
 
 ### [Fourth edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.15.4) · 15 December 2026
 

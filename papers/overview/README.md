@@ -1,13 +1,13 @@
 [SAQG](../../README.md) · [Review guide](../../docs/REVIEW.md)
 
-# Shared-Area Quantum Gravity
+# Shared-area quantum gravity
 
-*Quantum geometry at a junction and conditions for an Einstein limit*
+*From the quantum dynamics of a junction to a four-dimensional gravitational field*
 
-Fifth edition · 16 December 2026 · 15 pages · [PDF](manuscript.pdf) · [Standalone LaTeX](main.tex)
+Sixth edition, revised · 20 December 2026 · 16 pages · [PDF](manuscript.pdf) · [Standalone LaTeX](main.tex)
 
 ## Reading guide
 
-Begin with the proposed equality in equation (1.2). A curvature-dependent virtual transition and the focusing of a light bundle give independent tests of the coefficient of the Einstein term. Section 3 identifies the quantum variables at a finite contact. Sections 4 and 5 explain what the vacuum and the normal-deformation algebra must supply. The final sections use the same proper parameters to predict a reflection resonance and an emission line, then examine what a distant receiver can recover.
+Section 1 gives finite-coupling evolution at a stationary junction. Sections 2–4 relate the work of an occupied guide to the normal charge and the four-dimensional field equation. Sections 5–8 compare shear absorption, pressure, pulse focusing and an independent clock. Sections 9–10 explain why the tested nonlinear extension fails and which predictions survive.
 
-[Build instructions](../../docs/BUILD.md) · [Provenance](../../docs/PROVENANCE.md)
+[Build instructions](../../docs/BUILD.md) · [Provenance](../../docs/PROVENANCE.md) · [Fifth edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.16.5)

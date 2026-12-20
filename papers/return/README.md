@@ -4,7 +4,7 @@
 
 *Energy, recoil and the recovery of quantum information from gravitating ribbons*
 
-Fifth edition · 16 December 2026 · 34 pages · [PDF](manuscript.pdf) · [Standalone LaTeX](main.tex)
+Fifth edition, carried forward unchanged in the sixth edition · 16 December 2026 · 34 pages · [PDF](manuscript.pdf) · [Standalone LaTeX](main.tex)
 
 ## Reading guide
 

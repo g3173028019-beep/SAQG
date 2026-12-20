@@ -6,35 +6,33 @@
   <a href="papers/overview/manuscript.pdf"><strong>Read the framework paper</strong></a>　·　
   <a href="docs/REVIEW.md">Check a calculation</a>　·　
   <a href="README.zh-CN.md">中文导读</a>　·　
-  <a href="https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.16.5">Download this edition</a>
+  <a href="https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.20.6">Download this edition</a>
 </p>
 
 # Shared-Area Quantum Gravity
 
-**Fifth edition · 16 December 2026 · Three working papers · 128 pages**
+**Sixth edition, revised · 20 December 2026 · Two revised papers and one companion · 174 pages**
 
-Can the quantum states that carry stress also determine how spacetime responds to it? Shared-Area Quantum Gravity (SAQG) studies a network of oriented ribbons that exchange energy through finite regions. At a meeting, the relative shape of the ends supplies a momentum conjugate to their common position. A local quantum model also lets the area of the meeting fluctuate.
-
-[Start on page 2](papers/overview/manuscript.pdf#page=2) with equation (1.2). It compares the curvature response of a quantum vacuum with the focusing of light by a source whose stress is measured independently. If the proposed returns account for the full Einstein term, the two determinations of its coefficient must agree.
+Can the quantum motion of two ends sharing an area determine the strength of gravity? At a junction the overlap generates a change of shape. An occupied ribbon carries energy between junctions. The proposed dynamics relates its tension to the response of a moving support and to the focusing of light.
 
 | | Manuscript | PDF | Source |
 |---|---|---|---|
-| **01** | [**Shared-Area Quantum Gravity**](papers/overview/) <br> Quantum geometry at a junction and conditions for an Einstein limit | [15 pages](papers/overview/manuscript.pdf) | [TeX](papers/overview/main.tex) |
-| **02** | [**Ribbons, junctions and the gravitational field**](papers/theory/) <br> Variation of the action, quantum dynamics, propagation and the curvature coefficient | [79 pages](papers/theory/manuscript.pdf) | [TeX](papers/theory/main.tex) |
-| **03** | [**What radiation can carry away**](papers/return/) <br> The energy cost of emission and the conditions for recovering a quantum state | [34 pages](papers/return/manuscript.pdf) | [TeX](papers/return/main.tex) |
+| **01** | [**Shared-area quantum gravity**](papers/overview/) <br> From the quantum dynamics of a junction to a four-dimensional gravitational field | [16 pages](papers/overview/manuscript.pdf) | [TeX](papers/overview/main.tex) |
+| **02** | [**The dynamics of shared area**](papers/theory/) <br> Quantum matter, four-dimensional gravity and the limits of the nonlinear response | [124 pages](papers/theory/manuscript.pdf) | [TeX](papers/theory/main.tex) |
+| **03** | [**What radiation can carry away**](papers/return/) <br> Information and recoil · unchanged fifth-edition companion | [34 pages](papers/return/manuscript.pdf) | [TeX](papers/return/main.tex) |
 
-## Three measurements
+## Follow one physical state
 
-**Area.** The contact has a dynamical size. In the radial model the energy-weighted response of its area is fixed by the radial inertia and mean area. The identity in section 3 of Paper 01 states the domain assumptions.
+[Start with the quantum evolution](papers/overview/manuscript.pdf#page=2). The paper gives finite-coupling evolution for the shape of two ends at a stationary contact. [The technical paper](papers/theory/manuscript.pdf#page=26) shows how comparing adjacent frames can turn a measured area charge into a four-dimensional curvature term. This requires compatible lengths, a common frame and sufficient independent metric variations.
 
-**Gravity.** A neutral quantum excursion can give a signed contribution to the curvature term. Section 4 identifies the weights of six orientations required for a scalar response. Section 5 asks when the same normal evolution produces the Einstein kinetic term. The microscopic vacuum weights and the general quantum implementation of changes of slice remain open.
+[Compare the predictions](papers/overview/manuscript.pdf#page=10). Three forces can agree on the static gravitational strength and deposit different energies at the first pair threshold. The proposed reciprocal coupling predicts an intermediate response. On a finite ring, [pressure and wave propagation](papers/theory/manuscript.pdf#page=84) provide further tests of the same calibration.
 
-**Radiation.** An observer can measure a waveform that distinguishes two source histories while the source retains their relative phase. Paper 03 follows both the energy and the information available to the receiver.
+[Read the nonlinear test](papers/theory/manuscript.pdf#page=113). In the tested nonlinear extension, suppressing real production leaves a growing elastic graviton amplitude. The supported linear response survives. The finite-energy angular-momentum bound depends on dispersion and infrared assumptions. A complete nonlinear ultraviolet theory remains open.
 
-These AI-assisted theoretical drafts are open for technical review. The local quantization retains the physical contact width. General quantum metric evolution, unrestricted ultraviolet completeness and full black-hole evaporation remain research questions.
+These AI-assisted working papers are open for independent review. [Paper 03](papers/return/) studies recovery when radiation reaches a receiver. General evaporation remains open.
 
 [Review guide](docs/REVIEW.md) · [Build and integrity checks](docs/BUILD.md) · [Earlier Lean results](formal/README.md) · [Edition history](docs/PROVENANCE.md)
 
-Two earlier companion papers on [clocks](papers/clock/) and [scattering](papers/scattering/) remain available with the [fourth edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.15.4). The fifth-edition download contains the three manuscripts listed above.
+The [fifth edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.16.5) preserves the previous framework and technical papers. The [clock](papers/clock/) and [scattering](papers/scattering/) studies remain available as historical companions.
 
 [Report a correction](https://github.com/g3173028019-beep/SAQG/issues/new) with the paper, equation and physical assumptions involved.
