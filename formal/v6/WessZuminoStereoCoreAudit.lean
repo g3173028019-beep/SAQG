@@ -1,0 +1,69 @@
+import Foundation.WessZuminoSU3PoleSection
+import Foundation.WessZuminoSU3Stereographic
+import Foundation.WessZuminoSU3HemisphereSections
+import Foundation.WessZuminoLeftTranslate
+import Foundation.WessZuminoSU3Avoidance
+import Foundation.WessZuminoSU3PoleDeformation
+#print axioms SAQG.Foundation.WessZumino.su3PoleDenom_ne
+#print axioms SAQG.Foundation.WessZumino.su3PoleOpen_iff_not_north
+#print axioms SAQG.Foundation.WessZumino.su3PoleRank_star
+#print axioms SAQG.Foundation.WessZumino.su3PoleNorm_identity
+#print axioms SAQG.Foundation.WessZumino.su3PoleRank_square
+#print axioms SAQG.Foundation.WessZumino.su3PoleRaw_unitary
+#print axioms SAQG.Foundation.WessZumino.su3PoleRaw_lastColumn
+#print axioms SAQG.Foundation.WessZumino.su3DetCorrection_det
+#print axioms SAQG.Foundation.WessZumino.su3DetCorrection_lastColumn
+#print axioms SAQG.Foundation.WessZumino.su3DetCorrection_unitary
+#print axioms SAQG.Foundation.WessZumino.su3PoleSection_specialUnitary
+#print axioms SAQG.Foundation.WessZumino.su3PoleSection_lastColumn
+#print axioms SAQG.Foundation.WessZumino.su3Assemble5_horizontal
+#print axioms SAQG.Foundation.WessZumino.su3Assemble5_latitude
+#print axioms SAQG.Foundation.WessZumino.su3Assemble5_recover
+#print axioms SAQG.Foundation.WessZumino.su3Sphere_pythagorean
+#print axioms SAQG.Foundation.WessZumino.su3Pythagorean5_nonneg
+#print axioms SAQG.Foundation.WessZumino.su3Pythagorean5_smul
+#print axioms SAQG.Foundation.WessZumino.su3Latitude_lt_one
+#print axioms SAQG.Foundation.WessZumino.su3StereoInv_unit
+#print axioms SAQG.Foundation.WessZumino.su3StereoInv_latitude_lt
+#print axioms SAQG.Foundation.WessZumino.su3StereoInv_mem_pole
+#print axioms SAQG.Foundation.WessZumino.su3Stereo_inv
+#print axioms SAQG.Foundation.WessZumino.su3StereoInv_stereo
+#print axioms SAQG.Foundation.WessZumino.su3StereoInv_zero
+#print axioms SAQG.Foundation.WessZumino.su3PoleOpen_open
+#print axioms SAQG.Foundation.WessZumino.su3PoleRaw_contDiffOn
+#print axioms SAQG.Foundation.WessZumino.su3Det3_contDiff
+#print axioms SAQG.Foundation.WessZumino.su3DetCorrection_contDiff
+#print axioms SAQG.Foundation.WessZumino.su3PoleSection_contDiffOn
+#print axioms SAQG.Foundation.WessZumino.su3PoleFlip_unit
+#print axioms SAQG.Foundation.WessZumino.su3PoleFlip_involution
+#print axioms SAQG.Foundation.WessZumino.su3PoleFlipM_mulVec
+#print axioms SAQG.Foundation.WessZumino.su3PoleFlipM_specialUnitary
+#print axioms SAQG.Foundation.WessZumino.su3HemisphereSouth_mem_Pole
+#print axioms SAQG.Foundation.WessZumino.su3HemisphereNorth_flip_mem_Pole
+#print axioms SAQG.Foundation.WessZumino.su3SouthHemisphereSection_spec
+#print axioms SAQG.Foundation.WessZumino.su3NorthHemisphereSection_spec
+#print axioms SAQG.Foundation.WessZumino.su3Hemisphere_cover
+#print axioms SAQG.Foundation.WessZumino.su3Hemisphere_open
+#print axioms SAQG.Foundation.WessZumino.su3SouthHemisphereSection_contDiffOn
+#print axioms SAQG.Foundation.WessZumino.su3NorthHemisphereSection_contDiffOn
+#print axioms SAQG.Foundation.WessZumino.leftTranslate_current
+#print axioms SAQG.Foundation.WessZumino.leftTranslate_cartanDensity
+#print axioms SAQG.Foundation.WessZumino.leftTranslate_boxWZ
+#print axioms SAQG.Foundation.WessZumino.su3Barycentric3_differentiable
+#print axioms SAQG.Foundation.WessZumino.su3Simplex3Weights_in_image
+#print axioms SAQG.Foundation.WessZumino.su3Horizontal4_differentiable
+#print axioms SAQG.Foundation.WessZumino.su3HorizontalLift_projects
+#print axioms SAQG.Foundation.WessZumino.su3HorizontalLift_unit
+#print axioms SAQG.Foundation.WessZumino.su3Simplex3_family_avoids_pole
+#print axioms SAQG.Foundation.WessZumino.su3StereoContract_zero
+#print axioms SAQG.Foundation.WessZumino.su3StereoContract_one
+#print axioms SAQG.Foundation.WessZumino.su3StereoContract_south
+#print axioms SAQG.Foundation.WessZumino.su3PoleFiberCoordinate_specialUnitary
+#print axioms SAQG.Foundation.WessZumino.su3PoleFiberCoordinate_lastColumn
+#print axioms SAQG.Foundation.WessZumino.su3PoleDeform_specialUnitary
+#print axioms SAQG.Foundation.WessZumino.su3PoleDeform_lastColumn
+#print axioms SAQG.Foundation.WessZumino.su3PoleDeform_zero
+#print axioms SAQG.Foundation.WessZumino.su3PoleDeform_one
+#print axioms SAQG.Foundation.WessZumino.su3PoleDeform_fixes_south_fiber
+#print axioms SAQG.Foundation.WessZumino.su3Translate_to_pole_open
+#print axioms SAQG.Foundation.WessZumino.su3TranslatedPoleDeform_retract

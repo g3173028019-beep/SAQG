@@ -6,9 +6,13 @@ The York Quantum Geometry Project uses **Shared-Area Quantum Gravity (SAQG)** as
 
 Human direction set the scientific objectives and publication scope. AI systems performed substantial parts of the construction, derivations, internal cross-checks and writing. The manuscripts were prepared using OpenAI Codex. Earlier editions also acknowledge input from Gemini Neon.
 
-The papers are theoretical working drafts. Their derivations, physical assumptions, literature context and originality remain open to external assessment. The [build checks](BUILD.md) identify the distributed texts. The [Lean development](../formal/README.md) applies to selected statements from the earlier editions. The wider physical identifications require independent scrutiny.
+The papers are theoretical working drafts. Their derivations, physical assumptions, literature context and originality remain open to external assessment. The [build checks](BUILD.md) identify the distributed texts. The [Lean development](../formal/README.md) covers selected sixth-edition claims and an earlier companion. The wider physical identifications require independent scrutiny.
 
 ## Edition history
+
+### [Sixth edition · §17 correction and Lean sources](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.21.6.1) · 21 December 2026
+
+The formalization targets the original sixth-edition manuscript at [45f0de4](https://github.com/g3173028019-beep/SAQG/commit/45f0de419440aa86d08b2ddceabcf7a812ec4e9f). The [erratum](ERRATUM-17.md) explains the corrected intermediate inverse, the unchanged final expression and the corresponding Lean checks. All source modules were rebuilt locally with Lean 4.37.1. [Scope and assumptions](../formal/v6/) · [Rebuild report](../formal/v6/checks/BUILD.md)
 
 ### [Sixth edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.20.6) · 20 December 2026
 

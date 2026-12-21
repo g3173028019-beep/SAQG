@@ -1,0 +1,13 @@
+import Gravity.ReggeAdaptiveSampledLimit
+open SAQG.Sections.Gravity.ReggeInterpolation
+#print axioms ProperParam.image_solid_eq_vertexHull
+#print axioms PlaneIncidence.triangle_in_after_simplex
+#print axioms PlaneIncidence.triangle_in_after_ball
+#print axioms PlaneIncidence.triangle_tangent_le_two_scale
+#print axioms PhysicalDevelopedRegistry.triangle_tangent_le_localHingeScale
+#print axioms PhysicalDevelopedRegistry.triangle_in_indexed_before_ball
+#print axioms MeshFaceIncidences.actualAdaptiveHingeGeometry
+#print axioms actual_local_hinge_quadrature
+#print axioms physical_adaptive_sampled_hinge_error
+#print axioms physical_adaptive_sampled_linearized_weak_limit
+#print axioms physical_adaptive_sampled_from_affine_cancellation

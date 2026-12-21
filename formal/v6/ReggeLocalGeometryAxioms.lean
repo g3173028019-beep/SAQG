@@ -1,0 +1,42 @@
+import Gravity.ReggeHingeAreaShift
+import Gravity.ActualGeodesicHingeAreaShift
+import Gravity.ReggeStrictLengthCircuit
+import Gravity.ReggeNormalizedDerivative
+import Gravity.NormalScalarDensityBound
+open SAQG.Sections.Gravity
+open SAQG.Sections.Gravity.ReggeInterpolation
+open SAQG.Sections.Gravity.GeodesicRescaled
+open SAQG.Sections.Gravity.RegisteredHingeArea
+#print axioms hingeMixed_bound
+#print axioms hingeMixed_sub_bound
+#print axioms gramDet_sub_bound
+#print axioms hingeArea_scale_sub_bound
+#print axioms hingeArea_scale_bound
+#print axioms hingeArea_scale_sub_order_two
+#print axioms actualGeodesicTriangleArea_eq
+#print axioms trueGeodesicLengthVector_near_flat
+#print axioms actualGeodesicTriangleArea_shift
+#print axioms metricFromSquaredEdges_contDiff
+#print axioms PhysicalNormalPlane.edgeTangentDet_contDiff
+#print axioms PhysicalNormalPlane.actualEdgeSchur_contDiffAt
+#print axioms PhysicalNormalPlane.edgeGramPacket_contDiffAt
+#print axioms PhysicalNormalPlane.isOpen_strictEdgeWedge
+#print axioms PhysicalNormalPlane.actualEdgeWedge_smoothAt
+#print axioms PhysicalNormalPlane.flatEdgeData_strict
+#print axioms isOpen_normalizedCircuitDomain
+#print axioms actualNormalizedLengthDefect_contDiffOn
+#print axioms flatNormalizedCircuitData_denormalize
+#print axioms actualNormalizedLengthDefect_flatStrict
+#print axioms actualNormalizedLengthDefect_flatZero
+#print axioms actualNormalizedLengthDefect_compactTube
+#print axioms actualNormalizedLengthDefect_fderiv_moments
+#print axioms indexed_transition_zero_of_vertex_strain
+#print axioms actualNormalizedLengthDefect_annihilates_affine_at_eta
+#print axioms loweredFirstConnection_bound
+#print axioms raisedConnection_bound
+#print axioms inverseFirstVariation_bound
+#print axioms connectionQuadraticPart_bound
+#print axioms quadraticRicci_bound
+#print axioms linearRicci_bound
+#print axioms linearRicci_sub
+#print axioms normal_scalar_density_remainder

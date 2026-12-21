@@ -1,0 +1,339 @@
+import Dynamics.DressedActualEuclideanResponse
+import Dynamics.DressedActualEuclideanSlope
+import Dynamics.DressedClassicalMount
+import Dynamics.DressedControlSystem
+import Dynamics.DressedCovariantDiracCommutator
+import Dynamics.DressedCovariantDiracGamma
+import Dynamics.DressedCovariantFockOperator
+import Dynamics.DressedCovariantFrozenAverage
+import Dynamics.DressedCovariantGammaAudit
+import Dynamics.DressedCovariantGammaCoefficients
+import Dynamics.DressedCovariantGammaHamiltonian
+import Dynamics.DressedCovariantGammaResponse
+import Dynamics.DressedCovariantGammaThreshold
+import Dynamics.DressedCovariantGenerator
+import Dynamics.DressedCovariantHeldIntegral
+import Dynamics.DressedCovariantMomentum
+import Dynamics.DressedCovariantMountAdjoint
+import Dynamics.DressedCovariantPhysicalPole
+import Dynamics.DressedCovariantScalarGamma
+import Dynamics.DressedCovariantSharedGamma
+import Dynamics.DressedCovariantSharedLive
+import Dynamics.DressedCovariantSidebands
+import Dynamics.DressedCovariantStaticSymmetry
+import Dynamics.DressedDiracMountGraph
+import Dynamics.DressedFeynmanHellmann
+import Dynamics.DressedFiniteSidebands
+import Dynamics.DressedFixedPort
+import Dynamics.DressedFluxProjection
+import Dynamics.DressedFourCopies
+import Dynamics.DressedGraphRecoil
+import Dynamics.DressedHeldClampedIdentity
+import Dynamics.DressedHeldDispersion
+import Dynamics.DressedHighFrequency
+import Dynamics.DressedIsospectralCompletion
+import Dynamics.DressedLoadedGram
+import Dynamics.DressedMotionBerryCalculus
+import Dynamics.DressedMotionBerryOrigin
+import Dynamics.DressedMotionControlJet
+import Dynamics.DressedMotionCurvature
+import Dynamics.DressedMotionFirstJet
+import Dynamics.DressedMotionHolonomyNorm
+import Dynamics.DressedMotionIntegral
+import Dynamics.DressedMotionJointLoss
+import Dynamics.DressedMotionMarkBand
+import Dynamics.DressedMotionMarkHamiltonian
+import Dynamics.DressedMotionMatchedParity
+import Dynamics.DressedMotionPortJet
+import Dynamics.DressedMotionSpectrumQuadratic
+import Dynamics.DressedMotionVariance
+import Dynamics.DressedMountCanonicalFlow
+import Dynamics.DressedMountFock
+import Dynamics.DressedMountFollowing
+import Dynamics.DressedMountHamiltonian
+import Dynamics.DressedMountMatterGraph
+import Dynamics.DressedMountQuadratic
+import Dynamics.DressedMountRealizedScan
+import Dynamics.DressedMountRetardedScan
+import Dynamics.DressedMountSignKinetic
+import Dynamics.DressedMountTransverse
+import Dynamics.DressedMountedAveragedClamp
+import Dynamics.DressedMountedClampedPair
+import Dynamics.DressedMountedSectorScaling
+import Dynamics.DressedMountedVacuumPairing
+import Dynamics.DressedNoFixedAssembly
+import Dynamics.DressedNoFixedMatch
+import Dynamics.DressedOctetComparison
+import Dynamics.DressedOctetOperator
+import Dynamics.DressedOctetPairTrace
+import Dynamics.DressedOctetPortSmooth
+import Dynamics.DressedOctetReadout
+import Dynamics.DressedOctetTransport
+import Dynamics.DressedRestoringStiffness
+import Dynamics.DressedScalarMountGraph
+import Dynamics.DressedSharedCopyLabels
+import Dynamics.DressedSharedMountActualResponse
+import Dynamics.DressedSharedMountLimit
+import Dynamics.DressedSignedPolynomial
+import Dynamics.DressedStaticProfile
+import Dynamics.DressedZeroLoadReadout
+import Dynamics.PreparedReciprocalColumn
+
+/-! Original finite same-body and mounted §18 source-to-object replay. -/
+
+#print axioms SAQG.Full.Dynamics.actual_dressed_first_squared_frequency
+#print axioms SAQG.Full.Dynamics.actual_bare_first_squared_frequency
+#print axioms SAQG.Full.Dynamics.scaled_actual_ports
+#print axioms SAQG.Full.Dynamics.fixed_signed_port_three_settings
+#print axioms SAQG.Full.Dynamics.no_fixed_port_when_bare_scalar_differs
+#print axioms SAQG.Full.Dynamics.no_fixed_column_of_signed_body_and_bare_mismatch
+#print axioms SAQG.Full.Dynamics.fixed_port_range_of_quadratic_saturation
+#print axioms SAQG.Full.Dynamics.affine_anticommuting_square_commutes
+#print axioms SAQG.Full.Dynamics.fluxProjection_is_orthogonal
+#print axioms SAQG.Full.Dynamics.fluxProjection_unique
+#print axioms SAQG.Full.Dynamics.fluxProjection_incident_work
+#print axioms SAQG.Full.Dynamics.fluxReflection_conserves_works
+#print axioms SAQG.Full.Dynamics.static_impedance_profile_deriv
+#print axioms SAQG.Full.Dynamics.exact_static_impedance_work
+#print axioms SAQG.Full.Dynamics.actual_loaded_flux_gram
+#print axioms SAQG.Full.Dynamics.actual_loaded_flux_gram_positive
+#print axioms SAQG.Full.Dynamics.actual_loaded_flux_root_square
+#print axioms SAQG.Full.Dynamics.actual_loaded_flux_readout
+#print axioms SAQG.Full.Dynamics.actual_loaded_flux_isometry
+#print axioms SAQG.Full.Dynamics.actual_nondiagonal_ordered_comparison
+#print axioms SAQG.Full.Dynamics.actual_ordered_comparison_gram
+#print axioms SAQG.Full.Dynamics.actual_octet_all_literal_control_equations
+#print axioms SAQG.Full.Dynamics.actual_dressed_zero_even_spectral_read
+#print axioms SAQG.Full.Dynamics.actual_dressed_scalar_port_normalized_all
+#print axioms SAQG.Full.Dynamics.actual_dressed_scalar_port_resolvent_all
+#print axioms SAQG.Full.Dynamics.reciprocal_incident_work_is_loaded_weight
+#print axioms SAQG.Full.Dynamics.reciprocal_incidence_really_is_loaded_column
+#print axioms SAQG.Full.Dynamics.actual_preparation_reciprocal_static_calibration
+#print axioms SAQG.Full.Dynamics.actual_dressed_octet_positive_controls
+#print axioms SAQG.Full.Dynamics.actual_dressed_octet_port_is_original_lift
+#print axioms SAQG.Full.Dynamics.actual_dressed_octet_magnitude_is_positive_root
+#print axioms SAQG.Full.Dynamics.actual_octet_dressed_port_normalized
+#print axioms SAQG.Full.Dynamics.actual_octet_dressed_port_intertwines
+#print axioms SAQG.Full.Dynamics.actual_octet_dressed_port_resolvent
+#print axioms SAQG.Full.Dynamics.actual_octet_physical_body_projector
+#print axioms SAQG.Full.Dynamics.actual_dressed_octet_chiral_restoring
+#print axioms SAQG.Full.Dynamics.actual_octet_dressed_port_analytic_in_signed_settings
+#print axioms SAQG.Full.Dynamics.actual_signed_feynman_hellmann
+#print axioms SAQG.Full.Dynamics.actual_positive_squared_mass_derivative
+#print axioms SAQG.Full.Dynamics.dressed_split_incident_grading
+#print axioms SAQG.Full.Dynamics.actual_aligned_octet_is_four_signed_bodies
+#print axioms SAQG.Full.Dynamics.actual_aligned_octet_is_four_original_incidents
+#print axioms SAQG.Full.Dynamics.dressedBodyLift_actual
+#print axioms SAQG.Full.Dynamics.dressedCopyLift_actual
+#print axioms SAQG.Full.Dynamics.dressedColumnLift_actual
+#print axioms SAQG.Full.Dynamics.loadedPairImpedance_posDef
+#print axioms SAQG.Full.Dynamics.actual_dressed_positive_controls_unique
+#print axioms SAQG.Full.Dynamics.actual_dressed_controls_jacobian_no_kernel
+#print axioms SAQG.Full.Dynamics.dressed_residual_line_is_exact_quadratic
+#print axioms SAQG.Full.Dynamics.actual_static_dressed_restoring_stiffness
+#print axioms SAQG.Full.Dynamics.actual_dressed_octet_pair_trace
+#print axioms SAQG.Full.Dynamics.actual_dressed_octet_one_rank_per_copy
+#print axioms SAQG.Full.Dynamics.actual_sylvester_solution_positive_semidefinite
+#print axioms SAQG.Full.Dynamics.dressed_positive_sylvester_control
+#print axioms SAQG.Full.Dynamics.actual_dressed_isospectral_same_insertion_and_squared_spectrum
+#print axioms SAQG.Full.Dynamics.actual_measured_compliance_integral
+#print axioms SAQG.Full.Dynamics.measured_mount_compliance_sylvester
+#print axioms SAQG.Full.Dynamics.actual_signed_mount_motion_skew
+#print axioms SAQG.Full.Dynamics.actual_signed_mount_body_zero_jet
+#print axioms SAQG.Full.Dynamics.actual_loaded_controls_zero_motion
+#print axioms SAQG.Full.Dynamics.actual_dressed_octet_port_zero_velocity
+#print axioms SAQG.Full.Dynamics.actual_unloaded_mount_vector
+#print axioms SAQG.Full.Dynamics.actual_dressed_octet_port_zero_native_derivative
+#print axioms SAQG.Full.Dynamics.actual_compliance_ratio_from_visible_coordinate
+#print axioms SAQG.Full.Dynamics.actual_dressed_transverse_variance_exact
+#print axioms SAQG.Full.Dynamics.actual_dressed_transverse_variance_strict
+#print axioms SAQG.Full.Dynamics.actual_mounted_origin_transverse_velocity_pair
+#print axioms SAQG.Full.Dynamics.actual_dressed_mount_curvature_at_origin
+#print axioms SAQG.Full.Dynamics.mounted_differentiated_normalization
+#print axioms SAQG.Full.Dynamics.mountedBerryCurvature_eq_projection
+#print axioms SAQG.Full.Dynamics.actual_signed_mounted_port_analytic
+#print axioms SAQG.Full.Dynamics.actual_signed_mounted_berry_projection
+#print axioms SAQG.Full.Dynamics.actual_signed_mounted_fderiv_origin
+#print axioms SAQG.Full.Dynamics.actual_signed_mounted_berry_curvature_origin
+#print axioms SAQG.Full.Dynamics.actual_signed_mounted_berry_trace_origin
+#print axioms SAQG.Full.Dynamics.actual_joint_sudden_rejection_analytic
+#print axioms SAQG.Full.Dynamics.actual_joint_sudden_rejection_fderiv
+#print axioms SAQG.Full.Dynamics.actual_mounted_rejection_velocity_norm
+#print axioms SAQG.Full.Dynamics.original_actual_joint_sudden_mark_loss
+#print axioms SAQG.Full.Dynamics.original_actual_joint_sudden_mark_loss_normalized
+#print axioms SAQG.Full.Dynamics.mounted_orthogonal_axis_gamma_commutator
+#print axioms SAQG.Full.Dynamics.actual_mounted_rectangle_generator_norm
+#print axioms SAQG.Full.Dynamics.constant_mounted_frame_curvature_zero
+#print axioms SAQG.Full.Dynamics.actual_incident_mark_normalized
+#print axioms SAQG.Full.Dynamics.original_actual_joint_sudden_loss_hilbert
+#print axioms SAQG.Full.Dynamics.actual_mark_complement_properties
+#print axioms SAQG.Full.Dynamics.actual_driven_rejection_transmitted_kernel
+#print axioms SAQG.Full.Dynamics.actual_driven_rejection_acts_on_rejected_component
+#print axioms SAQG.Full.Dynamics.actual_driven_rejection_energy_equals_probability
+#print axioms SAQG.Full.Dynamics.actual_driven_mark_spectrum_subset
+#print axioms SAQG.Full.Dynamics.actual_mark_transmitted_rejected_decompose
+#print axioms SAQG.Full.Dynamics.original_actual_isolated_support_uniform_second_order
+#print axioms SAQG.Full.Dynamics.actual_octet_magnitude_spectrum_is_radial
+#print axioms SAQG.Full.Dynamics.original_actual_isolated_support_mass_changes_quadratically
+#print axioms SAQG.Full.Dynamics.actual_signed_body_isolated_mass_quadratic
+#print axioms SAQG.Full.Dynamics.actual_octet_radial_frequencies_quadratic
+#print axioms SAQG.Full.Dynamics.actual_signed_eigenvectors_reflect_with_load
+#print axioms SAQG.Full.Dynamics.dressed_load_reflection_involution
+#print axioms SAQG.Full.Dynamics.actual_matched_sign_frame_coefficient
+#print axioms SAQG.Full.Dynamics.actual_matched_eigen_amplitude_even_in_transported_label
+#print axioms SAQG.Full.Dynamics.physical_mount_hamiltonian_momentum_variation
+#print axioms SAQG.Full.Dynamics.physical_mount_spring_reaction_at_actual_setting
+#print axioms SAQG.Full.Dynamics.original_zero_load_actual_spring_reaction
+#print axioms SAQG.Full.Dynamics.physical_mount_harmonic_equation
+#print axioms SAQG.Full.Dynamics.mounted_physical_flux_spring_identity
+#print axioms SAQG.Full.Dynamics.mounted_original_loaded_flux_hamiltonian
+#print axioms SAQG.Full.Dynamics.mounted_sheared_mass_has_no_Y_dependence_at_zero
+#print axioms SAQG.Full.Dynamics.mounted_actual_position_variation
+#print axioms SAQG.Full.Dynamics.mounted_canonical_variation_gives_velocity
+#print axioms SAQG.Full.Dynamics.mounted_actual_hamiltonian_gives_acceleration
+#print axioms SAQG.Full.Dynamics.actual_port_scan_tangent_at_signed_setting
+#print axioms SAQG.Full.Dynamics.mounted_impulse_origin_and_differential_equation
+#print axioms SAQG.Full.Dynamics.mounted_impulse_zero_before_drive
+#print axioms SAQG.Full.Dynamics.actual_mounted_causal_transfer_upper_plane
+#print axioms SAQG.Full.Dynamics.actual_mounted_causal_transfer_nonresonant_boundary
+#print axioms SAQG.Full.Dynamics.mounted_actual_frequency_scan
+#print axioms SAQG.Full.Dynamics.original_actual_signed_port_causal_scan
+#print axioms SAQG.Full.Dynamics.induced_mounted_following_inertia
+#print axioms SAQG.Full.Dynamics.actual_signed_mount_chart_analytic
+#print axioms SAQG.Full.Dynamics.actual_signed_mount_following_velocity
+#print axioms SAQG.Full.Dynamics.original_actual_mounted_following_kinetic_matrix
+#print axioms SAQG.Full.Dynamics.finitely_mounted_slow_scan_error
+#print axioms SAQG.Full.Dynamics.mounted_moving_frame_time_kinetic_product
+#print axioms SAQG.Full.Dynamics.original_actual_signed_frame_time_kinetic
+#print axioms SAQG.Full.Dynamics.original_actual_signed_frame_origin_connection
+#print axioms SAQG.Full.Dynamics.original_actual_signed_frame_kinetic_connection_not_zero
+#print axioms SAQG.Full.Dynamics.mounted_free_frame_column_transverse_lower_bound
+#print axioms SAQG.Full.Dynamics.original_actual_mounted_origin_transverse_inertia
+#print axioms SAQG.Full.Dynamics.canonical_from_mounted_coordinate_flow
+#print axioms SAQG.Full.Dynamics.original_held_mounted_port_is_actual_equilibrium
+#print axioms SAQG.Full.Dynamics.original_actual_static_mount_unique
+#print axioms SAQG.Full.Dynamics.original_actual_dynamical_source_spring_recoil
+#print axioms SAQG.Full.Dynamics.original_actual_port_real_causal_scan_hamilton_trajectory
+#print axioms SAQG.Full.Dynamics.DressedMountFock.coordinate_vacuum
+#print axioms SAQG.Full.Dynamics.DressedMountFock.coordinate_pair_vacuum
+#print axioms SAQG.Full.Dynamics.DressedMountFock.oscillator_mounted_energy_gaps
+#print axioms SAQG.Full.Dynamics.DressedMountFock.actual_variance_scale_sq
+#print axioms SAQG.Full.Dynamics.original_matter_copy_record_is_nonquiet
+#print axioms SAQG.Full.Dynamics.original_shared_mounted_copy_records_are_distinct
+#print axioms SAQG.Full.Dynamics.original_shared_mount_all_actual_sector_scaling
+#print axioms SAQG.Full.Dynamics.original_shared_mount_actual_response_per_copy
+#print axioms SAQG.Full.Dynamics.original_shared_mount_actual_collective_response
+#print axioms SAQG.Full.Dynamics.DressedMountFock.actual_quantum_mount_number_energies
+#print axioms SAQG.Full.Dynamics.physical_mount_coordinate_product_vacuum
+#print axioms SAQG.Full.Dynamics.literal_loaded_contact_vacuum_sidebands
+#print axioms SAQG.Full.Dynamics.literal_loaded_contact_no_higher_sideband
+#print axioms SAQG.Full.Dynamics.actual_mount_body_eigenvalue_ne_zero
+#print axioms SAQG.Full.Dynamics.actual_held_mount_restoring_polynomial
+#print axioms SAQG.Full.Dynamics.actual_scalar_vertex_in_original_signed_frame
+#print axioms SAQG.Full.Dynamics.DressedSidebands.exact_static_recoil
+#print axioms SAQG.Full.Dynamics.DressedSidebands.staticCost_nonnegative
+#print axioms SAQG.Full.Dynamics.DressedSidebands.staticCost_positive_of_visible
+#print axioms SAQG.Full.Dynamics.DressedSidebands.original_frozen_inertia_deficit
+#print axioms SAQG.Full.Dynamics.DressedSidebands.liveResponse_has_actual_slope
+#print axioms SAQG.Full.Dynamics.actual_dirac_mount_insertion_on_true_product_vacuum
+#print axioms SAQG.Full.Dynamics.true_dirac_particle_hole_gap
+#print axioms SAQG.Full.Dynamics.scalar_density_number_vacuum
+#print axioms SAQG.Full.Dynamics.actual_mounted_scalar_operator_on_true_product_vacuum
+#print axioms SAQG.Full.Dynamics.actual_scalar_graph_pair_gap_positive
+#print axioms SAQG.Full.Dynamics.actual_signed_mount_contact_entry_adjoint
+#print axioms SAQG.Full.Dynamics.actual_signed_mount_contact_vacuum_is_symmetric
+#print axioms SAQG.Full.Dynamics.actual_signed_mount_vacuum_graph_parseval
+#print axioms SAQG.Full.Dynamics.actual_mount_number_bound_is_exhaustive
+#print axioms SAQG.Full.Dynamics.actual_scalar_pair_true_number_energy
+#print axioms SAQG.Full.Dynamics.original_same_graph_sideband_recoil
+#print axioms SAQG.Full.Dynamics.actual_scalar_graph_has_no_higher_ground_sideband
+#print axioms SAQG.Full.Dynamics.actual_dirac_graph_has_no_higher_ground_sideband
+#print axioms SAQG.Full.Dynamics.held_dirac_det_from_actual_squared_mass
+#print axioms SAQG.Full.Dynamics.held_dirac_exact_two_signed_frequencies
+#print axioms SAQG.Full.Dynamics.actual_held_mount_zero_paired_ground_energy
+#print axioms SAQG.Full.Dynamics.native_dirac_spin_overlap_norm_squared
+#print axioms SAQG.Full.Dynamics.actual_held_pair_clamped_numerator
+#print axioms SAQG.Full.Dynamics.actual_held_clamped_graph_identity
+#print axioms SAQG.Full.Dynamics.actual_dirac_sea_phase_unit_norm
+#print axioms SAQG.Full.Dynamics.actual_scalar_mount_vacuum_pair_weight
+#print axioms SAQG.Full.Dynamics.original_mounted_clamp_at_actual_number_state
+#print axioms SAQG.Full.Dynamics.original_mount_vacuum_parseval_as_finite_graph
+#print axioms SAQG.Full.Dynamics.original_averaged_mounted_scalar_dirac_clamp
+#print axioms SAQG.Full.Dynamics.original_averaged_mount_D2_equals_graph_frozen
+#print axioms SAQG.Full.Dynamics.original_actual_mount_euclidean_response
+#print axioms SAQG.Full.Dynamics.original_actual_mount_squared_sideband_slope
+#print axioms SAQG.Full.Dynamics.original_actual_mount_same_graph_frozen_deficit
+#print axioms SAQG.Full.Dynamics.physical_mount_coordinate_two_factor_shear_scale
+#print axioms SAQG.Full.Dynamics.actual_octet_mount_contact_shear_scale
+#print axioms SAQG.Full.Dynamics.actual_graph_positive_sector_weight_scales
+#print axioms SAQG.Full.Dynamics.original_shared_mount_two_actual_degrees
+#print axioms SAQG.Full.Dynamics.shared_mount_exact_collective_scaling
+#print axioms SAQG.Full.Dynamics.shared_mount_exact_collective_linear_cube_root_bound
+#print axioms SAQG.Full.Dynamics.actual_covariant_mount_momentum_on_test_amplitudes
+#print axioms SAQG.Full.Dynamics.actual_covariant_mount_momentum_for_generator
+#print axioms SAQG.Full.Dynamics.actual_covariant_mount_generator_sylvester
+#print axioms SAQG.Full.Dynamics.actual_covariant_mount_generator_symmetric
+#print axioms SAQG.Full.Dynamics.actual_covariant_mount_linear_vertex
+#print axioms SAQG.Full.Dynamics.actual_covariant_mount_at_equilibrium_matches_original
+#print axioms SAQG.Full.Dynamics.actual_covariant_body_frame_diagonal
+#print axioms SAQG.Full.Dynamics.actual_covariant_held_generator_entry
+#print axioms SAQG.Full.Dynamics.actual_covariant_mount_operator_solves_diagonal_sylvester
+#print axioms SAQG.Full.Dynamics.actual_covariant_mount_operator_vacuum_no_higher
+#print axioms SAQG.Full.Dynamics.covariant_dirac_negative_spin_charge
+#print axioms SAQG.Full.Dynamics.actual_covariant_dirac_held_quiet_charge_zero
+#print axioms SAQG.Full.Dynamics.actual_covariant_dirac_generator_on_true_product_vacuum
+#print axioms SAQG.Full.Dynamics.actual_covariant_dirac_pair_no_higher_mount_sideband
+#print axioms SAQG.Full.Dynamics.scalar_covariant_neutral_charge_vacuum
+#print axioms SAQG.Full.Dynamics.scalar_covariant_quiet_matrix_element_zero
+#print axioms SAQG.Full.Dynamics.actual_covariant_scalar_normalization
+#print axioms SAQG.Full.Dynamics.actual_covariant_scalar_generator_on_true_product_vacuum
+#print axioms SAQG.Full.Dynamics.actual_covariant_scalar_pair_no_higher_mount_sideband
+#print axioms SAQG.Full.Dynamics.actual_covariant_frozen_scalar_gamma_commutator
+#print axioms SAQG.Full.Dynamics.covariant_dirac_frozen_spin_commutator
+#print axioms SAQG.Full.Dynamics.actual_covariant_frozen_dirac_gamma_commutator
+#print axioms SAQG.Full.Dynamics.covariant_finite_graph_coefficient
+#print axioms SAQG.Full.Dynamics.covariant_scalar_pair_occupation_injective
+#print axioms SAQG.Full.Dynamics.covariant_dirac_pair_occupation_injective
+#print axioms SAQG.Full.Dynamics.actual_covariant_scalar_gamma_is_tensor_entry
+#print axioms SAQG.Full.Dynamics.actual_covariant_dirac_gamma_is_tensor_entry
+#print axioms SAQG.Full.Dynamics.actual_covariant_pair_gap_positive
+#print axioms SAQG.Full.Dynamics.covariant_actual_mount_diagonal
+#print axioms SAQG.Full.Dynamics.covariant_tensor_hamiltonian_entry
+#print axioms SAQG.Full.Dynamics.covariant_actual_commutator_entry
+#print axioms SAQG.Full.Dynamics.actual_covariant_scalar_pair_energy
+#print axioms SAQG.Full.Dynamics.actual_covariant_dirac_pair_energy
+#print axioms SAQG.Full.Dynamics.actual_covariant_mount_excitation
+#print axioms SAQG.Full.Dynamics.actual_covariant_live_scalar_gamma_commutator
+#print axioms SAQG.Full.Dynamics.actual_covariant_live_dirac_gamma_commutator
+#print axioms SAQG.Full.Dynamics.actual_covariant_frozen_coefficient_gap_gamma
+#print axioms SAQG.Full.Dynamics.actual_covariant_live_coefficient_gap_gamma
+#print axioms SAQG.Full.Dynamics.actual_covariant_graph_response_comparison
+#print axioms SAQG.Full.Dynamics.covariant_measured_kernel_derivative_zero
+#print axioms SAQG.Full.Dynamics.actual_covariant_graph_static_and_inertia_loss
+#print axioms SAQG.Full.Dynamics.actual_covariant_graph_spacelike_two_sides
+#print axioms SAQG.Full.Dynamics.covariant_extend_shared_dirac_tmul
+#print axioms SAQG.Full.Dynamics.covariant_extend_shared_scalar_tmul
+#print axioms SAQG.Full.Dynamics.actual_covariant_shared_generator_on_true_product_vacuum
+#print axioms SAQG.Full.Dynamics.actual_mount_position_entry_self_adjoint
+#print axioms SAQG.Full.Dynamics.actual_mount_unsigned_gram_entry_adjoint
+#print axioms SAQG.Full.Dynamics.actual_covariant_mount_operator_entry_adjoint
+#print axioms SAQG.Full.Dynamics.actual_covariant_held_scalar_mass_square_rotation
+#print axioms SAQG.Full.Dynamics.actual_covariant_held_dirac_generator_vacuum_charge_zero
+#print axioms SAQG.Full.Dynamics.actual_covariant_held_scalar_generator_vacuum_charge_zero
+#print axioms SAQG.Full.Dynamics.actual_covariant_held_generator_positive_semidefinite
+#print axioms SAQG.Full.Dynamics.actual_covariant_held_generator_integral_in_positive_frame
+#print axioms SAQG.Full.Dynamics.actual_covariant_mount_weighted_vacuum_parseval
+#print axioms SAQG.Full.Dynamics.actual_covariant_pair_weight_is_vacuum_average
+#print axioms SAQG.Full.Dynamics.actual_covariant_frozen_read_is_actual_mount_vacuum_average
+#print axioms SAQG.Full.Dynamics.actual_covariant_scalar_rotation_preserves_canonical_pairing
+#print axioms SAQG.Full.Dynamics.actual_covariant_conjugation_point_spectrum
+#print axioms SAQG.Full.Dynamics.actual_covariant_chiral_lower_left_transfer
+#print axioms SAQG.Full.Dynamics.finite_covariant_isolated_line_survives_contact
+#print axioms SAQG.Full.Dynamics.actual_covariant_positive_isolated_line_survives_contact
+#print axioms SAQG.Full.Dynamics.covariant_shared_joint_live_is_sector_sum_on_quiet
+#print axioms SAQG.Full.Dynamics.actual_covariant_shared_live_jet_is_actual_sector_sum
+#print axioms SAQG.Full.Dynamics.actual_covariant_equilibrium_is_original_signed_vertex
+#print axioms SAQG.Full.Dynamics.DressedCovariance.original_covariant_discrepancy
+#print axioms SAQG.Full.Dynamics.DressedCovariance.exact_covariant_static_inertia_loss
+#print axioms SAQG.Full.Dynamics.DressedCovariance.active_sideband_exact_crossing
+#print axioms SAQG.Full.Dynamics.DressedCovariance.finite_active_assembly_two_sides

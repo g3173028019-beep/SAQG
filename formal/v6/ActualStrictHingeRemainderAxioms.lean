@@ -1,0 +1,23 @@
+import Gravity.ActualStrictHingeRemainder
+import Gravity.ReggeStrictAngleTube
+import Gravity.ReggeConstantNormalFrame
+open SAQG.Sections.Gravity SAQG.Sections.Gravity.ReggeInterpolation SAQG.Sections.Gravity.GeodesicRescaled
+#print axioms compact_open_defect_derivatives
+#print axioms lengthRay_iteratedDerivative
+#print axioms lengthRay_iteratedDerivative_bound
+#print axioms normalized_lengthRay_second_remainder
+#print axioms lengthDifferential_lipschitz_on_convex
+#print axioms strict_branch_nonlinear_defect_error
+#print axioms isOpen_strictGramPackets
+#print axioms signedAngleMap_smoothAt
+#print axioms strict_Gram_compact_angle_tube
+#print axioms strict_local_length_angle_smooth
+#print axioms trueGeodesicLengthVector_eq
+#print axioms actual_strict_weighted_hinge_remainder
+#print axioms normalReframe_pair
+#print axioms normalReframe_orientedArea
+#print axioms common_normal_metric_angle_sum_zero
+#print axioms metricFromSquaredEdges_constant
+#print axioms PhysicalNormalPlane.actualConstantSchur
+#print axioms PhysicalNormalPlane.constantSchur_normalMetricPair
+#print axioms indexed_constant_metric_length_wedges_zero

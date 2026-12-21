@@ -1,0 +1,14 @@
+import Foundation.WessZuminoDuffyChain
+import Gravity.ReggeAdaptiveGeodesicLinearLimit
+import Causal.ActualAllHeightSpacelikeRays
+import Dynamics.OrderFullExposureSeries
+import Release.PhysicalOpticalCertificate
+import Release.PhysicalMassHilbert
+import Release.PhysicalEnergyGraphFeedback
+#print axioms SAQG.Foundation.WessZumino.wzDuffyChain_integral_constant
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.physical_adaptive_geodesic_sampled_first_variation
+#print axioms SAQG.Causal.FacetTransport.actual_stationary_all_thin_positive_height_intervals
+#print axioms SAQG.Full.Dynamics.actual_full_gaussian_exposure_moment_chain
+#print axioms SAQG.Release.PhysicalOpticalCertificate.unique_full_physical_optical_certificate
+#print axioms SAQG.Release.PhysicalMassHilbert.centreMass_selfAdjoint
+#print axioms SAQG.Release.PhysicalMassHilbert.physical_energy_integral

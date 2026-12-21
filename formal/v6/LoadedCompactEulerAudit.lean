@@ -1,0 +1,29 @@
+import Foundation.LoadedCompactAreaVariation
+import Foundation.LoadedCompactEuler
+import Foundation.LoadedCompactNullBoundary
+import Foundation.CartanDiagonalFlow
+#print axioms SAQG.Foundation.WessZumino.auxKineticValues_regular_explicit
+#print axioms SAQG.Foundation.WessZumino.compactKineticDensity_derivative_in_gram
+#print axioms SAQG.Foundation.WessZumino.loadedCompactGammaDet_differentiable
+#print axioms SAQG.Foundation.WessZumino.loadedCompactGammaDet_derivative
+#print axioms SAQG.Foundation.WessZumino.dR_areaSqrtDet
+#print axioms SAQG.Foundation.WessZumino.loadedCompactAreaDensity_determinant_derivative
+#print axioms SAQG.Foundation.WessZumino.loadedCompactAreaDensity_variation
+#print axioms SAQG.Foundation.WessZumino.covariantCurrent_contDiff_regular
+#print axioms SAQG.Foundation.WessZumino.cutTracePair_contDiff_regular
+#print axioms SAQG.Foundation.WessZumino.actualLoadedCompactEuler_variation
+#print axioms SAQG.Foundation.WessZumino.rescaleAuxiliary_det
+#print axioms SAQG.Foundation.WessZumino.rescaleAuxiliary_lorentzian
+#print axioms SAQG.Foundation.WessZumino.auxKineticValues_positive_conformal
+#print axioms SAQG.Foundation.WessZumino.loadedCompactGamma_regularNull
+#print axioms SAQG.Foundation.WessZumino.variableCompactFieldCoefficient_constant
+#print axioms SAQG.Foundation.WessZumino.loadedCompactChiralFlux_onShell
+#print axioms SAQG.Foundation.WessZumino.variableFaceMomentum_mem_su3
+#print axioms SAQG.Foundation.WessZumino.variableCompactBoundarySpace_mem_su3
+#print axioms SAQG.Foundation.WessZumino.loadedCompact_boundary_stationary_iff
+#print axioms SAQG.Foundation.WessZumino.cartanPhase_add
+#print axioms SAQG.Foundation.WessZumino.cartanPhase_unit
+#print axioms SAQG.Foundation.WessZumino.cartanDiagonal_star
+#print axioms SAQG.Foundation.WessZumino.cartanPhaseDiagonal_specialUnitary
+#print axioms SAQG.Foundation.WessZumino.cartanPhaseField_derivative
+#print axioms SAQG.Foundation.WessZumino.cartanPhaseField_current

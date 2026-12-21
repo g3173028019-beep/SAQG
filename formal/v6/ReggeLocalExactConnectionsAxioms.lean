@@ -1,0 +1,12 @@
+import Gravity.ReggeProperAreaNormalization
+import Gravity.NormalScalarContraction
+import Gravity.ReggeChartInterpolation
+open SAQG.Sections.Gravity.ReggeInterpolation
+#print axioms reference_triangle_real_volume_one_half
+#print axioms ProperParam.squaredSides_gram
+#print axioms ProperParam.properArea_eq_intrinsic
+#print axioms sumCoordinate4_unpack
+#print axioms flatScalarDensity_eq_weight
+#print axioms flatScalarDensity_eq_classicalFlatScalar
+#print axioms AffineCell.vertexJacobian_approx_of_secants
+#print axioms AffineCell.smoothChart_vertexJacobian_error

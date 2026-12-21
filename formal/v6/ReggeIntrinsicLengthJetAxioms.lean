@@ -1,0 +1,29 @@
+import Gravity.ReggeIntrinsicLengthJet
+open SAQG.Sections.Gravity.ReggeInterpolation
+#print axioms scalarSchur_first_deriv
+#print axioms normalJetPath_zero
+#print axioms normalJetPath_axis
+#print axioms normalJetPath_time
+#print axioms rayRapidity_jet
+#print axioms boostJet_rayRate
+#print axioms PlaneIncidence.rayRate_jump
+#print axioms gram_of_normalJetPath_derivative
+#print axioms signed_gram_angle_jet
+#print axioms signedAngleMap_differentiable
+#print axioms signed_gram_angle_of_matching_jet
+#print axioms cellPlanePencil_derivative
+#print axioms PhysicalNormalPlane.pair_triangle_zero
+#print axioms PhysicalNormalPlane.schurPencil_zero
+#print axioms PhysicalNormalPlane.schurPencil_jet
+#print axioms PhysicalNormalPlane.wedgePencil_jet
+#print axioms indexed_wedge_rate_sum
+#print axioms indexed_actual_wedge_pencil_total_jet
+#print axioms metricFromSquaredEdges_flat
+#print axioms metricFromSquaredEdges_first_deriv
+#print axioms PhysicalNormalPlane.actualEdgeSchur_flat
+#print axioms PhysicalNormalPlane.actualEdgeSchur_first_deriv
+#print axioms PhysicalNormalPlane.actualEdgeWedge_first_deriv
+#print axioms indexed_actual_length_wedges_first_deriv
+#print axioms actual_flat_edge_family_energy
+#print axioms indexed_flat_length_wedges_zero
+#print axioms indexed_actual_geodesic_wedges_first_deriv

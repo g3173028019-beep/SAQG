@@ -1,0 +1,182 @@
+import Dynamics.Section16ClosedRealization
+import Dynamics.Section16CompSlopeStrict
+import Dynamics.Section16ComplianceSlope
+import Dynamics.Section16FeynmanMoments
+import Dynamics.Section16IntegratedOrder
+import Dynamics.Section16LaplaceCompact
+import Dynamics.Section16LoadedPoles
+import Dynamics.Section16MinkowskiCausalAssembly
+import Dynamics.Section16PhysicalLowerLip
+import Dynamics.Section16PoleCalibration
+import Dynamics.Section16PoleDensity
+import Dynamics.Section16PoleDensityMeasure
+import Dynamics.Section16PoleForm
+import Dynamics.Section16PoleFormNorm
+import Dynamics.Section16PoleFrequency
+import Dynamics.Section16PoleFullDensity
+import Dynamics.Section16PoleMeasure
+import Dynamics.Section16PoleNormalization
+import Dynamics.Section16PoleOnset
+import Dynamics.Section16PoleSlope
+import Dynamics.Section16PoleTail
+import Dynamics.Section16PoleTensor
+import Dynamics.Section16PoleTracePositive
+import Dynamics.Section16RampHeat
+import Dynamics.Section16RampIdentity
+import Dynamics.Section16RampMeasure
+import Dynamics.Section16Reciprocal
+import Dynamics.Section16RetardedEnergy
+import Dynamics.Section16RigidSlope
+import Dynamics.Section16ScalarCut
+import Dynamics.Section16SingleGapRetarded
+import Dynamics.Section16SpacelikeTaylor
+import Dynamics.Section16SpectralMoments
+import Dynamics.Section16StaticIntegral
+import Dynamics.Section16StaticTrace
+import Dynamics.Section16StationaryCalibration
+import Dynamics.Section16TraceFirst
+import Dynamics.Section16SecondTraceHermite
+import Dynamics.Section16SecondTraceCFC
+import Dynamics.Section16SecondTraceRule
+import Dynamics.Section16SecondTraceProjector
+import Quantum.Section14TraceFreeMeasure
+import Quantum.Section14Vertex
+
+#print axioms SAQG.Full.Dynamics.Section16ClosedRealization.actual_collective_first_moment_not_integrable
+#print axioms SAQG.Full.Dynamics.Section16ClosedRealization.actual_collective_form_closed_unique
+#print axioms SAQG.Full.Dynamics.Section16CompSlopeStrict.exact_source_slope_table
+#print axioms SAQG.Full.Dynamics.Section16CompSlopeStrict.source_rigid_stricter_negative_slope
+#print axioms SAQG.Full.Dynamics.Section16ComplianceSlope.complianceResponse_is_original
+#print axioms SAQG.Full.Dynamics.Section16ComplianceSlope.original_compliance_first_two_response_derivatives
+#print axioms SAQG.Full.Dynamics.Section16ComplianceSlope.physical_compliance_F_calibrated
+#print axioms SAQG.Full.Dynamics.Section16FeynmanMoments.parameter_fraction_ae_bounds
+#print axioms SAQG.Full.Dynamics.Section16FeynmanMoments.parameter_fraction_first
+#print axioms SAQG.Full.Dynamics.Section16FeynmanMoments.parameter_fraction_second
+#print axioms SAQG.Full.Dynamics.Section16IntegratedOrder.direct_tail_order
+#print axioms SAQG.Full.Dynamics.Section16IntegratedOrder.literal_pole_tail_equals_common_shift
+#print axioms SAQG.Full.Dynamics.Section16IntegratedOrder.one_visible_gap_euclidean_equal
+#print axioms SAQG.Full.Dynamics.Section16IntegratedOrder.original_pole_displacement_larger_at_fixed_load
+#print axioms SAQG.Full.Dynamics.Section16IntegratedOrder.original_spacelike_strict_order
+#print axioms SAQG.Full.Dynamics.Section16LaplaceCompact.continuous_probes_of_positive_laplace
+#print axioms SAQG.Full.Dynamics.Section16LoadedPoles.actual_pole_edge_strict
+#print axioms SAQG.Full.Dynamics.Section16LoadedPoles.loaded_characteristic_polynomial
+#print axioms SAQG.Full.Dynamics.Section16LoadedPoles.loaded_det_ratio
+#print axioms SAQG.Full.Dynamics.Section16LoadedPoles.unloaded_harmonic_first_strict
+#print axioms SAQG.Full.Dynamics.Section16MinkowskiCausalAssembly.actual_minkowski_fibre_has_spatial_support
+#print axioms SAQG.Full.Dynamics.Section16MinkowskiCausalAssembly.actual_minkowski_forced_record_exterior
+#print axioms SAQG.Full.Dynamics.Section16MinkowskiCausalAssembly.actual_minkowski_record_spatial_assembly
+#print axioms SAQG.Full.Dynamics.Section16MinkowskiCausalAssembly.actual_spatial_impulse_measurable
+#print axioms SAQG.Full.Dynamics.Section16MinkowskiCausalAssembly.constant_mass_duhamel
+#print axioms SAQG.Full.Dynamics.Section16PhysicalLowerLip.actual_collective_retarded_absorption
+#print axioms SAQG.Full.Dynamics.Section16PhysicalLowerLip.traceCut_bounded
+#print axioms SAQG.Full.Dynamics.Section16PhysicalLowerLip.traceCut_continuous
+#print axioms SAQG.Full.Dynamics.Section16PoleCalibration.axial_gap_probe
+#print axioms SAQG.Full.Dynamics.Section16PoleCalibration.original_collective_reciprocal_is_static_tail
+#print axioms SAQG.Full.Dynamics.Section16PoleDensity.collective_single_absorption
+#print axioms SAQG.Full.Dynamics.Section16PoleDensity.collective_single_law_density
+#print axioms SAQG.Full.Dynamics.Section16PoleDensityMeasure.actual_pole_measure_is_mixed_density
+#print axioms SAQG.Full.Dynamics.Section16PoleDensityMeasure.pole_measure_is_mixed_density
+#print axioms SAQG.Full.Dynamics.Section16PoleForm.continuum_constant_coordinate_unique
+#print axioms SAQG.Full.Dynamics.Section16PoleForm.finite_bins_complete_square
+#print axioms SAQG.Full.Dynamics.Section16PoleForm.finite_bins_zero_mode
+#print axioms SAQG.Full.Dynamics.Section16PoleFormNorm.actual_pole_form_norm_comparison
+#print axioms SAQG.Full.Dynamics.Section16PoleFormNorm.exact_form_norm_comparison
+#print axioms SAQG.Full.Dynamics.Section16PoleFrequency.momentum_deriv
+#print axioms SAQG.Full.Dynamics.Section16PoleFrequency.momentum_range
+#print axioms SAQG.Full.Dynamics.Section16PoleFrequency.oscillator_integrable_iff
+#print axioms SAQG.Full.Dynamics.Section16PoleFrequency.oscillator_measure_chart
+#print axioms SAQG.Full.Dynamics.Section16PoleFullDensity.actual_pole_density_as_rho_over_frequency
+#print axioms SAQG.Full.Dynamics.Section16PoleMeasure.actual_pole_first_moment_top
+#print axioms SAQG.Full.Dynamics.Section16PoleMeasure.actual_pole_stationary_response
+#print axioms SAQG.Full.Dynamics.Section16PoleMeasure.pole_measure_probe_lintegral
+#print axioms SAQG.Full.Dynamics.Section16PoleMeasure.pole_measure_total_mass
+#print axioms SAQG.Full.Dynamics.Section16PoleMeasure.positivePoleMeasure
+#print axioms SAQG.Full.Dynamics.Section16PoleNormalization.oscillator_pole_measure_normalization
+#print axioms SAQG.Full.Dynamics.Section16PoleNormalization.vacuum_squared_gap_curvature
+#print axioms SAQG.Full.Dynamics.Section16PoleOnset.actual_first_pole_absorbs
+#print axioms SAQG.Full.Dynamics.Section16PoleOnset.actual_first_pole_onset_coefficient
+#print axioms SAQG.Full.Dynamics.Section16PoleOnset.actual_first_pole_window
+#print axioms SAQG.Full.Dynamics.Section16PoleSlope.collectiveResponse_is_original
+#print axioms SAQG.Full.Dynamics.Section16PoleSlope.collective_inverse_second_moment
+#print axioms SAQG.Full.Dynamics.Section16PoleSlope.collective_inverse_third_moment
+#print axioms SAQG.Full.Dynamics.Section16PoleSlope.original_collective_first_two_response_derivatives
+#print axioms SAQG.Full.Dynamics.Section16PoleTail.actual_pole_absorption_nonneg
+#print axioms SAQG.Full.Dynamics.Section16PoleTail.actual_pole_absorption_stays_positive_after_opening
+#print axioms SAQG.Full.Dynamics.Section16PoleTail.actual_pole_absorption_tail
+#print axioms SAQG.Full.Dynamics.Section16PoleTail.actual_pole_exact_normalized_absorption
+#print axioms SAQG.Full.Dynamics.Section16PoleTail.actual_positive_absorption_iff_actual_lower_gaps
+#print axioms SAQG.Full.Dynamics.Section16PoleTail.exact_scaled_cut
+#print axioms SAQG.Full.Dynamics.Section16PoleTensor.midpoint_collective_threshold_ne_free
+#print axioms SAQG.Full.Dynamics.Section16PoleTensor.record_eigenvector
+#print axioms SAQG.Full.Dynamics.Section16PoleTensor.tensor_actual_contact_weight
+#print axioms SAQG.Full.Dynamics.Section16PoleTensor.tensor_eigenvectors_orthonormal
+#print axioms SAQG.Full.Dynamics.Section16PoleTracePositive.actual_collective_cut_integrable
+#print axioms SAQG.Full.Dynamics.Section16PoleTracePositive.actual_four_corner_opening_positive_average
+#print axioms SAQG.Full.Dynamics.Section16PoleTracePositive.original_pole_absorption_positive_average
+#print axioms SAQG.Full.Dynamics.Section16PoleTracePositive.phi_equals_sqrt_scaled_opening
+#print axioms SAQG.Full.Dynamics.Section16RampHeat.loaded_heat_trace_eq_spectral_sum
+#print axioms SAQG.Full.Dynamics.Section16RampHeat.scalar_ramp_laplace
+#print axioms SAQG.Full.Dynamics.Section16RampIdentity.axial_ramp_matches_positive_heat
+#print axioms SAQG.Full.Dynamics.Section16RampMeasure.actual_gap_measure_is_ramp
+#print axioms SAQG.Full.Dynamics.Section16RampMeasure.actual_positive_ramp_measure
+#print axioms SAQG.Full.Dynamics.Section16RampMeasure.axialGapMeasure_upper
+#print axioms SAQG.Full.Dynamics.Section16Reciprocal.compliance_no_absorption_below_its_edge
+#print axioms SAQG.Full.Dynamics.Section16Reciprocal.inverse_port_derivative
+#print axioms SAQG.Full.Dynamics.Section16Reciprocal.inverse_port_strict_increment
+#print axioms SAQG.Full.Dynamics.Section16Reciprocal.literal_pole_compliance_integrand_order
+#print axioms SAQG.Full.Dynamics.Section16Reciprocal.strict_variance_all_shift
+#print axioms SAQG.Full.Dynamics.Section16RetardedEnergy.actual_retarded_relative_finite_weighted_energy
+#print axioms SAQG.Full.Dynamics.Section16RetardedEnergy.original_record_relative_source
+#print axioms SAQG.Full.Dynamics.Section16RetardedEnergy.retardedRelative_before_source
+#print axioms SAQG.Full.Dynamics.Section16RetardedEnergy.retarded_relative_measurable
+#print axioms SAQG.Full.Dynamics.Section16RetardedEnergy.retarded_sqrt_mass_bound
+#print axioms SAQG.Full.Dynamics.Section16RigidSlope.literal_gap_log_derivative
+#print axioms SAQG.Full.Dynamics.Section16RigidSlope.rigidReference_first
+#print axioms SAQG.Full.Dynamics.Section16RigidSlope.rigidReference_printed_integral
+#print axioms SAQG.Full.Dynamics.Section16RigidSlope.rigidReference_second
+#print axioms SAQG.Full.Dynamics.Section16ScalarCut.cut_weighted_core
+#print axioms SAQG.Full.Dynamics.Section16ScalarCut.cut_weighted_primitive
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.actual_trace_cfc_eigen_sum
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.cfc_affine_hasDeriv_in_fixed_frame
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.cfc_affine_hasDeriv_of_first_jets
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.cfc_affine_trace_first
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.cfc_affine_weighted_trace_hasDeriv
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.dividedKernel_eq_segment
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.exists_polynomial_first_jets
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.groupedLoadedWeight_eq_fiber
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.loadedFunctionalTrace_hasDerivAt
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.loadedFunctionalTrace_real_spectrum
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.loadedFunctionalTrace_second_grouped
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.loadedFunctionalTrace_second_hasDerivAt
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.loadedSquaredMass_isHermitian
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.loaded_grouped_pair_reading
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.nodeSlopeBasis_derivative_eval
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.polynomialRate_conj
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.polynomialRate_diagonal_entry
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.polynomial_affine_hasDerivAt
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.residual_first_jets_factor
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.trueSpectralProjector_orthogonal
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.trueSpectralProjector_range
+#print axioms SAQG.Full.Dynamics.Section16SingleGapRetarded.clamped_retarded_equality_from_positive_axis
+#print axioms SAQG.Full.Dynamics.Section16SingleGapRetarded.original_one_visible_gap_retarded_equality
+#print axioms SAQG.Full.Dynamics.Section16SpacelikeTaylor.averaged_eq_jet
+#print axioms SAQG.Full.Dynamics.Section16SpacelikeTaylor.averaged_first
+#print axioms SAQG.Full.Dynamics.Section16SpacelikeTaylor.averaged_second
+#print axioms SAQG.Full.Dynamics.Section16SpacelikeTaylor.jetMoment_derivative
+#print axioms SAQG.Full.Dynamics.Section16SpectralMoments.exact_oscillator_inverse_moments
+#print axioms SAQG.Full.Dynamics.Section16SpectralMoments.exact_oscillator_low_order_expansion
+#print axioms SAQG.Full.Dynamics.Section16StaticIntegral.actual_static_density_integrable
+#print axioms SAQG.Full.Dynamics.Section16StaticIntegral.entropy_rectangle_exact_tail
+#print axioms SAQG.Full.Dynamics.Section16StaticIntegral.literal_pole_static_inertia
+#print axioms SAQG.Full.Dynamics.Section16StaticTrace.entropy_rectangle_derivative
+#print axioms SAQG.Full.Dynamics.Section16StaticTrace.entropy_rectangle_scale_invariant
+#print axioms SAQG.Full.Dynamics.Section16StaticTrace.entropy_rectangle_tends_zero
+#print axioms SAQG.Full.Dynamics.Section16StaticTrace.loaded_trace_affine
+#print axioms SAQG.Full.Dynamics.Section16StationaryCalibration.collective_real_feynman_response
+#print axioms SAQG.Full.Dynamics.Section16StationaryCalibration.exact_original_collective_held_action
+#print axioms SAQG.Full.Dynamics.Section16StationaryCalibration.exact_original_collective_static_strength
+#print axioms SAQG.Full.Dynamics.Section16StationaryCalibration.original_collective_inertia_mass_eq_guide
+#print axioms SAQG.Full.Dynamics.Section16TraceFirst.actual_trace_first
+#print axioms SAQG.Quantum.section14LiteralShearVertex
+#print axioms SAQG.Quantum.section14Shear_squared_trace_and_density
+#print axioms SAQG.Quantum.section14SymmTraceFreeMatrix_exactlyFive

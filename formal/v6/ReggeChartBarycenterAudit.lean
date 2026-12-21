@@ -1,0 +1,7 @@
+import Gravity.ReggeChartBarycenter
+open SAQG.Sections.Gravity.ReggeInterpolation
+#print axioms ProperParam.affineVertexImage
+#print axioms barycentric_partition_nonnegative
+#print axioms reference_vertex_in_solid
+#print axioms ProperParam.affineVertexImage_sub_true_bound
+#print axioms ProperParam.sampled_test_chart_interpolation_error

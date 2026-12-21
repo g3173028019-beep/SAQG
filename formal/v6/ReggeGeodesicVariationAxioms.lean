@@ -1,0 +1,16 @@
+import Gravity.ReggeRegisteredGeodesicArea
+open SAQG.Sections.Gravity.ReggeInterpolation
+#print axioms GeodesicHingePath.first_deriv
+#print axioms GeodesicHingePath.defect_zero
+#print axioms PhysicalFiniteRefinement.geodesicSampledAction_first_deriv
+#print axioms physical_geodesicSampled_first_variation_weak_limit
+#print axioms SpacelikeAffineFacet.triangleProper_gram_pos
+#print axioms PhysicalDevelopedRegistry.anchorTriangle_gram_pos
+#print axioms PlaneIncidence.afterHingeVertex_physical
+#print axioms GeodesicHingePath.sideDatum_flat
+#print axioms GeodesicHingePath.sideDatum_differentiable
+#print axioms GeodesicHingePath.threeSideData_flat
+#print axioms GeodesicHingePath.intrinsicArea_flat
+#print axioms GeodesicHingePath.intrinsicArea_differentiable
+#print axioms PhysicalFiniteRefinement.geodesicIntrinsicSampledAction_first_deriv
+#print axioms physical_actual_geodesic_sampled_first_variation

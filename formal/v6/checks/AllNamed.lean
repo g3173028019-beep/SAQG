@@ -1,0 +1,6058 @@
+import ActualStrictHingeRemainderAxioms
+import CartanOpenFluxAudit
+import Causal.ActualCutConstraintPhases
+import Causal.ActualHeightCubicExpansion
+import Causal.ActualLateralCellVolume
+import Causal.ActualSpectralCutGenerator
+import Causal.ActualWardConstraintDomains
+import ContactColorAudit
+import DevelopedHingeAxioms
+import Dynamics.DressedHalfLine
+import Dynamics.DressedHeldD2
+import Dynamics.OrderSoftLogPhysical
+import Dynamics.PressureShareReciprocal
+import Dynamics.RingFiniteTwistOriginalNoMatch
+import Dynamics.RingLongitudinalPressureVariance
+import Dynamics.RingSeriesSupport
+import Dynamics.RingTravelingStrictDifference
+import Dynamics.Section15EndToEndAudit
+import Dynamics.Section16EndToEndAudit
+import Dynamics.Section18OriginalMountAudit
+import Dynamics.Section18OriginalUnifiedAudit
+import Dynamics.Section19EndToEndAudit
+import Dynamics.Section22EndToEndAudit
+import Dynamics.Section23SeamAudit
+import Dynamics.Section23SeamPersistenceAudit
+import Dynamics.Section23UniformHolonomyAudit
+import Dynamics.Section31ReciprocalBridge
+import Foundation.AdditiveNormalQuadraticLimit
+import Foundation.LoadedRestAcoustic
+import Foundation.VariableCompactSeamFTC
+import Foundation.WessZuminoIntegerLevelPhase
+import Gravity.CollisionRectangle
+import Gravity.MaterialMarkSeam
+import Gravity.MaterialQuietRankAtSource
+import Gravity.ReggeActualHistoryPathError
+import Gravity.ReggeLiteralMeshTaylorSum
+import Gravity.ReggeQuadraticNormalChart
+import Gravity.ReggeUniformFrozenValue
+import IntegrationAudit
+import IntrinsicKuhnRegistrationAxioms
+import KuhnVariationAxioms
+import LoadedCompactEulerAudit
+import PhysicalHingeFluxAxioms
+import Quantum.Section14EndToEndAudit
+import Quantum.Section14LocalIsometryObstruction
+import ReggeAdaptiveSampledLimitAxioms
+import ReggeBulkAxioms
+import ReggeChartBarycenterAudit
+import ReggeChartShapeTransportAxioms
+import ReggeDefectScaleAxioms
+import ReggeFourDimensionalAxioms
+import ReggeGeodesicVariationAxioms
+import ReggeIntrinsicLengthJetAxioms
+import ReggeLocalExactConnectionsAxioms
+import ReggeLocalGeometryAxioms
+import ReggePhysicalAdaptiveAssemblyAxioms
+import ReggePhysicalWeakAxioms
+import ReggeRegisteredBulkAxioms
+import ReggeRegistryLengthJetAxioms
+import Release.CanonicalActualVacuum
+import Release.NativeTransverseDistribution
+import SAQGPhysicalMilestoneAudit
+import SAQGSection03WZAudit
+import SAQGSection06Audit
+import SAQGSection09RankAudit
+import SAQGSection12WardAudit
+import SAQGSection13Audit
+import SAQGSection17Audit
+import SAQGSection20Audit
+import SAQGSection21Audit
+import SAQGSection24Audit
+import SAQGSection35CurvedAudit
+import SAQGSection35SpatialAudit
+import WessZuminoAffineIntegralAudit
+import WessZuminoCommonFiberAudit
+import WessZuminoDuffyStokesAudit
+import WessZuminoFaceGeometryAudit
+import WessZuminoFiberChartAudit
+import WessZuminoFiniteChainAudit
+import WessZuminoOrdinaryCycleAudit
+import WessZuminoPoleSectionAudit
+import WessZuminoSU2LocalizationAudit
+import WessZuminoSignedSheetAudit
+import WessZuminoSimplexHomotopyAudit
+import WessZuminoSimplexInputsAudit
+import WessZuminoStereoCoreAudit
+import WessZuminoTranslatedChartAudit
+
+#check SAQG.Comparison.same_preparation_calibration
+#print axioms SAQG.Comparison.same_preparation_calibration
+#check SAQG.Comparison.prepared_pair_and_weak_action
+#print axioms SAQG.Comparison.prepared_pair_and_weak_action
+#check SAQG.Comparison.prepared_pair_and_partitioned_action
+#print axioms SAQG.Comparison.prepared_pair_and_partitioned_action
+#check SAQG.Comparison.joint_response_and_variations
+#print axioms SAQG.Comparison.joint_response_and_variations
+#check SAQG.Comparison.joint_response_and_weak_action
+#print axioms SAQG.Comparison.joint_response_and_weak_action
+#check SAQG.Comparison.prepared_complex_and_geometric_comparison
+#print axioms SAQG.Comparison.prepared_complex_and_geometric_comparison
+#check SAQG.Causal.FacetTransport.ActualFlatClosedStep.actual_anchored_pole_hessian_flat_zero
+#print axioms SAQG.Causal.FacetTransport.ActualFlatClosedStep.actual_anchored_pole_hessian_flat_zero
+#check SAQG.Causal.FacetTransport.ActualFlatClosedStep.actual_anchored_probe_row_along_frozen
+#print axioms SAQG.Causal.FacetTransport.ActualFlatClosedStep.actual_anchored_probe_row_along_frozen
+#check SAQG.Causal.FacetTransport.ActualFlatClosedStep.closed_turn_ambient_to_frozen_jet
+#print axioms SAQG.Causal.FacetTransport.ActualFlatClosedStep.closed_turn_ambient_to_frozen_jet
+#check SAQG.Causal.FacetTransport.ActualFlatClosedStep.cone_projection_of_actual_flat_sq
+#print axioms SAQG.Causal.FacetTransport.ActualFlatClosedStep.cone_projection_of_actual_flat_sq
+#check SAQG.Causal.FacetTransport.ActualFlatClosedStep.equatorial_circuit_near
+#print axioms SAQG.Causal.FacetTransport.ActualFlatClosedStep.equatorial_circuit_near
+#check SAQG.Causal.FacetTransport.ActualFlatClosedStep.equatorial_closed_angles_near
+#print axioms SAQG.Causal.FacetTransport.ActualFlatClosedStep.equatorial_closed_angles_near
+#check SAQG.Causal.FacetTransport.ActualFlatClosedStep.frame_det_at_zero
+#print axioms SAQG.Causal.FacetTransport.ActualFlatClosedStep.frame_det_at_zero
+#check SAQG.Causal.FacetTransport.ActualFlatClosedStep.frozen_all_five_closed_defect_jets_zero
+#print axioms SAQG.Causal.FacetTransport.ActualFlatClosedStep.frozen_all_five_closed_defect_jets_zero
+#check SAQG.Causal.FacetTransport.ActualFlatClosedStep.polar_circuit_near
+#print axioms SAQG.Causal.FacetTransport.ActualFlatClosedStep.polar_circuit_near
+#check SAQG.Causal.FacetTransport.ActualFlatClosedStep.polar_closed_angles_near
+#print axioms SAQG.Causal.FacetTransport.ActualFlatClosedStep.polar_closed_angles_near
+#check SAQG.Causal.FacetTransport.MiddleTurnPath.strict_initial
+#print axioms SAQG.Causal.FacetTransport.MiddleTurnPath.strict_initial
+#check SAQG.Causal.FacetTransport.actual_all_height_cell_det_negative
+#print axioms SAQG.Causal.FacetTransport.actual_all_height_cell_det_negative
+#check SAQG.Causal.FacetTransport.actual_all_height_defect_slope
+#print axioms SAQG.Causal.FacetTransport.actual_all_height_defect_slope
+#check SAQG.Causal.FacetTransport.actual_all_height_exterior_both_ray_norms_positive
+#print axioms SAQG.Causal.FacetTransport.actual_all_height_exterior_both_ray_norms_positive
+#check SAQG.Causal.FacetTransport.actual_all_height_exterior_branch
+#print axioms SAQG.Causal.FacetTransport.actual_all_height_exterior_branch
+#check SAQG.Causal.FacetTransport.actual_all_height_reduced_refinement_strong
+#print axioms SAQG.Causal.FacetTransport.actual_all_height_reduced_refinement_strong
+#check SAQG.Causal.FacetTransport.actual_all_height_width_scaled_pole_gram_rate
+#print axioms SAQG.Causal.FacetTransport.actual_all_height_width_scaled_pole_gram_rate
+#check SAQG.Causal.FacetTransport.actual_all_height_width_scaled_star_rate
+#print axioms SAQG.Causal.FacetTransport.actual_all_height_width_scaled_star_rate
+#check SAQG.Causal.FacetTransport.actual_all_length_cell_schlafli
+#print axioms SAQG.Causal.FacetTransport.actual_all_length_cell_schlafli
+#check SAQG.Causal.FacetTransport.actual_all_length_schlafli_regroup
+#print axioms SAQG.Causal.FacetTransport.actual_all_length_schlafli_regroup
+#check SAQG.Causal.FacetTransport.actual_all_middle_registered_turns_cancel_on_one_neighborhood
+#print axioms SAQG.Causal.FacetTransport.actual_all_middle_registered_turns_cancel_on_one_neighborhood
+#check SAQG.Causal.FacetTransport.actual_arbitrarily_fine_uniform_cut_facets
+#print axioms SAQG.Causal.FacetTransport.actual_arbitrarily_fine_uniform_cut_facets
+#check SAQG.Causal.FacetTransport.actual_cap_ordered_Det_positive
+#print axioms SAQG.Causal.FacetTransport.actual_cap_ordered_Det_positive
+#check SAQG.Causal.FacetTransport.actual_chronological_subdivision_defect
+#print axioms SAQG.Causal.FacetTransport.actual_chronological_subdivision_defect
+#check SAQG.Causal.FacetTransport.actual_closed_all_height_bracket_coeff_table
+#print axioms SAQG.Causal.FacetTransport.actual_closed_all_height_bracket_coeff_table
+#check SAQG.Causal.FacetTransport.actual_closed_equator_oriented_shell_circuit
+#print axioms SAQG.Causal.FacetTransport.actual_closed_equator_oriented_shell_circuit
+#check SAQG.Causal.FacetTransport.actual_closed_polar_oriented_shell_circuit
+#print axioms SAQG.Causal.FacetTransport.actual_closed_polar_oriented_shell_circuit
+#check SAQG.Causal.FacetTransport.actual_cone_third_ray_det_positive
+#print axioms SAQG.Causal.FacetTransport.actual_cone_third_ray_det_positive
+#check SAQG.Causal.FacetTransport.actual_constraint_phases_agree_on_registered_physical_section
+#print axioms SAQG.Causal.FacetTransport.actual_constraint_phases_agree_on_registered_physical_section
+#check SAQG.Causal.FacetTransport.actual_cut_constraint_end_diagonal_is_measured
+#print axioms SAQG.Causal.FacetTransport.actual_cut_constraint_end_diagonal_is_measured
+#check SAQG.Causal.FacetTransport.actual_finite_height_step_volume
+#print axioms SAQG.Causal.FacetTransport.actual_finite_height_step_volume
+#check SAQG.Causal.FacetTransport.actual_flat_middle_affine_hinge_area_matches
+#print axioms SAQG.Causal.FacetTransport.actual_flat_middle_affine_hinge_area_matches
+#check SAQG.Causal.FacetTransport.actual_flat_middle_variation_end_split
+#print axioms SAQG.Causal.FacetTransport.actual_flat_middle_variation_end_split
+#check SAQG.Causal.FacetTransport.actual_flat_middle_variation_reads_each_length
+#print axioms SAQG.Causal.FacetTransport.actual_flat_middle_variation_reads_each_length
+#check SAQG.Causal.FacetTransport.actual_flat_ward_every_tip_covector
+#print axioms SAQG.Causal.FacetTransport.actual_flat_ward_every_tip_covector
+#check SAQG.Causal.FacetTransport.actual_flat_ward_leg_jet
+#print axioms SAQG.Causal.FacetTransport.actual_flat_ward_leg_jet
+#check SAQG.Causal.FacetTransport.actual_flat_ward_three_independent_tips
+#print axioms SAQG.Causal.FacetTransport.actual_flat_ward_three_independent_tips
+#check SAQG.Causal.FacetTransport.actual_free_intervals_distinguish_l2_waves
+#print axioms SAQG.Causal.FacetTransport.actual_free_intervals_distinguish_l2_waves
+#check SAQG.Causal.FacetTransport.actual_height_apex_velocity_cast
+#print axioms SAQG.Causal.FacetTransport.actual_height_apex_velocity_cast
+#check SAQG.Causal.FacetTransport.actual_height_cell_congruence
+#print axioms SAQG.Causal.FacetTransport.actual_height_cell_congruence
+#check SAQG.Causal.FacetTransport.actual_height_cell_det_scales
+#print axioms SAQG.Causal.FacetTransport.actual_height_cell_det_scales
+#check SAQG.Causal.FacetTransport.actual_height_exterior_normal_gap_positive
+#print axioms SAQG.Causal.FacetTransport.actual_height_exterior_normal_gap_positive
+#check SAQG.Causal.FacetTransport.actual_height_exterior_ray_det_factor
+#print axioms SAQG.Causal.FacetTransport.actual_height_exterior_ray_det_factor
+#check SAQG.Causal.FacetTransport.actual_height_weighted_angle_slope
+#print axioms SAQG.Causal.FacetTransport.actual_height_weighted_angle_slope
+#check SAQG.Causal.FacetTransport.actual_inherited_anchor_phases_cancel
+#print axioms SAQG.Causal.FacetTransport.actual_inherited_anchor_phases_cancel
+#check SAQG.Causal.FacetTransport.actual_inherited_dressed_kernel_intertwines_incoming_gauge_test
+#print axioms SAQG.Causal.FacetTransport.actual_inherited_dressed_kernel_intertwines_incoming_gauge_test
+#check SAQG.Causal.FacetTransport.actual_inherited_dressed_kernel_satisfies_outgoing_constraints
+#print axioms SAQG.Causal.FacetTransport.actual_inherited_dressed_kernel_satisfies_outgoing_constraints
+#check SAQG.Causal.FacetTransport.actual_inherited_phase_fiber_smooth
+#print axioms SAQG.Causal.FacetTransport.actual_inherited_phase_fiber_smooth
+#check SAQG.Causal.FacetTransport.actual_inherited_quadratic_action_source_split
+#print axioms SAQG.Causal.FacetTransport.actual_inherited_quadratic_action_source_split
+#check SAQG.Causal.FacetTransport.actual_inherited_refined_cut_preserves_constraints_and_norm
+#print axioms SAQG.Causal.FacetTransport.actual_inherited_refined_cut_preserves_constraints_and_norm
+#check SAQG.Causal.FacetTransport.actual_lateral_cell_gram_congruence
+#print axioms SAQG.Causal.FacetTransport.actual_lateral_cell_gram_congruence
+#check SAQG.Causal.FacetTransport.actual_lateral_cell_volume_scales
+#print axioms SAQG.Causal.FacetTransport.actual_lateral_cell_volume_scales
+#check SAQG.Causal.FacetTransport.actual_lateral_length_read
+#print axioms SAQG.Causal.FacetTransport.actual_lateral_length_read
+#check SAQG.Causal.FacetTransport.actual_measured_short_step_cubic_coefficient_and_quartic
+#print axioms SAQG.Causal.FacetTransport.actual_measured_short_step_cubic_coefficient_and_quartic
+#check SAQG.Causal.FacetTransport.actual_measured_step_four_tip_domain
+#print axioms SAQG.Causal.FacetTransport.actual_measured_step_four_tip_domain
+#check SAQG.Causal.FacetTransport.actual_middle_all_area_force_first_derivative
+#print axioms SAQG.Causal.FacetTransport.actual_middle_all_area_force_first_derivative
+#check SAQG.Causal.FacetTransport.actual_middle_crossing_signs_near_flat
+#print axioms SAQG.Causal.FacetTransport.actual_middle_crossing_signs_near_flat
+#check SAQG.Causal.FacetTransport.actual_middle_cut_frame_det_reference
+#print axioms SAQG.Causal.FacetTransport.actual_middle_cut_frame_det_reference
+#check SAQG.Causal.FacetTransport.actual_middle_fixed_shell_angle_sum_first_derivative
+#print axioms SAQG.Causal.FacetTransport.actual_middle_fixed_shell_angle_sum_first_derivative
+#check SAQG.Causal.FacetTransport.actual_middle_flat_same_first_jet
+#print axioms SAQG.Causal.FacetTransport.actual_middle_flat_same_first_jet
+#check SAQG.Causal.FacetTransport.actual_middle_flat_step_sq_initial
+#print axioms SAQG.Causal.FacetTransport.actual_middle_flat_step_sq_initial
+#check SAQG.Causal.FacetTransport.actual_middle_glued_hessian_is_stationary
+#print axioms SAQG.Causal.FacetTransport.actual_middle_glued_hessian_is_stationary
+#check SAQG.Causal.FacetTransport.actual_middle_matched_area_force_first_derivative
+#print axioms SAQG.Causal.FacetTransport.actual_middle_matched_area_force_first_derivative
+#check SAQG.Causal.FacetTransport.actual_middle_registered_turns_cancel_matched_anchors
+#print axioms SAQG.Causal.FacetTransport.actual_middle_registered_turns_cancel_matched_anchors
+#check SAQG.Causal.FacetTransport.actual_nearby_measured_defect_positive
+#print axioms SAQG.Causal.FacetTransport.actual_nearby_measured_defect_positive
+#check SAQG.Causal.FacetTransport.actual_outer_exit_representatives_differ_by_tip
+#print axioms SAQG.Causal.FacetTransport.actual_outer_exit_representatives_differ_by_tip
+#check SAQG.Causal.FacetTransport.actual_path_interval_total_reads_source
+#print axioms SAQG.Causal.FacetTransport.actual_path_interval_total_reads_source
+#check SAQG.Causal.FacetTransport.actual_positive_height_paths_with_vanishing_mesh
+#print axioms SAQG.Causal.FacetTransport.actual_positive_height_paths_with_vanishing_mesh
+#check SAQG.Causal.FacetTransport.actual_real_height_alternating_same_full_legs
+#print axioms SAQG.Causal.FacetTransport.actual_real_height_alternating_same_full_legs
+#check SAQG.Causal.FacetTransport.actual_real_height_alternating_same_perturbed_cut
+#print axioms SAQG.Causal.FacetTransport.actual_real_height_alternating_same_perturbed_cut
+#check SAQG.Causal.FacetTransport.actual_real_height_interval_from_measured_rows
+#print axioms SAQG.Causal.FacetTransport.actual_real_height_interval_from_measured_rows
+#check SAQG.Causal.FacetTransport.actual_real_height_perturbations_read_physical_q
+#print axioms SAQG.Causal.FacetTransport.actual_real_height_perturbations_read_physical_q
+#check SAQG.Causal.FacetTransport.actual_refined_cut_has_time_generator
+#print axioms SAQG.Causal.FacetTransport.actual_refined_cut_has_time_generator
+#check SAQG.Causal.FacetTransport.actual_refined_cut_schrodinger_equation
+#print axioms SAQG.Causal.FacetTransport.actual_refined_cut_schrodinger_equation
+#check SAQG.Causal.FacetTransport.actual_registered_action_all_length_area_row
+#print axioms SAQG.Causal.FacetTransport.actual_registered_action_all_length_area_row
+#check SAQG.Causal.FacetTransport.actual_stationary_all_thin_positive_height_intervals
+#print axioms SAQG.Causal.FacetTransport.actual_stationary_all_thin_positive_height_intervals
+#check SAQG.Causal.FacetTransport.actual_strict_length_branches_open_at
+#print axioms SAQG.Causal.FacetTransport.actual_strict_length_branches_open_at
+#check SAQG.Causal.FacetTransport.actual_subdivision_distinguishes_aligned_l2_transfers
+#print axioms SAQG.Causal.FacetTransport.actual_subdivision_distinguishes_aligned_l2_transfers
+#check SAQG.Causal.FacetTransport.actual_subdivision_distinguishes_aligned_mod_scalar
+#print axioms SAQG.Causal.FacetTransport.actual_subdivision_distinguishes_aligned_mod_scalar
+#check SAQG.Causal.FacetTransport.actual_sum_height_angle_numer
+#print axioms SAQG.Causal.FacetTransport.actual_sum_height_angle_numer
+#check SAQG.Causal.FacetTransport.actual_thin_facet_coordinates_nondegenerate
+#print axioms SAQG.Causal.FacetTransport.actual_thin_facet_coordinates_nondegenerate
+#check SAQG.Causal.FacetTransport.actual_triple_gram_affine_rebase
+#print axioms SAQG.Causal.FacetTransport.actual_triple_gram_affine_rebase
+#check SAQG.Causal.FacetTransport.actual_uniform_cap_spacelike
+#print axioms SAQG.Causal.FacetTransport.actual_uniform_cap_spacelike
+#check SAQG.Causal.FacetTransport.actual_uniform_internal_plane_spacelike
+#print axioms SAQG.Causal.FacetTransport.actual_uniform_internal_plane_spacelike
+#check SAQG.Causal.FacetTransport.actual_ward_QQ_is_source_mixed
+#print axioms SAQG.Causal.FacetTransport.actual_ward_QQ_is_source_mixed
+#check SAQG.Causal.FacetTransport.actual_ward_arbitrary_anchor_mixed_block
+#print axioms SAQG.Causal.FacetTransport.actual_ward_arbitrary_anchor_mixed_block
+#check SAQG.Causal.FacetTransport.actual_ward_left_gradient_readback
+#print axioms SAQG.Causal.FacetTransport.actual_ward_left_gradient_readback
+#check SAQG.Causal.FacetTransport.actual_ward_matched_endpoint_phases_cancel
+#print axioms SAQG.Causal.FacetTransport.actual_ward_matched_endpoint_phases_cancel
+#check SAQG.Causal.FacetTransport.actual_ward_mixed_block_physical_only
+#print axioms SAQG.Causal.FacetTransport.actual_ward_mixed_block_physical_only
+#check SAQG.Causal.FacetTransport.actual_ward_right_gradient_readback
+#print axioms SAQG.Causal.FacetTransport.actual_ward_right_gradient_readback
+#check SAQG.Causal.FacetTransport.actual_ward_step_middle_stationary
+#print axioms SAQG.Causal.FacetTransport.actual_ward_step_middle_stationary
+#check SAQG.Causal.FacetTransport.actual_ward_step_source_endpoint_split
+#print axioms SAQG.Causal.FacetTransport.actual_ward_step_source_endpoint_split
+#check SAQG.Causal.FacetTransport.ambient_closed_three_turns_cancel
+#print axioms SAQG.Causal.FacetTransport.ambient_closed_three_turns_cancel
+#check SAQG.Causal.FacetTransport.ambient_middle_four_turns_cancel
+#print axioms SAQG.Causal.FacetTransport.ambient_middle_four_turns_cancel
+#check SAQG.Causal.FacetTransport.direct_actual_uses_source_Q_coordinates
+#print axioms SAQG.Causal.FacetTransport.direct_actual_uses_source_Q_coordinates
+#check SAQG.Causal.FacetTransport.direct_chronological_pole_derivatives
+#print axioms SAQG.Causal.FacetTransport.direct_chronological_pole_derivatives
+#check SAQG.Causal.FacetTransport.direct_chronological_raw_mixed_zero
+#print axioms SAQG.Causal.FacetTransport.direct_chronological_raw_mixed_zero
+#check SAQG.Causal.FacetTransport.direct_mixed_is_reduced_second
+#print axioms SAQG.Causal.FacetTransport.direct_mixed_is_reduced_second
+#check SAQG.Causal.FacetTransport.direct_reference_stationary_schur_negative
+#print axioms SAQG.Causal.FacetTransport.direct_reference_stationary_schur_negative
+#check SAQG.Causal.FacetTransport.direct_stationary_pole_section
+#print axioms SAQG.Causal.FacetTransport.direct_stationary_pole_section
+#check SAQG.Causal.FacetTransport.direct_stationary_reduced_uv_mixed
+#print axioms SAQG.Causal.FacetTransport.direct_stationary_reduced_uv_mixed
+#check SAQG.Causal.FacetTransport.exact_actual_all_height_pole_rows
+#print axioms SAQG.Causal.FacetTransport.exact_actual_all_height_pole_rows
+#check SAQG.Causal.FacetTransport.exact_actual_direct_raw_mixed_zero
+#print axioms SAQG.Causal.FacetTransport.exact_actual_direct_raw_mixed_zero
+#check SAQG.Causal.FacetTransport.exact_actual_height_schur_to_source
+#print axioms SAQG.Causal.FacetTransport.exact_actual_height_schur_to_source
+#check SAQG.Causal.FacetTransport.exact_direct_full_uv_schur
+#print axioms SAQG.Causal.FacetTransport.exact_direct_full_uv_schur
+#check SAQG.Causal.FacetTransport.exact_direct_new_diagonal_schur
+#print axioms SAQG.Causal.FacetTransport.exact_direct_new_diagonal_schur
+#check SAQG.Causal.FacetTransport.exact_direct_old_diagonal_schur
+#print axioms SAQG.Causal.FacetTransport.exact_direct_old_diagonal_schur
+#check SAQG.Causal.FacetTransport.exact_second_full_uv_schur
+#print axioms SAQG.Causal.FacetTransport.exact_second_full_uv_schur
+#check SAQG.Causal.FacetTransport.exact_second_new_diagonal_schur
+#print axioms SAQG.Causal.FacetTransport.exact_second_new_diagonal_schur
+#check SAQG.Causal.FacetTransport.exact_second_old_diagonal_schur
+#print axioms SAQG.Causal.FacetTransport.exact_second_old_diagonal_schur
+#check SAQG.Causal.FacetTransport.local_open_hinge_gap_of_negative_cell_det
+#print axioms SAQG.Causal.FacetTransport.local_open_hinge_gap_of_negative_cell_det
+#check SAQG.Causal.FacetTransport.measured_pair_center_interval
+#print axioms SAQG.Causal.FacetTransport.measured_pair_center_interval
+#check SAQG.Causal.FacetTransport.measured_pair_center_interval_continuous
+#print axioms SAQG.Causal.FacetTransport.measured_pair_center_interval_continuous
+#check SAQG.Causal.FacetTransport.middle_actual_incident_faces
+#print axioms SAQG.Causal.FacetTransport.middle_actual_incident_faces
+#check SAQG.Causal.FacetTransport.middle_exterior_projection_is_ambient
+#print axioms SAQG.Causal.FacetTransport.middle_exterior_projection_is_ambient
+#check SAQG.Causal.FacetTransport.middle_frame_det_factor
+#print axioms SAQG.Causal.FacetTransport.middle_frame_det_factor
+#check SAQG.Causal.FacetTransport.middle_normal_coords_metric
+#print axioms SAQG.Causal.FacetTransport.middle_normal_coords_metric
+#check SAQG.Causal.FacetTransport.middle_normal_coords_oriented_det
+#print axioms SAQG.Causal.FacetTransport.middle_normal_coords_oriented_det
+#check SAQG.Causal.FacetTransport.middle_projected_gram_formula
+#print axioms SAQG.Causal.FacetTransport.middle_projected_gram_formula
+#check SAQG.Causal.FacetTransport.second_mixed_is_reduced_second
+#print axioms SAQG.Causal.FacetTransport.second_mixed_is_reduced_second
+#check SAQG.Causal.FacetTransport.uniform_actual_cap_minor_bound
+#print axioms SAQG.Causal.FacetTransport.uniform_actual_cap_minor_bound
+#check SAQG.Causal.FacetTransport.wardEnd_same_inserted_legs
+#print axioms SAQG.Causal.FacetTransport.wardEnd_same_inserted_legs
+#check SAQG.Causal.FacetTransport.ward_leg_physical_Q
+#print axioms SAQG.Causal.FacetTransport.ward_leg_physical_Q
+#check SAQG.Causal.FacetTransport.ward_schur_lift_of_stationary
+#print axioms SAQG.Causal.FacetTransport.ward_schur_lift_of_stationary
+#check SAQG.Causal.actual_source_height_cubic_coefficient_and_quartic
+#print axioms SAQG.Causal.actual_source_height_cubic_coefficient_and_quartic
+#check SAQG.Causal.constraint_chart_physical_read
+#print axioms SAQG.Causal.constraint_chart_physical_read
+#check SAQG.Causal.constraint_chart_tip_read
+#print axioms SAQG.Causal.constraint_chart_tip_read
+#check SAQG.Causal.constraint_divide_out_gauge_volume
+#print axioms SAQG.Causal.constraint_divide_out_gauge_volume
+#check SAQG.Causal.cut_constraint_step_preserves_joint_kernel_and_norm
+#print axioms SAQG.Causal.cut_constraint_step_preserves_joint_kernel_and_norm
+#check SAQG.Causal.dressed_cut_kernel_incoming_constraint_boundary_term
+#print axioms SAQG.Causal.dressed_cut_kernel_incoming_constraint_boundary_term
+#check SAQG.Causal.dressed_cut_kernel_intertwines_compact_gauge_test
+#print axioms SAQG.Causal.dressed_cut_kernel_intertwines_compact_gauge_test
+#check SAQG.Causal.dressed_cut_kernel_outgoing_constraint
+#print axioms SAQG.Causal.dressed_cut_kernel_outgoing_constraint
+#check SAQG.Causal.dressed_l2_representative_annihilated
+#print axioms SAQG.Causal.dressed_l2_representative_annihilated
+#check SAQG.Causal.four_tip_constraints_commute_on_smooth_core
+#print axioms SAQG.Causal.four_tip_constraints_commute_on_smooth_core
+#check SAQG.Causal.four_tip_constraints_joint_kernel
+#print axioms SAQG.Causal.four_tip_constraints_joint_kernel
+#check SAQG.Causal.fourier_step_has_square_generator
+#print axioms SAQG.Causal.fourier_step_has_square_generator
+#check SAQG.Causal.fourier_step_square_domain
+#print axioms SAQG.Causal.fourier_step_square_domain
+#check SAQG.Causal.heightDividedKernel_diagonal
+#print axioms SAQG.Causal.heightDividedKernel_diagonal
+#check SAQG.Causal.primitive_four_wedge_boundary_cancellation
+#print axioms SAQG.Causal.primitive_four_wedge_boundary_cancellation
+#check SAQG.Causal.primitive_four_wedge_boundary_with_anchors
+#print axioms SAQG.Causal.primitive_four_wedge_boundary_with_anchors
+#check SAQG.Causal.primitive_spacelike_ray_coordinates
+#print axioms SAQG.Causal.primitive_spacelike_ray_coordinates
+#check SAQG.Causal.reduced_unitary_has_square_generator
+#print axioms SAQG.Causal.reduced_unitary_has_square_generator
+#check SAQG.Foundation.WessZumino.StationaryColorCap.charge_derivative
+#print axioms SAQG.Foundation.WessZumino.StationaryColorCap.charge_derivative
+#check SAQG.Foundation.WessZumino.actualLoadedCompactEuler_variation
+#print axioms SAQG.Foundation.WessZumino.actualLoadedCompactEuler_variation
+#check SAQG.Foundation.WessZumino.actualNullEmbeddingConstraints_constant_on_chart
+#print axioms SAQG.Foundation.WessZumino.actualNullEmbeddingConstraints_constant_on_chart
+#check SAQG.Foundation.WessZumino.actualNullEmbeddingConstraints_propagate
+#print axioms SAQG.Foundation.WessZumino.actualNullEmbeddingConstraints_propagate
+#check SAQG.Foundation.WessZumino.actualNullPolyakov_constraints_from_initial_lines
+#print axioms SAQG.Foundation.WessZumino.actualNullPolyakov_constraints_from_initial_lines
+#check SAQG.Foundation.WessZumino.ambientFiniteRibbonJunctionStress_variation
+#print axioms SAQG.Foundation.WessZumino.ambientFiniteRibbonJunctionStress_variation
+#check SAQG.Foundation.WessZumino.ambientRibbonActionAt_variation_is_stress_pushforward
+#print axioms SAQG.Foundation.WessZumino.ambientRibbonActionAt_variation_is_stress_pushforward
+#check SAQG.Foundation.WessZumino.ambientRibbonStressComponent_contract
+#print axioms SAQG.Foundation.WessZumino.ambientRibbonStressComponent_contract
+#check SAQG.Foundation.WessZumino.ambientRibbonStressComponent_from_printed_sheet_stress
+#print axioms SAQG.Foundation.WessZumino.ambientRibbonStressComponent_from_printed_sheet_stress
+#check SAQG.Foundation.WessZumino.ambientRibbonStressMeasure_is_pushforward
+#print axioms SAQG.Foundation.WessZumino.ambientRibbonStressMeasure_is_pushforward
+#check SAQG.Foundation.WessZumino.auxKineticValues_positive_conformal
+#print axioms SAQG.Foundation.WessZumino.auxKineticValues_positive_conformal
+#check SAQG.Foundation.WessZumino.auxKineticValues_regular_explicit
+#print axioms SAQG.Foundation.WessZumino.auxKineticValues_regular_explicit
+#check SAQG.Foundation.WessZumino.capColorAmplitude_star
+#print axioms SAQG.Foundation.WessZumino.capColorAmplitude_star
+#check SAQG.Foundation.WessZumino.capColorCharge_from_density_velocity
+#print axioms SAQG.Foundation.WessZumino.capColorCharge_from_density_velocity
+#check SAQG.Foundation.WessZumino.capColorDensity_velocity
+#print axioms SAQG.Foundation.WessZumino.capColorDensity_velocity
+#check SAQG.Foundation.WessZumino.capColorEuler_split
+#print axioms SAQG.Foundation.WessZumino.capColorEuler_split
+#check SAQG.Foundation.WessZumino.capColorEuler_vanishes_iff
+#print axioms SAQG.Foundation.WessZumino.capColorEuler_vanishes_iff
+#check SAQG.Foundation.WessZumino.capColorFrequency_skew
+#print axioms SAQG.Foundation.WessZumino.capColorFrequency_skew
+#check SAQG.Foundation.WessZumino.capColorVelocity_of_Euler
+#print axioms SAQG.Foundation.WessZumino.capColorVelocity_of_Euler
+#check SAQG.Foundation.WessZumino.capColor_connection_variation
+#print axioms SAQG.Foundation.WessZumino.capColor_connection_variation
+#check SAQG.Foundation.WessZumino.capColor_diagonal_momentum
+#print axioms SAQG.Foundation.WessZumino.capColor_diagonal_momentum
+#check SAQG.Foundation.WessZumino.capColor_end_momenta
+#print axioms SAQG.Foundation.WessZumino.capColor_end_momenta
+#check SAQG.Foundation.WessZumino.capColor_rightDensity_velocity
+#print axioms SAQG.Foundation.WessZumino.capColor_rightDensity_velocity
+#check SAQG.Foundation.WessZumino.capColor_state_variation
+#print axioms SAQG.Foundation.WessZumino.capColor_state_variation
+#check SAQG.Foundation.WessZumino.capComm_star
+#print axioms SAQG.Foundation.WessZumino.capComm_star
+#check SAQG.Foundation.WessZumino.capDiagonalCharge_mem
+#print axioms SAQG.Foundation.WessZumino.capDiagonalCharge_mem
+#check SAQG.Foundation.WessZumino.capDiagonalCharge_pair
+#print axioms SAQG.Foundation.WessZumino.capDiagonalCharge_pair
+#check SAQG.Foundation.WessZumino.cartanDiagonal_star
+#print axioms SAQG.Foundation.WessZumino.cartanDiagonal_star
+#check SAQG.Foundation.WessZumino.cartanPhaseDiagonal_specialUnitary
+#print axioms SAQG.Foundation.WessZumino.cartanPhaseDiagonal_specialUnitary
+#check SAQG.Foundation.WessZumino.cartanPhaseField_current
+#print axioms SAQG.Foundation.WessZumino.cartanPhaseField_current
+#check SAQG.Foundation.WessZumino.cartanPhaseField_derivative
+#print axioms SAQG.Foundation.WessZumino.cartanPhaseField_derivative
+#check SAQG.Foundation.WessZumino.cartanPhase_add
+#print axioms SAQG.Foundation.WessZumino.cartanPhase_add
+#check SAQG.Foundation.WessZumino.cartanPhase_unit
+#print axioms SAQG.Foundation.WessZumino.cartanPhase_unit
+#check SAQG.Foundation.WessZumino.cartan_add_mid
+#print axioms SAQG.Foundation.WessZumino.cartan_add_mid
+#check SAQG.Foundation.WessZumino.cartan_add_middle
+#print axioms SAQG.Foundation.WessZumino.cartan_add_middle
+#check SAQG.Foundation.WessZumino.cartan_add_right
+#print axioms SAQG.Foundation.WessZumino.cartan_add_right
+#check SAQG.Foundation.WessZumino.cartan_dup_left
+#print axioms SAQG.Foundation.WessZumino.cartan_dup_left
+#check SAQG.Foundation.WessZumino.cartan_dup_outer
+#print axioms SAQG.Foundation.WessZumino.cartan_dup_outer
+#check SAQG.Foundation.WessZumino.cartan_dup_right
+#print axioms SAQG.Foundation.WessZumino.cartan_dup_right
+#check SAQG.Foundation.WessZumino.cartan_neg_all
+#print axioms SAQG.Foundation.WessZumino.cartan_neg_all
+#check SAQG.Foundation.WessZumino.cartan_smul_real_left
+#print axioms SAQG.Foundation.WessZumino.cartan_smul_real_left
+#check SAQG.Foundation.WessZumino.cartan_smul_real_mid
+#print axioms SAQG.Foundation.WessZumino.cartan_smul_real_mid
+#check SAQG.Foundation.WessZumino.cartan_smul_real_right
+#print axioms SAQG.Foundation.WessZumino.cartan_smul_real_right
+#check SAQG.Foundation.WessZumino.cartan_triangular_wz
+#print axioms SAQG.Foundation.WessZumino.cartan_triangular_wz
+#check SAQG.Foundation.WessZumino.cartan_vectorAd
+#print axioms SAQG.Foundation.WessZumino.cartan_vectorAd
+#check SAQG.Foundation.WessZumino.compactKineticDensity_derivative_in_gram
+#print axioms SAQG.Foundation.WessZumino.compactKineticDensity_derivative_in_gram
+#check SAQG.Foundation.WessZumino.contactColorHamiltonian_hasDerivAt
+#print axioms SAQG.Foundation.WessZumino.contactColorHamiltonian_hasDerivAt
+#check SAQG.Foundation.WessZumino.contactColorHamiltonian_pair
+#print axioms SAQG.Foundation.WessZumino.contactColorHamiltonian_pair
+#check SAQG.Foundation.WessZumino.contactColorSinglet_conjugation
+#print axioms SAQG.Foundation.WessZumino.contactColorSinglet_conjugation
+#check SAQG.Foundation.WessZumino.contactColorSinglet_idempotent
+#print axioms SAQG.Foundation.WessZumino.contactColorSinglet_idempotent
+#check SAQG.Foundation.WessZumino.contactColorSinglet_pair
+#print axioms SAQG.Foundation.WessZumino.contactColorSinglet_pair
+#check SAQG.Foundation.WessZumino.contactColorSinglet_star
+#print axioms SAQG.Foundation.WessZumino.contactColorSinglet_star
+#check SAQG.Foundation.WessZumino.contactColorSinglet_trace
+#print axioms SAQG.Foundation.WessZumino.contactColorSinglet_trace
+#check SAQG.Foundation.WessZumino.contactRealPair_mul_rightAdjoint
+#print axioms SAQG.Foundation.WessZumino.contactRealPair_mul_rightAdjoint
+#check SAQG.Foundation.WessZumino.contactRealPair_smul_right
+#print axioms SAQG.Foundation.WessZumino.contactRealPair_smul_right
+#check SAQG.Foundation.WessZumino.coordBAction_actual_variation
+#print axioms SAQG.Foundation.WessZumino.coordBAction_actual_variation
+#check SAQG.Foundation.WessZumino.coordCompactActualAuxiliary_stationary_iff
+#print axioms SAQG.Foundation.WessZumino.coordCompactActualAuxiliary_stationary_iff
+#check SAQG.Foundation.WessZumino.coordCompactEL_matches_printed
+#print axioms SAQG.Foundation.WessZumino.coordCompactEL_matches_printed
+#check SAQG.Foundation.WessZumino.coordCompactKinetic_matches_group_current
+#print axioms SAQG.Foundation.WessZumino.coordCompactKinetic_matches_group_current
+#check SAQG.Foundation.WessZumino.coordCompactTorsion_depends_only_first_jets
+#print axioms SAQG.Foundation.WessZumino.coordCompactTorsion_depends_only_first_jets
+#check SAQG.Foundation.WessZumino.coordCompactTorsion_matches_actual_Cartan
+#print axioms SAQG.Foundation.WessZumino.coordCompactTorsion_matches_actual_Cartan
+#check SAQG.Foundation.WessZumino.covariantCurrent_contDiff_regular
+#print axioms SAQG.Foundation.WessZumino.covariantCurrent_contDiff_regular
+#check SAQG.Foundation.WessZumino.cubeDensity_inverseGauge
+#print axioms SAQG.Foundation.WessZumino.cubeDensity_inverseGauge
+#check SAQG.Foundation.WessZumino.current_inverseGauge
+#print axioms SAQG.Foundation.WessZumino.current_inverseGauge
+#check SAQG.Foundation.WessZumino.current_smoothProduct
+#print axioms SAQG.Foundation.WessZumino.current_smoothProduct
+#check SAQG.Foundation.WessZumino.cutTracePair_contDiff_regular
+#print axioms SAQG.Foundation.WessZumino.cutTracePair_contDiff_regular
+#check SAQG.Foundation.WessZumino.dC_sub
+#print axioms SAQG.Foundation.WessZumino.dC_sub
+#check SAQG.Foundation.WessZumino.dR_areaSqrtDet
+#print axioms SAQG.Foundation.WessZumino.dR_areaSqrtDet
+#check SAQG.Foundation.WessZumino.gaugeRightCurrent_contDiff_one
+#print axioms SAQG.Foundation.WessZumino.gaugeRightCurrent_contDiff_one
+#check SAQG.Foundation.WessZumino.joinedCapGaussDefect_derivative
+#print axioms SAQG.Foundation.WessZumino.joinedCapGaussDefect_derivative
+#check SAQG.Foundation.WessZumino.joinedCapGaussDefect_in_frame
+#print axioms SAQG.Foundation.WessZumino.joinedCapGaussDefect_in_frame
+#check SAQG.Foundation.WessZumino.joinedCapGaussDefect_integrated
+#print axioms SAQG.Foundation.WessZumino.joinedCapGaussDefect_integrated
+#check SAQG.Foundation.WessZumino.joinedCapGaussDefect_zero_iff_balanced
+#print axioms SAQG.Foundation.WessZumino.joinedCapGaussDefect_zero_iff_balanced
+#check SAQG.Foundation.WessZumino.joinedCapGaussDefect_zero_iff_matched_flux
+#print axioms SAQG.Foundation.WessZumino.joinedCapGaussDefect_zero_iff_matched_flux
+#check SAQG.Foundation.WessZumino.leftTranslate_boxWZ
+#print axioms SAQG.Foundation.WessZumino.leftTranslate_boxWZ
+#check SAQG.Foundation.WessZumino.leftTranslate_cartanDensity
+#print axioms SAQG.Foundation.WessZumino.leftTranslate_cartanDensity
+#check SAQG.Foundation.WessZumino.leftTranslate_current
+#print axioms SAQG.Foundation.WessZumino.leftTranslate_current
+#check SAQG.Foundation.WessZumino.loadedArea_weak_actual_current_limit
+#print axioms SAQG.Foundation.WessZumino.loadedArea_weak_actual_current_limit
+#check SAQG.Foundation.WessZumino.loadedCapDiagonalVariation_is_pairing
+#print axioms SAQG.Foundation.WessZumino.loadedCapDiagonalVariation_is_pairing
+#check SAQG.Foundation.WessZumino.loadedCapDiagonalVariation_zero_iff
+#print axioms SAQG.Foundation.WessZumino.loadedCapDiagonalVariation_zero_iff
+#check SAQG.Foundation.WessZumino.loadedCapOwner_charge_mem
+#print axioms SAQG.Foundation.WessZumino.loadedCapOwner_charge_mem
+#check SAQG.Foundation.WessZumino.loadedCapSewing_preservation_iff_flux
+#print axioms SAQG.Foundation.WessZumino.loadedCapSewing_preservation_iff_flux
+#check SAQG.Foundation.WessZumino.loadedCompactAreaDensity_determinant_derivative
+#print axioms SAQG.Foundation.WessZumino.loadedCompactAreaDensity_determinant_derivative
+#check SAQG.Foundation.WessZumino.loadedCompactAreaDensity_variation
+#print axioms SAQG.Foundation.WessZumino.loadedCompactAreaDensity_variation
+#check SAQG.Foundation.WessZumino.loadedCompactChiralFlux_onShell
+#print axioms SAQG.Foundation.WessZumino.loadedCompactChiralFlux_onShell
+#check SAQG.Foundation.WessZumino.loadedCompactGammaDet_derivative
+#print axioms SAQG.Foundation.WessZumino.loadedCompactGammaDet_derivative
+#check SAQG.Foundation.WessZumino.loadedCompactGammaDet_differentiable
+#print axioms SAQG.Foundation.WessZumino.loadedCompactGammaDet_differentiable
+#check SAQG.Foundation.WessZumino.loadedCompactGamma_regularNull
+#print axioms SAQG.Foundation.WessZumino.loadedCompactGamma_regularNull
+#check SAQG.Foundation.WessZumino.loadedCompact_boundary_stationary_iff
+#print axioms SAQG.Foundation.WessZumino.loadedCompact_boundary_stationary_iff
+#check SAQG.Foundation.WessZumino.loadedCurrentGram_eval_nonneg
+#print axioms SAQG.Foundation.WessZumino.loadedCurrentGram_eval_nonneg
+#check SAQG.Foundation.WessZumino.loadedFourthOrder_same_weak_coefficient
+#print axioms SAQG.Foundation.WessZumino.loadedFourthOrder_same_weak_coefficient
+#check SAQG.Foundation.WessZumino.loadedNormalInduced_exact
+#print axioms SAQG.Foundation.WessZumino.loadedNormalInduced_exact
+#check SAQG.Foundation.WessZumino.loadedNormalInduced_product_matches_ribbon
+#print axioms SAQG.Foundation.WessZumino.loadedNormalInduced_product_matches_ribbon
+#check SAQG.Foundation.WessZumino.loadedNormalSymbol_is_inverse_metric
+#print axioms SAQG.Foundation.WessZumino.loadedNormalSymbol_is_inverse_metric
+#check SAQG.Foundation.WessZumino.nullEmbedPolyakov_stationary_iff_wave
+#print axioms SAQG.Foundation.WessZumino.nullEmbedPolyakov_stationary_iff_wave
+#check SAQG.Foundation.WessZumino.openCartanAngles_contDiff
+#print axioms SAQG.Foundation.WessZumino.openCartanAngles_contDiff
+#check SAQG.Foundation.WessZumino.openCartanAngles_derivative
+#print axioms SAQG.Foundation.WessZumino.openCartanAngles_derivative
+#check SAQG.Foundation.WessZumino.openCartanAngles_sum
+#print axioms SAQG.Foundation.WessZumino.openCartanAngles_sum
+#check SAQG.Foundation.WessZumino.openCartanAxes_norm_cross
+#print axioms SAQG.Foundation.WessZumino.openCartanAxes_norm_cross
+#check SAQG.Foundation.WessZumino.openCartanField_currents
+#print axioms SAQG.Foundation.WessZumino.openCartanField_currents
+#check SAQG.Foundation.WessZumino.openCartanField_openProfiles_exist
+#print axioms SAQG.Foundation.WessZumino.openCartanField_openProfiles_exist
+#check SAQG.Foundation.WessZumino.openFluxAngle_contDiff
+#print axioms SAQG.Foundation.WessZumino.openFluxAngle_contDiff
+#check SAQG.Foundation.WessZumino.openFluxAngle_hasDerivAt
+#print axioms SAQG.Foundation.WessZumino.openFluxAngle_hasDerivAt
+#check SAQG.Foundation.WessZumino.openFluxSpeed_contDiff
+#print axioms SAQG.Foundation.WessZumino.openFluxSpeed_contDiff
+#check SAQG.Foundation.WessZumino.parameterSlice_current
+#print axioms SAQG.Foundation.WessZumino.parameterSlice_current
+#check SAQG.Foundation.WessZumino.polyakovWiegmann_box
+#print axioms SAQG.Foundation.WessZumino.polyakovWiegmann_box
+#check SAQG.Foundation.WessZumino.polyakovWiegmann_conjugation
+#print axioms SAQG.Foundation.WessZumino.polyakovWiegmann_conjugation
+#check SAQG.Foundation.WessZumino.polyakovWiegmann_conjugation_box
+#print axioms SAQG.Foundation.WessZumino.polyakovWiegmann_conjugation_box
+#check SAQG.Foundation.WessZumino.polyakovWiegmann_pointwise
+#print axioms SAQG.Foundation.WessZumino.polyakovWiegmann_pointwise
+#check SAQG.Foundation.WessZumino.properJunctionAction_variation
+#print axioms SAQG.Foundation.WessZumino.properJunctionAction_variation
+#check SAQG.Foundation.WessZumino.properJunctionStress_is_pushforward
+#print axioms SAQG.Foundation.WessZumino.properJunctionStress_is_pushforward
+#check SAQG.Foundation.WessZumino.pullbackSmoothSU3_current
+#print axioms SAQG.Foundation.WessZumino.pullbackSmoothSU3_current
+#check SAQG.Foundation.WessZumino.pwBoxAction_inv
+#print axioms SAQG.Foundation.WessZumino.pwBoxAction_inv
+#check SAQG.Foundation.WessZumino.pwBoxAction_slice_eq_boxWZ
+#print axioms SAQG.Foundation.WessZumino.pwBoxAction_slice_eq_boxWZ
+#check SAQG.Foundation.WessZumino.pwBoxDensity_integrableOn
+#print axioms SAQG.Foundation.WessZumino.pwBoxDensity_integrableOn
+#check SAQG.Foundation.WessZumino.pwBoxExterior_divergence
+#print axioms SAQG.Foundation.WessZumino.pwBoxExterior_divergence
+#check SAQG.Foundation.WessZumino.pwBoxStokes
+#print axioms SAQG.Foundation.WessZumino.pwBoxStokes
+#check SAQG.Foundation.WessZumino.pwExterior_integrableOn
+#print axioms SAQG.Foundation.WessZumino.pwExterior_integrableOn
+#check SAQG.Foundation.WessZumino.pwExterior_signed
+#print axioms SAQG.Foundation.WessZumino.pwExterior_signed
+#check SAQG.Foundation.WessZumino.pwFace_contDiff
+#print axioms SAQG.Foundation.WessZumino.pwFace_contDiff
+#check SAQG.Foundation.WessZumino.pwPair_derivative
+#print axioms SAQG.Foundation.WessZumino.pwPair_derivative
+#check SAQG.Foundation.WessZumino.pwTracePair_comm_left
+#print axioms SAQG.Foundation.WessZumino.pwTracePair_comm_left
+#check SAQG.Foundation.WessZumino.pwTracePair_neg_left
+#print axioms SAQG.Foundation.WessZumino.pwTracePair_neg_left
+#check SAQG.Foundation.WessZumino.pwTracePair_sub_left
+#print axioms SAQG.Foundation.WessZumino.pwTracePair_sub_left
+#check SAQG.Foundation.WessZumino.pwTracePair_sub_right
+#print axioms SAQG.Foundation.WessZumino.pwTracePair_sub_right
+#check SAQG.Foundation.WessZumino.pwTwoForm_contDiff_one
+#print axioms SAQG.Foundation.WessZumino.pwTwoForm_contDiff_one
+#check SAQG.Foundation.WessZumino.pwTwoForm_derivative
+#print axioms SAQG.Foundation.WessZumino.pwTwoForm_derivative
+#check SAQG.Foundation.WessZumino.rescaleAuxiliary_det
+#print axioms SAQG.Foundation.WessZumino.rescaleAuxiliary_det
+#check SAQG.Foundation.WessZumino.rescaleAuxiliary_lorentzian
+#print axioms SAQG.Foundation.WessZumino.rescaleAuxiliary_lorentzian
+#check SAQG.Foundation.WessZumino.restLoaded_index_coefficient
+#print axioms SAQG.Foundation.WessZumino.restLoaded_index_coefficient
+#check SAQG.Foundation.WessZumino.restLoaded_total_data
+#print axioms SAQG.Foundation.WessZumino.restLoaded_total_data
+#check SAQG.Foundation.WessZumino.ribbonSheetContravariantStress_mixed_det
+#print axioms SAQG.Foundation.WessZumino.ribbonSheetContravariantStress_mixed_det
+#check SAQG.Foundation.WessZumino.sewingExampleMatrix_specialUnitary
+#print axioms SAQG.Foundation.WessZumino.sewingExampleMatrix_specialUnitary
+#check SAQG.Foundation.WessZumino.sewingExampleS_su3
+#print axioms SAQG.Foundation.WessZumino.sewingExampleS_su3
+#check SAQG.Foundation.WessZumino.sewingExampleT_su3
+#print axioms SAQG.Foundation.WessZumino.sewingExampleT_su3
+#check SAQG.Foundation.WessZumino.sewingExample_adS
+#print axioms SAQG.Foundation.WessZumino.sewingExample_adS
+#check SAQG.Foundation.WessZumino.sewingExample_adT
+#print axioms SAQG.Foundation.WessZumino.sewingExample_adT
+#check SAQG.Foundation.WessZumino.sewingExample_face_density
+#print axioms SAQG.Foundation.WessZumino.sewingExample_face_density
+#check SAQG.Foundation.WessZumino.sewingExample_matched
+#print axioms SAQG.Foundation.WessZumino.sewingExample_matched
+#check SAQG.Foundation.WessZumino.sewingExample_mismatched_seam
+#print axioms SAQG.Foundation.WessZumino.sewingExample_mismatched_seam
+#check SAQG.Foundation.WessZumino.sewingExample_upper_flux
+#print axioms SAQG.Foundation.WessZumino.sewingExample_upper_flux
+#check SAQG.Foundation.WessZumino.smoothProduct_inverse
+#print axioms SAQG.Foundation.WessZumino.smoothProduct_inverse
+#check SAQG.Foundation.WessZumino.smoothSU3_eq_of_field
+#print axioms SAQG.Foundation.WessZumino.smoothSU3_eq_of_field
+#check SAQG.Foundation.WessZumino.su2StereoInv_contDiff
+#print axioms SAQG.Foundation.WessZumino.su2StereoInv_contDiff
+#check SAQG.Foundation.WessZumino.su2StereoInv_in_fiber
+#print axioms SAQG.Foundation.WessZumino.su2StereoInv_in_fiber
+#check SAQG.Foundation.WessZumino.su2StereoInv_stereo
+#print axioms SAQG.Foundation.WessZumino.su2StereoInv_stereo
+#check SAQG.Foundation.WessZumino.su2StereoLift_contDiff
+#print axioms SAQG.Foundation.WessZumino.su2StereoLift_contDiff
+#check SAQG.Foundation.WessZumino.su2StereoOpen_isOpen
+#print axioms SAQG.Foundation.WessZumino.su2StereoOpen_isOpen
+#check SAQG.Foundation.WessZumino.su2StereoPadCrop
+#print axioms SAQG.Foundation.WessZumino.su2StereoPadCrop
+#check SAQG.Foundation.WessZumino.su2Stereo_contDiffOn
+#print axioms SAQG.Foundation.WessZumino.su2Stereo_contDiffOn
+#check SAQG.Foundation.WessZumino.su2Stereo_inv
+#print axioms SAQG.Foundation.WessZumino.su2Stereo_inv
+#check SAQG.Foundation.WessZumino.su2Stereo_lift_of_inv
+#print axioms SAQG.Foundation.WessZumino.su2Stereo_lift_of_inv
+#check SAQG.Foundation.WessZumino.su2Stereo_mem_open_of_inv
+#print axioms SAQG.Foundation.WessZumino.su2Stereo_mem_open_of_inv
+#check SAQG.Foundation.WessZumino.su2Stereo_pad_of_lift
+#print axioms SAQG.Foundation.WessZumino.su2Stereo_pad_of_lift
+#check SAQG.Foundation.WessZumino.su3Assemble5_contDiff
+#print axioms SAQG.Foundation.WessZumino.su3Assemble5_contDiff
+#check SAQG.Foundation.WessZumino.su3Assemble5_horizontal
+#print axioms SAQG.Foundation.WessZumino.su3Assemble5_horizontal
+#check SAQG.Foundation.WessZumino.su3Assemble5_latitude
+#print axioms SAQG.Foundation.WessZumino.su3Assemble5_latitude
+#check SAQG.Foundation.WessZumino.su3Assemble5_recover
+#print axioms SAQG.Foundation.WessZumino.su3Assemble5_recover
+#check SAQG.Foundation.WessZumino.su3AvoidedColumn_exists_chart
+#print axioms SAQG.Foundation.WessZumino.su3AvoidedColumn_exists_chart
+#check SAQG.Foundation.WessZumino.su3Barycentric3_differentiable
+#print axioms SAQG.Foundation.WessZumino.su3Barycentric3_differentiable
+#check SAQG.Foundation.WessZumino.su3Det3_contDiff
+#print axioms SAQG.Foundation.WessZumino.su3Det3_contDiff
+#check SAQG.Foundation.WessZumino.su3DetCorrection_contDiff
+#print axioms SAQG.Foundation.WessZumino.su3DetCorrection_contDiff
+#check SAQG.Foundation.WessZumino.su3DetCorrection_det
+#print axioms SAQG.Foundation.WessZumino.su3DetCorrection_det
+#check SAQG.Foundation.WessZumino.su3DetCorrection_lastColumn
+#print axioms SAQG.Foundation.WessZumino.su3DetCorrection_lastColumn
+#check SAQG.Foundation.WessZumino.su3DetCorrection_unitary
+#print axioms SAQG.Foundation.WessZumino.su3DetCorrection_unitary
+#check SAQG.Foundation.WessZumino.su3HemisphereNorth_flip_mem_Pole
+#print axioms SAQG.Foundation.WessZumino.su3HemisphereNorth_flip_mem_Pole
+#check SAQG.Foundation.WessZumino.su3HemisphereSouth_mem_Pole
+#print axioms SAQG.Foundation.WessZumino.su3HemisphereSouth_mem_Pole
+#check SAQG.Foundation.WessZumino.su3Hemisphere_cover
+#print axioms SAQG.Foundation.WessZumino.su3Hemisphere_cover
+#check SAQG.Foundation.WessZumino.su3Hemisphere_open
+#print axioms SAQG.Foundation.WessZumino.su3Hemisphere_open
+#check SAQG.Foundation.WessZumino.su3Horizontal4_differentiable
+#print axioms SAQG.Foundation.WessZumino.su3Horizontal4_differentiable
+#check SAQG.Foundation.WessZumino.su3HorizontalLift_projects
+#print axioms SAQG.Foundation.WessZumino.su3HorizontalLift_projects
+#check SAQG.Foundation.WessZumino.su3HorizontalLift_unit
+#print axioms SAQG.Foundation.WessZumino.su3HorizontalLift_unit
+#check SAQG.Foundation.WessZumino.su3Latitude_lt_one
+#print axioms SAQG.Foundation.WessZumino.su3Latitude_lt_one
+#check SAQG.Foundation.WessZumino.su3NorthHemisphereSection_contDiffOn
+#print axioms SAQG.Foundation.WessZumino.su3NorthHemisphereSection_contDiffOn
+#check SAQG.Foundation.WessZumino.su3NorthHemisphereSection_spec
+#print axioms SAQG.Foundation.WessZumino.su3NorthHemisphereSection_spec
+#check SAQG.Foundation.WessZumino.su3PoleDecodeRaw_contDiffOn
+#print axioms SAQG.Foundation.WessZumino.su3PoleDecodeRaw_contDiffOn
+#check SAQG.Foundation.WessZumino.su3PoleDeformBase_contDiffOn
+#print axioms SAQG.Foundation.WessZumino.su3PoleDeformBase_contDiffOn
+#check SAQG.Foundation.WessZumino.su3PoleDeformFiber_contDiffOn
+#print axioms SAQG.Foundation.WessZumino.su3PoleDeformFiber_contDiffOn
+#check SAQG.Foundation.WessZumino.su3PoleDeformSection_contDiffOn
+#print axioms SAQG.Foundation.WessZumino.su3PoleDeformSection_contDiffOn
+#check SAQG.Foundation.WessZumino.su3PoleDeform_contDiffOn
+#print axioms SAQG.Foundation.WessZumino.su3PoleDeform_contDiffOn
+#check SAQG.Foundation.WessZumino.su3PoleDeform_fixes_south_fiber
+#print axioms SAQG.Foundation.WessZumino.su3PoleDeform_fixes_south_fiber
+#check SAQG.Foundation.WessZumino.su3PoleDeform_lastColumn
+#print axioms SAQG.Foundation.WessZumino.su3PoleDeform_lastColumn
+#check SAQG.Foundation.WessZumino.su3PoleDeform_one
+#print axioms SAQG.Foundation.WessZumino.su3PoleDeform_one
+#check SAQG.Foundation.WessZumino.su3PoleDeform_specialUnitary
+#print axioms SAQG.Foundation.WessZumino.su3PoleDeform_specialUnitary
+#check SAQG.Foundation.WessZumino.su3PoleDeform_zero
+#print axioms SAQG.Foundation.WessZumino.su3PoleDeform_zero
+#check SAQG.Foundation.WessZumino.su3PoleDenom_ne
+#print axioms SAQG.Foundation.WessZumino.su3PoleDenom_ne
+#check SAQG.Foundation.WessZumino.su3PoleEncodeRaw_contDiff
+#print axioms SAQG.Foundation.WessZumino.su3PoleEncodeRaw_contDiff
+#check SAQG.Foundation.WessZumino.su3PoleEncodeRaw_lastColumn
+#print axioms SAQG.Foundation.WessZumino.su3PoleEncodeRaw_lastColumn
+#check SAQG.Foundation.WessZumino.su3PoleEquiv
+#print axioms SAQG.Foundation.WessZumino.su3PoleEquiv
+#check SAQG.Foundation.WessZumino.su3PoleFiberCoordinate_contDiffOn
+#print axioms SAQG.Foundation.WessZumino.su3PoleFiberCoordinate_contDiffOn
+#check SAQG.Foundation.WessZumino.su3PoleFiberCoordinate_encode
+#print axioms SAQG.Foundation.WessZumino.su3PoleFiberCoordinate_encode
+#check SAQG.Foundation.WessZumino.su3PoleFiberCoordinate_exact
+#print axioms SAQG.Foundation.WessZumino.su3PoleFiberCoordinate_exact
+#check SAQG.Foundation.WessZumino.su3PoleFiberCoordinate_lastColumn
+#print axioms SAQG.Foundation.WessZumino.su3PoleFiberCoordinate_lastColumn
+#check SAQG.Foundation.WessZumino.su3PoleFiberCoordinate_specialUnitary
+#print axioms SAQG.Foundation.WessZumino.su3PoleFiberCoordinate_specialUnitary
+#check SAQG.Foundation.WessZumino.su3PoleFlipM_mulVec
+#print axioms SAQG.Foundation.WessZumino.su3PoleFlipM_mulVec
+#check SAQG.Foundation.WessZumino.su3PoleFlipM_specialUnitary
+#print axioms SAQG.Foundation.WessZumino.su3PoleFlipM_specialUnitary
+#check SAQG.Foundation.WessZumino.su3PoleFlip_involution
+#print axioms SAQG.Foundation.WessZumino.su3PoleFlip_involution
+#check SAQG.Foundation.WessZumino.su3PoleFlip_unit
+#print axioms SAQG.Foundation.WessZumino.su3PoleFlip_unit
+#check SAQG.Foundation.WessZumino.su3PoleHomeomorph
+#print axioms SAQG.Foundation.WessZumino.su3PoleHomeomorph
+#check SAQG.Foundation.WessZumino.su3PoleNorm_identity
+#print axioms SAQG.Foundation.WessZumino.su3PoleNorm_identity
+#check SAQG.Foundation.WessZumino.su3PoleOpen_iff_not_north
+#print axioms SAQG.Foundation.WessZumino.su3PoleOpen_iff_not_north
+#check SAQG.Foundation.WessZumino.su3PoleOpen_open
+#print axioms SAQG.Foundation.WessZumino.su3PoleOpen_open
+#check SAQG.Foundation.WessZumino.su3PoleParameter_contDiff
+#print axioms SAQG.Foundation.WessZumino.su3PoleParameter_contDiff
+#check SAQG.Foundation.WessZumino.su3PoleRank_square
+#print axioms SAQG.Foundation.WessZumino.su3PoleRank_square
+#check SAQG.Foundation.WessZumino.su3PoleRank_star
+#print axioms SAQG.Foundation.WessZumino.su3PoleRank_star
+#check SAQG.Foundation.WessZumino.su3PoleRaw_contDiffOn
+#print axioms SAQG.Foundation.WessZumino.su3PoleRaw_contDiffOn
+#check SAQG.Foundation.WessZumino.su3PoleRaw_lastColumn
+#print axioms SAQG.Foundation.WessZumino.su3PoleRaw_lastColumn
+#check SAQG.Foundation.WessZumino.su3PoleRaw_unitary
+#print axioms SAQG.Foundation.WessZumino.su3PoleRaw_unitary
+#check SAQG.Foundation.WessZumino.su3PoleSection_contDiffOn
+#print axioms SAQG.Foundation.WessZumino.su3PoleSection_contDiffOn
+#check SAQG.Foundation.WessZumino.su3PoleSection_lastColumn
+#print axioms SAQG.Foundation.WessZumino.su3PoleSection_lastColumn
+#check SAQG.Foundation.WessZumino.su3PoleSection_specialUnitary
+#print axioms SAQG.Foundation.WessZumino.su3PoleSection_specialUnitary
+#check SAQG.Foundation.WessZumino.su3Pythagorean5_contDiff
+#print axioms SAQG.Foundation.WessZumino.su3Pythagorean5_contDiff
+#check SAQG.Foundation.WessZumino.su3Pythagorean5_nonneg
+#print axioms SAQG.Foundation.WessZumino.su3Pythagorean5_nonneg
+#check SAQG.Foundation.WessZumino.su3Pythagorean5_smul
+#print axioms SAQG.Foundation.WessZumino.su3Pythagorean5_smul
+#check SAQG.Foundation.WessZumino.su3Simplex3Weights_in_image
+#print axioms SAQG.Foundation.WessZumino.su3Simplex3Weights_in_image
+#check SAQG.Foundation.WessZumino.su3Simplex3_common_fiber
+#print axioms SAQG.Foundation.WessZumino.su3Simplex3_common_fiber
+#check SAQG.Foundation.WessZumino.su3Simplex3_family_avoids_pole
+#print axioms SAQG.Foundation.WessZumino.su3Simplex3_family_avoids_pole
+#check SAQG.Foundation.WessZumino.su3SouthHemisphereSection_contDiffOn
+#print axioms SAQG.Foundation.WessZumino.su3SouthHemisphereSection_contDiffOn
+#check SAQG.Foundation.WessZumino.su3SouthHemisphereSection_spec
+#print axioms SAQG.Foundation.WessZumino.su3SouthHemisphereSection_spec
+#check SAQG.Foundation.WessZumino.su3Sphere_pythagorean
+#print axioms SAQG.Foundation.WessZumino.su3Sphere_pythagorean
+#check SAQG.Foundation.WessZumino.su3StereoContract_contDiffOn
+#print axioms SAQG.Foundation.WessZumino.su3StereoContract_contDiffOn
+#check SAQG.Foundation.WessZumino.su3StereoContract_one
+#print axioms SAQG.Foundation.WessZumino.su3StereoContract_one
+#check SAQG.Foundation.WessZumino.su3StereoContract_south
+#print axioms SAQG.Foundation.WessZumino.su3StereoContract_south
+#check SAQG.Foundation.WessZumino.su3StereoContract_zero
+#print axioms SAQG.Foundation.WessZumino.su3StereoContract_zero
+#check SAQG.Foundation.WessZumino.su3StereoInv_contDiff
+#print axioms SAQG.Foundation.WessZumino.su3StereoInv_contDiff
+#check SAQG.Foundation.WessZumino.su3StereoInv_latitude_lt
+#print axioms SAQG.Foundation.WessZumino.su3StereoInv_latitude_lt
+#check SAQG.Foundation.WessZumino.su3StereoInv_mem_pole
+#print axioms SAQG.Foundation.WessZumino.su3StereoInv_mem_pole
+#check SAQG.Foundation.WessZumino.su3StereoInv_stereo
+#print axioms SAQG.Foundation.WessZumino.su3StereoInv_stereo
+#check SAQG.Foundation.WessZumino.su3StereoInv_unit
+#print axioms SAQG.Foundation.WessZumino.su3StereoInv_unit
+#check SAQG.Foundation.WessZumino.su3StereoInv_zero
+#print axioms SAQG.Foundation.WessZumino.su3StereoInv_zero
+#check SAQG.Foundation.WessZumino.su3StereoOpen_in_pole
+#print axioms SAQG.Foundation.WessZumino.su3StereoOpen_in_pole
+#check SAQG.Foundation.WessZumino.su3StereoOpen_isOpen
+#print axioms SAQG.Foundation.WessZumino.su3StereoOpen_isOpen
+#check SAQG.Foundation.WessZumino.su3Stereo_contDiffOn
+#print axioms SAQG.Foundation.WessZumino.su3Stereo_contDiffOn
+#check SAQG.Foundation.WessZumino.su3Stereo_inv
+#print axioms SAQG.Foundation.WessZumino.su3Stereo_inv
+#check SAQG.Foundation.WessZumino.su3Translate_to_pole_open
+#print axioms SAQG.Foundation.WessZumino.su3Translate_to_pole_open
+#check SAQG.Foundation.WessZumino.su3TranslatedChart_inverse_avoids
+#print axioms SAQG.Foundation.WessZumino.su3TranslatedChart_inverse_avoids
+#check SAQG.Foundation.WessZumino.su3TranslatedParameter_contDiff
+#print axioms SAQG.Foundation.WessZumino.su3TranslatedParameter_contDiff
+#check SAQG.Foundation.WessZumino.su3TranslatedPoleDeform_contDiffOn
+#print axioms SAQG.Foundation.WessZumino.su3TranslatedPoleDeform_contDiffOn
+#check SAQG.Foundation.WessZumino.su3TranslatedPoleDeform_matched_face
+#print axioms SAQG.Foundation.WessZumino.su3TranslatedPoleDeform_matched_face
+#check SAQG.Foundation.WessZumino.su3TranslatedPoleDeform_retract
+#print axioms SAQG.Foundation.WessZumino.su3TranslatedPoleDeform_retract
+#check SAQG.Foundation.WessZumino.su3TranslatedPoleHomeomorph_base
+#print axioms SAQG.Foundation.WessZumino.su3TranslatedPoleHomeomorph_base
+#check SAQG.Foundation.WessZumino.traceWedgeCube_sum
+#print axioms SAQG.Foundation.WessZumino.traceWedgeCube_sum
+#check SAQG.Foundation.WessZumino.traceWedgeCube_vectorAd
+#print axioms SAQG.Foundation.WessZumino.traceWedgeCube_vectorAd
+#check SAQG.Foundation.WessZumino.variableCompactBoundarySpace_mem_su3
+#print axioms SAQG.Foundation.WessZumino.variableCompactBoundarySpace_mem_su3
+#check SAQG.Foundation.WessZumino.variableCompactFieldCoefficient_constant
+#print axioms SAQG.Foundation.WessZumino.variableCompactFieldCoefficient_constant
+#check SAQG.Foundation.WessZumino.variableFaceMomentum_mem_su3
+#print axioms SAQG.Foundation.WessZumino.variableFaceMomentum_mem_su3
+#check SAQG.Foundation.WessZumino.vectorGauge_as_products
+#print axioms SAQG.Foundation.WessZumino.vectorGauge_as_products
+#check SAQG.Foundation.WessZumino.wzActualSU2_closed_chain_compact_test_comparison
+#print axioms SAQG.Foundation.WessZumino.wzActualSU2_closed_chain_compact_test_comparison
+#check SAQG.Foundation.WessZumino.wzActualSU3_closed_chain_integerLevel_phase
+#print axioms SAQG.Foundation.WessZumino.wzActualSU3_closed_chain_integerLevel_phase
+#check SAQG.Foundation.WessZumino.wzActualSU3_closed_chain_integerPeriod
+#print axioms SAQG.Foundation.WessZumino.wzActualSU3_closed_chain_integerPeriod
+#check SAQG.Foundation.WessZumino.wzBarycentric3_contDiff
+#print axioms SAQG.Foundation.WessZumino.wzBarycentric3_contDiff
+#check SAQG.Foundation.WessZumino.wzBoxSaturate_bounds
+#print axioms SAQG.Foundation.WessZumino.wzBoxSaturate_bounds
+#check SAQG.Foundation.WessZumino.wzBoxSaturate_contDiff
+#print axioms SAQG.Foundation.WessZumino.wzBoxSaturate_contDiff
+#check SAQG.Foundation.WessZumino.wzBoxSaturate_eq
+#print axioms SAQG.Foundation.WessZumino.wzBoxSaturate_eq
+#check SAQG.Foundation.WessZumino.wzClosedSimplex3_isCompact
+#print axioms SAQG.Foundation.WessZumino.wzClosedSimplex3_isCompact
+#check SAQG.Foundation.WessZumino.wzCommonRegularValue
+#print axioms SAQG.Foundation.WessZumino.wzCommonRegularValue
+#check SAQG.Foundation.WessZumino.wzCommonRegularValueOn
+#print axioms SAQG.Foundation.WessZumino.wzCommonRegularValueOn
+#check SAQG.Foundation.WessZumino.wzCube_nearby_clamp
+#print axioms SAQG.Foundation.WessZumino.wzCube_nearby_clamp
+#check SAQG.Foundation.WessZumino.wzCube_smooth_saturation
+#print axioms SAQG.Foundation.WessZumino.wzCube_smooth_saturation
+#check SAQG.Foundation.WessZumino.wzCurrent_tangent_add
+#print axioms SAQG.Foundation.WessZumino.wzCurrent_tangent_add
+#check SAQG.Foundation.WessZumino.wzCurrent_tangent_smul
+#print axioms SAQG.Foundation.WessZumino.wzCurrent_tangent_smul
+#check SAQG.Foundation.WessZumino.wzDuffy2_contDiff
+#print axioms SAQG.Foundation.WessZumino.wzDuffy2_contDiff
+#check SAQG.Foundation.WessZumino.wzDuffy3_boxFace_mem
+#print axioms SAQG.Foundation.WessZumino.wzDuffy3_boxFace_mem
+#check SAQG.Foundation.WessZumino.wzDuffy3_contDiff
+#print axioms SAQG.Foundation.WessZumino.wzDuffy3_contDiff
+#check SAQG.Foundation.WessZumino.wzDuffy3_face_pullback
+#print axioms SAQG.Foundation.WessZumino.wzDuffy3_face_pullback
+#check SAQG.Foundation.WessZumino.wzDuffy3_lower0
+#print axioms SAQG.Foundation.WessZumino.wzDuffy3_lower0
+#check SAQG.Foundation.WessZumino.wzDuffy3_lower1
+#print axioms SAQG.Foundation.WessZumino.wzDuffy3_lower1
+#check SAQG.Foundation.WessZumino.wzDuffy3_lower2
+#print axioms SAQG.Foundation.WessZumino.wzDuffy3_lower2
+#check SAQG.Foundation.WessZumino.wzDuffy3_maps_simplex
+#print axioms SAQG.Foundation.WessZumino.wzDuffy3_maps_simplex
+#check SAQG.Foundation.WessZumino.wzDuffy3_upper0_collapsed
+#print axioms SAQG.Foundation.WessZumino.wzDuffy3_upper0_collapsed
+#check SAQG.Foundation.WessZumino.wzDuffy3_upper1_collapsed
+#print axioms SAQG.Foundation.WessZumino.wzDuffy3_upper1_collapsed
+#check SAQG.Foundation.WessZumino.wzDuffy3_upper2
+#print axioms SAQG.Foundation.WessZumino.wzDuffy3_upper2
+#check SAQG.Foundation.WessZumino.wzDuffyCartesianInverse_duffy
+#print axioms SAQG.Foundation.WessZumino.wzDuffyCartesianInverse_duffy
+#check SAQG.Foundation.WessZumino.wzDuffyCartesianInverse_maps_open
+#print axioms SAQG.Foundation.WessZumino.wzDuffyCartesianInverse_maps_open
+#check SAQG.Foundation.WessZumino.wzDuffyCartesianParam_contDiff
+#print axioms SAQG.Foundation.WessZumino.wzDuffyCartesianParam_contDiff
+#check SAQG.Foundation.WessZumino.wzDuffyCartesianParam_derivative_basis
+#print axioms SAQG.Foundation.WessZumino.wzDuffyCartesianParam_derivative_basis
+#check SAQG.Foundation.WessZumino.wzDuffyCartesian_hasFDerivAt
+#print axioms SAQG.Foundation.WessZumino.wzDuffyCartesian_hasFDerivAt
+#check SAQG.Foundation.WessZumino.wzDuffyCartesian_inverse
+#print axioms SAQG.Foundation.WessZumino.wzDuffyCartesian_inverse
+#check SAQG.Foundation.WessZumino.wzDuffyCartesian_maps_open
+#print axioms SAQG.Foundation.WessZumino.wzDuffyCartesian_maps_open
+#check SAQG.Foundation.WessZumino.wzDuffyCartesian_open_image
+#print axioms SAQG.Foundation.WessZumino.wzDuffyCartesian_open_image
+#check SAQG.Foundation.WessZumino.wzDuffyCartesian_open_injective
+#print axioms SAQG.Foundation.WessZumino.wzDuffyCartesian_open_injective
+#check SAQG.Foundation.WessZumino.wzDuffyCartesian_reweights
+#print axioms SAQG.Foundation.WessZumino.wzDuffyCartesian_reweights
+#check SAQG.Foundation.WessZumino.wzDuffyChain_conservation
+#print axioms SAQG.Foundation.WessZumino.wzDuffyChain_conservation
+#check SAQG.Foundation.WessZumino.wzDuffyChain_integral_constant
+#print axioms SAQG.Foundation.WessZumino.wzDuffyChain_integral_constant
+#check SAQG.Foundation.WessZumino.wzDuffyCube_collapsed_face0
+#print axioms SAQG.Foundation.WessZumino.wzDuffyCube_collapsed_face0
+#check SAQG.Foundation.WessZumino.wzDuffyCube_collapsed_face1
+#print axioms SAQG.Foundation.WessZumino.wzDuffyCube_collapsed_face1
+#check SAQG.Foundation.WessZumino.wzDuffyCube_density_eq
+#print axioms SAQG.Foundation.WessZumino.wzDuffyCube_density_eq
+#check SAQG.Foundation.WessZumino.wzDuffyCube_eq_pullback
+#print axioms SAQG.Foundation.WessZumino.wzDuffyCube_eq_pullback
+#check SAQG.Foundation.WessZumino.wzDuffyCube_flux_exact
+#print axioms SAQG.Foundation.WessZumino.wzDuffyCube_flux_exact
+#check SAQG.Foundation.WessZumino.wzDuffyCube_inherited_faces
+#print axioms SAQG.Foundation.WessZumino.wzDuffyCube_inherited_faces
+#check SAQG.Foundation.WessZumino.wzDuffyCube_integral_eq_ordinary
+#print axioms SAQG.Foundation.WessZumino.wzDuffyCube_integral_eq_ordinary
+#check SAQG.Foundation.WessZumino.wzDuffyFaceWork_alternating_sum
+#print axioms SAQG.Foundation.WessZumino.wzDuffyFaceWork_alternating_sum
+#check SAQG.Foundation.WessZumino.wzDuffyJacobian_columns
+#print axioms SAQG.Foundation.WessZumino.wzDuffyJacobian_columns
+#check SAQG.Foundation.WessZumino.wzDuffyJacobian_det
+#print axioms SAQG.Foundation.WessZumino.wzDuffyJacobian_det
+#check SAQG.Foundation.WessZumino.wzDuffyJacobian_pos
+#print axioms SAQG.Foundation.WessZumino.wzDuffyJacobian_pos
+#check SAQG.Foundation.WessZumino.wzDuffySimplexFace_mem
+#print axioms SAQG.Foundation.WessZumino.wzDuffySimplexFace_mem
+#check SAQG.Foundation.WessZumino.wzDuffyWZ_transgression
+#print axioms SAQG.Foundation.WessZumino.wzDuffyWZ_transgression
+#check SAQG.Foundation.WessZumino.wzDuffy_integral_changeVariables
+#print axioms SAQG.Foundation.WessZumino.wzDuffy_integral_changeVariables
+#check SAQG.Foundation.WessZumino.wzFaceCartanNatural_pullback
+#print axioms SAQG.Foundation.WessZumino.wzFaceCartanNatural_pullback
+#check SAQG.Foundation.WessZumino.wzFaceCartanNatural_zero_second
+#print axioms SAQG.Foundation.WessZumino.wzFaceCartanNatural_zero_second
+#check SAQG.Foundation.WessZumino.wzFaceCurrent_is_oriented_pullback
+#print axioms SAQG.Foundation.WessZumino.wzFaceCurrent_is_oriented_pullback
+#check SAQG.Foundation.WessZumino.wzFaceLinear_T
+#print axioms SAQG.Foundation.WessZumino.wzFaceLinear_T
+#check SAQG.Foundation.WessZumino.wzFaceLinear_X
+#print axioms SAQG.Foundation.WessZumino.wzFaceLinear_X
+#check SAQG.Foundation.WessZumino.wzFaceParam_affine
+#print axioms SAQG.Foundation.WessZumino.wzFaceParam_affine
+#check SAQG.Foundation.WessZumino.wzFaceParam_contDiff
+#print axioms SAQG.Foundation.WessZumino.wzFaceParam_contDiff
+#check SAQG.Foundation.WessZumino.wzFaceParam_fderiv
+#print axioms SAQG.Foundation.WessZumino.wzFaceParam_fderiv
+#check SAQG.Foundation.WessZumino.wzFiniteSignedSheets_integral
+#print axioms SAQG.Foundation.WessZumino.wzFiniteSignedSheets_integral
+#check SAQG.Foundation.WessZumino.wzInsertNth_affine
+#print axioms SAQG.Foundation.WessZumino.wzInsertNth_affine
+#check SAQG.Foundation.WessZumino.wzInsertZeroCLM_single
+#print axioms SAQG.Foundation.WessZumino.wzInsertZeroCLM_single
+#check SAQG.Foundation.WessZumino.wzLeftSaturate_contDiff
+#print axioms SAQG.Foundation.WessZumino.wzLeftSaturate_contDiff
+#check SAQG.Foundation.WessZumino.wzLeftSaturate_eq
+#print axioms SAQG.Foundation.WessZumino.wzLeftSaturate_eq
+#check SAQG.Foundation.WessZumino.wzLeftSaturate_lower
+#print axioms SAQG.Foundation.WessZumino.wzLeftSaturate_lower
+#check SAQG.Foundation.WessZumino.wzLeftSaturate_upper
+#print axioms SAQG.Foundation.WessZumino.wzLeftSaturate_upper
+#check SAQG.Foundation.WessZumino.wzLocalAvoidedDomain_contains
+#print axioms SAQG.Foundation.WessZumino.wzLocalAvoidedDomain_contains
+#check SAQG.Foundation.WessZumino.wzLocalAvoidedDomain_open
+#print axioms SAQG.Foundation.WessZumino.wzLocalAvoidedDomain_open
+#check SAQG.Foundation.WessZumino.wzLocalAvoidedFlow_smooth
+#print axioms SAQG.Foundation.WessZumino.wzLocalAvoidedFlow_smooth
+#check SAQG.Foundation.WessZumino.wzLocalAvoidedFlow_specialUnitary
+#print axioms SAQG.Foundation.WessZumino.wzLocalAvoidedFlow_specialUnitary
+#check SAQG.Foundation.WessZumino.wzLocalAvoidedParam_smooth
+#print axioms SAQG.Foundation.WessZumino.wzLocalAvoidedParam_smooth
+#check SAQG.Foundation.WessZumino.wzLocalAvoidedSimplex_has_global_representative
+#print axioms SAQG.Foundation.WessZumino.wzLocalAvoidedSimplex_has_global_representative
+#check SAQG.Foundation.WessZumino.wzLocalCubicalHomotopy_extend
+#print axioms SAQG.Foundation.WessZumino.wzLocalCubicalHomotopy_extend
+#check SAQG.Foundation.WessZumino.wzLocalFiniteSmoothCycle_deforms_without_changing_integral
+#print axioms SAQG.Foundation.WessZumino.wzLocalFiniteSmoothCycle_deforms_without_changing_integral
+#check SAQG.Foundation.WessZumino.wzLocalFiniteSmoothCycle_ordinary_deformation
+#print axioms SAQG.Foundation.WessZumino.wzLocalFiniteSmoothCycle_ordinary_deformation
+#check SAQG.Foundation.WessZumino.wzLocalSimplexFamily_common_global_representatives
+#print axioms SAQG.Foundation.WessZumino.wzLocalSimplexFamily_common_global_representatives
+#check SAQG.Foundation.WessZumino.wzLocalSimplexHomotopy_extend
+#print axioms SAQG.Foundation.WessZumino.wzLocalSimplexHomotopy_extend
+#check SAQG.Foundation.WessZumino.wzNaturalFaceIntegral_eq_of_trace
+#print axioms SAQG.Foundation.WessZumino.wzNaturalFaceIntegral_eq_of_trace
+#check SAQG.Foundation.WessZumino.wzNormalizedBump_in_open
+#print axioms SAQG.Foundation.WessZumino.wzNormalizedBump_in_open
+#check SAQG.Foundation.WessZumino.wzOpenCube3_ae_eq_closed
+#print axioms SAQG.Foundation.WessZumino.wzOpenCube3_ae_eq_closed
+#check SAQG.Foundation.WessZumino.wzOpenCube3_isOpen
+#print axioms SAQG.Foundation.WessZumino.wzOpenCube3_isOpen
+#check SAQG.Foundation.WessZumino.wzOpenSimplex3_ae_eq_closed
+#print axioms SAQG.Foundation.WessZumino.wzOpenSimplex3_ae_eq_closed
+#check SAQG.Foundation.WessZumino.wzOpenSimplex3_isOpen
+#print axioms SAQG.Foundation.WessZumino.wzOpenSimplex3_isOpen
+#check SAQG.Foundation.WessZumino.wzOrdinaryChainIntegral_eq
+#print axioms SAQG.Foundation.WessZumino.wzOrdinaryChainIntegral_eq
+#check SAQG.Foundation.WessZumino.wzRadialBoundary_hasDerivAt
+#print axioms SAQG.Foundation.WessZumino.wzRadialBoundary_hasDerivAt
+#check SAQG.Foundation.WessZumino.wzRadialKernelLinear_continuous
+#print axioms SAQG.Foundation.WessZumino.wzRadialKernelLinear_continuous
+#check SAQG.Foundation.WessZumino.wzRadialKernelLinear_trace
+#print axioms SAQG.Foundation.WessZumino.wzRadialKernelLinear_trace
+#check SAQG.Foundation.WessZumino.wzRadialKernel_continuous
+#print axioms SAQG.Foundation.WessZumino.wzRadialKernel_continuous
+#check SAQG.Foundation.WessZumino.wzRadialKernel_hasFDerivAt
+#print axioms SAQG.Foundation.WessZumino.wzRadialKernel_hasFDerivAt
+#check SAQG.Foundation.WessZumino.wzRadialPotential_divergence
+#print axioms SAQG.Foundation.WessZumino.wzRadialPotential_divergence
+#check SAQG.Foundation.WessZumino.wzRadialPotential_hasFDerivAt
+#print axioms SAQG.Foundation.WessZumino.wzRadialPotential_hasFDerivAt
+#check SAQG.Foundation.WessZumino.wzRegularFiber_finite
+#print axioms SAQG.Foundation.WessZumino.wzRegularFiber_finite
+#check SAQG.Foundation.WessZumino.wzRegularFiber_finite_of_compact
+#print axioms SAQG.Foundation.WessZumino.wzRegularFiber_finite_of_compact
+#check SAQG.Foundation.WessZumino.wzRegularLocalInverse
+#print axioms SAQG.Foundation.WessZumino.wzRegularLocalInverse
+#check SAQG.Foundation.WessZumino.wzSignedSheet_changeVariables
+#print axioms SAQG.Foundation.WessZumino.wzSignedSheet_changeVariables
+#check SAQG.Foundation.WessZumino.wzSimplexBoundary_volume_zero
+#print axioms SAQG.Foundation.WessZumino.wzSimplexBoundary_volume_zero
+#check SAQG.Foundation.WessZumino.wzSimplexCutoff_bounds
+#print axioms SAQG.Foundation.WessZumino.wzSimplexCutoff_bounds
+#check SAQG.Foundation.WessZumino.wzSimplexCutoff_contDiff
+#print axioms SAQG.Foundation.WessZumino.wzSimplexCutoff_contDiff
+#check SAQG.Foundation.WessZumino.wzSimplexCutoff_one
+#print axioms SAQG.Foundation.WessZumino.wzSimplexCutoff_one
+#check SAQG.Foundation.WessZumino.wzSimplexCutoff_zero_outside
+#print axioms SAQG.Foundation.WessZumino.wzSimplexCutoff_zero_outside
+#check SAQG.Foundation.WessZumino.wzSimplexExpanded_near
+#print axioms SAQG.Foundation.WessZumino.wzSimplexExpanded_near
+#check SAQG.Foundation.WessZumino.wzSimplexTopAffine_differentiable
+#print axioms SAQG.Foundation.WessZumino.wzSimplexTopAffine_differentiable
+#check SAQG.Foundation.WessZumino.wzSimplexTopAffine_volume_zero
+#print axioms SAQG.Foundation.WessZumino.wzSimplexTopAffine_volume_zero
+#check SAQG.Foundation.WessZumino.wzSimplexWeights_compact
+#print axioms SAQG.Foundation.WessZumino.wzSimplexWeights_compact
+#check SAQG.Foundation.WessZumino.wzSimplexWeights_ineq
+#print axioms SAQG.Foundation.WessZumino.wzSimplexWeights_ineq
+#check SAQG.Foundation.WessZumino.wzSimplex_smooth_saturation
+#print axioms SAQG.Foundation.WessZumino.wzSimplex_smooth_saturation
+#check SAQG.Foundation.WessZumino.wzWeightedFaces_cancel
+#print axioms SAQG.Foundation.WessZumino.wzWeightedFaces_cancel
+#check SAQG.Foundation.additiveActualNormalInduced_rankOne
+#print axioms SAQG.Foundation.additiveActualNormalInduced_rankOne
+#check SAQG.Foundation.additiveFlatDensity_normal_jet
+#print axioms SAQG.Foundation.additiveFlatDensity_normal_jet
+#check SAQG.Foundation.additiveFlatDensity_physical_quadratic_limit
+#print axioms SAQG.Foundation.additiveFlatDensity_physical_quadratic_limit
+#check SAQG.Foundation.additiveStress_elliptic_iff
+#print axioms SAQG.Foundation.additiveStress_elliptic_iff
+#check SAQG.Foundation.compactProperTimeAffine_integral_variation
+#print axioms SAQG.Foundation.compactProperTimeAffine_integral_variation
+#check SAQG.Foundation.polyakovAuxDensity_positive_conformal
+#print axioms SAQG.Foundation.polyakovAuxDensity_positive_conformal
+#check SAQG.Foundation.polyakovAuxDensity_stationary_iff
+#print axioms SAQG.Foundation.polyakovAuxDensity_stationary_iff
+#check SAQG.Foundation.polyakovAuxDensity_variation
+#print axioms SAQG.Foundation.polyakovAuxDensity_variation
+#check SAQG.Full.Dynamics.AxialWindow.actual_aligned_majorana_cut
+#print axioms SAQG.Full.Dynamics.AxialWindow.actual_aligned_majorana_cut
+#check SAQG.Full.Dynamics.AxialWindow.actual_aligned_scalar_cut
+#print axioms SAQG.Full.Dynamics.AxialWindow.actual_aligned_scalar_cut
+#check SAQG.Full.Dynamics.AxialWindow.actual_four_species_axial_cost
+#print axioms SAQG.Full.Dynamics.AxialWindow.actual_four_species_axial_cost
+#check SAQG.Full.Dynamics.AxialWindow.actual_majorana_window_mono
+#print axioms SAQG.Full.Dynamics.AxialWindow.actual_majorana_window_mono
+#check SAQG.Full.Dynamics.AxialWindow.actual_ring_nullStress_eq_length_deriv
+#print axioms SAQG.Full.Dynamics.AxialWindow.actual_ring_nullStress_eq_length_deriv
+#check SAQG.Full.Dynamics.AxialWindow.actual_scalar_window_mono
+#print axioms SAQG.Full.Dynamics.AxialWindow.actual_scalar_window_mono
+#check SAQG.Full.Dynamics.AxialWindow.actual_triplet_axial_cost
+#print axioms SAQG.Full.Dynamics.AxialWindow.actual_triplet_axial_cost
+#check SAQG.Full.Dynamics.AxialWindow.aligned_axial_budget
+#print axioms SAQG.Full.Dynamics.AxialWindow.aligned_axial_budget
+#check SAQG.Full.Dynamics.AxialWindow.axialDiracScalarTrace_rest
+#print axioms SAQG.Full.Dynamics.AxialWindow.axialDiracScalarTrace_rest
+#check SAQG.Full.Dynamics.AxialWindow.five_actual_tracefree_contractions
+#print axioms SAQG.Full.Dynamics.AxialWindow.five_actual_tracefree_contractions
+#check SAQG.Full.Dynamics.AxialWindow.five_unit_axis_normalization
+#print axioms SAQG.Full.Dynamics.AxialWindow.five_unit_axis_normalization
+#check SAQG.Full.Dynamics.AxialWindow.literal_cutoff_axial_integrals
+#print axioms SAQG.Full.Dynamics.AxialWindow.literal_cutoff_axial_integrals
+#check SAQG.Full.Dynamics.AxialWindow.literal_cutoff_paired_line_weight
+#print axioms SAQG.Full.Dynamics.AxialWindow.literal_cutoff_paired_line_weight
+#check SAQG.Full.Dynamics.AxialWindow.literal_cutoff_weight_mono
+#print axioms SAQG.Full.Dynamics.AxialWindow.literal_cutoff_weight_mono
+#check SAQG.Full.Dynamics.AxialWindow.literal_finite_axial_window
+#print axioms SAQG.Full.Dynamics.AxialWindow.literal_finite_axial_window
+#check SAQG.Full.Dynamics.AxialWindow.orientation_free_summed_budget
+#print axioms SAQG.Full.Dynamics.AxialWindow.orientation_free_summed_budget
+#check SAQG.Full.Dynamics.AxialWindow.original_axial_available_weight
+#print axioms SAQG.Full.Dynamics.AxialWindow.original_axial_available_weight
+#check SAQG.Full.Dynamics.AxialWindow.original_axial_cut_zero_slope
+#print axioms SAQG.Full.Dynamics.AxialWindow.original_axial_cut_zero_slope
+#check SAQG.Full.Dynamics.AxialWindow.original_axial_kinetic_square
+#print axioms SAQG.Full.Dynamics.AxialWindow.original_axial_kinetic_square
+#check SAQG.Full.Dynamics.AxialWindow.original_axis_length_strain
+#print axioms SAQG.Full.Dynamics.AxialWindow.original_axis_length_strain
+#check SAQG.Full.Dynamics.AxialWindow.original_same_preparation_aligned_budget
+#print axioms SAQG.Full.Dynamics.AxialWindow.original_same_preparation_aligned_budget
+#check SAQG.Full.Dynamics.AxialWindow.original_singlet_traceless_cross
+#print axioms SAQG.Full.Dynamics.AxialWindow.original_singlet_traceless_cross
+#check SAQG.Full.Dynamics.AxialWindow.product_axial_null_contraction
+#print axioms SAQG.Full.Dynamics.AxialWindow.product_axial_null_contraction
+#check SAQG.Full.Dynamics.ComplianceCone.actual_matched_laplace_densities
+#print axioms SAQG.Full.Dynamics.ComplianceCone.actual_matched_laplace_densities
+#check SAQG.Full.Dynamics.ComplianceCone.actual_measured_all_rightmost_inverse_moments
+#print axioms SAQG.Full.Dynamics.ComplianceCone.actual_measured_all_rightmost_inverse_moments
+#check SAQG.Full.Dynamics.ComplianceCone.actual_rectangle_higher_moment_strict
+#print axioms SAQG.Full.Dynamics.ComplianceCone.actual_rectangle_higher_moment_strict
+#check SAQG.Full.Dynamics.ComplianceCone.actual_rigid_calibrated_rightmost
+#print axioms SAQG.Full.Dynamics.ComplianceCone.actual_rigid_calibrated_rightmost
+#check SAQG.Full.Dynamics.ComplianceCone.adjacent_moment_ratio_mono
+#print axioms SAQG.Full.Dynamics.ComplianceCone.adjacent_moment_ratio_mono
+#check SAQG.Full.Dynamics.ComplianceCone.compliance_log_strictConvex
+#print axioms SAQG.Full.Dynamics.ComplianceCone.compliance_log_strictConvex
+#check SAQG.Full.Dynamics.ComplianceCone.higherTangent_strict_pos
+#print axioms SAQG.Full.Dynamics.ComplianceCone.higherTangent_strict_pos
+#check SAQG.Full.Dynamics.ComplianceCone.higher_ratio_strictAnti
+#print axioms SAQG.Full.Dynamics.ComplianceCone.higher_ratio_strictAnti
+#check SAQG.Full.Dynamics.ComplianceCone.original_rectangle_positive_laplace
+#print axioms SAQG.Full.Dynamics.ComplianceCone.original_rectangle_positive_laplace
+#check SAQG.Full.Dynamics.ComplianceCone.real_measured_unique_rigid_control
+#print axioms SAQG.Full.Dynamics.ComplianceCone.real_measured_unique_rigid_control
+#check SAQG.Full.Dynamics.ComplianceCone.shift_ratio_strictMono
+#print axioms SAQG.Full.Dynamics.ComplianceCone.shift_ratio_strictMono
+#check SAQG.Full.Dynamics.ComplianceCone.translatedTangent_strict_neg
+#print axioms SAQG.Full.Dynamics.ComplianceCone.translatedTangent_strict_neg
+#check SAQG.Full.Dynamics.ComplianceCone.visible_guide_measure_not_single_atom
+#print axioms SAQG.Full.Dynamics.ComplianceCone.visible_guide_measure_not_single_atom
+#check SAQG.Full.Dynamics.ComplianceCone.visible_guide_two_moment_strict
+#print axioms SAQG.Full.Dynamics.ComplianceCone.visible_guide_two_moment_strict
+#check SAQG.Full.Dynamics.DoubleArm.actual_coherent_tension_and_reserve_errors
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_coherent_tension_and_reserve_errors
+#check SAQG.Full.Dynamics.DoubleArm.actual_complete_separation_local
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_complete_separation_local
+#check SAQG.Full.Dynamics.DoubleArm.actual_creation_coercive_on_exact_finite_low_number_prefix
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_creation_coercive_on_exact_finite_low_number_prefix
+#check SAQG.Full.Dynamics.DoubleArm.actual_encoded_target_has_literal_oscillator_form
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_encoded_target_has_literal_oscillator_form
+#check SAQG.Full.Dynamics.DoubleArm.actual_finite_guide_bounded_energy_number_compactness
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_finite_guide_bounded_energy_number_compactness
+#check SAQG.Full.Dynamics.DoubleArm.actual_finite_guide_first_upper_number_cut_lower
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_finite_guide_first_upper_number_cut_lower
+#check SAQG.Full.Dynamics.DoubleArm.actual_finite_guide_trial_rayleigh_limit
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_finite_guide_trial_rayleigh_limit
+#check SAQG.Full.Dynamics.DoubleArm.actual_finite_polarized_number_tail
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_finite_polarized_number_tail
+#check SAQG.Full.Dynamics.DoubleArm.actual_finite_quiet_quartic_entry
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_finite_quiet_quartic_entry
+#check SAQG.Full.Dynamics.DoubleArm.actual_finite_quiet_quartic_operator
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_finite_quiet_quartic_operator
+#check SAQG.Full.Dynamics.DoubleArm.actual_finite_trial_exact_norm
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_finite_trial_exact_norm
+#check SAQG.Full.Dynamics.DoubleArm.actual_fixed_guide_bottom_liminf_barrier
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_fixed_guide_bottom_liminf_barrier
+#check SAQG.Full.Dynamics.DoubleArm.actual_fixed_guide_bottom_limsup_barrier
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_fixed_guide_bottom_limsup_barrier
+#check SAQG.Full.Dynamics.DoubleArm.actual_fixed_guide_first_liminf_barrier
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_fixed_guide_first_liminf_barrier
+#check SAQG.Full.Dynamics.DoubleArm.actual_fixed_guide_first_limsup_barrier
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_fixed_guide_first_limsup_barrier
+#check SAQG.Full.Dynamics.DoubleArm.actual_fixed_guide_opposite_band_cross_tendsto_zero
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_fixed_guide_opposite_band_cross_tendsto_zero
+#check SAQG.Full.Dynamics.DoubleArm.actual_full_finite_magnetic_casimir
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_full_finite_magnetic_casimir
+#check SAQG.Full.Dynamics.DoubleArm.actual_ground_eventual_upper_by_quiet_trial
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_ground_eventual_upper_by_quiet_trial
+#check SAQG.Full.Dynamics.DoubleArm.actual_guideWork_hasDeriv
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_guideWork_hasDeriv
+#check SAQG.Full.Dynamics.DoubleArm.actual_guideWork_secondDeriv
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_guideWork_secondDeriv
+#check SAQG.Full.Dynamics.DoubleArm.actual_guide_hamiltonian_arbitrary_finite_core_limit
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_guide_hamiltonian_arbitrary_finite_core_limit
+#check SAQG.Full.Dynamics.DoubleArm.actual_guide_hamiltonian_core_basis_limit
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_guide_hamiltonian_core_basis_limit
+#check SAQG.Full.Dynamics.DoubleArm.actual_guide_imbalance_energy_envelope
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_guide_imbalance_energy_envelope
+#check SAQG.Full.Dynamics.DoubleArm.actual_integer_bare_center_halves_spin_one_squared
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_integer_bare_center_halves_spin_one_squared
+#check SAQG.Full.Dynamics.DoubleArm.actual_integer_center_kinetic_exact
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_integer_center_kinetic_exact
+#check SAQG.Full.Dynamics.DoubleArm.actual_integer_center_kinetic_matched_error
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_integer_center_kinetic_matched_error
+#check SAQG.Full.Dynamics.DoubleArm.actual_integer_center_minimizes_bare_guide
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_integer_center_minimizes_bare_guide
+#check SAQG.Full.Dynamics.DoubleArm.actual_loaded_guide_stationary_first_spacing_tendsto
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_loaded_guide_stationary_first_spacing_tendsto
+#check SAQG.Full.Dynamics.DoubleArm.actual_loaded_guide_stationary_ground_work_tendsto
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_loaded_guide_stationary_ground_work_tendsto
+#check SAQG.Full.Dynamics.DoubleArm.actual_low_number_quartic_norm_bound
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_low_number_quartic_norm_bound
+#check SAQG.Full.Dynamics.DoubleArm.actual_low_rotated_ladder
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_low_rotated_ladder
+#check SAQG.Full.Dynamics.DoubleArm.actual_low_rotated_ladder_quadratic_error
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_low_rotated_ladder_quadratic_error
+#check SAQG.Full.Dynamics.DoubleArm.actual_low_rotated_ladder_vacuum
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_low_rotated_ladder_vacuum
+#check SAQG.Full.Dynamics.DoubleArm.actual_low_rotated_number
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_low_rotated_number
+#check SAQG.Full.Dynamics.DoubleArm.actual_magnetic_skew_commutator
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_magnetic_skew_commutator
+#check SAQG.Full.Dynamics.DoubleArm.actual_magnetic_squeezed_norm_eq
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_magnetic_squeezed_norm_eq
+#check SAQG.Full.Dynamics.DoubleArm.actual_magnetic_three_norms_eq
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_magnetic_three_norms_eq
+#check SAQG.Full.Dynamics.DoubleArm.actual_matched_quiet_hessian_is_tilted_moment
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_matched_quiet_hessian_is_tilted_moment
+#check SAQG.Full.Dynamics.DoubleArm.actual_matched_reserve_second_derivative
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_matched_reserve_second_derivative
+#check SAQG.Full.Dynamics.DoubleArm.actual_moving_guide_spin_squeeze_lower
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_moving_guide_spin_squeeze_lower
+#check SAQG.Full.Dynamics.DoubleArm.actual_natural_basis_transverse_squared
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_natural_basis_transverse_squared
+#check SAQG.Full.Dynamics.DoubleArm.actual_normalized_arm_mean
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_normalized_arm_mean
+#check SAQG.Full.Dynamics.DoubleArm.actual_normalized_casimir_bound
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_normalized_casimir_bound
+#check SAQG.Full.Dynamics.DoubleArm.actual_normalized_casimir_complex
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_normalized_casimir_complex
+#check SAQG.Full.Dynamics.DoubleArm.actual_normalized_coherent_reserve
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_normalized_coherent_reserve
+#check SAQG.Full.Dynamics.DoubleArm.actual_normalized_coordinates_noncommute
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_normalized_coordinates_noncommute
+#check SAQG.Full.Dynamics.DoubleArm.actual_ordered_guide_operator_complex
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_ordered_guide_operator_complex
+#check SAQG.Full.Dynamics.DoubleArm.actual_ordered_guide_operator_reserve
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_ordered_guide_operator_reserve
+#check SAQG.Full.Dynamics.DoubleArm.actual_original_squeezed_adjoint_norm_difference
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_original_squeezed_adjoint_norm_difference
+#check SAQG.Full.Dynamics.DoubleArm.actual_physical_prefix_energy_mass
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_physical_prefix_energy_mass
+#check SAQG.Full.Dynamics.DoubleArm.actual_physical_two_lowest
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_physical_two_lowest
+#check SAQG.Full.Dynamics.DoubleArm.actual_physical_two_lowest_complex
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_physical_two_lowest_complex
+#check SAQG.Full.Dynamics.DoubleArm.actual_polarized_coordinate_norm
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_polarized_coordinate_norm
+#check SAQG.Full.Dynamics.DoubleArm.actual_polarized_deficit_is_number
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_polarized_deficit_is_number
+#check SAQG.Full.Dynamics.DoubleArm.actual_prefix_creation_image
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_prefix_creation_image
+#check SAQG.Full.Dynamics.DoubleArm.actual_quadratic_radius_factor_atTop
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_quadratic_radius_factor_atTop
+#check SAQG.Full.Dynamics.DoubleArm.actual_quietQuadratic_matched_guide_fraction
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_quietQuadratic_matched_guide_fraction
+#check SAQG.Full.Dynamics.DoubleArm.actual_quiet_fraction_between_zero_and_one
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_quiet_fraction_between_zero_and_one
+#check SAQG.Full.Dynamics.DoubleArm.actual_quiet_quadratic_band_coefficients_atTop
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_quiet_quadratic_band_coefficients_atTop
+#check SAQG.Full.Dynamics.DoubleArm.actual_quiet_quadratic_calibration
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_quiet_quadratic_calibration
+#check SAQG.Full.Dynamics.DoubleArm.actual_quiet_quadratic_core_matrix
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_quiet_quadratic_core_matrix
+#check SAQG.Full.Dynamics.DoubleArm.actual_quiet_split_hessian
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_quiet_split_hessian
+#check SAQG.Full.Dynamics.DoubleArm.actual_quiet_tilt_expectation
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_quiet_tilt_expectation
+#check SAQG.Full.Dynamics.DoubleArm.actual_quiet_tilt_probability
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_quiet_tilt_probability
+#check SAQG.Full.Dynamics.DoubleArm.actual_rescaled_commutator
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_rescaled_commutator
+#check SAQG.Full.Dynamics.DoubleArm.actual_rescaled_commutator_number_error
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_rescaled_commutator_number_error
+#check SAQG.Full.Dynamics.DoubleArm.actual_rescaled_position_momentum_number_identity
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_rescaled_position_momentum_number_identity
+#check SAQG.Full.Dynamics.DoubleArm.actual_rescaled_schwinger_hopping
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_rescaled_schwinger_hopping
+#check SAQG.Full.Dynamics.DoubleArm.actual_rescaled_schwinger_hopping_atTop
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_rescaled_schwinger_hopping_atTop
+#check SAQG.Full.Dynamics.DoubleArm.actual_rescaled_schwinger_hopping_error
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_rescaled_schwinger_hopping_error
+#check SAQG.Full.Dynamics.DoubleArm.actual_rescaled_skew_ladder_interior
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_rescaled_skew_ladder_interior
+#check SAQG.Full.Dynamics.DoubleArm.actual_rescaled_skew_ladder_vacuum
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_rescaled_skew_ladder_vacuum
+#check SAQG.Full.Dynamics.DoubleArm.actual_rescaled_transverse_power_on_low_basis
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_rescaled_transverse_power_on_low_basis
+#check SAQG.Full.Dynamics.DoubleArm.actual_shared_exchange_exact_normal_charge
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_shared_exchange_exact_normal_charge
+#check SAQG.Full.Dynamics.DoubleArm.actual_shared_kinetic_complex_positive_and_expands
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_shared_kinetic_complex_positive_and_expands
+#check SAQG.Full.Dynamics.DoubleArm.actual_split_guide_and_reserve
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_split_guide_and_reserve
+#check SAQG.Full.Dynamics.DoubleArm.actual_stationary_spin_ground_uniform
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_stationary_spin_ground_uniform
+#check SAQG.Full.Dynamics.DoubleArm.actual_strict_radial_tension_and_transmission
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_strict_radial_tension_and_transmission
+#check SAQG.Full.Dynamics.DoubleArm.actual_truncated_creation_codimension_one
+#print axioms SAQG.Full.Dynamics.DoubleArm.actual_truncated_creation_codimension_one
+#check SAQG.Full.Dynamics.DoubleArm.centeredExpectation_fourth
+#print axioms SAQG.Full.Dynamics.DoubleArm.centeredExpectation_fourth
+#check SAQG.Full.Dynamics.DoubleArm.centeredExpectation_second
+#print axioms SAQG.Full.Dynamics.DoubleArm.centeredExpectation_second
+#check SAQG.Full.Dynamics.DoubleArm.coeff_spinOnePolynomial_succ
+#print axioms SAQG.Full.Dynamics.DoubleArm.coeff_spinOnePolynomial_succ
+#check SAQG.Full.Dynamics.DoubleArm.coherentDirectionOne_exact_eigenvalue
+#print axioms SAQG.Full.Dynamics.DoubleArm.coherentDirectionOne_exact_eigenvalue
+#check SAQG.Full.Dynamics.DoubleArm.coherentState_imbalance_two_four
+#print axioms SAQG.Full.Dynamics.DoubleArm.coherentState_imbalance_two_four
+#check SAQG.Full.Dynamics.DoubleArm.coherentState_norm
+#print axioms SAQG.Full.Dynamics.DoubleArm.coherentState_norm
+#check SAQG.Full.Dynamics.DoubleArm.coherentState_spinOne
+#print axioms SAQG.Full.Dynamics.DoubleArm.coherentState_spinOne
+#check SAQG.Full.Dynamics.DoubleArm.conserved_scalar_split_identity
+#print axioms SAQG.Full.Dynamics.DoubleArm.conserved_scalar_split_identity
+#check SAQG.Full.Dynamics.DoubleArm.doubleGuideMeasure_finite
+#print axioms SAQG.Full.Dynamics.DoubleArm.doubleGuideMeasure_finite
+#check SAQG.Full.Dynamics.DoubleArm.doubleGuideMeasure_gap
+#print axioms SAQG.Full.Dynamics.DoubleArm.doubleGuideMeasure_gap
+#check SAQG.Full.Dynamics.DoubleArm.doubleGuideMeasure_ne_zero
+#print axioms SAQG.Full.Dynamics.DoubleArm.doubleGuideMeasure_ne_zero
+#check SAQG.Full.Dynamics.DoubleArm.finite_first_level_lower_of_prefix_creation
+#print axioms SAQG.Full.Dynamics.DoubleArm.finite_first_level_lower_of_prefix_creation
+#check SAQG.Full.Dynamics.DoubleArm.finite_first_variational_upper_from_two_trials
+#print axioms SAQG.Full.Dynamics.DoubleArm.finite_first_variational_upper_from_two_trials
+#check SAQG.Full.Dynamics.DoubleArm.finite_transpose_contraction
+#print axioms SAQG.Full.Dynamics.DoubleArm.finite_transpose_contraction
+#check SAQG.Full.Dynamics.DoubleArm.integerCenterState_normalized
+#print axioms SAQG.Full.Dynamics.DoubleArm.integerCenterState_normalized
+#check SAQG.Full.Dynamics.DoubleArm.literal_oscillator_parity_trial_form
+#print axioms SAQG.Full.Dynamics.DoubleArm.literal_oscillator_parity_trial_form
+#check SAQG.Full.Dynamics.DoubleArm.loadHamiltonian_hops
+#print axioms SAQG.Full.Dynamics.DoubleArm.loadHamiltonian_hops
+#check SAQG.Full.Dynamics.DoubleArm.loadHamiltonian_rev
+#print axioms SAQG.Full.Dynamics.DoubleArm.loadHamiltonian_rev
+#check SAQG.Full.Dynamics.DoubleArm.loadHamiltonian_symmetric
+#print axioms SAQG.Full.Dynamics.DoubleArm.loadHamiltonian_symmetric
+#check SAQG.Full.Dynamics.DoubleArm.magneticSpinPoly_of_bounded_coefficients
+#print axioms SAQG.Full.Dynamics.DoubleArm.magneticSpinPoly_of_bounded_coefficients
+#check SAQG.Full.Dynamics.DoubleArm.measured_split_guide_transform
+#print axioms SAQG.Full.Dynamics.DoubleArm.measured_split_guide_transform
+#check SAQG.Full.Dynamics.DoubleArm.normalized_two_trial_hits_codimension_one
+#print axioms SAQG.Full.Dynamics.DoubleArm.normalized_two_trial_hits_codimension_one
+#check SAQG.Full.Dynamics.DoubleArm.number_prefix_normalized_compactness
+#print axioms SAQG.Full.Dynamics.DoubleArm.number_prefix_normalized_compactness
+#check SAQG.Full.Dynamics.DoubleArm.ordered_sandwich_from_contraction
+#print axioms SAQG.Full.Dynamics.DoubleArm.ordered_sandwich_from_contraction
+#check SAQG.Full.Dynamics.DoubleArm.original_skew_is_polarized_commutator
+#print axioms SAQG.Full.Dynamics.DoubleArm.original_skew_is_polarized_commutator
+#check SAQG.Full.Dynamics.DoubleArm.original_squeeze_adjoint_commutator
+#print axioms SAQG.Full.Dynamics.DoubleArm.original_squeeze_adjoint_commutator
+#check SAQG.Full.Dynamics.DoubleArm.oscillatorEta_calibration
+#print axioms SAQG.Full.Dynamics.DoubleArm.oscillatorEta_calibration
+#check SAQG.Full.Dynamics.DoubleArm.oscillator_gap_and_excess
+#print axioms SAQG.Full.Dynamics.DoubleArm.oscillator_gap_and_excess
+#check SAQG.Full.Dynamics.DoubleArm.oscillator_parity_single_cut_boundary
+#print axioms SAQG.Full.Dynamics.DoubleArm.oscillator_parity_single_cut_boundary
+#check SAQG.Full.Dynamics.DoubleArm.physical_copy_count_load
+#print axioms SAQG.Full.Dynamics.DoubleArm.physical_copy_count_load
+#check SAQG.Full.Dynamics.DoubleArm.physical_ground_reflection_and_zero_mean
+#print axioms SAQG.Full.Dynamics.DoubleArm.physical_ground_reflection_and_zero_mean
+#check SAQG.Full.Dynamics.DoubleArm.physical_ground_state
+#print axioms SAQG.Full.Dynamics.DoubleArm.physical_ground_state
+#check SAQG.Full.Dynamics.DoubleArm.physical_ground_unavoidable_variance
+#print axioms SAQG.Full.Dynamics.DoubleArm.physical_ground_unavoidable_variance
+#check SAQG.Full.Dynamics.DoubleArm.physical_magnetic_squeeze_gram
+#print axioms SAQG.Full.Dynamics.DoubleArm.physical_magnetic_squeeze_gram
+#check SAQG.Full.Dynamics.DoubleArm.physical_phase_lock_balance_hessian
+#print axioms SAQG.Full.Dynamics.DoubleArm.physical_phase_lock_balance_hessian
+#check SAQG.Full.Dynamics.DoubleArm.physical_prefix_embed_injective
+#print axioms SAQG.Full.Dynamics.DoubleArm.physical_prefix_embed_injective
+#check SAQG.Full.Dynamics.DoubleArm.physical_prefix_projection_identity
+#print axioms SAQG.Full.Dynamics.DoubleArm.physical_prefix_projection_identity
+#check SAQG.Full.Dynamics.DoubleArm.physical_spinOne_polynomial_intertwines
+#print axioms SAQG.Full.Dynamics.DoubleArm.physical_spinOne_polynomial_intertwines
+#check SAQG.Full.Dynamics.DoubleArm.physical_spinThree_polynomial_intertwines
+#print axioms SAQG.Full.Dynamics.DoubleArm.physical_spinThree_polynomial_intertwines
+#check SAQG.Full.Dynamics.DoubleArm.physical_split_and_overlap
+#print axioms SAQG.Full.Dynamics.DoubleArm.physical_split_and_overlap
+#check SAQG.Full.Dynamics.DoubleArm.polarizedSpinMatrix_orthogonal
+#print axioms SAQG.Full.Dynamics.DoubleArm.polarizedSpinMatrix_orthogonal
+#check SAQG.Full.Dynamics.DoubleArm.quadratic_load_number_form
+#print axioms SAQG.Full.Dynamics.DoubleArm.quadratic_load_number_form
+#check SAQG.Full.Dynamics.DoubleArm.real_jacobi_bottom
+#print axioms SAQG.Full.Dynamics.DoubleArm.real_jacobi_bottom
+#check SAQG.Full.Dynamics.DoubleArm.rotatedArmPoly_direction_one
+#print axioms SAQG.Full.Dynamics.DoubleArm.rotatedArmPoly_direction_one
+#check SAQG.Full.Dynamics.DoubleArm.rotatedArmPoly_direction_three_interior
+#print axioms SAQG.Full.Dynamics.DoubleArm.rotatedArmPoly_direction_three_interior
+#check SAQG.Full.Dynamics.DoubleArm.rotatedArmPoly_direction_three_top
+#print axioms SAQG.Full.Dynamics.DoubleArm.rotatedArmPoly_direction_three_top
+#check SAQG.Full.Dynamics.DoubleArm.rotatedArmPoly_direction_three_zero
+#print axioms SAQG.Full.Dynamics.DoubleArm.rotatedArmPoly_direction_three_zero
+#check SAQG.Full.Dynamics.DoubleArm.rotatedArmPoly_nonzero
+#print axioms SAQG.Full.Dynamics.DoubleArm.rotatedArmPoly_nonzero
+#check SAQG.Full.Dynamics.DoubleArm.rotatedMagneticState_direction_three_interior
+#print axioms SAQG.Full.Dynamics.DoubleArm.rotatedMagneticState_direction_three_interior
+#check SAQG.Full.Dynamics.DoubleArm.rotatedMagneticState_direction_three_top
+#print axioms SAQG.Full.Dynamics.DoubleArm.rotatedMagneticState_direction_three_top
+#check SAQG.Full.Dynamics.DoubleArm.rotatedMagneticState_direction_three_zero
+#print axioms SAQG.Full.Dynamics.DoubleArm.rotatedMagneticState_direction_three_zero
+#check SAQG.Full.Dynamics.DoubleArm.rotatedMagneticState_distinct_orthogonal
+#print axioms SAQG.Full.Dynamics.DoubleArm.rotatedMagneticState_distinct_orthogonal
+#check SAQG.Full.Dynamics.DoubleArm.rotatedMagneticState_exact_direction_one
+#print axioms SAQG.Full.Dynamics.DoubleArm.rotatedMagneticState_exact_direction_one
+#check SAQG.Full.Dynamics.DoubleArm.rotatedUnitState_unit_low
+#print axioms SAQG.Full.Dynamics.DoubleArm.rotatedUnitState_unit_low
+#check SAQG.Full.Dynamics.DoubleArm.rotated_low_adjacent_norm
+#print axioms SAQG.Full.Dynamics.DoubleArm.rotated_low_adjacent_norm
+#check SAQG.Full.Dynamics.DoubleArm.rotated_top_norm_eq_previous
+#print axioms SAQG.Full.Dynamics.DoubleArm.rotated_top_norm_eq_previous
+#check SAQG.Full.Dynamics.DoubleArm.schwinger_two_axes_bound
+#print axioms SAQG.Full.Dynamics.DoubleArm.schwinger_two_axes_bound
+#check SAQG.Full.Dynamics.DoubleArm.spinOne_energy_le
+#print axioms SAQG.Full.Dynamics.DoubleArm.spinOne_energy_le
+#check SAQG.Full.Dynamics.DoubleArm.spinOne_positive_on_adjacent
+#print axioms SAQG.Full.Dynamics.DoubleArm.spinOne_positive_on_adjacent
+#check SAQG.Full.Dynamics.DoubleArm.spinOne_rev
+#print axioms SAQG.Full.Dynamics.DoubleArm.spinOne_rev
+#check SAQG.Full.Dynamics.DoubleArm.squeezedParityVector_sq_le
+#print axioms SAQG.Full.Dynamics.DoubleArm.squeezedParityVector_sq_le
+#check SAQG.Full.Dynamics.DoubleArm.squeezed_explicit_parity_eigen_equation
+#print axioms SAQG.Full.Dynamics.DoubleArm.squeezed_explicit_parity_eigen_equation
+#check SAQG.Full.Dynamics.DoubleArm.squeezed_finite_parity_rayleigh_tendsto
+#print axioms SAQG.Full.Dynamics.DoubleArm.squeezed_finite_parity_rayleigh_tendsto
+#check SAQG.Full.Dynamics.DoubleArm.squeezed_oscillator_raising_spacing
+#print axioms SAQG.Full.Dynamics.DoubleArm.squeezed_oscillator_raising_spacing
+#check SAQG.Full.Dynamics.DoubleArm.squeezed_parity_square_summable
+#print axioms SAQG.Full.Dynamics.DoubleArm.squeezed_parity_square_summable
+#check SAQG.Full.Dynamics.DoubleArm.squeezed_parity_weighted_square_summable
+#print axioms SAQG.Full.Dynamics.DoubleArm.squeezed_parity_weighted_square_summable
+#check SAQG.Full.Dynamics.DressedCovariance.active_sideband_exact_crossing
+#print axioms SAQG.Full.Dynamics.DressedCovariance.active_sideband_exact_crossing
+#check SAQG.Full.Dynamics.DressedCovariance.exact_covariant_static_inertia_loss
+#print axioms SAQG.Full.Dynamics.DressedCovariance.exact_covariant_static_inertia_loss
+#check SAQG.Full.Dynamics.DressedCovariance.finite_active_assembly_two_sides
+#print axioms SAQG.Full.Dynamics.DressedCovariance.finite_active_assembly_two_sides
+#check SAQG.Full.Dynamics.DressedCovariance.original_covariant_discrepancy
+#print axioms SAQG.Full.Dynamics.DressedCovariance.original_covariant_discrepancy
+#check SAQG.Full.Dynamics.DressedFiniteSea.exact_sea_particle_hole
+#print axioms SAQG.Full.Dynamics.DressedFiniteSea.exact_sea_particle_hole
+#check SAQG.Full.Dynamics.DressedFiniteSea.occupied_sea_diagonal_preserves_vacuum
+#print axioms SAQG.Full.Dynamics.DressedFiniteSea.occupied_sea_diagonal_preserves_vacuum
+#check SAQG.Full.Dynamics.DressedFiniteSea.occupied_target_blocks_off_diagonal_sea_pair
+#print axioms SAQG.Full.Dynamics.DressedFiniteSea.occupied_target_blocks_off_diagonal_sea_pair
+#check SAQG.Full.Dynamics.DressedMountFock.actual_coordinate_transpose
+#print axioms SAQG.Full.Dynamics.DressedMountFock.actual_coordinate_transpose
+#check SAQG.Full.Dynamics.DressedMountFock.actual_fock_vacuum_adjoint_square
+#print axioms SAQG.Full.Dynamics.DressedMountFock.actual_fock_vacuum_adjoint_square
+#check SAQG.Full.Dynamics.DressedMountFock.actual_quantum_mount_number_energies
+#print axioms SAQG.Full.Dynamics.DressedMountFock.actual_quantum_mount_number_energies
+#check SAQG.Full.Dynamics.DressedMountFock.actual_raising_lowering_transpose
+#print axioms SAQG.Full.Dynamics.DressedMountFock.actual_raising_lowering_transpose
+#check SAQG.Full.Dynamics.DressedMountFock.actual_variance_scale_sq
+#print axioms SAQG.Full.Dynamics.DressedMountFock.actual_variance_scale_sq
+#check SAQG.Full.Dynamics.DressedMountFock.coordinate_pair_vacuum
+#print axioms SAQG.Full.Dynamics.DressedMountFock.coordinate_pair_vacuum
+#check SAQG.Full.Dynamics.DressedMountFock.coordinate_vacuum
+#print axioms SAQG.Full.Dynamics.DressedMountFock.coordinate_vacuum
+#check SAQG.Full.Dynamics.DressedMountFock.entryAdjoint_comp
+#print axioms SAQG.Full.Dynamics.DressedMountFock.entryAdjoint_comp
+#check SAQG.Full.Dynamics.DressedMountFock.oscillator_mounted_energy_gaps
+#print axioms SAQG.Full.Dynamics.DressedMountFock.oscillator_mounted_energy_gaps
+#check SAQG.Full.Dynamics.DressedSidebands.exact_static_recoil
+#print axioms SAQG.Full.Dynamics.DressedSidebands.exact_static_recoil
+#check SAQG.Full.Dynamics.DressedSidebands.liveResponse_has_actual_slope
+#print axioms SAQG.Full.Dynamics.DressedSidebands.liveResponse_has_actual_slope
+#check SAQG.Full.Dynamics.DressedSidebands.original_frozen_inertia_deficit
+#print axioms SAQG.Full.Dynamics.DressedSidebands.original_frozen_inertia_deficit
+#check SAQG.Full.Dynamics.DressedSidebands.staticCost_nonnegative
+#print axioms SAQG.Full.Dynamics.DressedSidebands.staticCost_nonnegative
+#check SAQG.Full.Dynamics.DressedSidebands.staticCost_positive_of_visible
+#print axioms SAQG.Full.Dynamics.DressedSidebands.staticCost_positive_of_visible
+#check SAQG.Full.Dynamics.Fractions.JacobiCoefficients.compressed_first_moments
+#print axioms SAQG.Full.Dynamics.Fractions.JacobiCoefficients.compressed_first_moments
+#check SAQG.Full.Dynamics.Fractions.JacobiCoefficients.cutMatrix_action
+#print axioms SAQG.Full.Dynamics.Fractions.JacobiCoefficients.cutMatrix_action
+#check SAQG.Full.Dynamics.Fractions.JacobiCoefficients.cutMatrix_hermitian
+#print axioms SAQG.Full.Dynamics.Fractions.JacobiCoefficients.cutMatrix_hermitian
+#check SAQG.Full.Dynamics.Fractions.JacobiCoefficients.cutMatrix_symmetric
+#print axioms SAQG.Full.Dynamics.Fractions.JacobiCoefficients.cutMatrix_symmetric
+#check SAQG.Full.Dynamics.Fractions.JacobiCoefficients.cutPath_eq_compressed_power
+#print axioms SAQG.Full.Dynamics.Fractions.JacobiCoefficients.cutPath_eq_compressed_power
+#check SAQG.Full.Dynamics.Fractions.JacobiCoefficients.cutPath_eq_path_of_return_budget
+#print axioms SAQG.Full.Dynamics.Fractions.JacobiCoefficients.cutPath_eq_path_of_return_budget
+#check SAQG.Full.Dynamics.Fractions.JacobiCoefficients.cutPath_le_path
+#print axioms SAQG.Full.Dynamics.Fractions.JacobiCoefficients.cutPath_le_path
+#check SAQG.Full.Dynamics.Fractions.JacobiCoefficients.path_zero_of_steps_lt_site
+#print axioms SAQG.Full.Dynamics.Fractions.JacobiCoefficients.path_zero_of_steps_lt_site
+#check SAQG.Full.Dynamics.Fractions.JacobiCoefficients.terminated_cutPath_eq_path
+#print axioms SAQG.Full.Dynamics.Fractions.JacobiCoefficients.terminated_cutPath_eq_path
+#check SAQG.Full.Dynamics.Fractions.MeasuredJacobi.actual_gap_matrix_eigen
+#print axioms SAQG.Full.Dynamics.Fractions.MeasuredJacobi.actual_gap_matrix_eigen
+#check SAQG.Full.Dynamics.Fractions.MeasuredJacobi.compressed_moment_order
+#print axioms SAQG.Full.Dynamics.Fractions.MeasuredJacobi.compressed_moment_order
+#check SAQG.Full.Dynamics.Fractions.MeasuredJacobi.cutMatrix_actual_multiplication
+#print axioms SAQG.Full.Dynamics.Fractions.MeasuredJacobi.cutMatrix_actual_multiplication
+#check SAQG.Full.Dynamics.Fractions.MeasuredJacobi.cutMatrix_rayleigh_actual
+#print axioms SAQG.Full.Dynamics.Fractions.MeasuredJacobi.cutMatrix_rayleigh_actual
+#check SAQG.Full.Dynamics.Fractions.MeasuredJacobi.jacobiGap_strict_above_atom
+#print axioms SAQG.Full.Dynamics.Fractions.MeasuredJacobi.jacobiGap_strict_above_atom
+#check SAQG.Full.Dynamics.Fractions.MeasuredJacobi.jacobiNode_strict
+#print axioms SAQG.Full.Dynamics.Fractions.MeasuredJacobi.jacobiNode_strict
+#check SAQG.Full.Dynamics.Fractions.MeasuredJacobi.path_measured_coeff
+#print axioms SAQG.Full.Dynamics.Fractions.MeasuredJacobi.path_measured_coeff
+#check SAQG.Full.Dynamics.Fractions.MeasuredJacobi.path_measured_moment
+#print axioms SAQG.Full.Dynamics.Fractions.MeasuredJacobi.path_measured_moment
+#check SAQG.Full.Dynamics.Fractions.MeasuredJacobi.physical_support_cutoff_tail
+#print axioms SAQG.Full.Dynamics.Fractions.MeasuredJacobi.physical_support_cutoff_tail
+#check SAQG.Full.Dynamics.Fractions.MeasuredJacobi.terminated_all_moments
+#print axioms SAQG.Full.Dynamics.Fractions.MeasuredJacobi.terminated_all_moments
+#check SAQG.Full.Dynamics.Fractions.actualMeasuredJacobi
+#print axioms SAQG.Full.Dynamics.Fractions.actualMeasuredJacobi
+#check SAQG.Full.Dynamics.Fractions.actual_guide_atom_pos_le_one
+#print axioms SAQG.Full.Dynamics.Fractions.actual_guide_atom_pos_le_one
+#check SAQG.Full.Dynamics.Fractions.actual_guide_bottom_positive
+#print axioms SAQG.Full.Dynamics.Fractions.actual_guide_bottom_positive
+#check SAQG.Full.Dynamics.Fractions.actual_guide_chosen_jacobi_spec
+#print axioms SAQG.Full.Dynamics.Fractions.actual_guide_chosen_jacobi_spec
+#check SAQG.Full.Dynamics.Fractions.actual_guide_integral_atom_residual
+#print axioms SAQG.Full.Dynamics.Fractions.actual_guide_integral_atom_residual
+#check SAQG.Full.Dynamics.Fractions.actual_guide_measure_atom_residual
+#print axioms SAQG.Full.Dynamics.Fractions.actual_guide_measure_atom_residual
+#check SAQG.Full.Dynamics.Fractions.actual_guide_residual_isFinite
+#print axioms SAQG.Full.Dynamics.Fractions.actual_guide_residual_isFinite
+#check SAQG.Full.Dynamics.Fractions.actual_guide_residual_rank_mass
+#print axioms SAQG.Full.Dynamics.Fractions.actual_guide_residual_rank_mass
+#check SAQG.Full.Dynamics.Fractions.actual_guide_residual_resolvent_change
+#print axioms SAQG.Full.Dynamics.Fractions.actual_guide_residual_resolvent_change
+#check SAQG.Full.Dynamics.Fractions.actual_guide_residual_support
+#print axioms SAQG.Full.Dynamics.Fractions.actual_guide_residual_support
+#check SAQG.Full.Dynamics.Fractions.actual_guide_transformed_probability
+#print axioms SAQG.Full.Dynamics.Fractions.actual_guide_transformed_probability
+#check SAQG.Full.Dynamics.Fractions.actual_guide_transformed_support
+#print axioms SAQG.Full.Dynamics.Fractions.actual_guide_transformed_support
+#check SAQG.Full.Dynamics.Fractions.actual_isotropic_unscaled_transverse_conditional
+#print axioms SAQG.Full.Dynamics.Fractions.actual_isotropic_unscaled_transverse_conditional
+#check SAQG.Full.Dynamics.Fractions.actual_prepared_rigid_first_edge
+#print axioms SAQG.Full.Dynamics.Fractions.actual_prepared_rigid_first_edge
+#check SAQG.Full.Dynamics.Fractions.actual_transformed_resolvent_identity
+#print axioms SAQG.Full.Dynamics.Fractions.actual_transformed_resolvent_identity
+#check SAQG.Full.Dynamics.Fractions.actual_uniform_azimuth_second_shear
+#print axioms SAQG.Full.Dynamics.Fractions.actual_uniform_azimuth_second_shear
+#check SAQG.Full.Dynamics.Fractions.atomless_polynomial_square_pos
+#print axioms SAQG.Full.Dynamics.Fractions.atomless_polynomial_square_pos
+#check SAQG.Full.Dynamics.Fractions.calibrated_four_spoke_vertex
+#print axioms SAQG.Full.Dynamics.Fractions.calibrated_four_spoke_vertex
+#check SAQG.Full.Dynamics.Fractions.conditional_four_spoke_fourier
+#print axioms SAQG.Full.Dynamics.Fractions.conditional_four_spoke_fourier
+#check SAQG.Full.Dynamics.Fractions.conditional_four_spoke_shear
+#print axioms SAQG.Full.Dynamics.Fractions.conditional_four_spoke_shear
+#check SAQG.Full.Dynamics.Fractions.conserved_two_point_actual
+#print axioms SAQG.Full.Dynamics.Fractions.conserved_two_point_actual
+#check SAQG.Full.Dynamics.Fractions.continuousTwoFractionResponse_bounded
+#print axioms SAQG.Full.Dynamics.Fractions.continuousTwoFractionResponse_bounded
+#check SAQG.Full.Dynamics.Fractions.continuousTwoFractionResponse_integrable
+#print axioms SAQG.Full.Dynamics.Fractions.continuousTwoFractionResponse_integrable
+#check SAQG.Full.Dynamics.Fractions.continuousTwoFractionResponse_measurable
+#print axioms SAQG.Full.Dynamics.Fractions.continuousTwoFractionResponse_measurable
+#check SAQG.Full.Dynamics.Fractions.continuous_edge_triangle_factor
+#print axioms SAQG.Full.Dynamics.Fractions.continuous_edge_triangle_factor
+#check SAQG.Full.Dynamics.Fractions.coordinatePolynomial_coeff
+#print axioms SAQG.Full.Dynamics.Fractions.coordinatePolynomial_coeff
+#check SAQG.Full.Dynamics.Fractions.coordinatePolynomial_nonzero
+#print axioms SAQG.Full.Dynamics.Fractions.coordinatePolynomial_nonzero
+#check SAQG.Full.Dynamics.Fractions.cutoff_inverse_sqrt_bin
+#print axioms SAQG.Full.Dynamics.Fractions.cutoff_inverse_sqrt_bin
+#check SAQG.Full.Dynamics.Fractions.directed_cardinals_zero
+#print axioms SAQG.Full.Dynamics.Fractions.directed_cardinals_zero
+#check SAQG.Full.Dynamics.Fractions.exact_continuous_rigid_axial_rectangle
+#print axioms SAQG.Full.Dynamics.Fractions.exact_continuous_rigid_axial_rectangle
+#check SAQG.Full.Dynamics.Fractions.exact_oneSupportRegister_atom
+#print axioms SAQG.Full.Dynamics.Fractions.exact_oneSupportRegister_atom
+#check SAQG.Full.Dynamics.Fractions.exact_oneSupportRegister_norm
+#print axioms SAQG.Full.Dynamics.Fractions.exact_oneSupportRegister_norm
+#check SAQG.Full.Dynamics.Fractions.exact_oneSupportRegister_spectral_weights
+#print axioms SAQG.Full.Dynamics.Fractions.exact_oneSupportRegister_spectral_weights
+#check SAQG.Full.Dynamics.Fractions.exact_twoMidpoint_support_error
+#print axioms SAQG.Full.Dynamics.Fractions.exact_twoMidpoint_support_error
+#check SAQG.Full.Dynamics.Fractions.finitePreparedRigidAxial_inertia
+#print axioms SAQG.Full.Dynamics.Fractions.finitePreparedRigidAxial_inertia
+#check SAQG.Full.Dynamics.Fractions.finiteRigidAxialSpectrum_first_edge
+#print axioms SAQG.Full.Dynamics.Fractions.finiteRigidAxialSpectrum_first_edge
+#check SAQG.Full.Dynamics.Fractions.finiteRigidAxialSpectrum_true_inertia
+#print axioms SAQG.Full.Dynamics.Fractions.finiteRigidAxialSpectrum_true_inertia
+#check SAQG.Full.Dynamics.Fractions.guideCDF_continuousAt_above
+#print axioms SAQG.Full.Dynamics.Fractions.guideCDF_continuousAt_above
+#check SAQG.Full.Dynamics.Fractions.guide_residual_no_atoms
+#print axioms SAQG.Full.Dynamics.Fractions.guide_residual_no_atoms
+#check SAQG.Full.Dynamics.Fractions.guide_transformed_residual_no_atoms
+#print axioms SAQG.Full.Dynamics.Fractions.guide_transformed_residual_no_atoms
+#check SAQG.Full.Dynamics.Fractions.independent_preparation_weights
+#print axioms SAQG.Full.Dynamics.Fractions.independent_preparation_weights
+#check SAQG.Full.Dynamics.Fractions.independent_singlet_register_weights
+#print axioms SAQG.Full.Dynamics.Fractions.independent_singlet_register_weights
+#check SAQG.Full.Dynamics.Fractions.isotropic_unscaled_transverse_weight
+#print axioms SAQG.Full.Dynamics.Fractions.isotropic_unscaled_transverse_weight
+#check SAQG.Full.Dynamics.Fractions.jacobiWeight_nonnegative
+#print axioms SAQG.Full.Dynamics.Fractions.jacobiWeight_nonnegative
+#check SAQG.Full.Dynamics.Fractions.jacobiWeights_sum
+#print axioms SAQG.Full.Dynamics.Fractions.jacobiWeights_sum
+#check SAQG.Full.Dynamics.Fractions.jacobi_compressedMoment_spectral
+#print axioms SAQG.Full.Dynamics.Fractions.jacobi_compressedMoment_spectral
+#check SAQG.Full.Dynamics.Fractions.measuredJacobiDiagonal_nonneg
+#print axioms SAQG.Full.Dynamics.Fractions.measuredJacobiDiagonal_nonneg
+#check SAQG.Full.Dynamics.Fractions.measuredJacobiUpper_pos
+#print axioms SAQG.Full.Dynamics.Fractions.measuredJacobiUpper_pos
+#check SAQG.Full.Dynamics.Fractions.measuredJacobi_adjacent_pair
+#print axioms SAQG.Full.Dynamics.Fractions.measuredJacobi_adjacent_pair
+#check SAQG.Full.Dynamics.Fractions.measuredJacobi_curve_recurrence
+#print axioms SAQG.Full.Dynamics.Fractions.measuredJacobi_curve_recurrence
+#check SAQG.Full.Dynamics.Fractions.measuredJacobi_recurrence_polynomial
+#print axioms SAQG.Full.Dynamics.Fractions.measuredJacobi_recurrence_polynomial
+#check SAQG.Full.Dynamics.Fractions.measuredMonicNorm_pos
+#print axioms SAQG.Full.Dynamics.Fractions.measuredMonicNorm_pos
+#check SAQG.Full.Dynamics.Fractions.measuredMonicOrthogonal_determined_degree
+#print axioms SAQG.Full.Dynamics.Fractions.measuredMonicOrthogonal_determined_degree
+#check SAQG.Full.Dynamics.Fractions.measuredMonicOrthogonal_kills_all_lower
+#print axioms SAQG.Full.Dynamics.Fractions.measuredMonicOrthogonal_kills_all_lower
+#check SAQG.Full.Dynamics.Fractions.measuredMonicOrthogonal_kills_lower_monomials
+#print axioms SAQG.Full.Dynamics.Fractions.measuredMonicOrthogonal_kills_lower_monomials
+#check SAQG.Full.Dynamics.Fractions.measuredOrthoPoly_coeff_above
+#print axioms SAQG.Full.Dynamics.Fractions.measuredOrthoPoly_coeff_above
+#check SAQG.Full.Dynamics.Fractions.measuredOrthoPoly_coeff_top
+#print axioms SAQG.Full.Dynamics.Fractions.measuredOrthoPoly_coeff_top
+#check SAQG.Full.Dynamics.Fractions.measuredOrthoPoly_kills_all_lower
+#print axioms SAQG.Full.Dynamics.Fractions.measuredOrthoPoly_kills_all_lower
+#check SAQG.Full.Dynamics.Fractions.measuredOrthoPoly_orthonormal
+#print axioms SAQG.Full.Dynamics.Fractions.measuredOrthoPoly_orthonormal
+#check SAQG.Full.Dynamics.Fractions.measuredOrthoPoly_unit
+#print axioms SAQG.Full.Dynamics.Fractions.measuredOrthoPoly_unit
+#check SAQG.Full.Dynamics.Fractions.measuredOrthoPoly_zero
+#print axioms SAQG.Full.Dynamics.Fractions.measuredOrthoPoly_zero
+#check SAQG.Full.Dynamics.Fractions.measuredPolyPair_C_mul
+#print axioms SAQG.Full.Dynamics.Fractions.measuredPolyPair_C_mul
+#check SAQG.Full.Dynamics.Fractions.measuredPolyPair_comm
+#print axioms SAQG.Full.Dynamics.Fractions.measuredPolyPair_comm
+#check SAQG.Full.Dynamics.Fractions.measuredPolyPair_integrable
+#print axioms SAQG.Full.Dynamics.Fractions.measuredPolyPair_integrable
+#check SAQG.Full.Dynamics.Fractions.measuredPolyPair_pos
+#print axioms SAQG.Full.Dynamics.Fractions.measuredPolyPair_pos
+#check SAQG.Full.Dynamics.Fractions.measuredPolyPair_sub
+#print axioms SAQG.Full.Dynamics.Fractions.measuredPolyPair_sub
+#check SAQG.Full.Dynamics.Fractions.measured_jacobi_resolvent_spectral
+#print axioms SAQG.Full.Dynamics.Fractions.measured_jacobi_resolvent_spectral
+#check SAQG.Full.Dynamics.Fractions.measured_support_cutoff_original_prefactor
+#print axioms SAQG.Full.Dynamics.Fractions.measured_support_cutoff_original_prefactor
+#check SAQG.Full.Dynamics.Fractions.midpointFraction_mem_unit
+#print axioms SAQG.Full.Dynamics.Fractions.midpointFraction_mem_unit
+#check SAQG.Full.Dynamics.Fractions.momentHankel_real_posDef
+#print axioms SAQG.Full.Dynamics.Fractions.momentHankel_real_posDef
+#check SAQG.Full.Dynamics.Fractions.movingSpinPreparedMass_posDef
+#print axioms SAQG.Full.Dynamics.Fractions.movingSpinPreparedMass_posDef
+#check SAQG.Full.Dynamics.Fractions.original_equal_mass_pseudoscalar_weight
+#print axioms SAQG.Full.Dynamics.Fractions.original_equal_mass_pseudoscalar_weight
+#check SAQG.Full.Dynamics.Fractions.original_equal_mass_rigid_axial_density
+#print axioms SAQG.Full.Dynamics.Fractions.original_equal_mass_rigid_axial_density
+#check SAQG.Full.Dynamics.Fractions.original_guide_continuous_rigid_axial_edge
+#print axioms SAQG.Full.Dynamics.Fractions.original_guide_continuous_rigid_axial_edge
+#check SAQG.Full.Dynamics.Fractions.original_guide_continuous_rigid_axial_local
+#print axioms SAQG.Full.Dynamics.Fractions.original_guide_continuous_rigid_axial_local
+#check SAQG.Full.Dynamics.Fractions.original_rigid_axial_positive_frequency_pushforward
+#print axioms SAQG.Full.Dynamics.Fractions.original_rigid_axial_positive_frequency_pushforward
+#check SAQG.Full.Dynamics.Fractions.original_rigid_positive_resolution_bound
+#print axioms SAQG.Full.Dynamics.Fractions.original_rigid_positive_resolution_bound
+#check SAQG.Full.Dynamics.Fractions.original_two_fraction_midpoint_bounds
+#print axioms SAQG.Full.Dynamics.Fractions.original_two_fraction_midpoint_bounds
+#check SAQG.Full.Dynamics.Fractions.positive_geometric_moment_tail
+#print axioms SAQG.Full.Dynamics.Fractions.positive_geometric_moment_tail
+#check SAQG.Full.Dynamics.Fractions.preparation_weights_probability
+#print axioms SAQG.Full.Dynamics.Fractions.preparation_weights_probability
+#check SAQG.Full.Dynamics.Fractions.preparedSinglet_normalized
+#print axioms SAQG.Full.Dynamics.Fractions.preparedSinglet_normalized
+#check SAQG.Full.Dynamics.Fractions.preparedSinglet_reduced_left
+#print axioms SAQG.Full.Dynamics.Fractions.preparedSinglet_reduced_left
+#check SAQG.Full.Dynamics.Fractions.preparedSinglet_total_magnetic_zero
+#print axioms SAQG.Full.Dynamics.Fractions.preparedSinglet_total_magnetic_zero
+#check SAQG.Full.Dynamics.Fractions.preparedSinglet_total_schwinger_hop_zero
+#print axioms SAQG.Full.Dynamics.Fractions.preparedSinglet_total_schwinger_hop_zero
+#check SAQG.Full.Dynamics.Fractions.reciprocal_midpoint_bounds
+#print axioms SAQG.Full.Dynamics.Fractions.reciprocal_midpoint_bounds
+#check SAQG.Full.Dynamics.Fractions.reciprocal_midpoint_cell_bounds
+#print axioms SAQG.Full.Dynamics.Fractions.reciprocal_midpoint_cell_bounds
+#check SAQG.Full.Dynamics.Fractions.reciprocal_midpoint_exact_residual
+#print axioms SAQG.Full.Dynamics.Fractions.reciprocal_midpoint_exact_residual
+#check SAQG.Full.Dynamics.Fractions.reciprocal_unit_integral_log
+#print axioms SAQG.Full.Dynamics.Fractions.reciprocal_unit_integral_log
+#check SAQG.Full.Dynamics.Fractions.reducedContinuousAxial_edge_coefficient
+#print axioms SAQG.Full.Dynamics.Fractions.reducedContinuousAxial_edge_coefficient
+#check SAQG.Full.Dynamics.Fractions.residual_edge_ratio_tends_zero
+#print axioms SAQG.Full.Dynamics.Fractions.residual_edge_ratio_tends_zero
+#check SAQG.Full.Dynamics.Fractions.rigidAxialInertiaKernel_integral
+#print axioms SAQG.Full.Dynamics.Fractions.rigidAxialInertiaKernel_integral
+#check SAQG.Full.Dynamics.Fractions.rigidAxialInertia_line
+#print axioms SAQG.Full.Dynamics.Fractions.rigidAxialInertia_line
+#check SAQG.Full.Dynamics.Fractions.rigidAxialLine_nonnegative
+#print axioms SAQG.Full.Dynamics.Fractions.rigidAxialLine_nonnegative
+#check SAQG.Full.Dynamics.Fractions.rigid_chiralFixedMassSquared
+#print axioms SAQG.Full.Dynamics.Fractions.rigid_chiralFixedMassSquared
+#check SAQG.Full.Dynamics.Fractions.rigid_pseudoscalar_vertex_derivative
+#print axioms SAQG.Full.Dynamics.Fractions.rigid_pseudoscalar_vertex_derivative
+#check SAQG.Full.Dynamics.Fractions.same_domain_mode_cancellation
+#print axioms SAQG.Full.Dynamics.Fractions.same_domain_mode_cancellation
+#check SAQG.Full.Dynamics.Fractions.section19_original_finite_resolution
+#print axioms SAQG.Full.Dynamics.Fractions.section19_original_finite_resolution
+#check SAQG.Full.Dynamics.Fractions.section19_original_scalar_resolution
+#print axioms SAQG.Full.Dynamics.Fractions.section19_original_scalar_resolution
+#check SAQG.Full.Dynamics.Fractions.section19_resolution_errors_tend_zero
+#print axioms SAQG.Full.Dynamics.Fractions.section19_resolution_errors_tend_zero
+#check SAQG.Full.Dynamics.Fractions.symmetricExposure_eq_magnetic
+#print axioms SAQG.Full.Dynamics.Fractions.symmetricExposure_eq_magnetic
+#check SAQG.Full.Dynamics.Fractions.symmetricExposure_eq_schwinger_actions
+#print axioms SAQG.Full.Dynamics.Fractions.symmetricExposure_eq_schwinger_actions
+#check SAQG.Full.Dynamics.Fractions.transformedMoment_bounds
+#print axioms SAQG.Full.Dynamics.Fractions.transformedMoment_bounds
+#check SAQG.Full.Dynamics.Fractions.transformed_resolvent_moment_series
+#print axioms SAQG.Full.Dynamics.Fractions.transformed_resolvent_moment_series
+#check SAQG.Full.Dynamics.LoadedBranchChart.branch_contDiffWithinAt
+#print axioms SAQG.Full.Dynamics.LoadedBranchChart.branch_contDiffWithinAt
+#check SAQG.Full.Dynamics.LoadedBranchChart.branch_hasDerivAt
+#print axioms SAQG.Full.Dynamics.LoadedBranchChart.branch_hasDerivAt
+#check SAQG.Full.Dynamics.LoadedBranchChart.physical_branch_local_chart
+#print axioms SAQG.Full.Dynamics.LoadedBranchChart.physical_branch_local_chart
+#check SAQG.Full.Dynamics.LoadedBranchChart.projector_pos
+#print axioms SAQG.Full.Dynamics.LoadedBranchChart.projector_pos
+#check SAQG.Full.Dynamics.LoadedBranchChart.projector_zero
+#print axioms SAQG.Full.Dynamics.LoadedBranchChart.projector_zero
+#check SAQG.Full.Dynamics.LoadedBranches.branch_spec
+#print axioms SAQG.Full.Dynamics.LoadedBranches.branch_spec
+#check SAQG.Full.Dynamics.LoadedBranches.branch_strictMono_pos
+#print axioms SAQG.Full.Dynamics.LoadedBranches.branch_strictMono_pos
+#check SAQG.Full.Dynamics.LoadedBranches.labelled_mass_in_sector
+#print axioms SAQG.Full.Dynamics.LoadedBranches.labelled_mass_in_sector
+#check SAQG.Full.Dynamics.LoadedBranches.labelled_zero_mass
+#print axioms SAQG.Full.Dynamics.LoadedBranches.labelled_zero_mass
+#check SAQG.Full.Dynamics.LowestLoadedRatio.loadRatio_regular_eq
+#print axioms SAQG.Full.Dynamics.LowestLoadedRatio.loadRatio_regular_eq
+#check SAQG.Full.Dynamics.LowestLoadedRatio.lowest_ratio_regular
+#print axioms SAQG.Full.Dynamics.LowestLoadedRatio.lowest_ratio_regular
+#check SAQG.Full.Dynamics.LowestLoadedRatio.regularRatio_diag
+#print axioms SAQG.Full.Dynamics.LowestLoadedRatio.regularRatio_diag
+#check SAQG.Full.Dynamics.MeasuredFirstShearMoment.mixed_loaded_first_moment_not_integrable
+#print axioms SAQG.Full.Dynamics.MeasuredFirstShearMoment.mixed_loaded_first_moment_not_integrable
+#check SAQG.Full.Dynamics.PositiveJumpRates.small_exponentialMoment
+#print axioms SAQG.Full.Dynamics.PositiveJumpRates.small_exponentialMoment
+#check SAQG.Full.Dynamics.PositiveJumpRates.timeLaw_exponentialMoment
+#print axioms SAQG.Full.Dynamics.PositiveJumpRates.timeLaw_exponentialMoment
+#check SAQG.Full.Dynamics.PositiveJumpRates.timeLaw_laplace
+#print axioms SAQG.Full.Dynamics.PositiveJumpRates.timeLaw_laplace
+#check SAQG.Full.Dynamics.PositiveJumpRates.timeLaw_positive_jump
+#print axioms SAQG.Full.Dynamics.PositiveJumpRates.timeLaw_positive_jump
+#check SAQG.Full.Dynamics.PressureLineMoments.actual_cut_integral_weak_loading_cubic_bound
+#print axioms SAQG.Full.Dynamics.PressureLineMoments.actual_cut_integral_weak_loading_cubic_bound
+#check SAQG.Full.Dynamics.PressureLineMoments.actual_finite_port_vs_held_pressure_at_same_edge
+#print axioms SAQG.Full.Dynamics.PressureLineMoments.actual_finite_port_vs_held_pressure_at_same_edge
+#check SAQG.Full.Dynamics.PressureLineMoments.actual_phase_one_remainder
+#print axioms SAQG.Full.Dynamics.PressureLineMoments.actual_phase_one_remainder
+#check SAQG.Full.Dynamics.PressureLineMoments.actual_phase_two_remainder
+#print axioms SAQG.Full.Dynamics.PressureLineMoments.actual_phase_two_remainder
+#check SAQG.Full.Dynamics.PressureLineMoments.actual_weak_loading_cubic_bound
+#print axioms SAQG.Full.Dynamics.PressureLineMoments.actual_weak_loading_cubic_bound
+#check SAQG.Full.Dynamics.PressureLineMoments.lineRatio_scale_actual
+#print axioms SAQG.Full.Dynamics.PressureLineMoments.lineRatio_scale_actual
+#check SAQG.Full.Dynamics.PressureLineMoments.phaseOne_scale_actual
+#print axioms SAQG.Full.Dynamics.PressureLineMoments.phaseOne_scale_actual
+#check SAQG.Full.Dynamics.PressureLineMoments.phaseTwo_scale_actual
+#print axioms SAQG.Full.Dynamics.PressureLineMoments.phaseTwo_scale_actual
+#check SAQG.Full.Dynamics.PressureShare.pressure_defect_square_root_intertwines
+#print axioms SAQG.Full.Dynamics.PressureShare.pressure_defect_square_root_intertwines
+#check SAQG.Full.Dynamics.PressureShare.pressure_other_defect_nonnegative
+#print axioms SAQG.Full.Dynamics.PressureShare.pressure_other_defect_nonnegative
+#check SAQG.Full.Dynamics.PressureShare.pressure_reciprocal_block_unitary
+#print axioms SAQG.Full.Dynamics.PressureShare.pressure_reciprocal_block_unitary
+#check SAQG.Full.Dynamics.PressureShare.pressure_unique_positive_gain
+#print axioms SAQG.Full.Dynamics.PressureShare.pressure_unique_positive_gain
+#check SAQG.Full.Dynamics.PressureShare.unchanged_full_phase_path_forces_no_line
+#print axioms SAQG.Full.Dynamics.PressureShare.unchanged_full_phase_path_forces_no_line
+#check SAQG.Full.Dynamics.RingBounded.ringPairTime_pointwise
+#print axioms SAQG.Full.Dynamics.RingBounded.ringPairTime_pointwise
+#check SAQG.Full.Dynamics.RingBounded.ringPairTime_uncut
+#print axioms SAQG.Full.Dynamics.RingBounded.ringPairTime_uncut
+#check SAQG.Full.Dynamics.RingBounded.ringPairTime_uncut_with_bounds
+#print axioms SAQG.Full.Dynamics.RingBounded.ringPairTime_uncut_with_bounds
+#check SAQG.Full.Dynamics.RingS2.H_hasSum
+#print axioms SAQG.Full.Dynamics.RingS2.H_hasSum
+#check SAQG.Full.Dynamics.RingS2.L1_hasDeriv
+#print axioms SAQG.Full.Dynamics.RingS2.L1_hasDeriv
+#check SAQG.Full.Dynamics.RingS2.L2_pos
+#print axioms SAQG.Full.Dynamics.RingS2.L2_pos
+#check SAQG.Full.Dynamics.RingS2.L_hasDeriv
+#print axioms SAQG.Full.Dynamics.RingS2.L_hasDeriv
+#check SAQG.Full.Dynamics.RingS2.S2_marginal
+#print axioms SAQG.Full.Dynamics.RingS2.S2_marginal
+#check SAQG.Full.Dynamics.RingS2.S2_marginal_integrable
+#print axioms SAQG.Full.Dynamics.RingS2.S2_marginal_integrable
+#check SAQG.Full.Dynamics.RingS2.S2_scaled_atZero
+#print axioms SAQG.Full.Dynamics.RingS2.S2_scaled_atZero
+#check SAQG.Full.Dynamics.RingS2.pointPressure_nat
+#print axioms SAQG.Full.Dynamics.RingS2.pointPressure_nat
+#check SAQG.Full.Dynamics.RingS2.rapidity_schur_strict
+#print axioms SAQG.Full.Dynamics.RingS2.rapidity_schur_strict
+#check SAQG.Full.Dynamics.RingS2.ratio_atTop
+#print axioms SAQG.Full.Dynamics.RingS2.ratio_atTop
+#check SAQG.Full.Dynamics.RingS2.ratio_atZero
+#print axioms SAQG.Full.Dynamics.RingS2.ratio_atZero
+#check SAQG.Full.Dynamics.RingS2.ratio_hasDeriv_strict
+#print axioms SAQG.Full.Dynamics.RingS2.ratio_hasDeriv_strict
+#check SAQG.Full.Dynamics.RingS2.ratio_log_crossing
+#print axioms SAQG.Full.Dynamics.RingS2.ratio_log_crossing
+#check SAQG.Full.Dynamics.RingS2.ratio_log_hasDeriv_strict
+#print axioms SAQG.Full.Dynamics.RingS2.ratio_log_hasDeriv_strict
+#check SAQG.Full.Dynamics.RingS2.weakRingImage_KOne
+#print axioms SAQG.Full.Dynamics.RingS2.weakRingImage_KOne
+#check SAQG.Full.Dynamics.RingS2.weak_seam_log_derivative_S2
+#print axioms SAQG.Full.Dynamics.RingS2.weak_seam_log_derivative_S2
+#check SAQG.Full.Dynamics.RingS2.weak_seam_nondegenerate_strict_minimum
+#print axioms SAQG.Full.Dynamics.RingS2.weak_seam_nondegenerate_strict_minimum
+#check SAQG.Full.Dynamics.RingS2.weighted_variance_real
+#print axioms SAQG.Full.Dynamics.RingS2.weighted_variance_real
+#check SAQG.Full.Dynamics.RingS2.windingKOne_mul_hasDeriv
+#print axioms SAQG.Full.Dynamics.RingS2.windingKOne_mul_hasDeriv
+#check SAQG.Full.Dynamics.RingS2.Φ2_strict
+#print axioms SAQG.Full.Dynamics.RingS2.Φ2_strict
+#check SAQG.Full.Dynamics.Section16ClosedRealization.actual_collective_first_moment_not_integrable
+#print axioms SAQG.Full.Dynamics.Section16ClosedRealization.actual_collective_first_moment_not_integrable
+#check SAQG.Full.Dynamics.Section16ClosedRealization.actual_collective_form_closed_unique
+#print axioms SAQG.Full.Dynamics.Section16ClosedRealization.actual_collective_form_closed_unique
+#check SAQG.Full.Dynamics.Section16CompSlopeStrict.exact_source_slope_table
+#print axioms SAQG.Full.Dynamics.Section16CompSlopeStrict.exact_source_slope_table
+#check SAQG.Full.Dynamics.Section16CompSlopeStrict.source_rigid_stricter_negative_slope
+#print axioms SAQG.Full.Dynamics.Section16CompSlopeStrict.source_rigid_stricter_negative_slope
+#check SAQG.Full.Dynamics.Section16ComplianceSlope.complianceResponse_is_original
+#print axioms SAQG.Full.Dynamics.Section16ComplianceSlope.complianceResponse_is_original
+#check SAQG.Full.Dynamics.Section16ComplianceSlope.original_compliance_first_two_response_derivatives
+#print axioms SAQG.Full.Dynamics.Section16ComplianceSlope.original_compliance_first_two_response_derivatives
+#check SAQG.Full.Dynamics.Section16ComplianceSlope.physical_compliance_F_calibrated
+#print axioms SAQG.Full.Dynamics.Section16ComplianceSlope.physical_compliance_F_calibrated
+#check SAQG.Full.Dynamics.Section16FeynmanMoments.parameter_fraction_ae_bounds
+#print axioms SAQG.Full.Dynamics.Section16FeynmanMoments.parameter_fraction_ae_bounds
+#check SAQG.Full.Dynamics.Section16FeynmanMoments.parameter_fraction_first
+#print axioms SAQG.Full.Dynamics.Section16FeynmanMoments.parameter_fraction_first
+#check SAQG.Full.Dynamics.Section16FeynmanMoments.parameter_fraction_second
+#print axioms SAQG.Full.Dynamics.Section16FeynmanMoments.parameter_fraction_second
+#check SAQG.Full.Dynamics.Section16IntegratedOrder.direct_tail_order
+#print axioms SAQG.Full.Dynamics.Section16IntegratedOrder.direct_tail_order
+#check SAQG.Full.Dynamics.Section16IntegratedOrder.literal_pole_tail_equals_common_shift
+#print axioms SAQG.Full.Dynamics.Section16IntegratedOrder.literal_pole_tail_equals_common_shift
+#check SAQG.Full.Dynamics.Section16IntegratedOrder.one_visible_gap_euclidean_equal
+#print axioms SAQG.Full.Dynamics.Section16IntegratedOrder.one_visible_gap_euclidean_equal
+#check SAQG.Full.Dynamics.Section16IntegratedOrder.original_pole_displacement_larger_at_fixed_load
+#print axioms SAQG.Full.Dynamics.Section16IntegratedOrder.original_pole_displacement_larger_at_fixed_load
+#check SAQG.Full.Dynamics.Section16IntegratedOrder.original_spacelike_strict_order
+#print axioms SAQG.Full.Dynamics.Section16IntegratedOrder.original_spacelike_strict_order
+#check SAQG.Full.Dynamics.Section16LaplaceCompact.continuous_probes_of_positive_laplace
+#print axioms SAQG.Full.Dynamics.Section16LaplaceCompact.continuous_probes_of_positive_laplace
+#check SAQG.Full.Dynamics.Section16LoadedPoles.actual_pole_edge_strict
+#print axioms SAQG.Full.Dynamics.Section16LoadedPoles.actual_pole_edge_strict
+#check SAQG.Full.Dynamics.Section16LoadedPoles.loaded_characteristic_polynomial
+#print axioms SAQG.Full.Dynamics.Section16LoadedPoles.loaded_characteristic_polynomial
+#check SAQG.Full.Dynamics.Section16LoadedPoles.loaded_det_ratio
+#print axioms SAQG.Full.Dynamics.Section16LoadedPoles.loaded_det_ratio
+#check SAQG.Full.Dynamics.Section16LoadedPoles.unloaded_harmonic_first_strict
+#print axioms SAQG.Full.Dynamics.Section16LoadedPoles.unloaded_harmonic_first_strict
+#check SAQG.Full.Dynamics.Section16MinkowskiCausalAssembly.actual_minkowski_fibre_has_spatial_support
+#print axioms SAQG.Full.Dynamics.Section16MinkowskiCausalAssembly.actual_minkowski_fibre_has_spatial_support
+#check SAQG.Full.Dynamics.Section16MinkowskiCausalAssembly.actual_minkowski_forced_record_exterior
+#print axioms SAQG.Full.Dynamics.Section16MinkowskiCausalAssembly.actual_minkowski_forced_record_exterior
+#check SAQG.Full.Dynamics.Section16MinkowskiCausalAssembly.actual_minkowski_record_spatial_assembly
+#print axioms SAQG.Full.Dynamics.Section16MinkowskiCausalAssembly.actual_minkowski_record_spatial_assembly
+#check SAQG.Full.Dynamics.Section16MinkowskiCausalAssembly.actual_spatial_impulse_measurable
+#print axioms SAQG.Full.Dynamics.Section16MinkowskiCausalAssembly.actual_spatial_impulse_measurable
+#check SAQG.Full.Dynamics.Section16MinkowskiCausalAssembly.constant_mass_duhamel
+#print axioms SAQG.Full.Dynamics.Section16MinkowskiCausalAssembly.constant_mass_duhamel
+#check SAQG.Full.Dynamics.Section16PhysicalLowerLip.actual_collective_retarded_absorption
+#print axioms SAQG.Full.Dynamics.Section16PhysicalLowerLip.actual_collective_retarded_absorption
+#check SAQG.Full.Dynamics.Section16PhysicalLowerLip.traceCut_bounded
+#print axioms SAQG.Full.Dynamics.Section16PhysicalLowerLip.traceCut_bounded
+#check SAQG.Full.Dynamics.Section16PhysicalLowerLip.traceCut_continuous
+#print axioms SAQG.Full.Dynamics.Section16PhysicalLowerLip.traceCut_continuous
+#check SAQG.Full.Dynamics.Section16PoleCalibration.axial_gap_probe
+#print axioms SAQG.Full.Dynamics.Section16PoleCalibration.axial_gap_probe
+#check SAQG.Full.Dynamics.Section16PoleCalibration.original_collective_reciprocal_is_static_tail
+#print axioms SAQG.Full.Dynamics.Section16PoleCalibration.original_collective_reciprocal_is_static_tail
+#check SAQG.Full.Dynamics.Section16PoleDensity.collective_single_absorption
+#print axioms SAQG.Full.Dynamics.Section16PoleDensity.collective_single_absorption
+#check SAQG.Full.Dynamics.Section16PoleDensity.collective_single_law_density
+#print axioms SAQG.Full.Dynamics.Section16PoleDensity.collective_single_law_density
+#check SAQG.Full.Dynamics.Section16PoleDensityMeasure.actual_pole_measure_is_mixed_density
+#print axioms SAQG.Full.Dynamics.Section16PoleDensityMeasure.actual_pole_measure_is_mixed_density
+#check SAQG.Full.Dynamics.Section16PoleDensityMeasure.pole_measure_is_mixed_density
+#print axioms SAQG.Full.Dynamics.Section16PoleDensityMeasure.pole_measure_is_mixed_density
+#check SAQG.Full.Dynamics.Section16PoleForm.continuum_constant_coordinate_unique
+#print axioms SAQG.Full.Dynamics.Section16PoleForm.continuum_constant_coordinate_unique
+#check SAQG.Full.Dynamics.Section16PoleForm.finite_bins_complete_square
+#print axioms SAQG.Full.Dynamics.Section16PoleForm.finite_bins_complete_square
+#check SAQG.Full.Dynamics.Section16PoleForm.finite_bins_zero_mode
+#print axioms SAQG.Full.Dynamics.Section16PoleForm.finite_bins_zero_mode
+#check SAQG.Full.Dynamics.Section16PoleFormNorm.actual_pole_form_norm_comparison
+#print axioms SAQG.Full.Dynamics.Section16PoleFormNorm.actual_pole_form_norm_comparison
+#check SAQG.Full.Dynamics.Section16PoleFormNorm.exact_form_norm_comparison
+#print axioms SAQG.Full.Dynamics.Section16PoleFormNorm.exact_form_norm_comparison
+#check SAQG.Full.Dynamics.Section16PoleFrequency.momentum_deriv
+#print axioms SAQG.Full.Dynamics.Section16PoleFrequency.momentum_deriv
+#check SAQG.Full.Dynamics.Section16PoleFrequency.momentum_range
+#print axioms SAQG.Full.Dynamics.Section16PoleFrequency.momentum_range
+#check SAQG.Full.Dynamics.Section16PoleFrequency.oscillator_integrable_iff
+#print axioms SAQG.Full.Dynamics.Section16PoleFrequency.oscillator_integrable_iff
+#check SAQG.Full.Dynamics.Section16PoleFrequency.oscillator_measure_chart
+#print axioms SAQG.Full.Dynamics.Section16PoleFrequency.oscillator_measure_chart
+#check SAQG.Full.Dynamics.Section16PoleFullDensity.actual_pole_density_as_rho_over_frequency
+#print axioms SAQG.Full.Dynamics.Section16PoleFullDensity.actual_pole_density_as_rho_over_frequency
+#check SAQG.Full.Dynamics.Section16PoleMeasure.actual_pole_first_moment_top
+#print axioms SAQG.Full.Dynamics.Section16PoleMeasure.actual_pole_first_moment_top
+#check SAQG.Full.Dynamics.Section16PoleMeasure.actual_pole_stationary_response
+#print axioms SAQG.Full.Dynamics.Section16PoleMeasure.actual_pole_stationary_response
+#check SAQG.Full.Dynamics.Section16PoleMeasure.pole_measure_probe_lintegral
+#print axioms SAQG.Full.Dynamics.Section16PoleMeasure.pole_measure_probe_lintegral
+#check SAQG.Full.Dynamics.Section16PoleMeasure.pole_measure_total_mass
+#print axioms SAQG.Full.Dynamics.Section16PoleMeasure.pole_measure_total_mass
+#check SAQG.Full.Dynamics.Section16PoleMeasure.positivePoleMeasure
+#print axioms SAQG.Full.Dynamics.Section16PoleMeasure.positivePoleMeasure
+#check SAQG.Full.Dynamics.Section16PoleNormalization.oscillator_pole_measure_normalization
+#print axioms SAQG.Full.Dynamics.Section16PoleNormalization.oscillator_pole_measure_normalization
+#check SAQG.Full.Dynamics.Section16PoleNormalization.vacuum_squared_gap_curvature
+#print axioms SAQG.Full.Dynamics.Section16PoleNormalization.vacuum_squared_gap_curvature
+#check SAQG.Full.Dynamics.Section16PoleOnset.actual_first_pole_absorbs
+#print axioms SAQG.Full.Dynamics.Section16PoleOnset.actual_first_pole_absorbs
+#check SAQG.Full.Dynamics.Section16PoleOnset.actual_first_pole_onset_coefficient
+#print axioms SAQG.Full.Dynamics.Section16PoleOnset.actual_first_pole_onset_coefficient
+#check SAQG.Full.Dynamics.Section16PoleOnset.actual_first_pole_window
+#print axioms SAQG.Full.Dynamics.Section16PoleOnset.actual_first_pole_window
+#check SAQG.Full.Dynamics.Section16PoleSlope.collectiveResponse_is_original
+#print axioms SAQG.Full.Dynamics.Section16PoleSlope.collectiveResponse_is_original
+#check SAQG.Full.Dynamics.Section16PoleSlope.collective_inverse_second_moment
+#print axioms SAQG.Full.Dynamics.Section16PoleSlope.collective_inverse_second_moment
+#check SAQG.Full.Dynamics.Section16PoleSlope.collective_inverse_third_moment
+#print axioms SAQG.Full.Dynamics.Section16PoleSlope.collective_inverse_third_moment
+#check SAQG.Full.Dynamics.Section16PoleSlope.original_collective_first_two_response_derivatives
+#print axioms SAQG.Full.Dynamics.Section16PoleSlope.original_collective_first_two_response_derivatives
+#check SAQG.Full.Dynamics.Section16PoleTail.actual_pole_absorption_nonneg
+#print axioms SAQG.Full.Dynamics.Section16PoleTail.actual_pole_absorption_nonneg
+#check SAQG.Full.Dynamics.Section16PoleTail.actual_pole_absorption_stays_positive_after_opening
+#print axioms SAQG.Full.Dynamics.Section16PoleTail.actual_pole_absorption_stays_positive_after_opening
+#check SAQG.Full.Dynamics.Section16PoleTail.actual_pole_absorption_tail
+#print axioms SAQG.Full.Dynamics.Section16PoleTail.actual_pole_absorption_tail
+#check SAQG.Full.Dynamics.Section16PoleTail.actual_pole_exact_normalized_absorption
+#print axioms SAQG.Full.Dynamics.Section16PoleTail.actual_pole_exact_normalized_absorption
+#check SAQG.Full.Dynamics.Section16PoleTail.actual_positive_absorption_iff_actual_lower_gaps
+#print axioms SAQG.Full.Dynamics.Section16PoleTail.actual_positive_absorption_iff_actual_lower_gaps
+#check SAQG.Full.Dynamics.Section16PoleTail.exact_scaled_cut
+#print axioms SAQG.Full.Dynamics.Section16PoleTail.exact_scaled_cut
+#check SAQG.Full.Dynamics.Section16PoleTensor.midpoint_collective_threshold_ne_free
+#print axioms SAQG.Full.Dynamics.Section16PoleTensor.midpoint_collective_threshold_ne_free
+#check SAQG.Full.Dynamics.Section16PoleTensor.record_eigenvector
+#print axioms SAQG.Full.Dynamics.Section16PoleTensor.record_eigenvector
+#check SAQG.Full.Dynamics.Section16PoleTensor.tensor_actual_contact_weight
+#print axioms SAQG.Full.Dynamics.Section16PoleTensor.tensor_actual_contact_weight
+#check SAQG.Full.Dynamics.Section16PoleTensor.tensor_eigenvectors_orthonormal
+#print axioms SAQG.Full.Dynamics.Section16PoleTensor.tensor_eigenvectors_orthonormal
+#check SAQG.Full.Dynamics.Section16PoleTracePositive.actual_collective_cut_integrable
+#print axioms SAQG.Full.Dynamics.Section16PoleTracePositive.actual_collective_cut_integrable
+#check SAQG.Full.Dynamics.Section16PoleTracePositive.actual_four_corner_opening_positive_average
+#print axioms SAQG.Full.Dynamics.Section16PoleTracePositive.actual_four_corner_opening_positive_average
+#check SAQG.Full.Dynamics.Section16PoleTracePositive.original_pole_absorption_positive_average
+#print axioms SAQG.Full.Dynamics.Section16PoleTracePositive.original_pole_absorption_positive_average
+#check SAQG.Full.Dynamics.Section16PoleTracePositive.phi_equals_sqrt_scaled_opening
+#print axioms SAQG.Full.Dynamics.Section16PoleTracePositive.phi_equals_sqrt_scaled_opening
+#check SAQG.Full.Dynamics.Section16RampHeat.loaded_heat_trace_eq_spectral_sum
+#print axioms SAQG.Full.Dynamics.Section16RampHeat.loaded_heat_trace_eq_spectral_sum
+#check SAQG.Full.Dynamics.Section16RampHeat.scalar_ramp_laplace
+#print axioms SAQG.Full.Dynamics.Section16RampHeat.scalar_ramp_laplace
+#check SAQG.Full.Dynamics.Section16RampIdentity.axial_ramp_matches_positive_heat
+#print axioms SAQG.Full.Dynamics.Section16RampIdentity.axial_ramp_matches_positive_heat
+#check SAQG.Full.Dynamics.Section16RampMeasure.actual_gap_measure_is_ramp
+#print axioms SAQG.Full.Dynamics.Section16RampMeasure.actual_gap_measure_is_ramp
+#check SAQG.Full.Dynamics.Section16RampMeasure.actual_positive_ramp_measure
+#print axioms SAQG.Full.Dynamics.Section16RampMeasure.actual_positive_ramp_measure
+#check SAQG.Full.Dynamics.Section16RampMeasure.axialGapMeasure_upper
+#print axioms SAQG.Full.Dynamics.Section16RampMeasure.axialGapMeasure_upper
+#check SAQG.Full.Dynamics.Section16Reciprocal.compliance_no_absorption_below_its_edge
+#print axioms SAQG.Full.Dynamics.Section16Reciprocal.compliance_no_absorption_below_its_edge
+#check SAQG.Full.Dynamics.Section16Reciprocal.inverse_port_derivative
+#print axioms SAQG.Full.Dynamics.Section16Reciprocal.inverse_port_derivative
+#check SAQG.Full.Dynamics.Section16Reciprocal.inverse_port_strict_increment
+#print axioms SAQG.Full.Dynamics.Section16Reciprocal.inverse_port_strict_increment
+#check SAQG.Full.Dynamics.Section16Reciprocal.literal_pole_compliance_integrand_order
+#print axioms SAQG.Full.Dynamics.Section16Reciprocal.literal_pole_compliance_integrand_order
+#check SAQG.Full.Dynamics.Section16Reciprocal.strict_variance_all_shift
+#print axioms SAQG.Full.Dynamics.Section16Reciprocal.strict_variance_all_shift
+#check SAQG.Full.Dynamics.Section16RetardedEnergy.actual_retarded_relative_finite_weighted_energy
+#print axioms SAQG.Full.Dynamics.Section16RetardedEnergy.actual_retarded_relative_finite_weighted_energy
+#check SAQG.Full.Dynamics.Section16RetardedEnergy.original_record_relative_source
+#print axioms SAQG.Full.Dynamics.Section16RetardedEnergy.original_record_relative_source
+#check SAQG.Full.Dynamics.Section16RetardedEnergy.retardedRelative_before_source
+#print axioms SAQG.Full.Dynamics.Section16RetardedEnergy.retardedRelative_before_source
+#check SAQG.Full.Dynamics.Section16RetardedEnergy.retarded_relative_measurable
+#print axioms SAQG.Full.Dynamics.Section16RetardedEnergy.retarded_relative_measurable
+#check SAQG.Full.Dynamics.Section16RetardedEnergy.retarded_sqrt_mass_bound
+#print axioms SAQG.Full.Dynamics.Section16RetardedEnergy.retarded_sqrt_mass_bound
+#check SAQG.Full.Dynamics.Section16RigidSlope.literal_gap_log_derivative
+#print axioms SAQG.Full.Dynamics.Section16RigidSlope.literal_gap_log_derivative
+#check SAQG.Full.Dynamics.Section16RigidSlope.rigidReference_first
+#print axioms SAQG.Full.Dynamics.Section16RigidSlope.rigidReference_first
+#check SAQG.Full.Dynamics.Section16RigidSlope.rigidReference_printed_integral
+#print axioms SAQG.Full.Dynamics.Section16RigidSlope.rigidReference_printed_integral
+#check SAQG.Full.Dynamics.Section16RigidSlope.rigidReference_second
+#print axioms SAQG.Full.Dynamics.Section16RigidSlope.rigidReference_second
+#check SAQG.Full.Dynamics.Section16ScalarCut.cut_weighted_core
+#print axioms SAQG.Full.Dynamics.Section16ScalarCut.cut_weighted_core
+#check SAQG.Full.Dynamics.Section16ScalarCut.cut_weighted_primitive
+#print axioms SAQG.Full.Dynamics.Section16ScalarCut.cut_weighted_primitive
+#check SAQG.Full.Dynamics.Section16SecondTrace.actual_trace_cfc_eigen_sum
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.actual_trace_cfc_eigen_sum
+#check SAQG.Full.Dynamics.Section16SecondTrace.cfc_affine_hasDeriv_in_fixed_frame
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.cfc_affine_hasDeriv_in_fixed_frame
+#check SAQG.Full.Dynamics.Section16SecondTrace.cfc_affine_hasDeriv_of_first_jets
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.cfc_affine_hasDeriv_of_first_jets
+#check SAQG.Full.Dynamics.Section16SecondTrace.cfc_affine_trace_first
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.cfc_affine_trace_first
+#check SAQG.Full.Dynamics.Section16SecondTrace.cfc_affine_weighted_trace_hasDeriv
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.cfc_affine_weighted_trace_hasDeriv
+#check SAQG.Full.Dynamics.Section16SecondTrace.dividedKernel_eq_segment
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.dividedKernel_eq_segment
+#check SAQG.Full.Dynamics.Section16SecondTrace.exists_polynomial_first_jets
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.exists_polynomial_first_jets
+#check SAQG.Full.Dynamics.Section16SecondTrace.groupedLoadedWeight_eq_fiber
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.groupedLoadedWeight_eq_fiber
+#check SAQG.Full.Dynamics.Section16SecondTrace.loadedFunctionalTrace_hasDerivAt
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.loadedFunctionalTrace_hasDerivAt
+#check SAQG.Full.Dynamics.Section16SecondTrace.loadedFunctionalTrace_real_spectrum
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.loadedFunctionalTrace_real_spectrum
+#check SAQG.Full.Dynamics.Section16SecondTrace.loadedFunctionalTrace_second_grouped
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.loadedFunctionalTrace_second_grouped
+#check SAQG.Full.Dynamics.Section16SecondTrace.loadedFunctionalTrace_second_hasDerivAt
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.loadedFunctionalTrace_second_hasDerivAt
+#check SAQG.Full.Dynamics.Section16SecondTrace.loadedSquaredMass_isHermitian
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.loadedSquaredMass_isHermitian
+#check SAQG.Full.Dynamics.Section16SecondTrace.loaded_grouped_pair_reading
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.loaded_grouped_pair_reading
+#check SAQG.Full.Dynamics.Section16SecondTrace.nodeSlopeBasis_derivative_eval
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.nodeSlopeBasis_derivative_eval
+#check SAQG.Full.Dynamics.Section16SecondTrace.polynomialRate_conj
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.polynomialRate_conj
+#check SAQG.Full.Dynamics.Section16SecondTrace.polynomialRate_diagonal_entry
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.polynomialRate_diagonal_entry
+#check SAQG.Full.Dynamics.Section16SecondTrace.polynomial_affine_hasDerivAt
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.polynomial_affine_hasDerivAt
+#check SAQG.Full.Dynamics.Section16SecondTrace.residual_first_jets_factor
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.residual_first_jets_factor
+#check SAQG.Full.Dynamics.Section16SecondTrace.trueSpectralProjector_orthogonal
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.trueSpectralProjector_orthogonal
+#check SAQG.Full.Dynamics.Section16SecondTrace.trueSpectralProjector_range
+#print axioms SAQG.Full.Dynamics.Section16SecondTrace.trueSpectralProjector_range
+#check SAQG.Full.Dynamics.Section16SingleGapRetarded.clamped_retarded_equality_from_positive_axis
+#print axioms SAQG.Full.Dynamics.Section16SingleGapRetarded.clamped_retarded_equality_from_positive_axis
+#check SAQG.Full.Dynamics.Section16SingleGapRetarded.original_one_visible_gap_retarded_equality
+#print axioms SAQG.Full.Dynamics.Section16SingleGapRetarded.original_one_visible_gap_retarded_equality
+#check SAQG.Full.Dynamics.Section16SpacelikeTaylor.averaged_eq_jet
+#print axioms SAQG.Full.Dynamics.Section16SpacelikeTaylor.averaged_eq_jet
+#check SAQG.Full.Dynamics.Section16SpacelikeTaylor.averaged_first
+#print axioms SAQG.Full.Dynamics.Section16SpacelikeTaylor.averaged_first
+#check SAQG.Full.Dynamics.Section16SpacelikeTaylor.averaged_second
+#print axioms SAQG.Full.Dynamics.Section16SpacelikeTaylor.averaged_second
+#check SAQG.Full.Dynamics.Section16SpacelikeTaylor.jetMoment_derivative
+#print axioms SAQG.Full.Dynamics.Section16SpacelikeTaylor.jetMoment_derivative
+#check SAQG.Full.Dynamics.Section16SpectralMoments.exact_oscillator_inverse_moments
+#print axioms SAQG.Full.Dynamics.Section16SpectralMoments.exact_oscillator_inverse_moments
+#check SAQG.Full.Dynamics.Section16SpectralMoments.exact_oscillator_low_order_expansion
+#print axioms SAQG.Full.Dynamics.Section16SpectralMoments.exact_oscillator_low_order_expansion
+#check SAQG.Full.Dynamics.Section16StaticIntegral.actual_static_density_integrable
+#print axioms SAQG.Full.Dynamics.Section16StaticIntegral.actual_static_density_integrable
+#check SAQG.Full.Dynamics.Section16StaticIntegral.entropy_rectangle_exact_tail
+#print axioms SAQG.Full.Dynamics.Section16StaticIntegral.entropy_rectangle_exact_tail
+#check SAQG.Full.Dynamics.Section16StaticIntegral.literal_pole_static_inertia
+#print axioms SAQG.Full.Dynamics.Section16StaticIntegral.literal_pole_static_inertia
+#check SAQG.Full.Dynamics.Section16StaticTrace.entropy_rectangle_derivative
+#print axioms SAQG.Full.Dynamics.Section16StaticTrace.entropy_rectangle_derivative
+#check SAQG.Full.Dynamics.Section16StaticTrace.entropy_rectangle_scale_invariant
+#print axioms SAQG.Full.Dynamics.Section16StaticTrace.entropy_rectangle_scale_invariant
+#check SAQG.Full.Dynamics.Section16StaticTrace.entropy_rectangle_tends_zero
+#print axioms SAQG.Full.Dynamics.Section16StaticTrace.entropy_rectangle_tends_zero
+#check SAQG.Full.Dynamics.Section16StaticTrace.loaded_trace_affine
+#print axioms SAQG.Full.Dynamics.Section16StaticTrace.loaded_trace_affine
+#check SAQG.Full.Dynamics.Section16StationaryCalibration.collective_real_feynman_response
+#print axioms SAQG.Full.Dynamics.Section16StationaryCalibration.collective_real_feynman_response
+#check SAQG.Full.Dynamics.Section16StationaryCalibration.exact_original_collective_held_action
+#print axioms SAQG.Full.Dynamics.Section16StationaryCalibration.exact_original_collective_held_action
+#check SAQG.Full.Dynamics.Section16StationaryCalibration.exact_original_collective_static_strength
+#print axioms SAQG.Full.Dynamics.Section16StationaryCalibration.exact_original_collective_static_strength
+#check SAQG.Full.Dynamics.Section16StationaryCalibration.original_collective_inertia_mass_eq_guide
+#print axioms SAQG.Full.Dynamics.Section16StationaryCalibration.original_collective_inertia_mass_eq_guide
+#check SAQG.Full.Dynamics.Section16TraceFirst.actual_trace_first
+#print axioms SAQG.Full.Dynamics.Section16TraceFirst.actual_trace_first
+#check SAQG.Full.Dynamics.Section31.causal_reference_elastic_transfer
+#print axioms SAQG.Full.Dynamics.Section31.causal_reference_elastic_transfer
+#check SAQG.Full.Dynamics.Section31.causal_reference_upper_halfplane_no_poles
+#print axioms SAQG.Full.Dynamics.Section31.causal_reference_upper_halfplane_no_poles
+#check SAQG.Full.Dynamics.Section31.displacement_imaginary_part_does_not_isolate_absorption
+#print axioms SAQG.Full.Dynamics.Section31.displacement_imaginary_part_does_not_isolate_absorption
+#check SAQG.Full.Dynamics.Section31.isolated_absorption_ignores_real_support
+#print axioms SAQG.Full.Dynamics.Section31.isolated_absorption_ignores_real_support
+#check SAQG.Full.Dynamics.Section31.measured_bridge_null
+#print axioms SAQG.Full.Dynamics.Section31.measured_bridge_null
+#check SAQG.Full.Dynamics.Section31.measured_bridge_reciprocity
+#print axioms SAQG.Full.Dynamics.Section31.measured_bridge_reciprocity
+#check SAQG.Full.Dynamics.Section31.measured_two_reaction_nulls
+#print axioms SAQG.Full.Dynamics.Section31.measured_two_reaction_nulls
+#check SAQG.Full.Dynamics.ShearClampedInterval.actual_clamped_interval_jump_normalization
+#print axioms SAQG.Full.Dynamics.ShearClampedInterval.actual_clamped_interval_jump_normalization
+#check SAQG.Full.Dynamics.ShearClampedInterval.clamped_weighted_absorption_interval
+#print axioms SAQG.Full.Dynamics.ShearClampedInterval.clamped_weighted_absorption_interval
+#check SAQG.Full.Dynamics.ShearForwardIdentity.original_released_forward_distribution
+#print axioms SAQG.Full.Dynamics.ShearForwardIdentity.original_released_forward_distribution
+#check SAQG.Full.Dynamics.ShearForwardIdentity.original_released_forward_retarded
+#print axioms SAQG.Full.Dynamics.ShearForwardIdentity.original_released_forward_retarded
+#check SAQG.Full.Dynamics.ShearOpticalGeneric.shear_open_band_intervals
+#print axioms SAQG.Full.Dynamics.ShearOpticalGeneric.shear_open_band_intervals
+#check SAQG.Full.Dynamics.ShearOpticalGeneric.shear_open_band_measure
+#print axioms SAQG.Full.Dynamics.ShearOpticalGeneric.shear_open_band_measure
+#check SAQG.Full.Dynamics.ShearRetardedGeneric.shear_retarded_from_actual_euclidean
+#print axioms SAQG.Full.Dynamics.ShearRetardedGeneric.shear_retarded_from_actual_euclidean
+#check SAQG.Full.Dynamics.actualFixedPairCoefficient_radial
+#print axioms SAQG.Full.Dynamics.actualFixedPairCoefficient_radial
+#check SAQG.Full.Dynamics.actualFixedPair_right_slope_radial
+#print axioms SAQG.Full.Dynamics.actualFixedPair_right_slope_radial
+#check SAQG.Full.Dynamics.actualLoadedPairFraction_exp_strict
+#print axioms SAQG.Full.Dynamics.actualLoadedPairFraction_exp_strict
+#check SAQG.Full.Dynamics.actualLoadedPairFraction_moment_strict
+#print axioms SAQG.Full.Dynamics.actualLoadedPairFraction_moment_strict
+#check SAQG.Full.Dynamics.actualLoadedPolePair_moment_strict
+#print axioms SAQG.Full.Dynamics.actualLoadedPolePair_moment_strict
+#check SAQG.Full.Dynamics.actualLoadedPolePair_strict
+#print axioms SAQG.Full.Dynamics.actualLoadedPolePair_strict
+#check SAQG.Full.Dynamics.actualMeasuredChart_higherMomentOrder
+#print axioms SAQG.Full.Dynamics.actualMeasuredChart_higherMomentOrder
+#check SAQG.Full.Dynamics.actualMeasuredConditional_moment_order
+#print axioms SAQG.Full.Dynamics.actualMeasuredConditional_moment_order
+#check SAQG.Full.Dynamics.actualMeasuredPairCoefficient_radial
+#print axioms SAQG.Full.Dynamics.actualMeasuredPairCoefficient_radial
+#check SAQG.Full.Dynamics.actualMeasuredTime_sum_exponential
+#print axioms SAQG.Full.Dynamics.actualMeasuredTime_sum_exponential
+#check SAQG.Full.Dynamics.actualNuCDFExposureCoefficient_eq_integral
+#print axioms SAQG.Full.Dynamics.actualNuCDFExposureCoefficient_eq_integral
+#check SAQG.Full.Dynamics.actualNuCDFFixedCoefficient_series
+#print axioms SAQG.Full.Dynamics.actualNuCDFFixedCoefficient_series
+#check SAQG.Full.Dynamics.actualNuRigidExposureCoefficient_strict
+#print axioms SAQG.Full.Dynamics.actualNuRigidExposureCoefficient_strict
+#check SAQG.Full.Dynamics.actualPairResponse_lt_literal_compliance
+#print axioms SAQG.Full.Dynamics.actualPairResponse_lt_literal_compliance
+#check SAQG.Full.Dynamics.actualPairResponse_lt_nu
+#print axioms SAQG.Full.Dynamics.actualPairResponse_lt_nu
+#check SAQG.Full.Dynamics.actualPairTime_eq_loaded
+#print axioms SAQG.Full.Dynamics.actualPairTime_eq_loaded
+#check SAQG.Full.Dynamics.actualPair_pole_power_series
+#print axioms SAQG.Full.Dynamics.actualPair_pole_power_series
+#check SAQG.Full.Dynamics.actualPolePairTime_zero
+#print axioms SAQG.Full.Dynamics.actualPolePairTime_zero
+#check SAQG.Full.Dynamics.actualPoleRadial_eq_time
+#print axioms SAQG.Full.Dynamics.actualPoleRadial_eq_time
+#check SAQG.Full.Dynamics.actualPoleRadial_lt_pair
+#print axioms SAQG.Full.Dynamics.actualPoleRadial_lt_pair
+#check SAQG.Full.Dynamics.actualPoleTime_exact_independent
+#print axioms SAQG.Full.Dynamics.actualPoleTime_exact_independent
+#check SAQG.Full.Dynamics.actualPoleTime_positive
+#print axioms SAQG.Full.Dynamics.actualPoleTime_positive
+#check SAQG.Full.Dynamics.actualRigidExposureCoefficient_series
+#print axioms SAQG.Full.Dynamics.actualRigidExposureCoefficient_series
+#check SAQG.Full.Dynamics.actualThreeExposureRightSlopes
+#print axioms SAQG.Full.Dynamics.actualThreeExposureRightSlopes
+#check SAQG.Full.Dynamics.actualTwoLegExpectation_measurable
+#print axioms SAQG.Full.Dynamics.actualTwoLegExpectation_measurable
+#check SAQG.Full.Dynamics.actual_affine_diagonal_moving_prescriptions_agree
+#print axioms SAQG.Full.Dynamics.actual_affine_diagonal_moving_prescriptions_agree
+#check SAQG.Full.Dynamics.actual_affine_ordered_pair_spectral_density
+#print axioms SAQG.Full.Dynamics.actual_affine_ordered_pair_spectral_density
+#check SAQG.Full.Dynamics.actual_affine_pair_work_uses_ordered_masses
+#print axioms SAQG.Full.Dynamics.actual_affine_pair_work_uses_ordered_masses
+#check SAQG.Full.Dynamics.actual_affine_static_trace_reference_scale_cancels
+#print axioms SAQG.Full.Dynamics.actual_affine_static_trace_reference_scale_cancels
+#check SAQG.Full.Dynamics.actual_aligned_octet_is_four_original_incidents
+#print axioms SAQG.Full.Dynamics.actual_aligned_octet_is_four_original_incidents
+#check SAQG.Full.Dynamics.actual_aligned_octet_is_four_signed_bodies
+#print axioms SAQG.Full.Dynamics.actual_aligned_octet_is_four_signed_bodies
+#check SAQG.Full.Dynamics.actual_all_four_same_calibration_spacelike_order
+#print axioms SAQG.Full.Dynamics.actual_all_four_same_calibration_spacelike_order
+#check SAQG.Full.Dynamics.actual_axial_feynman_theta
+#print axioms SAQG.Full.Dynamics.actual_axial_feynman_theta
+#check SAQG.Full.Dynamics.actual_axial_pair_heat_images
+#print axioms SAQG.Full.Dynamics.actual_axial_pair_heat_images
+#check SAQG.Full.Dynamics.actual_bare_first_squared_frequency
+#print axioms SAQG.Full.Dynamics.actual_bare_first_squared_frequency
+#check SAQG.Full.Dynamics.actual_bare_port_overspends_same_zero_momentum_budget
+#print axioms SAQG.Full.Dynamics.actual_bare_port_overspends_same_zero_momentum_budget
+#check SAQG.Full.Dynamics.actual_bare_port_strictly_exceeds_dressed
+#print axioms SAQG.Full.Dynamics.actual_bare_port_strictly_exceeds_dressed
+#check SAQG.Full.Dynamics.actual_body_dressed_projection_sign_commutes
+#print axioms SAQG.Full.Dynamics.actual_body_dressed_projection_sign_commutes
+#check SAQG.Full.Dynamics.actual_body_quarterturn_anticommutes
+#print axioms SAQG.Full.Dynamics.actual_body_quarterturn_anticommutes
+#check SAQG.Full.Dynamics.actual_commuting_complete_released_optical_measure
+#print axioms SAQG.Full.Dynamics.actual_commuting_complete_released_optical_measure
+#check SAQG.Full.Dynamics.actual_commuting_complex_sign_and_basal_analyticity
+#print axioms SAQG.Full.Dynamics.actual_commuting_complex_sign_and_basal_analyticity
+#check SAQG.Full.Dynamics.actual_commuting_compliance_limit_zero
+#print axioms SAQG.Full.Dynamics.actual_commuting_compliance_limit_zero
+#check SAQG.Full.Dynamics.actual_commuting_density_all_levels
+#print axioms SAQG.Full.Dynamics.actual_commuting_density_all_levels
+#check SAQG.Full.Dynamics.actual_commuting_density_pos_after_true_edge
+#print axioms SAQG.Full.Dynamics.actual_commuting_density_pos_after_true_edge
+#check SAQG.Full.Dynamics.actual_commuting_density_rectangle
+#print axioms SAQG.Full.Dynamics.actual_commuting_density_rectangle
+#check SAQG.Full.Dynamics.actual_commuting_edge_lip_nonzero
+#print axioms SAQG.Full.Dynamics.actual_commuting_edge_lip_nonzero
+#check SAQG.Full.Dynamics.actual_commuting_exact_edge_ae
+#print axioms SAQG.Full.Dynamics.actual_commuting_exact_edge_ae
+#check SAQG.Full.Dynamics.actual_commuting_exact_support
+#print axioms SAQG.Full.Dynamics.actual_commuting_exact_support
+#check SAQG.Full.Dynamics.actual_commuting_extra_positive_inertia_exceeds
+#print axioms SAQG.Full.Dynamics.actual_commuting_extra_positive_inertia_exceeds
+#check SAQG.Full.Dynamics.actual_commuting_gamma_absolute
+#print axioms SAQG.Full.Dynamics.actual_commuting_gamma_absolute
+#check SAQG.Full.Dynamics.actual_commuting_guideJ_trace_difference
+#print axioms SAQG.Full.Dynamics.actual_commuting_guideJ_trace_difference
+#check SAQG.Full.Dynamics.actual_commuting_kernel_atTop
+#print axioms SAQG.Full.Dynamics.actual_commuting_kernel_atTop
+#check SAQG.Full.Dynamics.actual_commuting_level_eq_measured_singleton
+#print axioms SAQG.Full.Dynamics.actual_commuting_level_eq_measured_singleton
+#check SAQG.Full.Dynamics.actual_commuting_logarithmic_remainder
+#print axioms SAQG.Full.Dynamics.actual_commuting_logarithmic_remainder
+#check SAQG.Full.Dynamics.actual_commuting_lower_lip
+#print axioms SAQG.Full.Dynamics.actual_commuting_lower_lip
+#check SAQG.Full.Dynamics.actual_commuting_only_truncation_pole
+#print axioms SAQG.Full.Dynamics.actual_commuting_only_truncation_pole
+#check SAQG.Full.Dynamics.actual_commuting_physical_full_open_cut
+#print axioms SAQG.Full.Dynamics.actual_commuting_physical_full_open_cut
+#check SAQG.Full.Dynamics.actual_commuting_physical_open_optical
+#print axioms SAQG.Full.Dynamics.actual_commuting_physical_open_optical
+#check SAQG.Full.Dynamics.actual_commuting_physical_released_density_tail
+#print axioms SAQG.Full.Dynamics.actual_commuting_physical_released_density_tail
+#check SAQG.Full.Dynamics.actual_commuting_positive_retarded
+#print axioms SAQG.Full.Dynamics.actual_commuting_positive_retarded
+#check SAQG.Full.Dynamics.actual_commuting_realized_closed_positive_dynamics
+#print axioms SAQG.Full.Dynamics.actual_commuting_realized_closed_positive_dynamics
+#check SAQG.Full.Dynamics.actual_commuting_realized_held_minimizer
+#print axioms SAQG.Full.Dynamics.actual_commuting_realized_held_minimizer
+#check SAQG.Full.Dynamics.actual_commuting_released_from_true_edge
+#print axioms SAQG.Full.Dynamics.actual_commuting_released_from_true_edge
+#check SAQG.Full.Dynamics.actual_commuting_released_high_tail_integrable
+#print axioms SAQG.Full.Dynamics.actual_commuting_released_high_tail_integrable
+#check SAQG.Full.Dynamics.actual_commuting_released_positive_no_compliance
+#print axioms SAQG.Full.Dynamics.actual_commuting_released_positive_no_compliance
+#check SAQG.Full.Dynamics.actual_commuting_rho_printed_ae
+#print axioms SAQG.Full.Dynamics.actual_commuting_rho_printed_ae
+#check SAQG.Full.Dynamics.actual_commuting_same_measure_density
+#print axioms SAQG.Full.Dynamics.actual_commuting_same_measure_density
+#check SAQG.Full.Dynamics.actual_commuting_source_local_coefficients
+#print axioms SAQG.Full.Dynamics.actual_commuting_source_local_coefficients
+#check SAQG.Full.Dynamics.actual_commuting_spacelike_amplification
+#print axioms SAQG.Full.Dynamics.actual_commuting_spacelike_amplification
+#check SAQG.Full.Dynamics.actual_commuting_spacetime_energy
+#print axioms SAQG.Full.Dynamics.actual_commuting_spacetime_energy
+#check SAQG.Full.Dynamics.actual_commuting_timelike_log_coefficient
+#print axioms SAQG.Full.Dynamics.actual_commuting_timelike_log_coefficient
+#check SAQG.Full.Dynamics.actual_compliance_ratio_from_visible_coordinate
+#print axioms SAQG.Full.Dynamics.actual_compliance_ratio_from_visible_coordinate
+#check SAQG.Full.Dynamics.actual_compliance_rigid_regular_difference
+#print axioms SAQG.Full.Dynamics.actual_compliance_rigid_regular_difference
+#check SAQG.Full.Dynamics.actual_copy_grading_sum_zero
+#print axioms SAQG.Full.Dynamics.actual_copy_grading_sum_zero
+#check SAQG.Full.Dynamics.actual_copy_window_square_and_energy_bounds
+#print axioms SAQG.Full.Dynamics.actual_copy_window_square_and_energy_bounds
+#check SAQG.Full.Dynamics.actual_covariant_body_frame_diagonal
+#print axioms SAQG.Full.Dynamics.actual_covariant_body_frame_diagonal
+#check SAQG.Full.Dynamics.actual_covariant_chiral_lower_left_transfer
+#print axioms SAQG.Full.Dynamics.actual_covariant_chiral_lower_left_transfer
+#check SAQG.Full.Dynamics.actual_covariant_conjugation_point_spectrum
+#print axioms SAQG.Full.Dynamics.actual_covariant_conjugation_point_spectrum
+#check SAQG.Full.Dynamics.actual_covariant_dirac_gamma_is_tensor_entry
+#print axioms SAQG.Full.Dynamics.actual_covariant_dirac_gamma_is_tensor_entry
+#check SAQG.Full.Dynamics.actual_covariant_dirac_generator_on_true_product_vacuum
+#print axioms SAQG.Full.Dynamics.actual_covariant_dirac_generator_on_true_product_vacuum
+#check SAQG.Full.Dynamics.actual_covariant_dirac_held_quiet_charge_zero
+#print axioms SAQG.Full.Dynamics.actual_covariant_dirac_held_quiet_charge_zero
+#check SAQG.Full.Dynamics.actual_covariant_dirac_pair_energy
+#print axioms SAQG.Full.Dynamics.actual_covariant_dirac_pair_energy
+#check SAQG.Full.Dynamics.actual_covariant_dirac_pair_no_higher_mount_sideband
+#print axioms SAQG.Full.Dynamics.actual_covariant_dirac_pair_no_higher_mount_sideband
+#check SAQG.Full.Dynamics.actual_covariant_equilibrium_is_original_signed_vertex
+#print axioms SAQG.Full.Dynamics.actual_covariant_equilibrium_is_original_signed_vertex
+#check SAQG.Full.Dynamics.actual_covariant_frozen_coefficient_gap_gamma
+#print axioms SAQG.Full.Dynamics.actual_covariant_frozen_coefficient_gap_gamma
+#check SAQG.Full.Dynamics.actual_covariant_frozen_dirac_gamma_commutator
+#print axioms SAQG.Full.Dynamics.actual_covariant_frozen_dirac_gamma_commutator
+#check SAQG.Full.Dynamics.actual_covariant_frozen_read_is_actual_mount_vacuum_average
+#print axioms SAQG.Full.Dynamics.actual_covariant_frozen_read_is_actual_mount_vacuum_average
+#check SAQG.Full.Dynamics.actual_covariant_frozen_scalar_gamma_commutator
+#print axioms SAQG.Full.Dynamics.actual_covariant_frozen_scalar_gamma_commutator
+#check SAQG.Full.Dynamics.actual_covariant_graph_response_comparison
+#print axioms SAQG.Full.Dynamics.actual_covariant_graph_response_comparison
+#check SAQG.Full.Dynamics.actual_covariant_graph_spacelike_two_sides
+#print axioms SAQG.Full.Dynamics.actual_covariant_graph_spacelike_two_sides
+#check SAQG.Full.Dynamics.actual_covariant_graph_static_and_inertia_loss
+#print axioms SAQG.Full.Dynamics.actual_covariant_graph_static_and_inertia_loss
+#check SAQG.Full.Dynamics.actual_covariant_held_dirac_generator_vacuum_charge_zero
+#print axioms SAQG.Full.Dynamics.actual_covariant_held_dirac_generator_vacuum_charge_zero
+#check SAQG.Full.Dynamics.actual_covariant_held_generator_entry
+#print axioms SAQG.Full.Dynamics.actual_covariant_held_generator_entry
+#check SAQG.Full.Dynamics.actual_covariant_held_generator_integral_in_positive_frame
+#print axioms SAQG.Full.Dynamics.actual_covariant_held_generator_integral_in_positive_frame
+#check SAQG.Full.Dynamics.actual_covariant_held_generator_positive_semidefinite
+#print axioms SAQG.Full.Dynamics.actual_covariant_held_generator_positive_semidefinite
+#check SAQG.Full.Dynamics.actual_covariant_held_scalar_generator_vacuum_charge_zero
+#print axioms SAQG.Full.Dynamics.actual_covariant_held_scalar_generator_vacuum_charge_zero
+#check SAQG.Full.Dynamics.actual_covariant_held_scalar_mass_square_rotation
+#print axioms SAQG.Full.Dynamics.actual_covariant_held_scalar_mass_square_rotation
+#check SAQG.Full.Dynamics.actual_covariant_live_coefficient_gap_gamma
+#print axioms SAQG.Full.Dynamics.actual_covariant_live_coefficient_gap_gamma
+#check SAQG.Full.Dynamics.actual_covariant_live_dirac_gamma_commutator
+#print axioms SAQG.Full.Dynamics.actual_covariant_live_dirac_gamma_commutator
+#check SAQG.Full.Dynamics.actual_covariant_live_scalar_gamma_commutator
+#print axioms SAQG.Full.Dynamics.actual_covariant_live_scalar_gamma_commutator
+#check SAQG.Full.Dynamics.actual_covariant_mount_at_equilibrium_matches_original
+#print axioms SAQG.Full.Dynamics.actual_covariant_mount_at_equilibrium_matches_original
+#check SAQG.Full.Dynamics.actual_covariant_mount_excitation
+#print axioms SAQG.Full.Dynamics.actual_covariant_mount_excitation
+#check SAQG.Full.Dynamics.actual_covariant_mount_generator_sylvester
+#print axioms SAQG.Full.Dynamics.actual_covariant_mount_generator_sylvester
+#check SAQG.Full.Dynamics.actual_covariant_mount_generator_symmetric
+#print axioms SAQG.Full.Dynamics.actual_covariant_mount_generator_symmetric
+#check SAQG.Full.Dynamics.actual_covariant_mount_linear_vertex
+#print axioms SAQG.Full.Dynamics.actual_covariant_mount_linear_vertex
+#check SAQG.Full.Dynamics.actual_covariant_mount_momentum_for_generator
+#print axioms SAQG.Full.Dynamics.actual_covariant_mount_momentum_for_generator
+#check SAQG.Full.Dynamics.actual_covariant_mount_momentum_on_test_amplitudes
+#print axioms SAQG.Full.Dynamics.actual_covariant_mount_momentum_on_test_amplitudes
+#check SAQG.Full.Dynamics.actual_covariant_mount_operator_entry_adjoint
+#print axioms SAQG.Full.Dynamics.actual_covariant_mount_operator_entry_adjoint
+#check SAQG.Full.Dynamics.actual_covariant_mount_operator_solves_diagonal_sylvester
+#print axioms SAQG.Full.Dynamics.actual_covariant_mount_operator_solves_diagonal_sylvester
+#check SAQG.Full.Dynamics.actual_covariant_mount_operator_vacuum_no_higher
+#print axioms SAQG.Full.Dynamics.actual_covariant_mount_operator_vacuum_no_higher
+#check SAQG.Full.Dynamics.actual_covariant_mount_weighted_vacuum_parseval
+#print axioms SAQG.Full.Dynamics.actual_covariant_mount_weighted_vacuum_parseval
+#check SAQG.Full.Dynamics.actual_covariant_pair_gap_positive
+#print axioms SAQG.Full.Dynamics.actual_covariant_pair_gap_positive
+#check SAQG.Full.Dynamics.actual_covariant_pair_weight_is_vacuum_average
+#print axioms SAQG.Full.Dynamics.actual_covariant_pair_weight_is_vacuum_average
+#check SAQG.Full.Dynamics.actual_covariant_positive_isolated_line_survives_contact
+#print axioms SAQG.Full.Dynamics.actual_covariant_positive_isolated_line_survives_contact
+#check SAQG.Full.Dynamics.actual_covariant_scalar_gamma_is_tensor_entry
+#print axioms SAQG.Full.Dynamics.actual_covariant_scalar_gamma_is_tensor_entry
+#check SAQG.Full.Dynamics.actual_covariant_scalar_generator_on_true_product_vacuum
+#print axioms SAQG.Full.Dynamics.actual_covariant_scalar_generator_on_true_product_vacuum
+#check SAQG.Full.Dynamics.actual_covariant_scalar_normalization
+#print axioms SAQG.Full.Dynamics.actual_covariant_scalar_normalization
+#check SAQG.Full.Dynamics.actual_covariant_scalar_pair_energy
+#print axioms SAQG.Full.Dynamics.actual_covariant_scalar_pair_energy
+#check SAQG.Full.Dynamics.actual_covariant_scalar_pair_no_higher_mount_sideband
+#print axioms SAQG.Full.Dynamics.actual_covariant_scalar_pair_no_higher_mount_sideband
+#check SAQG.Full.Dynamics.actual_covariant_scalar_rotation_preserves_canonical_pairing
+#print axioms SAQG.Full.Dynamics.actual_covariant_scalar_rotation_preserves_canonical_pairing
+#check SAQG.Full.Dynamics.actual_covariant_shared_generator_on_true_product_vacuum
+#print axioms SAQG.Full.Dynamics.actual_covariant_shared_generator_on_true_product_vacuum
+#check SAQG.Full.Dynamics.actual_covariant_shared_live_jet_is_actual_sector_sum
+#print axioms SAQG.Full.Dynamics.actual_covariant_shared_live_jet_is_actual_sector_sum
+#check SAQG.Full.Dynamics.actual_differential_pair_midpoint
+#print axioms SAQG.Full.Dynamics.actual_differential_pair_midpoint
+#check SAQG.Full.Dynamics.actual_dirac_graph_has_no_higher_ground_sideband
+#print axioms SAQG.Full.Dynamics.actual_dirac_graph_has_no_higher_ground_sideband
+#check SAQG.Full.Dynamics.actual_dirac_mount_insertion_on_true_product_vacuum
+#print axioms SAQG.Full.Dynamics.actual_dirac_mount_insertion_on_true_product_vacuum
+#check SAQG.Full.Dynamics.actual_dirac_sea_phase_unit_norm
+#print axioms SAQG.Full.Dynamics.actual_dirac_sea_phase_unit_norm
+#check SAQG.Full.Dynamics.actual_dressed_chiral_scalar_positive
+#print axioms SAQG.Full.Dynamics.actual_dressed_chiral_scalar_positive
+#check SAQG.Full.Dynamics.actual_dressed_chiral_scalar_restoring_form
+#print axioms SAQG.Full.Dynamics.actual_dressed_chiral_scalar_restoring_form
+#check SAQG.Full.Dynamics.actual_dressed_controls_jacobian_no_kernel
+#print axioms SAQG.Full.Dynamics.actual_dressed_controls_jacobian_no_kernel
+#check SAQG.Full.Dynamics.actual_dressed_first_squared_frequency
+#print axioms SAQG.Full.Dynamics.actual_dressed_first_squared_frequency
+#check SAQG.Full.Dynamics.actual_dressed_isospectral_same_insertion_and_squared_spectrum
+#print axioms SAQG.Full.Dynamics.actual_dressed_isospectral_same_insertion_and_squared_spectrum
+#check SAQG.Full.Dynamics.actual_dressed_kinetic_root_square
+#print axioms SAQG.Full.Dynamics.actual_dressed_kinetic_root_square
+#check SAQG.Full.Dynamics.actual_dressed_mount_curvature_at_origin
+#print axioms SAQG.Full.Dynamics.actual_dressed_mount_curvature_at_origin
+#check SAQG.Full.Dynamics.actual_dressed_octet_alignment
+#print axioms SAQG.Full.Dynamics.actual_dressed_octet_alignment
+#check SAQG.Full.Dynamics.actual_dressed_octet_chiral_restoring
+#print axioms SAQG.Full.Dynamics.actual_dressed_octet_chiral_restoring
+#check SAQG.Full.Dynamics.actual_dressed_octet_magnitude_is_positive_root
+#print axioms SAQG.Full.Dynamics.actual_dressed_octet_magnitude_is_positive_root
+#check SAQG.Full.Dynamics.actual_dressed_octet_mounting_alignment
+#print axioms SAQG.Full.Dynamics.actual_dressed_octet_mounting_alignment
+#check SAQG.Full.Dynamics.actual_dressed_octet_one_rank_per_copy
+#print axioms SAQG.Full.Dynamics.actual_dressed_octet_one_rank_per_copy
+#check SAQG.Full.Dynamics.actual_dressed_octet_pair_trace
+#print axioms SAQG.Full.Dynamics.actual_dressed_octet_pair_trace
+#check SAQG.Full.Dynamics.actual_dressed_octet_port_is_original_lift
+#print axioms SAQG.Full.Dynamics.actual_dressed_octet_port_is_original_lift
+#check SAQG.Full.Dynamics.actual_dressed_octet_port_zero_native_derivative
+#print axioms SAQG.Full.Dynamics.actual_dressed_octet_port_zero_native_derivative
+#check SAQG.Full.Dynamics.actual_dressed_octet_port_zero_velocity
+#print axioms SAQG.Full.Dynamics.actual_dressed_octet_port_zero_velocity
+#check SAQG.Full.Dynamics.actual_dressed_octet_positive_controls
+#print axioms SAQG.Full.Dynamics.actual_dressed_octet_positive_controls
+#check SAQG.Full.Dynamics.actual_dressed_positive_controls_unique
+#print axioms SAQG.Full.Dynamics.actual_dressed_positive_controls_unique
+#check SAQG.Full.Dynamics.actual_dressed_positive_eigenvector_lower_row
+#print axioms SAQG.Full.Dynamics.actual_dressed_positive_eigenvector_lower_row
+#check SAQG.Full.Dynamics.actual_dressed_scalar_frame_entries
+#print axioms SAQG.Full.Dynamics.actual_dressed_scalar_frame_entries
+#check SAQG.Full.Dynamics.actual_dressed_scalar_port_compressed_resolvent
+#print axioms SAQG.Full.Dynamics.actual_dressed_scalar_port_compressed_resolvent
+#check SAQG.Full.Dynamics.actual_dressed_scalar_port_intertwines
+#print axioms SAQG.Full.Dynamics.actual_dressed_scalar_port_intertwines
+#check SAQG.Full.Dynamics.actual_dressed_scalar_port_normalized
+#print axioms SAQG.Full.Dynamics.actual_dressed_scalar_port_normalized
+#check SAQG.Full.Dynamics.actual_dressed_scalar_port_normalized_all
+#print axioms SAQG.Full.Dynamics.actual_dressed_scalar_port_normalized_all
+#check SAQG.Full.Dynamics.actual_dressed_scalar_port_quarterturn
+#print axioms SAQG.Full.Dynamics.actual_dressed_scalar_port_quarterturn
+#check SAQG.Full.Dynamics.actual_dressed_scalar_port_resolvent_all
+#print axioms SAQG.Full.Dynamics.actual_dressed_scalar_port_resolvent_all
+#check SAQG.Full.Dynamics.actual_dressed_sign_magnitude
+#print axioms SAQG.Full.Dynamics.actual_dressed_sign_magnitude
+#check SAQG.Full.Dynamics.actual_dressed_signed_inverse_eigenframe
+#print axioms SAQG.Full.Dynamics.actual_dressed_signed_inverse_eigenframe
+#check SAQG.Full.Dynamics.actual_dressed_signed_port_offdiag_zero
+#print axioms SAQG.Full.Dynamics.actual_dressed_signed_port_offdiag_zero
+#check SAQG.Full.Dynamics.actual_dressed_signed_spectrum_cross
+#print axioms SAQG.Full.Dynamics.actual_dressed_signed_spectrum_cross
+#check SAQG.Full.Dynamics.actual_dressed_transverse_variance_exact
+#print axioms SAQG.Full.Dynamics.actual_dressed_transverse_variance_exact
+#check SAQG.Full.Dynamics.actual_dressed_transverse_variance_strict
+#print axioms SAQG.Full.Dynamics.actual_dressed_transverse_variance_strict
+#check SAQG.Full.Dynamics.actual_dressed_zero_even_spectral_read
+#print axioms SAQG.Full.Dynamics.actual_dressed_zero_even_spectral_read
+#check SAQG.Full.Dynamics.actual_driven_mark_spectrum_subset
+#print axioms SAQG.Full.Dynamics.actual_driven_mark_spectrum_subset
+#check SAQG.Full.Dynamics.actual_driven_rejection_acts_on_rejected_component
+#print axioms SAQG.Full.Dynamics.actual_driven_rejection_acts_on_rejected_component
+#check SAQG.Full.Dynamics.actual_driven_rejection_energy_equals_probability
+#print axioms SAQG.Full.Dynamics.actual_driven_rejection_energy_equals_probability
+#check SAQG.Full.Dynamics.actual_driven_rejection_transmitted_kernel
+#print axioms SAQG.Full.Dynamics.actual_driven_rejection_transmitted_kernel
+#check SAQG.Full.Dynamics.actual_exposure_displacement_pole_gt_pair
+#print axioms SAQG.Full.Dynamics.actual_exposure_displacement_pole_gt_pair
+#check SAQG.Full.Dynamics.actual_exposure_nu_pair_pole_coefficients_strict
+#print axioms SAQG.Full.Dynamics.actual_exposure_nu_pair_pole_coefficients_strict
+#check SAQG.Full.Dynamics.actual_exposure_nu_pair_pole_series
+#print axioms SAQG.Full.Dynamics.actual_exposure_nu_pair_pole_series
+#check SAQG.Full.Dynamics.actual_exposure_pole_lt_pair
+#print axioms SAQG.Full.Dynamics.actual_exposure_pole_lt_pair
+#check SAQG.Full.Dynamics.actual_finite_released_positive_inverse
+#print axioms SAQG.Full.Dynamics.actual_finite_released_positive_inverse
+#check SAQG.Full.Dynamics.actual_fixed_nu_pair_pole_coefficients_strict
+#print axioms SAQG.Full.Dynamics.actual_fixed_nu_pair_pole_coefficients_strict
+#check SAQG.Full.Dynamics.actual_fixed_pair_pole_coefficients_measurable
+#print axioms SAQG.Full.Dynamics.actual_fixed_pair_pole_coefficients_measurable
+#check SAQG.Full.Dynamics.actual_full_commuting_first_moment_not_integrable
+#print axioms SAQG.Full.Dynamics.actual_full_commuting_first_moment_not_integrable
+#check SAQG.Full.Dynamics.actual_full_commuting_first_moment_top
+#print axioms SAQG.Full.Dynamics.actual_full_commuting_first_moment_top
+#check SAQG.Full.Dynamics.actual_full_gaussian_exposure_moment_chain
+#print axioms SAQG.Full.Dynamics.actual_full_gaussian_exposure_moment_chain
+#check SAQG.Full.Dynamics.actual_graph_positive_sector_weight_scales
+#print axioms SAQG.Full.Dynamics.actual_graph_positive_sector_weight_scales
+#check SAQG.Full.Dynamics.actual_guide_mixed_station_exact
+#print axioms SAQG.Full.Dynamics.actual_guide_mixed_station_exact
+#check SAQG.Full.Dynamics.actual_guide_mixed_station_hasDeriv
+#print axioms SAQG.Full.Dynamics.actual_guide_mixed_station_hasDeriv
+#check SAQG.Full.Dynamics.actual_guide_positive_gap_derivative_exact
+#print axioms SAQG.Full.Dynamics.actual_guide_positive_gap_derivative_exact
+#check SAQG.Full.Dynamics.actual_held_clamped_graph_identity
+#print axioms SAQG.Full.Dynamics.actual_held_clamped_graph_identity
+#check SAQG.Full.Dynamics.actual_held_mount_restoring_polynomial
+#print axioms SAQG.Full.Dynamics.actual_held_mount_restoring_polynomial
+#check SAQG.Full.Dynamics.actual_held_mount_zero_paired_ground_energy
+#print axioms SAQG.Full.Dynamics.actual_held_mount_zero_paired_ground_energy
+#check SAQG.Full.Dynamics.actual_held_pair_clamped_numerator
+#print axioms SAQG.Full.Dynamics.actual_held_pair_clamped_numerator
+#check SAQG.Full.Dynamics.actual_held_scalar_second_insertion_vacuum
+#print axioms SAQG.Full.Dynamics.actual_held_scalar_second_insertion_vacuum
+#check SAQG.Full.Dynamics.actual_held_second_signed_frame_contact_coeff
+#print axioms SAQG.Full.Dynamics.actual_held_second_signed_frame_contact_coeff
+#check SAQG.Full.Dynamics.actual_incident_mark_normalized
+#print axioms SAQG.Full.Dynamics.actual_incident_mark_normalized
+#check SAQG.Full.Dynamics.actual_integrated_matrix_log_direction_entry
+#print axioms SAQG.Full.Dynamics.actual_integrated_matrix_log_direction_entry
+#check SAQG.Full.Dynamics.actual_joint_sudden_rejection_analytic
+#print axioms SAQG.Full.Dynamics.actual_joint_sudden_rejection_analytic
+#check SAQG.Full.Dynamics.actual_joint_sudden_rejection_fderiv
+#print axioms SAQG.Full.Dynamics.actual_joint_sudden_rejection_fderiv
+#check SAQG.Full.Dynamics.actual_loaded_controls_zero_motion
+#print axioms SAQG.Full.Dynamics.actual_loaded_controls_zero_motion
+#check SAQG.Full.Dynamics.actual_loaded_density_and_inertia_tail
+#print axioms SAQG.Full.Dynamics.actual_loaded_density_and_inertia_tail
+#check SAQG.Full.Dynamics.actual_loaded_flux_gram
+#print axioms SAQG.Full.Dynamics.actual_loaded_flux_gram
+#check SAQG.Full.Dynamics.actual_loaded_flux_gram_positive
+#print axioms SAQG.Full.Dynamics.actual_loaded_flux_gram_positive
+#check SAQG.Full.Dynamics.actual_loaded_flux_isometry
+#print axioms SAQG.Full.Dynamics.actual_loaded_flux_isometry
+#check SAQG.Full.Dynamics.actual_loaded_flux_readout
+#print axioms SAQG.Full.Dynamics.actual_loaded_flux_readout
+#check SAQG.Full.Dynamics.actual_loaded_flux_root_square
+#print axioms SAQG.Full.Dynamics.actual_loaded_flux_root_square
+#check SAQG.Full.Dynamics.actual_loaded_has_strict_tension_winding
+#print axioms SAQG.Full.Dynamics.actual_loaded_has_strict_tension_winding
+#check SAQG.Full.Dynamics.actual_loaded_mass_mixing_strict_slope
+#print axioms SAQG.Full.Dynamics.actual_loaded_mass_mixing_strict_slope
+#check SAQG.Full.Dynamics.actual_loaded_pair_upper_solve
+#print axioms SAQG.Full.Dynamics.actual_loaded_pair_upper_solve
+#check SAQG.Full.Dynamics.actual_loaded_positive_readout_control_square
+#print axioms SAQG.Full.Dynamics.actual_loaded_positive_readout_control_square
+#check SAQG.Full.Dynamics.actual_loaded_real_actuator_symmetric
+#print axioms SAQG.Full.Dynamics.actual_loaded_real_actuator_symmetric
+#check SAQG.Full.Dynamics.actual_loaded_sharp_tail_bound
+#print axioms SAQG.Full.Dynamics.actual_loaded_sharp_tail_bound
+#check SAQG.Full.Dynamics.actual_loaded_signed_cross_sums_both_dressed_reads
+#print axioms SAQG.Full.Dynamics.actual_loaded_signed_cross_sums_both_dressed_reads
+#check SAQG.Full.Dynamics.actual_loaded_tail_bound
+#print axioms SAQG.Full.Dynamics.actual_loaded_tail_bound
+#check SAQG.Full.Dynamics.actual_loaded_two_gap_vertex_derivatives
+#print axioms SAQG.Full.Dynamics.actual_loaded_two_gap_vertex_derivatives
+#check SAQG.Full.Dynamics.actual_loaded_uniform_longitudinal_pressure_variance_pos
+#print axioms SAQG.Full.Dynamics.actual_loaded_uniform_longitudinal_pressure_variance_pos
+#check SAQG.Full.Dynamics.actual_loaded_upper_solve_work_gram
+#print axioms SAQG.Full.Dynamics.actual_loaded_upper_solve_work_gram
+#check SAQG.Full.Dynamics.actual_longitudinal_tension_image_sum
+#print axioms SAQG.Full.Dynamics.actual_longitudinal_tension_image_sum
+#check SAQG.Full.Dynamics.actual_mark_complement_properties
+#print axioms SAQG.Full.Dynamics.actual_mark_complement_properties
+#check SAQG.Full.Dynamics.actual_mark_transmitted_rejected_decompose
+#print axioms SAQG.Full.Dynamics.actual_mark_transmitted_rejected_decompose
+#check SAQG.Full.Dynamics.actual_matched_eigen_amplitude_even_in_transported_label
+#print axioms SAQG.Full.Dynamics.actual_matched_eigen_amplitude_even_in_transported_label
+#check SAQG.Full.Dynamics.actual_matched_regular_difference_with_common_soft_log
+#print axioms SAQG.Full.Dynamics.actual_matched_regular_difference_with_common_soft_log
+#check SAQG.Full.Dynamics.actual_matched_sign_frame_coefficient
+#print axioms SAQG.Full.Dynamics.actual_matched_sign_frame_coefficient
+#check SAQG.Full.Dynamics.actual_matrix_log_divided_scalar
+#print axioms SAQG.Full.Dynamics.actual_matrix_log_divided_scalar
+#check SAQG.Full.Dynamics.actual_measured_compliance_integral
+#print axioms SAQG.Full.Dynamics.actual_measured_compliance_integral
+#check SAQG.Full.Dynamics.actual_measured_negative_packet_unbounded
+#print axioms SAQG.Full.Dynamics.actual_measured_negative_packet_unbounded
+#check SAQG.Full.Dynamics.actual_measured_pair_spacelike_amplification
+#print axioms SAQG.Full.Dynamics.actual_measured_pair_spacelike_amplification
+#check SAQG.Full.Dynamics.actual_measured_seam_strict_open_window
+#print axioms SAQG.Full.Dynamics.actual_measured_seam_strict_open_window
+#check SAQG.Full.Dynamics.actual_midpoint_positive_coefficient_order
+#print axioms SAQG.Full.Dynamics.actual_midpoint_positive_coefficient_order
+#check SAQG.Full.Dynamics.actual_mixed_absolute_gamma_vs_guide_offset
+#print axioms SAQG.Full.Dynamics.actual_mixed_absolute_gamma_vs_guide_offset
+#check SAQG.Full.Dynamics.actual_mixed_closed_form_unique_domain
+#print axioms SAQG.Full.Dynamics.actual_mixed_closed_form_unique_domain
+#check SAQG.Full.Dynamics.actual_mixed_mass_inverse_moment_is_pair_slope
+#print axioms SAQG.Full.Dynamics.actual_mixed_mass_inverse_moment_is_pair_slope
+#check SAQG.Full.Dynamics.actual_mixed_resolved_pushforward_eq
+#print axioms SAQG.Full.Dynamics.actual_mixed_resolved_pushforward_eq
+#check SAQG.Full.Dynamics.actual_mixed_trace_log_divided_difference
+#print axioms SAQG.Full.Dynamics.actual_mixed_trace_log_divided_difference
+#check SAQG.Full.Dynamics.actual_mixed_trace_log_real_weight
+#print axioms SAQG.Full.Dynamics.actual_mixed_trace_log_real_weight
+#check SAQG.Full.Dynamics.actual_mount_body_eigenvalue_ne_zero
+#print axioms SAQG.Full.Dynamics.actual_mount_body_eigenvalue_ne_zero
+#check SAQG.Full.Dynamics.actual_mount_number_bound_is_exhaustive
+#print axioms SAQG.Full.Dynamics.actual_mount_number_bound_is_exhaustive
+#check SAQG.Full.Dynamics.actual_mount_position_entry_self_adjoint
+#print axioms SAQG.Full.Dynamics.actual_mount_position_entry_self_adjoint
+#check SAQG.Full.Dynamics.actual_mount_unsigned_gram_entry_adjoint
+#print axioms SAQG.Full.Dynamics.actual_mount_unsigned_gram_entry_adjoint
+#check SAQG.Full.Dynamics.actual_mounted_causal_transfer_nonresonant_boundary
+#print axioms SAQG.Full.Dynamics.actual_mounted_causal_transfer_nonresonant_boundary
+#check SAQG.Full.Dynamics.actual_mounted_causal_transfer_upper_plane
+#print axioms SAQG.Full.Dynamics.actual_mounted_causal_transfer_upper_plane
+#check SAQG.Full.Dynamics.actual_mounted_origin_transverse_velocity_pair
+#print axioms SAQG.Full.Dynamics.actual_mounted_origin_transverse_velocity_pair
+#check SAQG.Full.Dynamics.actual_mounted_rectangle_generator_norm
+#print axioms SAQG.Full.Dynamics.actual_mounted_rectangle_generator_norm
+#check SAQG.Full.Dynamics.actual_mounted_rejection_velocity_norm
+#print axioms SAQG.Full.Dynamics.actual_mounted_rejection_velocity_norm
+#check SAQG.Full.Dynamics.actual_mounted_scalar_operator_on_true_product_vacuum
+#print axioms SAQG.Full.Dynamics.actual_mounted_scalar_operator_on_true_product_vacuum
+#check SAQG.Full.Dynamics.actual_moving_rigid_regular_comparison_with_soft_log
+#print axioms SAQG.Full.Dynamics.actual_moving_rigid_regular_comparison_with_soft_log
+#check SAQG.Full.Dynamics.actual_noncommuting_matrix_log_frechet
+#print axioms SAQG.Full.Dynamics.actual_noncommuting_matrix_log_frechet
+#check SAQG.Full.Dynamics.actual_nondiagonal_ordered_comparison
+#print axioms SAQG.Full.Dynamics.actual_nondiagonal_ordered_comparison
+#check SAQG.Full.Dynamics.actual_octet_all_literal_control_equations
+#print axioms SAQG.Full.Dynamics.actual_octet_all_literal_control_equations
+#check SAQG.Full.Dynamics.actual_octet_controls_analytic_in_signed_settings
+#print axioms SAQG.Full.Dynamics.actual_octet_controls_analytic_in_signed_settings
+#check SAQG.Full.Dynamics.actual_octet_dressed_port_analytic_in_signed_settings
+#print axioms SAQG.Full.Dynamics.actual_octet_dressed_port_analytic_in_signed_settings
+#check SAQG.Full.Dynamics.actual_octet_dressed_port_intertwines
+#print axioms SAQG.Full.Dynamics.actual_octet_dressed_port_intertwines
+#check SAQG.Full.Dynamics.actual_octet_dressed_port_normalized
+#print axioms SAQG.Full.Dynamics.actual_octet_dressed_port_normalized
+#check SAQG.Full.Dynamics.actual_octet_dressed_port_resolvent
+#print axioms SAQG.Full.Dynamics.actual_octet_dressed_port_resolvent
+#check SAQG.Full.Dynamics.actual_octet_magnitude_spectrum_is_radial
+#print axioms SAQG.Full.Dynamics.actual_octet_magnitude_spectrum_is_radial
+#check SAQG.Full.Dynamics.actual_octet_mount_contact_shear_scale
+#print axioms SAQG.Full.Dynamics.actual_octet_mount_contact_shear_scale
+#check SAQG.Full.Dynamics.actual_octet_physical_body_projector
+#print axioms SAQG.Full.Dynamics.actual_octet_physical_body_projector
+#check SAQG.Full.Dynamics.actual_octet_radial_frequencies_quadratic
+#print axioms SAQG.Full.Dynamics.actual_octet_radial_frequencies_quadratic
+#check SAQG.Full.Dynamics.actual_ordered_comparison_gram
+#print axioms SAQG.Full.Dynamics.actual_ordered_comparison_gram
+#check SAQG.Full.Dynamics.actual_pair_inertia_strictAnti
+#print axioms SAQG.Full.Dynamics.actual_pair_inertia_strictAnti
+#check SAQG.Full.Dynamics.actual_pair_narrow_packet_variance
+#print axioms SAQG.Full.Dynamics.actual_pair_narrow_packet_variance
+#check SAQG.Full.Dynamics.actual_pair_narrow_pointwise_remainder
+#print axioms SAQG.Full.Dynamics.actual_pair_narrow_pointwise_remainder
+#check SAQG.Full.Dynamics.actual_pair_nu_series_at_same_gap
+#print axioms SAQG.Full.Dynamics.actual_pair_nu_series_at_same_gap
+#check SAQG.Full.Dynamics.actual_pair_offset_inverse_square
+#print axioms SAQG.Full.Dynamics.actual_pair_offset_inverse_square
+#check SAQG.Full.Dynamics.actual_pair_packet_minimum_reserve
+#print axioms SAQG.Full.Dynamics.actual_pair_packet_minimum_reserve
+#check SAQG.Full.Dynamics.actual_pair_with_deficit_unique_zero
+#print axioms SAQG.Full.Dynamics.actual_pair_with_deficit_unique_zero
+#check SAQG.Full.Dynamics.actual_port_scan_tangent_at_signed_setting
+#print axioms SAQG.Full.Dynamics.actual_port_scan_tangent_at_signed_setting
+#check SAQG.Full.Dynamics.actual_positive_affine_matrix_log_scale
+#print axioms SAQG.Full.Dynamics.actual_positive_affine_matrix_log_scale
+#check SAQG.Full.Dynamics.actual_positive_hermitian_matrix_log
+#print axioms SAQG.Full.Dynamics.actual_positive_hermitian_matrix_log
+#check SAQG.Full.Dynamics.actual_positive_inverse_from_finite_laws
+#print axioms SAQG.Full.Dynamics.actual_positive_inverse_from_finite_laws
+#check SAQG.Full.Dynamics.actual_positive_shear_spacelike_bracket
+#print axioms SAQG.Full.Dynamics.actual_positive_shear_spacelike_bracket
+#check SAQG.Full.Dynamics.actual_positive_squared_mass_derivative
+#print axioms SAQG.Full.Dynamics.actual_positive_squared_mass_derivative
+#check SAQG.Full.Dynamics.actual_preparation_reciprocal_static_calibration
+#print axioms SAQG.Full.Dynamics.actual_preparation_reciprocal_static_calibration
+#check SAQG.Full.Dynamics.actual_printed_commuting_clamped_tail
+#print axioms SAQG.Full.Dynamics.actual_printed_commuting_clamped_tail
+#check SAQG.Full.Dynamics.actual_real_signed_body_det_ne
+#print axioms SAQG.Full.Dynamics.actual_real_signed_body_det_ne
+#check SAQG.Full.Dynamics.actual_real_signed_body_eigen_ne
+#print axioms SAQG.Full.Dynamics.actual_real_signed_body_eigen_ne
+#check SAQG.Full.Dynamics.actual_real_signed_body_shift
+#print axioms SAQG.Full.Dynamics.actual_real_signed_body_shift
+#check SAQG.Full.Dynamics.actual_rectangular_clifford_compression
+#print axioms SAQG.Full.Dynamics.actual_rectangular_clifford_compression
+#check SAQG.Full.Dynamics.actual_released_inverse_static_limit
+#print axioms SAQG.Full.Dynamics.actual_released_inverse_static_limit
+#check SAQG.Full.Dynamics.actual_saturated_pair_has_low_side_negative_interval
+#print axioms SAQG.Full.Dynamics.actual_saturated_pair_has_low_side_negative_interval
+#check SAQG.Full.Dynamics.actual_scalar_graph_has_no_higher_ground_sideband
+#print axioms SAQG.Full.Dynamics.actual_scalar_graph_has_no_higher_ground_sideband
+#check SAQG.Full.Dynamics.actual_scalar_graph_pair_gap_positive
+#print axioms SAQG.Full.Dynamics.actual_scalar_graph_pair_gap_positive
+#check SAQG.Full.Dynamics.actual_scalar_mount_vacuum_pair_weight
+#print axioms SAQG.Full.Dynamics.actual_scalar_mount_vacuum_pair_weight
+#check SAQG.Full.Dynamics.actual_scalar_pair_true_number_energy
+#print axioms SAQG.Full.Dynamics.actual_scalar_pair_true_number_energy
+#check SAQG.Full.Dynamics.actual_scalar_vertex_in_original_signed_frame
+#print axioms SAQG.Full.Dynamics.actual_scalar_vertex_in_original_signed_frame
+#check SAQG.Full.Dynamics.actual_signed_body_anticommutes_turn
+#print axioms SAQG.Full.Dynamics.actual_signed_body_anticommutes_turn
+#check SAQG.Full.Dynamics.actual_signed_body_isolated_mass_quadratic
+#print axioms SAQG.Full.Dynamics.actual_signed_body_isolated_mass_quadratic
+#check SAQG.Full.Dynamics.actual_signed_eigenvectors_reflect_with_load
+#print axioms SAQG.Full.Dynamics.actual_signed_eigenvectors_reflect_with_load
+#check SAQG.Full.Dynamics.actual_signed_feynman_hellmann
+#print axioms SAQG.Full.Dynamics.actual_signed_feynman_hellmann
+#check SAQG.Full.Dynamics.actual_signed_mount_body_zero_jet
+#print axioms SAQG.Full.Dynamics.actual_signed_mount_body_zero_jet
+#check SAQG.Full.Dynamics.actual_signed_mount_chart_analytic
+#print axioms SAQG.Full.Dynamics.actual_signed_mount_chart_analytic
+#check SAQG.Full.Dynamics.actual_signed_mount_contact_entry_adjoint
+#print axioms SAQG.Full.Dynamics.actual_signed_mount_contact_entry_adjoint
+#check SAQG.Full.Dynamics.actual_signed_mount_contact_vacuum_is_symmetric
+#print axioms SAQG.Full.Dynamics.actual_signed_mount_contact_vacuum_is_symmetric
+#check SAQG.Full.Dynamics.actual_signed_mount_following_velocity
+#print axioms SAQG.Full.Dynamics.actual_signed_mount_following_velocity
+#check SAQG.Full.Dynamics.actual_signed_mount_motion_skew
+#print axioms SAQG.Full.Dynamics.actual_signed_mount_motion_skew
+#check SAQG.Full.Dynamics.actual_signed_mount_vacuum_graph_parseval
+#print axioms SAQG.Full.Dynamics.actual_signed_mount_vacuum_graph_parseval
+#check SAQG.Full.Dynamics.actual_signed_mounted_berry_curvature_origin
+#print axioms SAQG.Full.Dynamics.actual_signed_mounted_berry_curvature_origin
+#check SAQG.Full.Dynamics.actual_signed_mounted_berry_projection
+#print axioms SAQG.Full.Dynamics.actual_signed_mounted_berry_projection
+#check SAQG.Full.Dynamics.actual_signed_mounted_berry_trace_origin
+#print axioms SAQG.Full.Dynamics.actual_signed_mounted_berry_trace_origin
+#check SAQG.Full.Dynamics.actual_signed_mounted_fderiv_origin
+#print axioms SAQG.Full.Dynamics.actual_signed_mounted_fderiv_origin
+#check SAQG.Full.Dynamics.actual_signed_mounted_port_analytic
+#print axioms SAQG.Full.Dynamics.actual_signed_mounted_port_analytic
+#check SAQG.Full.Dynamics.actual_singleStation_normalizedHeat_close
+#print axioms SAQG.Full.Dynamics.actual_singleStation_normalizedHeat_close
+#check SAQG.Full.Dynamics.actual_singleStation_open_from_weak_seed
+#print axioms SAQG.Full.Dynamics.actual_singleStation_open_from_weak_seed
+#check SAQG.Full.Dynamics.actual_singleStation_strict_open_load_family
+#print axioms SAQG.Full.Dynamics.actual_singleStation_strict_open_load_family
+#check SAQG.Full.Dynamics.actual_single_visible_seam_long_first_image
+#print axioms SAQG.Full.Dynamics.actual_single_visible_seam_long_first_image
+#check SAQG.Full.Dynamics.actual_static_dressed_restoring_stiffness
+#print axioms SAQG.Full.Dynamics.actual_static_dressed_restoring_stiffness
+#check SAQG.Full.Dynamics.actual_sylvester_solution_positive_semidefinite
+#print axioms SAQG.Full.Dynamics.actual_sylvester_solution_positive_semidefinite
+#check SAQG.Full.Dynamics.actual_tension_winding_negative_of_loaded_gap
+#print axioms SAQG.Full.Dynamics.actual_tension_winding_negative_of_loaded_gap
+#check SAQG.Full.Dynamics.actual_tension_winding_projection
+#print axioms SAQG.Full.Dynamics.actual_tension_winding_projection
+#check SAQG.Full.Dynamics.actual_time_coefficients_uniform
+#print axioms SAQG.Full.Dynamics.actual_time_coefficients_uniform
+#check SAQG.Full.Dynamics.actual_trace_log_first_direction_local
+#print axioms SAQG.Full.Dynamics.actual_trace_log_first_direction_local
+#check SAQG.Full.Dynamics.actual_true_load_exposure_mixing_slope
+#print axioms SAQG.Full.Dynamics.actual_true_load_exposure_mixing_slope
+#check SAQG.Full.Dynamics.actual_undamped_cross_signed_mounting
+#print axioms SAQG.Full.Dynamics.actual_undamped_cross_signed_mounting
+#check SAQG.Full.Dynamics.actual_unequal_pair_slope_offset_comparison
+#print axioms SAQG.Full.Dynamics.actual_unequal_pair_slope_offset_comparison
+#check SAQG.Full.Dynamics.actual_uniform_longitudinal_pressure_mean
+#print axioms SAQG.Full.Dynamics.actual_uniform_longitudinal_pressure_mean
+#check SAQG.Full.Dynamics.actual_unloaded_mount_vector
+#print axioms SAQG.Full.Dynamics.actual_unloaded_mount_vector
+#check SAQG.Full.Dynamics.actual_visible_seam_long_first_image
+#print axioms SAQG.Full.Dynamics.actual_visible_seam_long_first_image
+#check SAQG.Full.Dynamics.actual_winding_mass_filter
+#print axioms SAQG.Full.Dynamics.actual_winding_mass_filter
+#check SAQG.Full.Dynamics.affine_anticommuting_square_commutes
+#print axioms SAQG.Full.Dynamics.affine_anticommuting_square_commutes
+#check SAQG.Full.Dynamics.affine_complex_mixing_concrete_positive_witness
+#print axioms SAQG.Full.Dynamics.affine_complex_mixing_concrete_positive_witness
+#check SAQG.Full.Dynamics.affine_equal_load_visible_unequal
+#print axioms SAQG.Full.Dynamics.affine_equal_load_visible_unequal
+#check SAQG.Full.Dynamics.affine_genuine_noncommuting_loads_distinguish_original_models
+#print axioms SAQG.Full.Dynamics.affine_genuine_noncommuting_loads_distinguish_original_models
+#check SAQG.Full.Dynamics.affine_loaded_source_strict_slope_comparison
+#print axioms SAQG.Full.Dynamics.affine_loaded_source_strict_slope_comparison
+#check SAQG.Full.Dynamics.affine_moving_models_same_static
+#print axioms SAQG.Full.Dynamics.affine_moving_models_same_static
+#check SAQG.Full.Dynamics.affine_moving_transfer_original_right_derivative
+#print axioms SAQG.Full.Dynamics.affine_moving_transfer_original_right_derivative
+#check SAQG.Full.Dynamics.affine_original_gamma_compares_to_measured_offset
+#print axioms SAQG.Full.Dynamics.affine_original_gamma_compares_to_measured_offset
+#check SAQG.Full.Dynamics.affine_original_moving_models_distinguished
+#print axioms SAQG.Full.Dynamics.affine_original_moving_models_distinguished
+#check SAQG.Full.Dynamics.affine_original_moving_models_same_massless_residue
+#print axioms SAQG.Full.Dynamics.affine_original_moving_models_same_massless_residue
+#check SAQG.Full.Dynamics.affine_original_source_ordinary_offset_and_gamma
+#print axioms SAQG.Full.Dynamics.affine_original_source_ordinary_offset_and_gamma
+#check SAQG.Full.Dynamics.affine_pair_right_difference_actual_domination
+#print axioms SAQG.Full.Dynamics.affine_pair_right_difference_actual_domination
+#check SAQG.Full.Dynamics.affine_pair_right_difference_actual_frame
+#print axioms SAQG.Full.Dynamics.affine_pair_right_difference_actual_frame
+#check SAQG.Full.Dynamics.affine_pair_right_difference_actual_limit
+#print axioms SAQG.Full.Dynamics.affine_pair_right_difference_actual_limit
+#check SAQG.Full.Dynamics.affine_pair_work_actual_frame
+#print axioms SAQG.Full.Dynamics.affine_pair_work_actual_frame
+#check SAQG.Full.Dynamics.affine_physical_common_static_normalization
+#print axioms SAQG.Full.Dynamics.affine_physical_common_static_normalization
+#check SAQG.Full.Dynamics.affine_positive_trace_hlogh_first
+#print axioms SAQG.Full.Dynamics.affine_positive_trace_hlogh_first
+#check SAQG.Full.Dynamics.affine_positive_trace_log_hessian_is_static_response
+#print axioms SAQG.Full.Dynamics.affine_positive_trace_log_hessian_is_static_response
+#check SAQG.Full.Dynamics.affine_source_slope_actual_entries
+#print axioms SAQG.Full.Dynamics.affine_source_slope_actual_entries
+#check SAQG.Full.Dynamics.affine_source_unequal_law_at_load
+#print axioms SAQG.Full.Dynamics.affine_source_unequal_law_at_load
+#check SAQG.Full.Dynamics.affine_static_response_is_guide_rectangle
+#print axioms SAQG.Full.Dynamics.affine_static_response_is_guide_rectangle
+#check SAQG.Full.Dynamics.aperture_complex_channel_clamp
+#print axioms SAQG.Full.Dynamics.aperture_complex_channel_clamp
+#check SAQG.Full.Dynamics.aperture_complex_channel_completion
+#print axioms SAQG.Full.Dynamics.aperture_complex_channel_completion
+#check SAQG.Full.Dynamics.aperture_complex_channel_minimum
+#print axioms SAQG.Full.Dynamics.aperture_complex_channel_minimum
+#check SAQG.Full.Dynamics.aperture_finite_complex_kinetic_iff
+#print axioms SAQG.Full.Dynamics.aperture_finite_complex_kinetic_iff
+#check SAQG.Full.Dynamics.arbitrary_finite_matching_shift
+#print axioms SAQG.Full.Dynamics.arbitrary_finite_matching_shift
+#check SAQG.Full.Dynamics.axialMeasuredHeat_nearMassWindow
+#print axioms SAQG.Full.Dynamics.axialMeasuredHeat_nearMassWindow
+#check SAQG.Full.Dynamics.bare_free_original_inverts
+#print axioms SAQG.Full.Dynamics.bare_free_original_inverts
+#check SAQG.Full.Dynamics.bare_original_free_compression
+#print axioms SAQG.Full.Dynamics.bare_original_free_compression
+#check SAQG.Full.Dynamics.body_dressed_projection_idempotent
+#print axioms SAQG.Full.Dynamics.body_dressed_projection_idempotent
+#check SAQG.Full.Dynamics.canonical_from_mounted_coordinate_flow
+#print axioms SAQG.Full.Dynamics.canonical_from_mounted_coordinate_flow
+#check SAQG.Full.Dynamics.chart_harmonic_time
+#print axioms SAQG.Full.Dynamics.chart_harmonic_time
+#check SAQG.Full.Dynamics.clamped_pair_density
+#print axioms SAQG.Full.Dynamics.clamped_pair_density
+#check SAQG.Full.Dynamics.common_effective_higher_moments_order
+#print axioms SAQG.Full.Dynamics.common_effective_higher_moments_order
+#check SAQG.Full.Dynamics.common_laplace_nu_eq
+#print axioms SAQG.Full.Dynamics.common_laplace_nu_eq
+#check SAQG.Full.Dynamics.common_laplace_pair_eq
+#print axioms SAQG.Full.Dynamics.common_laplace_pair_eq
+#check SAQG.Full.Dynamics.commuting_actual_hessian_pushforward
+#print axioms SAQG.Full.Dynamics.commuting_actual_hessian_pushforward
+#check SAQG.Full.Dynamics.commuting_control_literal_diagonal
+#print axioms SAQG.Full.Dynamics.commuting_control_literal_diagonal
+#check SAQG.Full.Dynamics.commuting_each_physical_level_density_tail
+#print axioms SAQG.Full.Dynamics.commuting_each_physical_level_density_tail
+#check SAQG.Full.Dynamics.commuting_half_vacuum_mixed_derivative
+#print axioms SAQG.Full.Dynamics.commuting_half_vacuum_mixed_derivative
+#check SAQG.Full.Dynamics.commuting_load_rectangle_trace_difference
+#print axioms SAQG.Full.Dynamics.commuting_load_rectangle_trace_difference
+#check SAQG.Full.Dynamics.commuting_measured_first_second_guide_coefficients
+#print axioms SAQG.Full.Dynamics.commuting_measured_first_second_guide_coefficients
+#check SAQG.Full.Dynamics.commuting_pair_density_literal_rho
+#print axioms SAQG.Full.Dynamics.commuting_pair_density_literal_rho
+#check SAQG.Full.Dynamics.commuting_physical_budget
+#print axioms SAQG.Full.Dynamics.commuting_physical_budget
+#check SAQG.Full.Dynamics.commuting_physical_inverse_moment
+#print axioms SAQG.Full.Dynamics.commuting_physical_inverse_moment
+#check SAQG.Full.Dynamics.commuting_physical_transfer
+#print axioms SAQG.Full.Dynamics.commuting_physical_transfer
+#check SAQG.Full.Dynamics.commuting_resolved_hessian_nonlinear_frequency
+#print axioms SAQG.Full.Dynamics.commuting_resolved_hessian_nonlinear_frequency
+#check SAQG.Full.Dynamics.commuting_threeHalves_contDiff_positive
+#print axioms SAQG.Full.Dynamics.commuting_threeHalves_contDiff_positive
+#check SAQG.Full.Dynamics.commuting_velocity_hasDerivAt
+#print axioms SAQG.Full.Dynamics.commuting_velocity_hasDerivAt
+#check SAQG.Full.Dynamics.compact_inverse_extract_inertia
+#print axioms SAQG.Full.Dynamics.compact_inverse_extract_inertia
+#check SAQG.Full.Dynamics.compact_inverse_positive_weak_limit
+#print axioms SAQG.Full.Dynamics.compact_inverse_positive_weak_limit
+#check SAQG.Full.Dynamics.compact_inverse_static_forbids_zero_pole
+#print axioms SAQG.Full.Dynamics.compact_inverse_static_forbids_zero_pole
+#check SAQG.Full.Dynamics.complianceTime_radial_lintegral
+#print axioms SAQG.Full.Dynamics.complianceTime_radial_lintegral
+#check SAQG.Full.Dynamics.compoundTimeLaw_laplace
+#print axioms SAQG.Full.Dynamics.compoundTimeLaw_laplace
+#check SAQG.Full.Dynamics.compressedPort_inv
+#print axioms SAQG.Full.Dynamics.compressedPort_inv
+#check SAQG.Full.Dynamics.constant_mounted_frame_curvature_zero
+#print axioms SAQG.Full.Dynamics.constant_mounted_frame_curvature_zero
+#check SAQG.Full.Dynamics.continuousAt_affine_pair_work
+#print axioms SAQG.Full.Dynamics.continuousAt_affine_pair_work
+#check SAQG.Full.Dynamics.continuum_released_positive_inverse
+#print axioms SAQG.Full.Dynamics.continuum_released_positive_inverse
+#check SAQG.Full.Dynamics.covariant_actual_commutator_entry
+#print axioms SAQG.Full.Dynamics.covariant_actual_commutator_entry
+#check SAQG.Full.Dynamics.covariant_actual_mount_diagonal
+#print axioms SAQG.Full.Dynamics.covariant_actual_mount_diagonal
+#check SAQG.Full.Dynamics.covariant_dirac_frozen_spin_commutator
+#print axioms SAQG.Full.Dynamics.covariant_dirac_frozen_spin_commutator
+#check SAQG.Full.Dynamics.covariant_dirac_negative_spin_charge
+#print axioms SAQG.Full.Dynamics.covariant_dirac_negative_spin_charge
+#check SAQG.Full.Dynamics.covariant_dirac_pair_occupation_injective
+#print axioms SAQG.Full.Dynamics.covariant_dirac_pair_occupation_injective
+#check SAQG.Full.Dynamics.covariant_extend_shared_dirac_tmul
+#print axioms SAQG.Full.Dynamics.covariant_extend_shared_dirac_tmul
+#check SAQG.Full.Dynamics.covariant_extend_shared_scalar_tmul
+#print axioms SAQG.Full.Dynamics.covariant_extend_shared_scalar_tmul
+#check SAQG.Full.Dynamics.covariant_finite_graph_coefficient
+#print axioms SAQG.Full.Dynamics.covariant_finite_graph_coefficient
+#check SAQG.Full.Dynamics.covariant_measured_kernel_derivative_zero
+#print axioms SAQG.Full.Dynamics.covariant_measured_kernel_derivative_zero
+#check SAQG.Full.Dynamics.covariant_scalar_pair_occupation_injective
+#print axioms SAQG.Full.Dynamics.covariant_scalar_pair_occupation_injective
+#check SAQG.Full.Dynamics.covariant_shared_joint_live_is_sector_sum_on_quiet
+#print axioms SAQG.Full.Dynamics.covariant_shared_joint_live_is_sector_sum_on_quiet
+#check SAQG.Full.Dynamics.covariant_tensor_hamiltonian_entry
+#print axioms SAQG.Full.Dynamics.covariant_tensor_hamiltonian_entry
+#check SAQG.Full.Dynamics.derivative_guide_f
+#print axioms SAQG.Full.Dynamics.derivative_guide_f
+#check SAQG.Full.Dynamics.derivative_guide_f_slope
+#print axioms SAQG.Full.Dynamics.derivative_guide_f_slope
+#check SAQG.Full.Dynamics.differential_inverse_from_minimum
+#print axioms SAQG.Full.Dynamics.differential_inverse_from_minimum
+#check SAQG.Full.Dynamics.dressedBodyLift_actual
+#print axioms SAQG.Full.Dynamics.dressedBodyLift_actual
+#check SAQG.Full.Dynamics.dressedColumnLift_actual
+#print axioms SAQG.Full.Dynamics.dressedColumnLift_actual
+#check SAQG.Full.Dynamics.dressedCopyLift_actual
+#print axioms SAQG.Full.Dynamics.dressedCopyLift_actual
+#check SAQG.Full.Dynamics.dressedSign_intertwines
+#print axioms SAQG.Full.Dynamics.dressedSign_intertwines
+#check SAQG.Full.Dynamics.dressedSignedSpec_id
+#print axioms SAQG.Full.Dynamics.dressedSignedSpec_id
+#check SAQG.Full.Dynamics.dressed_body_gram_actual_impedance
+#print axioms SAQG.Full.Dynamics.dressed_body_gram_actual_impedance
+#check SAQG.Full.Dynamics.dressed_copy_gauge_axis
+#print axioms SAQG.Full.Dynamics.dressed_copy_gauge_axis
+#check SAQG.Full.Dynamics.dressed_copy_gauge_orthogonal
+#print axioms SAQG.Full.Dynamics.dressed_copy_gauge_orthogonal
+#check SAQG.Full.Dynamics.dressed_copy_quarterturn_mounted
+#print axioms SAQG.Full.Dynamics.dressed_copy_quarterturn_mounted
+#check SAQG.Full.Dynamics.dressed_load_reflection_involution
+#print axioms SAQG.Full.Dynamics.dressed_load_reflection_involution
+#check SAQG.Full.Dynamics.dressed_negative_incident_coordinates
+#print axioms SAQG.Full.Dynamics.dressed_negative_incident_coordinates
+#check SAQG.Full.Dynamics.dressed_positive_incident_coordinates
+#print axioms SAQG.Full.Dynamics.dressed_positive_incident_coordinates
+#check SAQG.Full.Dynamics.dressed_positive_sylvester_control
+#print axioms SAQG.Full.Dynamics.dressed_positive_sylvester_control
+#check SAQG.Full.Dynamics.dressed_residual_line_is_exact_quadratic
+#print axioms SAQG.Full.Dynamics.dressed_residual_line_is_exact_quadratic
+#check SAQG.Full.Dynamics.dressed_split_incident_grading
+#print axioms SAQG.Full.Dynamics.dressed_split_incident_grading
+#check SAQG.Full.Dynamics.driftCompoundTimeLaw_laplace
+#print axioms SAQG.Full.Dynamics.driftCompoundTimeLaw_laplace
+#check SAQG.Full.Dynamics.driftCompoundTimeLaw_lintegral_measurable
+#print axioms SAQG.Full.Dynamics.driftCompoundTimeLaw_lintegral_measurable
+#check SAQG.Full.Dynamics.driftCompoundTimeLaw_positive_jump
+#print axioms SAQG.Full.Dynamics.driftCompoundTimeLaw_positive_jump
+#check SAQG.Full.Dynamics.equal_springs_static_pin
+#print axioms SAQG.Full.Dynamics.equal_springs_static_pin
+#check SAQG.Full.Dynamics.exact_load_log_divided_difference
+#print axioms SAQG.Full.Dynamics.exact_load_log_divided_difference
+#check SAQG.Full.Dynamics.exact_open_point_fixedF_curvature
+#print axioms SAQG.Full.Dynamics.exact_open_point_fixedF_curvature
+#check SAQG.Full.Dynamics.exact_seam_log_recenter
+#print axioms SAQG.Full.Dynamics.exact_seam_log_recenter
+#check SAQG.Full.Dynamics.exact_static_impedance_work
+#print axioms SAQG.Full.Dynamics.exact_static_impedance_work
+#check SAQG.Full.Dynamics.exponentialJump_laplace
+#print axioms SAQG.Full.Dynamics.exponentialJump_laplace
+#check SAQG.Full.Dynamics.finiteSignedMassTrace_first_winding
+#print axioms SAQG.Full.Dynamics.finiteSignedMassTrace_first_winding
+#check SAQG.Full.Dynamics.finite_axial_dirac_spinors
+#print axioms SAQG.Full.Dynamics.finite_axial_dirac_spinors
+#check SAQG.Full.Dynamics.finite_covariant_isolated_line_survives_contact
+#print axioms SAQG.Full.Dynamics.finite_covariant_isolated_line_survives_contact
+#check SAQG.Full.Dynamics.finite_pair_radial_slope_matches_feynman
+#print axioms SAQG.Full.Dynamics.finite_pair_radial_slope_matches_feynman
+#check SAQG.Full.Dynamics.finite_positive_mass_inertia_variance
+#print axioms SAQG.Full.Dynamics.finite_positive_mass_inertia_variance
+#check SAQG.Full.Dynamics.finite_twist_first_visible
+#print axioms SAQG.Full.Dynamics.finite_twist_first_visible
+#check SAQG.Full.Dynamics.finite_twist_nonzero_harmonic
+#print axioms SAQG.Full.Dynamics.finite_twist_nonzero_harmonic
+#check SAQG.Full.Dynamics.finitely_mounted_slow_scan_error
+#print axioms SAQG.Full.Dynamics.finitely_mounted_slow_scan_error
+#check SAQG.Full.Dynamics.first_moment_matches_optical_gamma
+#print axioms SAQG.Full.Dynamics.first_moment_matches_optical_gamma
+#check SAQG.Full.Dynamics.fixedF_logPotential_stationary_curvature
+#print axioms SAQG.Full.Dynamics.fixedF_logPotential_stationary_curvature
+#check SAQG.Full.Dynamics.fixed_charge_cannot_track_interior
+#print axioms SAQG.Full.Dynamics.fixed_charge_cannot_track_interior
+#check SAQG.Full.Dynamics.fixed_load_principal_kinetic_tendsTo_bot
+#print axioms SAQG.Full.Dynamics.fixed_load_principal_kinetic_tendsTo_bot
+#check SAQG.Full.Dynamics.fixed_port_range_of_quadratic_saturation
+#print axioms SAQG.Full.Dynamics.fixed_port_range_of_quadratic_saturation
+#check SAQG.Full.Dynamics.fixed_signed_port_three_settings
+#print axioms SAQG.Full.Dynamics.fixed_signed_port_three_settings
+#check SAQG.Full.Dynamics.fluxProjection_incident_work
+#print axioms SAQG.Full.Dynamics.fluxProjection_incident_work
+#check SAQG.Full.Dynamics.fluxProjection_is_orthogonal
+#print axioms SAQG.Full.Dynamics.fluxProjection_is_orthogonal
+#check SAQG.Full.Dynamics.fluxProjection_unique
+#print axioms SAQG.Full.Dynamics.fluxProjection_unique
+#check SAQG.Full.Dynamics.fluxReflection_conserves_works
+#print axioms SAQG.Full.Dynamics.fluxReflection_conserves_works
+#check SAQG.Full.Dynamics.flux_sector_preparation_strict_variance
+#print axioms SAQG.Full.Dynamics.flux_sector_preparation_strict_variance
+#check SAQG.Full.Dynamics.guideCDF_eval
+#print axioms SAQG.Full.Dynamics.guideCDF_eval
+#check SAQG.Full.Dynamics.guideF_at_zero
+#print axioms SAQG.Full.Dynamics.guideF_at_zero
+#check SAQG.Full.Dynamics.guide_derivative_signs
+#print axioms SAQG.Full.Dynamics.guide_derivative_signs
+#check SAQG.Full.Dynamics.guide_edge_positive
+#print axioms SAQG.Full.Dynamics.guide_edge_positive
+#check SAQG.Full.Dynamics.guide_inverse_exists
+#print axioms SAQG.Full.Dynamics.guide_inverse_exists
+#check SAQG.Full.Dynamics.guide_measure_edge_atom
+#print axioms SAQG.Full.Dynamics.guide_measure_edge_atom
+#check SAQG.Full.Dynamics.guide_slope_limit
+#print axioms SAQG.Full.Dynamics.guide_slope_limit
+#check SAQG.Full.Dynamics.guide_stieltjes_transform
+#print axioms SAQG.Full.Dynamics.guide_stieltjes_transform
+#check SAQG.Full.Dynamics.harmonicProperTime_strict_resolved
+#print axioms SAQG.Full.Dynamics.harmonicProperTime_strict_resolved
+#check SAQG.Full.Dynamics.heavier_massiveWinding_first_bound
+#print axioms SAQG.Full.Dynamics.heavier_massiveWinding_first_bound
+#check SAQG.Full.Dynamics.held_dirac_det_from_actual_squared_mass
+#print axioms SAQG.Full.Dynamics.held_dirac_det_from_actual_squared_mass
+#check SAQG.Full.Dynamics.held_dirac_exact_two_signed_frequencies
+#print axioms SAQG.Full.Dynamics.held_dirac_exact_two_signed_frequencies
+#check SAQG.Full.Dynamics.holonomyPeriod_pos
+#print axioms SAQG.Full.Dynamics.holonomyPeriod_pos
+#check SAQG.Full.Dynamics.induced_mounted_following_inertia
+#print axioms SAQG.Full.Dynamics.induced_mounted_following_inertia
+#check SAQG.Full.Dynamics.infiniteRingDensity_perturbation
+#print axioms SAQG.Full.Dynamics.infiniteRingDensity_perturbation
+#check SAQG.Full.Dynamics.integer_winding_exponential_filter
+#print axioms SAQG.Full.Dynamics.integer_winding_exponential_filter
+#check SAQG.Full.Dynamics.integrate_uniform_positive_series
+#print axioms SAQG.Full.Dynamics.integrate_uniform_positive_series
+#check SAQG.Full.Dynamics.inverseGuideMoment_derivative
+#print axioms SAQG.Full.Dynamics.inverseGuideMoment_derivative
+#check SAQG.Full.Dynamics.inverseGuideMoment_positive
+#print axioms SAQG.Full.Dynamics.inverseGuideMoment_positive
+#check SAQG.Full.Dynamics.inverseGuide_allDerivatives
+#print axioms SAQG.Full.Dynamics.inverseGuide_allDerivatives
+#check SAQG.Full.Dynamics.inverseGuide_strict_sign
+#print axioms SAQG.Full.Dynamics.inverseGuide_strict_sign
+#check SAQG.Full.Dynamics.inverseGuide_unit_residue
+#print axioms SAQG.Full.Dynamics.inverseGuide_unit_residue
+#check SAQG.Full.Dynamics.kineticMajoranaImage_KOne_KTwo
+#print axioms SAQG.Full.Dynamics.kineticMajoranaImage_KOne_KTwo
+#check SAQG.Full.Dynamics.kineticMajoranaImage_zero
+#print axioms SAQG.Full.Dynamics.kineticMajoranaImage_zero
+#check SAQG.Full.Dynamics.kineticMajoranaQuartet_subtracted_hasSum
+#print axioms SAQG.Full.Dynamics.kineticMajoranaQuartet_subtracted_hasSum
+#check SAQG.Full.Dynamics.kineticMajoranaRing_physical_atTop
+#print axioms SAQG.Full.Dynamics.kineticMajoranaRing_physical_atTop
+#check SAQG.Full.Dynamics.kineticMajorana_antiperiodic_hasSum
+#print axioms SAQG.Full.Dynamics.kineticMajorana_antiperiodic_hasSum
+#check SAQG.Full.Dynamics.kineticMajorana_periodic_hasSum
+#print axioms SAQG.Full.Dynamics.kineticMajorana_periodic_hasSum
+#check SAQG.Full.Dynamics.kineticMajorana_subtracted_hasSum
+#print axioms SAQG.Full.Dynamics.kineticMajorana_subtracted_hasSum
+#check SAQG.Full.Dynamics.kineticPair_periodic_hasSum
+#print axioms SAQG.Full.Dynamics.kineticPair_periodic_hasSum
+#check SAQG.Full.Dynamics.kineticProper_KOrder
+#print axioms SAQG.Full.Dynamics.kineticProper_KOrder
+#check SAQG.Full.Dynamics.kineticScalarImage_KTwo
+#print axioms SAQG.Full.Dynamics.kineticScalarImage_KTwo
+#check SAQG.Full.Dynamics.kineticScalarImage_zero
+#print axioms SAQG.Full.Dynamics.kineticScalarImage_zero
+#check SAQG.Full.Dynamics.kineticScalar_antiperiodic_hasSum
+#print axioms SAQG.Full.Dynamics.kineticScalar_antiperiodic_hasSum
+#check SAQG.Full.Dynamics.kineticScalar_periodic_hasSum
+#print axioms SAQG.Full.Dynamics.kineticScalar_periodic_hasSum
+#check SAQG.Full.Dynamics.kineticScalar_subtracted_hasSum
+#print axioms SAQG.Full.Dynamics.kineticScalar_subtracted_hasSum
+#check SAQG.Full.Dynamics.literalComplianceExposure_cdf_average
+#print axioms SAQG.Full.Dynamics.literalComplianceExposure_cdf_average
+#check SAQG.Full.Dynamics.literalComplianceRadial_stieltjes
+#print axioms SAQG.Full.Dynamics.literalComplianceRadial_stieltjes
+#check SAQG.Full.Dynamics.literalCompliance_common_F
+#print axioms SAQG.Full.Dynamics.literalCompliance_common_F
+#check SAQG.Full.Dynamics.literalCompliance_exposure_zero
+#print axioms SAQG.Full.Dynamics.literalCompliance_exposure_zero
+#check SAQG.Full.Dynamics.literal_free_inverse_without_v_fails
+#print axioms SAQG.Full.Dynamics.literal_free_inverse_without_v_fails
+#check SAQG.Full.Dynamics.literal_loaded_contact_no_higher_sideband
+#print axioms SAQG.Full.Dynamics.literal_loaded_contact_no_higher_sideband
+#check SAQG.Full.Dynamics.literal_loaded_contact_vacuum_sidebands
+#print axioms SAQG.Full.Dynamics.literal_loaded_contact_vacuum_sidebands
+#check SAQG.Full.Dynamics.literal_rank_one_pair_propagators_factor
+#print axioms SAQG.Full.Dynamics.literal_rank_one_pair_propagators_factor
+#check SAQG.Full.Dynamics.loadedFixed_euclidean_shear
+#print axioms SAQG.Full.Dynamics.loadedFixed_euclidean_shear
+#check SAQG.Full.Dynamics.loadedFractionTime_transform
+#print axioms SAQG.Full.Dynamics.loadedFractionTime_transform
+#check SAQG.Full.Dynamics.loadedKineticLevel_hasSum
+#print axioms SAQG.Full.Dynamics.loadedKineticLevel_hasSum
+#check SAQG.Full.Dynamics.loadedPairImpedance_posDef
+#print axioms SAQG.Full.Dynamics.loadedPairImpedance_posDef
+#check SAQG.Full.Dynamics.loadedPole_radial_shift
+#print axioms SAQG.Full.Dynamics.loadedPole_radial_shift
+#check SAQG.Full.Dynamics.loadedSeam_logCurvature
+#print axioms SAQG.Full.Dynamics.loadedSeam_logCurvature
+#check SAQG.Full.Dynamics.loadedVisibleSpread_of_base
+#print axioms SAQG.Full.Dynamics.loadedVisibleSpread_of_base
+#check SAQG.Full.Dynamics.loaded_antiperiodic_nullStress_negative
+#print axioms SAQG.Full.Dynamics.loaded_antiperiodic_nullStress_negative
+#check SAQG.Full.Dynamics.loaded_exposure_response_div
+#print axioms SAQG.Full.Dynamics.loaded_exposure_response_div
+#check SAQG.Full.Dynamics.loaded_level_ceiling
+#print axioms SAQG.Full.Dynamics.loaded_level_ceiling
+#check SAQG.Full.Dynamics.loaded_level_law_ceiling
+#print axioms SAQG.Full.Dynamics.loaded_level_law_ceiling
+#check SAQG.Full.Dynamics.loaded_periodic_nullStress_positive
+#print axioms SAQG.Full.Dynamics.loaded_periodic_nullStress_positive
+#check SAQG.Full.Dynamics.loaded_seam_global_minimum
+#print axioms SAQG.Full.Dynamics.loaded_seam_global_minimum
+#check SAQG.Full.Dynamics.loaded_spectral_port
+#print axioms SAQG.Full.Dynamics.loaded_spectral_port
+#check SAQG.Full.Dynamics.massiveWeightedSum_heavier_limit
+#print axioms SAQG.Full.Dynamics.massiveWeightedSum_heavier_limit
+#check SAQG.Full.Dynamics.massiveWeightedSum_self_limit
+#print axioms SAQG.Full.Dynamics.massiveWeightedSum_self_limit
+#check SAQG.Full.Dynamics.massiveWinding_tail_relative_bound
+#print axioms SAQG.Full.Dynamics.massiveWinding_tail_relative_bound
+#check SAQG.Full.Dynamics.matched_regular_part_difference
+#print axioms SAQG.Full.Dynamics.matched_regular_part_difference
+#check SAQG.Full.Dynamics.measuredAbsoluteGuide_whole_certificate
+#print axioms SAQG.Full.Dynamics.measuredAbsoluteGuide_whole_certificate
+#check SAQG.Full.Dynamics.measuredClockLaw_measurable
+#print axioms SAQG.Full.Dynamics.measuredClockLaw_measurable
+#check SAQG.Full.Dynamics.measuredCommon_exp_integrable
+#print axioms SAQG.Full.Dynamics.measuredCommon_exp_integrable
+#check SAQG.Full.Dynamics.measuredCommon_lintegral
+#print axioms SAQG.Full.Dynamics.measuredCommon_lintegral
+#check SAQG.Full.Dynamics.measuredConditional_moment_integrability
+#print axioms SAQG.Full.Dynamics.measuredConditional_moment_integrability
+#check SAQG.Full.Dynamics.measuredGuide_edge_atom_pos
+#print axioms SAQG.Full.Dynamics.measuredGuide_edge_atom_pos
+#check SAQG.Full.Dynamics.measuredGuide_no_atoms_above
+#print axioms SAQG.Full.Dynamics.measuredGuide_no_atoms_above
+#check SAQG.Full.Dynamics.measuredGuide_static_euler_deriv
+#print axioms SAQG.Full.Dynamics.measuredGuide_static_euler_deriv
+#check SAQG.Full.Dynamics.measuredGuide_strict_suppression
+#print axioms SAQG.Full.Dynamics.measuredGuide_strict_suppression
+#check SAQG.Full.Dynamics.measuredPairNu_chart_order
+#print axioms SAQG.Full.Dynamics.measuredPairNu_chart_order
+#check SAQG.Full.Dynamics.measuredPair_plane_lintegral_eq_chart
+#print axioms SAQG.Full.Dynamics.measuredPair_plane_lintegral_eq_chart
+#check SAQG.Full.Dynamics.measuredProperTime_conditional_order
+#print axioms SAQG.Full.Dynamics.measuredProperTime_conditional_order
+#check SAQG.Full.Dynamics.measuredRadialNu_eq_chart
+#print axioms SAQG.Full.Dynamics.measuredRadialNu_eq_chart
+#check SAQG.Full.Dynamics.measuredRadialNu_eq_literal_real
+#print axioms SAQG.Full.Dynamics.measuredRadialNu_eq_literal_real
+#check SAQG.Full.Dynamics.measuredSpread_implies_visible_levels
+#print axioms SAQG.Full.Dynamics.measuredSpread_implies_visible_levels
+#check SAQG.Full.Dynamics.measuredTimeLaw_laplace
+#print axioms SAQG.Full.Dynamics.measuredTimeLaw_laplace
+#check SAQG.Full.Dynamics.measuredTimeWeight_pair
+#print axioms SAQG.Full.Dynamics.measuredTimeWeight_pair
+#check SAQG.Full.Dynamics.measuredTimeWeight_shifted_chart
+#print axioms SAQG.Full.Dynamics.measuredTimeWeight_shifted_chart
+#check SAQG.Full.Dynamics.measured_mount_compliance_sylvester
+#print axioms SAQG.Full.Dynamics.measured_mount_compliance_sylvester
+#check SAQG.Full.Dynamics.mixedExposure_ac
+#print axioms SAQG.Full.Dynamics.mixedExposure_ac
+#check SAQG.Full.Dynamics.mixedExposure_response
+#print axioms SAQG.Full.Dynamics.mixedExposure_response
+#check SAQG.Full.Dynamics.mixedPairComplex_euclidean
+#print axioms SAQG.Full.Dynamics.mixedPairComplex_euclidean
+#check SAQG.Full.Dynamics.mixedPair_full_lowerLip
+#print axioms SAQG.Full.Dynamics.mixedPair_full_lowerLip
+#check SAQG.Full.Dynamics.mixedPair_inverse_lowerLip
+#print axioms SAQG.Full.Dynamics.mixedPair_inverse_lowerLip
+#check SAQG.Full.Dynamics.mixedPair_silent_below_gap
+#print axioms SAQG.Full.Dynamics.mixedPair_silent_below_gap
+#check SAQG.Full.Dynamics.mixed_scalar_amplitude_square
+#print axioms SAQG.Full.Dynamics.mixed_scalar_amplitude_square
+#check SAQG.Full.Dynamics.mixed_shear_positive_aligned_load
+#print axioms SAQG.Full.Dynamics.mixed_shear_positive_aligned_load
+#check SAQG.Full.Dynamics.mountedBerryCurvature_eq_projection
+#print axioms SAQG.Full.Dynamics.mountedBerryCurvature_eq_projection
+#check SAQG.Full.Dynamics.mounted_actual_frequency_scan
+#print axioms SAQG.Full.Dynamics.mounted_actual_frequency_scan
+#check SAQG.Full.Dynamics.mounted_actual_hamiltonian_gives_acceleration
+#print axioms SAQG.Full.Dynamics.mounted_actual_hamiltonian_gives_acceleration
+#check SAQG.Full.Dynamics.mounted_actual_position_variation
+#print axioms SAQG.Full.Dynamics.mounted_actual_position_variation
+#check SAQG.Full.Dynamics.mounted_canonical_variation_gives_velocity
+#print axioms SAQG.Full.Dynamics.mounted_canonical_variation_gives_velocity
+#check SAQG.Full.Dynamics.mounted_differentiated_normalization
+#print axioms SAQG.Full.Dynamics.mounted_differentiated_normalization
+#check SAQG.Full.Dynamics.mounted_dirac_no_diagonal_ground_force
+#print axioms SAQG.Full.Dynamics.mounted_dirac_no_diagonal_ground_force
+#check SAQG.Full.Dynamics.mounted_free_frame_column_transverse_lower_bound
+#print axioms SAQG.Full.Dynamics.mounted_free_frame_column_transverse_lower_bound
+#check SAQG.Full.Dynamics.mounted_impulse_origin_and_differential_equation
+#print axioms SAQG.Full.Dynamics.mounted_impulse_origin_and_differential_equation
+#check SAQG.Full.Dynamics.mounted_impulse_zero_before_drive
+#print axioms SAQG.Full.Dynamics.mounted_impulse_zero_before_drive
+#check SAQG.Full.Dynamics.mounted_moving_frame_time_kinetic_product
+#print axioms SAQG.Full.Dynamics.mounted_moving_frame_time_kinetic_product
+#check SAQG.Full.Dynamics.mounted_original_loaded_flux_hamiltonian
+#print axioms SAQG.Full.Dynamics.mounted_original_loaded_flux_hamiltonian
+#check SAQG.Full.Dynamics.mounted_orthogonal_axis_gamma_commutator
+#print axioms SAQG.Full.Dynamics.mounted_orthogonal_axis_gamma_commutator
+#check SAQG.Full.Dynamics.mounted_physical_flux_spring_identity
+#print axioms SAQG.Full.Dynamics.mounted_physical_flux_spring_identity
+#check SAQG.Full.Dynamics.mounted_sheared_mass_has_no_Y_dependence_at_zero
+#print axioms SAQG.Full.Dynamics.mounted_sheared_mass_has_no_Y_dependence_at_zero
+#check SAQG.Full.Dynamics.narrow_packet_mean_from_uniform_remainder
+#print axioms SAQG.Full.Dynamics.narrow_packet_mean_from_uniform_remainder
+#check SAQG.Full.Dynamics.native_dirac_spin_overlap_norm_squared
+#print axioms SAQG.Full.Dynamics.native_dirac_spin_overlap_norm_squared
+#check SAQG.Full.Dynamics.no_finite_shear_inertia_from_positive_quadratic_absorption
+#print axioms SAQG.Full.Dynamics.no_finite_shear_inertia_from_positive_quadratic_absorption
+#check SAQG.Full.Dynamics.no_fixed_column_of_signed_body_and_bare_mismatch
+#print axioms SAQG.Full.Dynamics.no_fixed_column_of_signed_body_and_bare_mismatch
+#check SAQG.Full.Dynamics.no_fixed_port_when_bare_scalar_differs
+#print axioms SAQG.Full.Dynamics.no_fixed_port_when_bare_scalar_differs
+#check SAQG.Full.Dynamics.optimal_preparation
+#print axioms SAQG.Full.Dynamics.optimal_preparation
+#check SAQG.Full.Dynamics.optimal_unique
+#print axioms SAQG.Full.Dynamics.optimal_unique
+#check SAQG.Full.Dynamics.orderChart_tonelli
+#print axioms SAQG.Full.Dynamics.orderChart_tonelli
+#check SAQG.Full.Dynamics.orderChart_weak_joint_transform
+#print axioms SAQG.Full.Dynamics.orderChart_weak_joint_transform
+#check SAQG.Full.Dynamics.ordered_dirac_plus_scalar_numerator
+#print axioms SAQG.Full.Dynamics.ordered_dirac_plus_scalar_numerator
+#check SAQG.Full.Dynamics.ordered_pseudoscalar_spin_trace
+#print axioms SAQG.Full.Dynamics.ordered_pseudoscalar_spin_trace
+#check SAQG.Full.Dynamics.ordinary_frame_box_charge_flux
+#print axioms SAQG.Full.Dynamics.ordinary_frame_box_charge_flux
+#check SAQG.Full.Dynamics.originalComplianceExposure_exact_CDF
+#print axioms SAQG.Full.Dynamics.originalComplianceExposure_exact_CDF
+#check SAQG.Full.Dynamics.originalMassiveImage_KOne
+#print axioms SAQG.Full.Dynamics.originalMassiveImage_KOne
+#check SAQG.Full.Dynamics.original_actual_dynamical_source_spring_recoil
+#print axioms SAQG.Full.Dynamics.original_actual_dynamical_source_spring_recoil
+#check SAQG.Full.Dynamics.original_actual_isolated_support_mass_changes_quadratically
+#print axioms SAQG.Full.Dynamics.original_actual_isolated_support_mass_changes_quadratically
+#check SAQG.Full.Dynamics.original_actual_isolated_support_uniform_second_order
+#print axioms SAQG.Full.Dynamics.original_actual_isolated_support_uniform_second_order
+#check SAQG.Full.Dynamics.original_actual_joint_sudden_loss_hilbert
+#print axioms SAQG.Full.Dynamics.original_actual_joint_sudden_loss_hilbert
+#check SAQG.Full.Dynamics.original_actual_joint_sudden_mark_loss
+#print axioms SAQG.Full.Dynamics.original_actual_joint_sudden_mark_loss
+#check SAQG.Full.Dynamics.original_actual_joint_sudden_mark_loss_normalized
+#print axioms SAQG.Full.Dynamics.original_actual_joint_sudden_mark_loss_normalized
+#check SAQG.Full.Dynamics.original_actual_mount_euclidean_response
+#print axioms SAQG.Full.Dynamics.original_actual_mount_euclidean_response
+#check SAQG.Full.Dynamics.original_actual_mount_same_graph_frozen_deficit
+#print axioms SAQG.Full.Dynamics.original_actual_mount_same_graph_frozen_deficit
+#check SAQG.Full.Dynamics.original_actual_mount_squared_sideband_slope
+#print axioms SAQG.Full.Dynamics.original_actual_mount_squared_sideband_slope
+#check SAQG.Full.Dynamics.original_actual_mounted_following_kinetic_matrix
+#print axioms SAQG.Full.Dynamics.original_actual_mounted_following_kinetic_matrix
+#check SAQG.Full.Dynamics.original_actual_mounted_origin_transverse_inertia
+#print axioms SAQG.Full.Dynamics.original_actual_mounted_origin_transverse_inertia
+#check SAQG.Full.Dynamics.original_actual_port_real_causal_scan_hamilton_trajectory
+#print axioms SAQG.Full.Dynamics.original_actual_port_real_causal_scan_hamilton_trajectory
+#check SAQG.Full.Dynamics.original_actual_signed_frame_kinetic_connection_not_zero
+#print axioms SAQG.Full.Dynamics.original_actual_signed_frame_kinetic_connection_not_zero
+#check SAQG.Full.Dynamics.original_actual_signed_frame_origin_connection
+#print axioms SAQG.Full.Dynamics.original_actual_signed_frame_origin_connection
+#check SAQG.Full.Dynamics.original_actual_signed_frame_time_kinetic
+#print axioms SAQG.Full.Dynamics.original_actual_signed_frame_time_kinetic
+#check SAQG.Full.Dynamics.original_actual_signed_port_causal_scan
+#print axioms SAQG.Full.Dynamics.original_actual_signed_port_causal_scan
+#check SAQG.Full.Dynamics.original_actual_static_mount_unique
+#print axioms SAQG.Full.Dynamics.original_actual_static_mount_unique
+#check SAQG.Full.Dynamics.original_averaged_mount_D2_equals_graph_frozen
+#print axioms SAQG.Full.Dynamics.original_averaged_mount_D2_equals_graph_frozen
+#check SAQG.Full.Dynamics.original_averaged_mounted_scalar_dirac_clamp
+#print axioms SAQG.Full.Dynamics.original_averaged_mounted_scalar_dirac_clamp
+#check SAQG.Full.Dynamics.original_axial_mode_cubic_bound
+#print axioms SAQG.Full.Dynamics.original_axial_mode_cubic_bound
+#check SAQG.Full.Dynamics.original_first_harmonic_quartet_extension
+#print axioms SAQG.Full.Dynamics.original_first_harmonic_quartet_extension
+#check SAQG.Full.Dynamics.original_four_trace_corner_expansion
+#print axioms SAQG.Full.Dynamics.original_four_trace_corner_expansion
+#check SAQG.Full.Dynamics.original_graph_zero_sector_weight_inertia_independent
+#print axioms SAQG.Full.Dynamics.original_graph_zero_sector_weight_inertia_independent
+#check SAQG.Full.Dynamics.original_held_ground_second_order_clamp
+#print axioms SAQG.Full.Dynamics.original_held_ground_second_order_clamp
+#check SAQG.Full.Dynamics.original_held_mounted_port_is_actual_equilibrium
+#print axioms SAQG.Full.Dynamics.original_held_mounted_port_is_actual_equilibrium
+#check SAQG.Full.Dynamics.original_holonomy_ground_first_cosine
+#print axioms SAQG.Full.Dynamics.original_holonomy_ground_first_cosine
+#check SAQG.Full.Dynamics.original_holonomy_ground_first_cosine_pos
+#print axioms SAQG.Full.Dynamics.original_holonomy_ground_first_cosine_pos
+#check SAQG.Full.Dynamics.original_holonomy_pressure_first_cosine_pos
+#print axioms SAQG.Full.Dynamics.original_holonomy_pressure_first_cosine_pos
+#check SAQG.Full.Dynamics.original_loaded_uniform_holonomy_ground
+#print axioms SAQG.Full.Dynamics.original_loaded_uniform_holonomy_ground
+#check SAQG.Full.Dynamics.original_mass_window_weighted_heat
+#print axioms SAQG.Full.Dynamics.original_mass_window_weighted_heat
+#check SAQG.Full.Dynamics.original_matter_copy_record_is_nonquiet
+#print axioms SAQG.Full.Dynamics.original_matter_copy_record_is_nonquiet
+#check SAQG.Full.Dynamics.original_mobile_holonomy_nonconstant_ground
+#print axioms SAQG.Full.Dynamics.original_mobile_holonomy_nonconstant_ground
+#check SAQG.Full.Dynamics.original_mount_vacuum_parseval_as_finite_graph
+#print axioms SAQG.Full.Dynamics.original_mount_vacuum_parseval_as_finite_graph
+#check SAQG.Full.Dynamics.original_mounted_clamp_at_actual_number_state
+#print axioms SAQG.Full.Dynamics.original_mounted_clamp_at_actual_number_state
+#check SAQG.Full.Dynamics.original_nonzero_image_time_window
+#print axioms SAQG.Full.Dynamics.original_nonzero_image_time_window
+#check SAQG.Full.Dynamics.original_nonzero_image_window
+#print axioms SAQG.Full.Dynamics.original_nonzero_image_window
+#check SAQG.Full.Dynamics.original_null_density_window
+#print axioms SAQG.Full.Dynamics.original_null_density_window
+#check SAQG.Full.Dynamics.original_null_image_fubini
+#print axioms SAQG.Full.Dynamics.original_null_image_fubini
+#check SAQG.Full.Dynamics.original_quartet_first_harmonic_persists_in_mass_window
+#print axioms SAQG.Full.Dynamics.original_quartet_first_harmonic_persists_in_mass_window
+#check SAQG.Full.Dynamics.original_quartet_null_hasDerivAt
+#print axioms SAQG.Full.Dynamics.original_quartet_null_hasDerivAt
+#check SAQG.Full.Dynamics.original_quartet_uniform_hasDerivWithinAt
+#print axioms SAQG.Full.Dynamics.original_quartet_uniform_hasDerivWithinAt
+#check SAQG.Full.Dynamics.original_released_law_positive_forward
+#print axioms SAQG.Full.Dynamics.original_released_law_positive_forward
+#check SAQG.Full.Dynamics.original_rigid_nonzero_windings_vanish
+#print axioms SAQG.Full.Dynamics.original_rigid_nonzero_windings_vanish
+#check SAQG.Full.Dynamics.original_rigid_null_hasSlope_infinite
+#print axioms SAQG.Full.Dynamics.original_rigid_null_hasSlope_infinite
+#check SAQG.Full.Dynamics.original_rigid_quartet_first_harmonic_at_minimum
+#print axioms SAQG.Full.Dynamics.original_rigid_quartet_first_harmonic_at_minimum
+#check SAQG.Full.Dynamics.original_ring_whole_positive_winding_corner_image
+#print axioms SAQG.Full.Dynamics.original_ring_whole_positive_winding_corner_image
+#check SAQG.Full.Dynamics.original_same_graph_sideband_recoil
+#print axioms SAQG.Full.Dynamics.original_same_graph_sideband_recoil
+#check SAQG.Full.Dynamics.original_seam_long_excess_raw_corner_sum
+#print axioms SAQG.Full.Dynamics.original_seam_long_excess_raw_corner_sum
+#check SAQG.Full.Dynamics.original_seam_short_rest_bigO
+#print axioms SAQG.Full.Dynamics.original_seam_short_rest_bigO
+#check SAQG.Full.Dynamics.original_seam_short_rest_quadratic
+#print axioms SAQG.Full.Dynamics.original_seam_short_rest_quadratic
+#check SAQG.Full.Dynamics.original_shared_mount_actual_collective_response
+#print axioms SAQG.Full.Dynamics.original_shared_mount_actual_collective_response
+#check SAQG.Full.Dynamics.original_shared_mount_actual_response_per_copy
+#print axioms SAQG.Full.Dynamics.original_shared_mount_actual_response_per_copy
+#check SAQG.Full.Dynamics.original_shared_mount_all_actual_sector_scaling
+#print axioms SAQG.Full.Dynamics.original_shared_mount_all_actual_sector_scaling
+#check SAQG.Full.Dynamics.original_shared_mount_two_actual_degrees
+#print axioms SAQG.Full.Dynamics.original_shared_mount_two_actual_degrees
+#check SAQG.Full.Dynamics.original_shared_mounted_copy_records_are_distinct
+#print axioms SAQG.Full.Dynamics.original_shared_mounted_copy_records_are_distinct
+#check SAQG.Full.Dynamics.original_signed_mount_vacuum_coefficient_exact
+#print axioms SAQG.Full.Dynamics.original_signed_mount_vacuum_coefficient_exact
+#check SAQG.Full.Dynamics.original_uniform_holonomy_actual_null_stress
+#print axioms SAQG.Full.Dynamics.original_uniform_holonomy_actual_null_stress
+#check SAQG.Full.Dynamics.original_uniform_holonomy_ground_density
+#print axioms SAQG.Full.Dynamics.original_uniform_holonomy_ground_density
+#check SAQG.Full.Dynamics.original_uniform_holonomy_homogeneous_Taylor
+#print axioms SAQG.Full.Dynamics.original_uniform_holonomy_homogeneous_Taylor
+#check SAQG.Full.Dynamics.original_uniform_holonomy_nullStress_variance_pos
+#print axioms SAQG.Full.Dynamics.original_uniform_holonomy_nullStress_variance_pos
+#check SAQG.Full.Dynamics.original_uniform_holonomy_ordered_moment
+#print axioms SAQG.Full.Dynamics.original_uniform_holonomy_ordered_moment
+#check SAQG.Full.Dynamics.original_uniform_holonomy_propagating_quotient
+#print axioms SAQG.Full.Dynamics.original_uniform_holonomy_propagating_quotient
+#check SAQG.Full.Dynamics.original_zero_load_actual_spring_reaction
+#print axioms SAQG.Full.Dynamics.original_zero_load_actual_spring_reaction
+#check SAQG.Full.Dynamics.pairKernel_single_shear_measure
+#print axioms SAQG.Full.Dynamics.pairKernel_single_shear_measure
+#check SAQG.Full.Dynamics.pairLegGaussian_lintegral
+#print axioms SAQG.Full.Dynamics.pairLegGaussian_lintegral
+#check SAQG.Full.Dynamics.pairPole_threshold
+#print axioms SAQG.Full.Dynamics.pairPole_threshold
+#check SAQG.Full.Dynamics.pairPole_threshold_attained
+#print axioms SAQG.Full.Dynamics.pairPole_threshold_attained
+#check SAQG.Full.Dynamics.pairRealFactor_eq_measured
+#print axioms SAQG.Full.Dynamics.pairRealFactor_eq_measured
+#check SAQG.Full.Dynamics.pairTimeBias_cosh
+#print axioms SAQG.Full.Dynamics.pairTimeBias_cosh
+#check SAQG.Full.Dynamics.pairTimeBias_radial_strict
+#print axioms SAQG.Full.Dynamics.pairTimeBias_radial_strict
+#check SAQG.Full.Dynamics.pairTimeMoment_one_feynman
+#print axioms SAQG.Full.Dynamics.pairTimeMoment_one_feynman
+#check SAQG.Full.Dynamics.pair_integral_continuousAt_zero
+#print axioms SAQG.Full.Dynamics.pair_integral_continuousAt_zero
+#check SAQG.Full.Dynamics.pair_spectrum_density
+#print axioms SAQG.Full.Dynamics.pair_spectrum_density
+#check SAQG.Full.Dynamics.pair_zero_static
+#print axioms SAQG.Full.Dynamics.pair_zero_static
+#check SAQG.Full.Dynamics.parameter_radial_covariance_strict
+#print axioms SAQG.Full.Dynamics.parameter_radial_covariance_strict
+#check SAQG.Full.Dynamics.phasedCentre_density
+#print axioms SAQG.Full.Dynamics.phasedCentre_density
+#check SAQG.Full.Dynamics.phasedCentre_deriv_density
+#print axioms SAQG.Full.Dynamics.phasedCentre_deriv_density
+#check SAQG.Full.Dynamics.physicalPair_measure_pushforward
+#print axioms SAQG.Full.Dynamics.physicalPair_measure_pushforward
+#check SAQG.Full.Dynamics.physicalPair_parameter_pushforward
+#print axioms SAQG.Full.Dynamics.physicalPair_parameter_pushforward
+#check SAQG.Full.Dynamics.physical_dressed_signed_block_inverse
+#print axioms SAQG.Full.Dynamics.physical_dressed_signed_block_inverse
+#check SAQG.Full.Dynamics.physical_dressed_signed_offdiag_read
+#print axioms SAQG.Full.Dynamics.physical_dressed_signed_offdiag_read
+#check SAQG.Full.Dynamics.physical_low_side_transfer_window
+#print axioms SAQG.Full.Dynamics.physical_low_side_transfer_window
+#check SAQG.Full.Dynamics.physical_mount_coordinate_product_vacuum
+#print axioms SAQG.Full.Dynamics.physical_mount_coordinate_product_vacuum
+#check SAQG.Full.Dynamics.physical_mount_coordinate_two_factor_shear_scale
+#print axioms SAQG.Full.Dynamics.physical_mount_coordinate_two_factor_shear_scale
+#check SAQG.Full.Dynamics.physical_mount_hamiltonian_momentum_variation
+#print axioms SAQG.Full.Dynamics.physical_mount_hamiltonian_momentum_variation
+#check SAQG.Full.Dynamics.physical_mount_harmonic_equation
+#print axioms SAQG.Full.Dynamics.physical_mount_harmonic_equation
+#check SAQG.Full.Dynamics.physical_mount_spring_reaction_at_actual_setting
+#print axioms SAQG.Full.Dynamics.physical_mount_spring_reaction_at_actual_setting
+#check SAQG.Full.Dynamics.physical_pair_nu_zero_equal
+#print axioms SAQG.Full.Dynamics.physical_pair_nu_zero_equal
+#check SAQG.Full.Dynamics.physical_phase_cosine_integral_zero
+#print axioms SAQG.Full.Dynamics.physical_phase_cosine_integral_zero
+#check SAQG.Full.Dynamics.plane_pair_feynman
+#print axioms SAQG.Full.Dynamics.plane_pair_feynman
+#check SAQG.Full.Dynamics.positiveSubordination_conditional_strict
+#print axioms SAQG.Full.Dynamics.positiveSubordination_conditional_strict
+#check SAQG.Full.Dynamics.positiveSubordination_moment_strict
+#print axioms SAQG.Full.Dynamics.positiveSubordination_moment_strict
+#check SAQG.Full.Dynamics.positive_multiplication_zero_expectation
+#print axioms SAQG.Full.Dynamics.positive_multiplication_zero_expectation
+#check SAQG.Full.Dynamics.positive_pair_response
+#print axioms SAQG.Full.Dynamics.positive_pair_response
+#check SAQG.Full.Dynamics.positive_series_coefficients_measurable
+#print axioms SAQG.Full.Dynamics.positive_series_coefficients_measurable
+#check SAQG.Full.Dynamics.positive_series_coefficients_unique
+#print axioms SAQG.Full.Dynamics.positive_series_coefficients_unique
+#check SAQG.Full.Dynamics.positive_shear_tendsto_zero
+#print axioms SAQG.Full.Dynamics.positive_shear_tendsto_zero
+#check SAQG.Full.Dynamics.printed_commuting_density_strict_open
+#print axioms SAQG.Full.Dynamics.printed_commuting_density_strict_open
+#check SAQG.Full.Dynamics.printed_commuting_rn_representative
+#print axioms SAQG.Full.Dynamics.printed_commuting_rn_representative
+#check SAQG.Full.Dynamics.properTimeTwoLeg_integral
+#print axioms SAQG.Full.Dynamics.properTimeTwoLeg_integral
+#check SAQG.Full.Dynamics.protected_residue_under_soft_matching_log
+#print axioms SAQG.Full.Dynamics.protected_residue_under_soft_matching_log
+#check SAQG.Full.Dynamics.quadratic_point_absorption_exhausts_shear_at_finite_cutoff
+#print axioms SAQG.Full.Dynamics.quadratic_point_absorption_exhausts_shear_at_finite_cutoff
+#check SAQG.Full.Dynamics.radial_square_integral
+#print axioms SAQG.Full.Dynamics.radial_square_integral
+#check SAQG.Full.Dynamics.reciprocalFluxWeight_exact
+#print axioms SAQG.Full.Dynamics.reciprocalFluxWeight_exact
+#check SAQG.Full.Dynamics.reciprocalFluxWeight_total
+#print axioms SAQG.Full.Dynamics.reciprocalFluxWeight_total
+#check SAQG.Full.Dynamics.reciprocalNormalProfile_static_work
+#print axioms SAQG.Full.Dynamics.reciprocalNormalProfile_static_work
+#check SAQG.Full.Dynamics.reciprocalPort_positive_jump_formula
+#print axioms SAQG.Full.Dynamics.reciprocalPort_positive_jump_formula
+#check SAQG.Full.Dynamics.reciprocalPort_schur
+#print axioms SAQG.Full.Dynamics.reciprocalPort_schur
+#check SAQG.Full.Dynamics.reciprocal_incidence_really_is_loaded_column
+#print axioms SAQG.Full.Dynamics.reciprocal_incidence_really_is_loaded_column
+#check SAQG.Full.Dynamics.reciprocal_incident_work_is_loaded_weight
+#print axioms SAQG.Full.Dynamics.reciprocal_incident_work_is_loaded_weight
+#check SAQG.Full.Dynamics.rectangular_load_log
+#print axioms SAQG.Full.Dynamics.rectangular_load_log
+#check SAQG.Full.Dynamics.rectangular_loaded_port_inverse_identity
+#print axioms SAQG.Full.Dynamics.rectangular_loaded_port_inverse_identity
+#check SAQG.Full.Dynamics.rectangular_port_dyson
+#print axioms SAQG.Full.Dynamics.rectangular_port_dyson
+#check SAQG.Full.Dynamics.released_actual_atomic_approximation
+#print axioms SAQG.Full.Dynamics.released_actual_atomic_approximation
+#check SAQG.Full.Dynamics.released_finite_denominator_upper
+#print axioms SAQG.Full.Dynamics.released_finite_denominator_upper
+#check SAQG.Full.Dynamics.released_finite_inverse_positive_simple_residue
+#print axioms SAQG.Full.Dynamics.released_finite_inverse_positive_simple_residue
+#check SAQG.Full.Dynamics.resolvedPairKernel_exact
+#print axioms SAQG.Full.Dynamics.resolvedPairKernel_exact
+#check SAQG.Full.Dynamics.rigid_unit_free_inverse_keeps_compliance
+#print axioms SAQG.Full.Dynamics.rigid_unit_free_inverse_keeps_compliance
+#check SAQG.Full.Dynamics.rigid_winding_null_vanishes
+#print axioms SAQG.Full.Dynamics.rigid_winding_null_vanishes
+#check SAQG.Full.Dynamics.ringAxialNullStress_image_integral
+#print axioms SAQG.Full.Dynamics.ringAxialNullStress_image_integral
+#check SAQG.Full.Dynamics.ringAxialNullStress_image_sum
+#print axioms SAQG.Full.Dynamics.ringAxialNullStress_image_sum
+#check SAQG.Full.Dynamics.ringImage_pos
+#print axioms SAQG.Full.Dynamics.ringImage_pos
+#check SAQG.Full.Dynamics.ringMomentEnvelopeTime_integrable
+#print axioms SAQG.Full.Dynamics.ringMomentEnvelopeTime_integrable
+#check SAQG.Full.Dynamics.ringPairDirect_time_exact
+#print axioms SAQG.Full.Dynamics.ringPairDirect_time_exact
+#check SAQG.Full.Dynamics.ringPairTime_pointwise
+#print axioms SAQG.Full.Dynamics.ringPairTime_pointwise
+#check SAQG.Full.Dynamics.ringPairTime_uncut
+#print axioms SAQG.Full.Dynamics.ringPairTime_uncut
+#check SAQG.Full.Dynamics.ringPressureImage_pos
+#print axioms SAQG.Full.Dynamics.ringPressureImage_pos
+#check SAQG.Full.Dynamics.ring_actual_moment_envelope
+#print axioms SAQG.Full.Dynamics.ring_actual_moment_envelope
+#check SAQG.Full.Dynamics.ring_actual_moment_integrable
+#print axioms SAQG.Full.Dynamics.ring_actual_moment_integrable
+#check SAQG.Full.Dynamics.ring_conditional_physical_null_phase
+#print axioms SAQG.Full.Dynamics.ring_conditional_physical_null_phase
+#check SAQG.Full.Dynamics.ring_even_image_null_bound
+#print axioms SAQG.Full.Dynamics.ring_even_image_null_bound
+#check SAQG.Full.Dynamics.ring_even_null_image_winding_neg
+#print axioms SAQG.Full.Dynamics.ring_even_null_image_winding_neg
+#check SAQG.Full.Dynamics.ring_filter_moment_remainder
+#print axioms SAQG.Full.Dynamics.ring_filter_moment_remainder
+#check SAQG.Full.Dynamics.ring_finite_twist_coefficient_bounded
+#print axioms SAQG.Full.Dynamics.ring_finite_twist_coefficient_bounded
+#check SAQG.Full.Dynamics.ring_loaded_derivative_step
+#print axioms SAQG.Full.Dynamics.ring_loaded_derivative_step
+#check SAQG.Full.Dynamics.ring_loaded_direct_test_from_rectangle
+#print axioms SAQG.Full.Dynamics.ring_loaded_direct_test_from_rectangle
+#check SAQG.Full.Dynamics.ring_loaded_image_quotient_continuousAt_zero
+#print axioms SAQG.Full.Dynamics.ring_loaded_image_quotient_continuousAt_zero
+#check SAQG.Full.Dynamics.ring_loaded_level_atom_visible
+#print axioms SAQG.Full.Dynamics.ring_loaded_level_atom_visible
+#check SAQG.Full.Dynamics.ring_loaded_null_extension_derivative
+#print axioms SAQG.Full.Dynamics.ring_loaded_null_extension_derivative
+#check SAQG.Full.Dynamics.ring_loaded_resolved_test
+#print axioms SAQG.Full.Dynamics.ring_loaded_resolved_test
+#check SAQG.Full.Dynamics.ring_loaded_two_visible_pair
+#print axioms SAQG.Full.Dynamics.ring_loaded_two_visible_pair
+#check SAQG.Full.Dynamics.ring_measured_even_image_harmonic_limit
+#print axioms SAQG.Full.Dynamics.ring_measured_even_image_harmonic_limit
+#check SAQG.Full.Dynamics.ring_measured_response_integrable
+#print axioms SAQG.Full.Dynamics.ring_measured_response_integrable
+#check SAQG.Full.Dynamics.ring_original_finite_twist_no_common_reading
+#print axioms SAQG.Full.Dynamics.ring_original_finite_twist_no_common_reading
+#check SAQG.Full.Dynamics.ring_original_finite_twist_no_common_reading_unbounded
+#print axioms SAQG.Full.Dynamics.ring_original_finite_twist_no_common_reading_unbounded
+#check SAQG.Full.Dynamics.ring_original_finite_twist_oriented_winding
+#print axioms SAQG.Full.Dynamics.ring_original_finite_twist_oriented_winding
+#check SAQG.Full.Dynamics.ring_original_finite_twist_reading_high_harmonic
+#print axioms SAQG.Full.Dynamics.ring_original_finite_twist_reading_high_harmonic
+#check SAQG.Full.Dynamics.ring_original_homogeneous_Taylor_moment
+#print axioms SAQG.Full.Dynamics.ring_original_homogeneous_Taylor_moment
+#check SAQG.Full.Dynamics.ring_original_image_extension_null_value_and_slope
+#print axioms SAQG.Full.Dynamics.ring_original_image_extension_null_value_and_slope
+#check SAQG.Full.Dynamics.ring_original_image_iteratedDeriv
+#print axioms SAQG.Full.Dynamics.ring_original_image_iteratedDeriv
+#check SAQG.Full.Dynamics.ring_original_kernel_equals_image_extension
+#print axioms SAQG.Full.Dynamics.ring_original_kernel_equals_image_extension
+#check SAQG.Full.Dynamics.ring_original_loaded_propagating_images
+#print axioms SAQG.Full.Dynamics.ring_original_loaded_propagating_images
+#check SAQG.Full.Dynamics.ring_original_measured_no_finite_twist_cancellation
+#print axioms SAQG.Full.Dynamics.ring_original_measured_no_finite_twist_cancellation
+#check SAQG.Full.Dynamics.ring_original_null_eventually_above_finite_read
+#print axioms SAQG.Full.Dynamics.ring_original_null_eventually_above_finite_read
+#check SAQG.Full.Dynamics.ring_original_null_not_match_strict_finite_read
+#print axioms SAQG.Full.Dynamics.ring_original_null_not_match_strict_finite_read
+#check SAQG.Full.Dynamics.ring_original_null_phase_at_time
+#print axioms SAQG.Full.Dynamics.ring_original_null_phase_at_time
+#check SAQG.Full.Dynamics.ring_original_null_slope_high_harmonic
+#print axioms SAQG.Full.Dynamics.ring_original_null_slope_high_harmonic
+#check SAQG.Full.Dynamics.ring_original_null_winding_as_even_image
+#print axioms SAQG.Full.Dynamics.ring_original_null_winding_as_even_image
+#check SAQG.Full.Dynamics.ring_original_positive_winding_is_resolved
+#print axioms SAQG.Full.Dynamics.ring_original_positive_winding_is_resolved
+#check SAQG.Full.Dynamics.ring_original_quotient_as_positive_winding
+#print axioms SAQG.Full.Dynamics.ring_original_quotient_as_positive_winding
+#check SAQG.Full.Dynamics.ring_original_visible_pair_nonzero
+#print axioms SAQG.Full.Dynamics.ring_original_visible_pair_nonzero
+#check SAQG.Full.Dynamics.ring_original_winding_even
+#print axioms SAQG.Full.Dynamics.ring_original_winding_even
+#check SAQG.Full.Dynamics.ring_original_winding_norm_summable
+#print axioms SAQG.Full.Dynamics.ring_original_winding_norm_summable
+#check SAQG.Full.Dynamics.ring_pair_base_ceiling
+#print axioms SAQG.Full.Dynamics.ring_pair_base_ceiling
+#check SAQG.Full.Dynamics.ring_pair_base_gap
+#print axioms SAQG.Full.Dynamics.ring_pair_base_gap
+#check SAQG.Full.Dynamics.ring_pair_fraction_product
+#print axioms SAQG.Full.Dynamics.ring_pair_fraction_product
+#check SAQG.Full.Dynamics.ring_pair_sampling_exact_integral
+#print axioms SAQG.Full.Dynamics.ring_pair_sampling_exact_integral
+#check SAQG.Full.Dynamics.ring_pair_sampling_exact_measure
+#print axioms SAQG.Full.Dynamics.ring_pair_sampling_exact_measure
+#check SAQG.Full.Dynamics.ring_physical_pair_fraction
+#print axioms SAQG.Full.Dynamics.ring_physical_pair_fraction
+#check SAQG.Full.Dynamics.ring_physical_pair_heat_images
+#print axioms SAQG.Full.Dynamics.ring_physical_pair_heat_images
+#check SAQG.Full.Dynamics.ring_physical_pair_mass_gap
+#print axioms SAQG.Full.Dynamics.ring_physical_pair_mass_gap
+#check SAQG.Full.Dynamics.ring_physical_pair_support_box
+#print axioms SAQG.Full.Dynamics.ring_physical_pair_support_box
+#check SAQG.Full.Dynamics.ring_physical_twist_moment_envelope
+#print axioms SAQG.Full.Dynamics.ring_physical_twist_moment_envelope
+#check SAQG.Full.Dynamics.ring_physical_twist_moment_nonneg
+#print axioms SAQG.Full.Dynamics.ring_physical_twist_moment_nonneg
+#check SAQG.Full.Dynamics.ring_physical_twist_moment_pos
+#print axioms SAQG.Full.Dynamics.ring_physical_twist_moment_pos
+#check SAQG.Full.Dynamics.ring_physical_twist_pointwise_order
+#print axioms SAQG.Full.Dynamics.ring_physical_twist_pointwise_order
+#check SAQG.Full.Dynamics.ring_positive_exchange
+#print axioms SAQG.Full.Dynamics.ring_positive_exchange
+#check SAQG.Full.Dynamics.ring_propagating_atomic_taylor_moment
+#print axioms SAQG.Full.Dynamics.ring_propagating_atomic_taylor_moment
+#check SAQG.Full.Dynamics.ring_propagating_measured_image_exchange
+#print axioms SAQG.Full.Dynamics.ring_propagating_measured_image_exchange
+#check SAQG.Full.Dynamics.ring_propagating_moment_atomic_image
+#print axioms SAQG.Full.Dynamics.ring_propagating_moment_atomic_image
+#check SAQG.Full.Dynamics.ring_resolved_actual_filter
+#print axioms SAQG.Full.Dynamics.ring_resolved_actual_filter
+#check SAQG.Full.Dynamics.ring_resolved_actual_moments_summable
+#print axioms SAQG.Full.Dynamics.ring_resolved_actual_moments_summable
+#check SAQG.Full.Dynamics.ring_resolved_actual_power
+#print axioms SAQG.Full.Dynamics.ring_resolved_actual_power
+#check SAQG.Full.Dynamics.ring_resolved_actual_twist_finite_expansion
+#print axioms SAQG.Full.Dynamics.ring_resolved_actual_twist_finite_expansion
+#check SAQG.Full.Dynamics.ring_resolved_moment_order
+#print axioms SAQG.Full.Dynamics.ring_resolved_moment_order
+#check SAQG.Full.Dynamics.ring_resolved_moment_positive
+#print axioms SAQG.Full.Dynamics.ring_resolved_moment_positive
+#check SAQG.Full.Dynamics.ring_resolved_moments_integrable
+#print axioms SAQG.Full.Dynamics.ring_resolved_moments_integrable
+#check SAQG.Full.Dynamics.ring_resolved_pair_proper_time
+#print axioms SAQG.Full.Dynamics.ring_resolved_pair_proper_time
+#check SAQG.Full.Dynamics.ring_resolved_response_abs_le_weight
+#print axioms SAQG.Full.Dynamics.ring_resolved_response_abs_le_weight
+#check SAQG.Full.Dynamics.ring_resolved_twists_no_unbounded_match
+#print axioms SAQG.Full.Dynamics.ring_resolved_twists_no_unbounded_match
+#check SAQG.Full.Dynamics.ring_rigid_null_image_series
+#print axioms SAQG.Full.Dynamics.ring_rigid_null_image_series
+#check SAQG.Full.Dynamics.ring_series_spring_defect
+#print axioms SAQG.Full.Dynamics.ring_series_spring_defect
+#check SAQG.Full.Dynamics.ring_series_spring_slope_and_correction
+#print axioms SAQG.Full.Dynamics.ring_series_spring_slope_and_correction
+#check SAQG.Full.Dynamics.ring_shifted_gaussian_theta
+#print axioms SAQG.Full.Dynamics.ring_shifted_gaussian_theta
+#check SAQG.Full.Dynamics.ring_twist_finite_series_remainder
+#print axioms SAQG.Full.Dynamics.ring_twist_finite_series_remainder
+#check SAQG.Full.Dynamics.ring_twist_first_nonzero_dominates
+#print axioms SAQG.Full.Dynamics.ring_twist_first_nonzero_dominates
+#check SAQG.Full.Dynamics.ring_twisted_cannot_match_unbounded_of_exact_expansion
+#print axioms SAQG.Full.Dynamics.ring_twisted_cannot_match_unbounded_of_exact_expansion
+#check SAQG.Full.Dynamics.ring_winding_moment_integrated
+#print axioms SAQG.Full.Dynamics.ring_winding_moment_integrated
+#check SAQG.Full.Dynamics.ring_winding_moment_pointwise
+#print axioms SAQG.Full.Dynamics.ring_winding_moment_pointwise
+#check SAQG.Full.Dynamics.ring_zero_winding_moment
+#print axioms SAQG.Full.Dynamics.ring_zero_winding_moment
+#check SAQG.Full.Dynamics.sameSignInput_projects_agreeing_signs
+#print axioms SAQG.Full.Dynamics.sameSignInput_projects_agreeing_signs
+#check SAQG.Full.Dynamics.same_pole_and_log_do_not_fix_regular_difference
+#print axioms SAQG.Full.Dynamics.same_pole_and_log_do_not_fix_regular_difference
+#check SAQG.Full.Dynamics.same_soft_log_leaves_scale_and_cuts
+#print axioms SAQG.Full.Dynamics.same_soft_log_leaves_scale_and_cuts
+#check SAQG.Full.Dynamics.same_soft_log_regular_limit
+#print axioms SAQG.Full.Dynamics.same_soft_log_regular_limit
+#check SAQG.Full.Dynamics.same_soft_matching_scale_cancels
+#print axioms SAQG.Full.Dynamics.same_soft_matching_scale_cancels
+#check SAQG.Full.Dynamics.saturated_reserve_hessian_nonnegative
+#print axioms SAQG.Full.Dynamics.saturated_reserve_hessian_nonnegative
+#check SAQG.Full.Dynamics.saturated_reserve_tangent
+#print axioms SAQG.Full.Dynamics.saturated_reserve_tangent
+#check SAQG.Full.Dynamics.scalar_covariant_neutral_charge_vacuum
+#print axioms SAQG.Full.Dynamics.scalar_covariant_neutral_charge_vacuum
+#check SAQG.Full.Dynamics.scalar_covariant_quiet_matrix_element_zero
+#print axioms SAQG.Full.Dynamics.scalar_covariant_quiet_matrix_element_zero
+#check SAQG.Full.Dynamics.scalar_density_number_vacuum
+#print axioms SAQG.Full.Dynamics.scalar_density_number_vacuum
+#check SAQG.Full.Dynamics.scaled_actual_ports
+#print axioms SAQG.Full.Dynamics.scaled_actual_ports
+#check SAQG.Full.Dynamics.schurGuideR_positive
+#print axioms SAQG.Full.Dynamics.schurGuideR_positive
+#check SAQG.Full.Dynamics.schurJumpRate_total_pos
+#print axioms SAQG.Full.Dynamics.schurJumpRate_total_pos
+#check SAQG.Full.Dynamics.seamAxialTension_eq_of_log_stationary
+#print axioms SAQG.Full.Dynamics.seamAxialTension_eq_of_log_stationary
+#check SAQG.Full.Dynamics.seamLogDensity_hasDeriv
+#print axioms SAQG.Full.Dynamics.seamLogDensity_hasDeriv
+#check SAQG.Full.Dynamics.seamLogDensity_hasSecondDeriv
+#print axioms SAQG.Full.Dynamics.seamLogDensity_hasSecondDeriv
+#check SAQG.Full.Dynamics.seamLogDensity_scale
+#print axioms SAQG.Full.Dynamics.seamLogDensity_scale
+#check SAQG.Full.Dynamics.seamLogDifferential_continuousAt
+#print axioms SAQG.Full.Dynamics.seamLogDifferential_continuousAt
+#check SAQG.Full.Dynamics.seamLogDifferential_integral
+#print axioms SAQG.Full.Dynamics.seamLogDifferential_integral
+#check SAQG.Full.Dynamics.seamLogDifferential_perturbation
+#print axioms SAQG.Full.Dynamics.seamLogDifferential_perturbation
+#check SAQG.Full.Dynamics.seamLog_linear_winding_cancel
+#print axioms SAQG.Full.Dynamics.seamLog_linear_winding_cancel
+#check SAQG.Full.Dynamics.seamMeanDensity_perturbation
+#print axioms SAQG.Full.Dynamics.seamMeanDensity_perturbation
+#check SAQG.Full.Dynamics.seam_nondegenerate_local_persistence
+#print axioms SAQG.Full.Dynamics.seam_nondegenerate_local_persistence
+#check SAQG.Full.Dynamics.separated_gapped_resolvent_series
+#print axioms SAQG.Full.Dynamics.separated_gapped_resolvent_series
+#check SAQG.Full.Dynamics.shared_mount_exact_collective_linear_cube_root_bound
+#print axioms SAQG.Full.Dynamics.shared_mount_exact_collective_linear_cube_root_bound
+#check SAQG.Full.Dynamics.shared_mount_exact_collective_scaling
+#print axioms SAQG.Full.Dynamics.shared_mount_exact_collective_scaling
+#check SAQG.Full.Dynamics.shear_actual_local_spacetime_energy
+#print axioms SAQG.Full.Dynamics.shear_actual_local_spacetime_energy
+#check SAQG.Full.Dynamics.shear_actual_resolvent_norm_bound
+#print axioms SAQG.Full.Dynamics.shear_actual_resolvent_norm_bound
+#check SAQG.Full.Dynamics.shear_actuator_exact_heat_integral
+#print axioms SAQG.Full.Dynamics.shear_actuator_exact_heat_integral
+#check SAQG.Full.Dynamics.shear_actuator_posSemidef
+#print axioms SAQG.Full.Dynamics.shear_actuator_posSemidef
+#check SAQG.Full.Dynamics.shear_actuator_sylvester
+#print axioms SAQG.Full.Dynamics.shear_actuator_sylvester
+#check SAQG.Full.Dynamics.shear_actuator_unique
+#print axioms SAQG.Full.Dynamics.shear_actuator_unique
+#check SAQG.Full.Dynamics.shear_common_energy_form_closed
+#print axioms SAQG.Full.Dynamics.shear_common_energy_form_closed
+#check SAQG.Full.Dynamics.shear_common_line_has_one_dimension
+#print axioms SAQG.Full.Dynamics.shear_common_line_has_one_dimension
+#check SAQG.Full.Dynamics.shear_energy_graph_relative_form
+#print axioms SAQG.Full.Dynamics.shear_energy_graph_relative_form
+#check SAQG.Full.Dynamics.shear_form_gap_orthogonal
+#print axioms SAQG.Full.Dynamics.shear_form_gap_orthogonal
+#check SAQG.Full.Dynamics.shear_gamma_vanishes_at_a_common_gap_edge
+#print axioms SAQG.Full.Dynamics.shear_gamma_vanishes_at_a_common_gap_edge
+#check SAQG.Full.Dynamics.shear_load_edge_fixes_absolute_gamma
+#print axioms SAQG.Full.Dynamics.shear_load_edge_fixes_absolute_gamma
+#check SAQG.Full.Dynamics.shear_log_resolvent_actual_entry
+#print axioms SAQG.Full.Dynamics.shear_log_resolvent_actual_entry
+#check SAQG.Full.Dynamics.shear_log_resolvent_actual_frechet
+#print axioms SAQG.Full.Dynamics.shear_log_resolvent_actual_frechet
+#check SAQG.Full.Dynamics.shear_mass_operator_kernel_common_line
+#print axioms SAQG.Full.Dynamics.shear_mass_operator_kernel_common_line
+#check SAQG.Full.Dynamics.shear_mass_operator_positive_and_gap
+#print axioms SAQG.Full.Dynamics.shear_mass_operator_positive_and_gap
+#check SAQG.Full.Dynamics.shear_mass_operator_self_adjoint
+#print axioms SAQG.Full.Dynamics.shear_mass_operator_self_adjoint
+#check SAQG.Full.Dynamics.shear_moments_bound
+#print axioms SAQG.Full.Dynamics.shear_moments_bound
+#check SAQG.Full.Dynamics.shear_regular_mode_energy_nonneg_and_constant
+#print axioms SAQG.Full.Dynamics.shear_regular_mode_energy_nonneg_and_constant
+#check SAQG.Full.Dynamics.shear_relative_range_dense
+#print axioms SAQG.Full.Dynamics.shear_relative_range_dense
+#check SAQG.Full.Dynamics.shear_resolvent_integral_is_spectral_log
+#print axioms SAQG.Full.Dynamics.shear_resolvent_integral_is_spectral_log
+#check SAQG.Full.Dynamics.shear_response_remainder
+#print axioms SAQG.Full.Dynamics.shear_response_remainder
+#check SAQG.Full.Dynamics.shear_uniform_resolvent_gap_ball
+#print axioms SAQG.Full.Dynamics.shear_uniform_resolvent_gap_ball
+#check SAQG.Full.Dynamics.shear_unique_decomposition_if_first_moment_infinite
+#print axioms SAQG.Full.Dynamics.shear_unique_decomposition_if_first_moment_infinite
+#check SAQG.Full.Dynamics.shiftedLegFeynman_joint
+#print axioms SAQG.Full.Dynamics.shiftedLegFeynman_joint
+#check SAQG.Full.Dynamics.shifted_released_inverse_positive_atomic
+#print axioms SAQG.Full.Dynamics.shifted_released_inverse_positive_atomic
+#check SAQG.Full.Dynamics.signedPairConjugate_actual_Gram_root
+#print axioms SAQG.Full.Dynamics.signedPairConjugate_actual_Gram_root
+#check SAQG.Full.Dynamics.signedPairConjugate_magnitude
+#print axioms SAQG.Full.Dynamics.signedPairConjugate_magnitude
+#check SAQG.Full.Dynamics.signedPairConjugate_sign
+#print axioms SAQG.Full.Dynamics.signedPairConjugate_sign
+#check SAQG.Full.Dynamics.signed_mount_inverse_from_port
+#print axioms SAQG.Full.Dynamics.signed_mount_inverse_from_port
+#check SAQG.Full.Dynamics.signed_vertex_squared_mass_unitary_conjugation
+#print axioms SAQG.Full.Dynamics.signed_vertex_squared_mass_unitary_conjugation
+#check SAQG.Full.Dynamics.singleAxialHeat_weak_error
+#print axioms SAQG.Full.Dynamics.singleAxialHeat_weak_error
+#check SAQG.Full.Dynamics.singleLoadedHeatTrace4_factor
+#print axioms SAQG.Full.Dynamics.singleLoadedHeatTrace4_factor
+#check SAQG.Full.Dynamics.singleLoadedHeatTrace4_mixed_derivative
+#print axioms SAQG.Full.Dynamics.singleLoadedHeatTrace4_mixed_derivative
+#check SAQG.Full.Dynamics.singleLoadedKineticMass_exact
+#print axioms SAQG.Full.Dynamics.singleLoadedKineticMass_exact
+#check SAQG.Full.Dynamics.singleLoadedSquaredMass
+#print axioms SAQG.Full.Dynamics.singleLoadedSquaredMass
+#check SAQG.Full.Dynamics.singleWeakQuartet_kinetic_readout
+#print axioms SAQG.Full.Dynamics.singleWeakQuartet_kinetic_readout
+#check SAQG.Full.Dynamics.singleWeakQuartet_limit
+#print axioms SAQG.Full.Dynamics.singleWeakQuartet_limit
+#check SAQG.Full.Dynamics.singleWeak_finiteWinding_error
+#print axioms SAQG.Full.Dynamics.singleWeak_finiteWinding_error
+#check SAQG.Full.Dynamics.source_actual_commuting_released_certificate
+#print axioms SAQG.Full.Dynamics.source_actual_commuting_released_certificate
+#check SAQG.Full.Dynamics.source_actual_commuting_released_propagator
+#print axioms SAQG.Full.Dynamics.source_actual_commuting_released_propagator
+#check SAQG.Full.Dynamics.source_commuting_released_density_strict
+#print axioms SAQG.Full.Dynamics.source_commuting_released_density_strict
+#check SAQG.Full.Dynamics.source_commuting_released_measure_support
+#print axioms SAQG.Full.Dynamics.source_commuting_released_measure_support
+#check SAQG.Full.Dynamics.spectralShiftSolve_quadratic
+#print axioms SAQG.Full.Dynamics.spectralShiftSolve_quadratic
+#check SAQG.Full.Dynamics.spectralShiftSolve_spec
+#print axioms SAQG.Full.Dynamics.spectralShiftSolve_spec
+#check SAQG.Full.Dynamics.static_guide_full_stieltjes
+#print axioms SAQG.Full.Dynamics.static_guide_full_stieltjes
+#check SAQG.Full.Dynamics.static_impedance_profile_deriv
+#print axioms SAQG.Full.Dynamics.static_impedance_profile_deriv
+#check SAQG.Full.Dynamics.true_dirac_particle_hole_gap
+#print axioms SAQG.Full.Dynamics.true_dirac_particle_hole_gap
+#check SAQG.Full.Dynamics.true_loaded_common_offset_derivative
+#print axioms SAQG.Full.Dynamics.true_loaded_common_offset_derivative
+#check SAQG.Full.Dynamics.two_gap_matrix_vertex_derivatives
+#print axioms SAQG.Full.Dynamics.two_gap_matrix_vertex_derivatives
+#check SAQG.Full.Dynamics.two_gap_radial_squared_equals_feynman_slope
+#print axioms SAQG.Full.Dynamics.two_gap_radial_squared_equals_feynman_slope
+#check SAQG.Full.Dynamics.two_port_loaded_is_inverse
+#print axioms SAQG.Full.Dynamics.two_port_loaded_is_inverse
+#check SAQG.Full.Dynamics.two_port_squared_resolvent_im
+#print axioms SAQG.Full.Dynamics.two_port_squared_resolvent_im
+#check SAQG.Full.Dynamics.uniformHolonomyAverage_const
+#print axioms SAQG.Full.Dynamics.uniformHolonomyAverage_const
+#check SAQG.Full.Dynamics.uniformHolonomyAverage_cos
+#print axioms SAQG.Full.Dynamics.uniformHolonomyAverage_cos
+#check SAQG.Full.Dynamics.uniformHolonomyAverage_cos_first_product
+#print axioms SAQG.Full.Dynamics.uniformHolonomyAverage_cos_first_product
+#check SAQG.Full.Dynamics.uniformHolonomyAverage_interval
+#print axioms SAQG.Full.Dynamics.uniformHolonomyAverage_interval
+#check SAQG.Full.Dynamics.uniformHolonomyAverage_scale
+#print axioms SAQG.Full.Dynamics.uniformHolonomyAverage_scale
+#check SAQG.Full.Dynamics.uniformHolonomyAverage_shiftedCos
+#print axioms SAQG.Full.Dynamics.uniformHolonomyAverage_shiftedCos
+#check SAQG.Full.Dynamics.uniformHolonomyAverage_tsum
+#print axioms SAQG.Full.Dynamics.uniformHolonomyAverage_tsum
+#check SAQG.Full.Dynamics.uniformHolonomy_winding_first_cosine
+#print axioms SAQG.Full.Dynamics.uniformHolonomy_winding_first_cosine
+#check SAQG.Full.Dynamics.uniformHolonomy_winding_series
+#print axioms SAQG.Full.Dynamics.uniformHolonomy_winding_series
+#check SAQG.Full.Dynamics.weakQuartetPairedCorrection_negative_at_min
+#print axioms SAQG.Full.Dynamics.weakQuartetPairedCorrection_negative_at_min
+#check SAQG.Full.Dynamics.weakQuartet_global_minimum
+#print axioms SAQG.Full.Dynamics.weakQuartet_global_minimum
+#check SAQG.Full.Dynamics.windingKOne_pos
+#print axioms SAQG.Full.Dynamics.windingKOne_pos
+#check SAQG.Full.Dynamics.windingKOne_ratio_decay
+#print axioms SAQG.Full.Dynamics.windingKOne_ratio_decay
+#check SAQG.Full.Dynamics.windingKTwo_pos
+#print axioms SAQG.Full.Dynamics.windingKTwo_pos
+#check SAQG.Full.Dynamics.winding_all_coefficients_zero_of_unbounded_match
+#print axioms SAQG.Full.Dynamics.winding_all_coefficients_zero_of_unbounded_match
+#check SAQG.Full.Dynamics.winding_filter_finite_expansion
+#print axioms SAQG.Full.Dynamics.winding_filter_finite_expansion
+#check SAQG.Full.Dynamics.winding_filter_harmonic_ratio_limit
+#print axioms SAQG.Full.Dynamics.winding_filter_harmonic_ratio_limit
+#check SAQG.Full.Dynamics.winding_filter_remainder
+#print axioms SAQG.Full.Dynamics.winding_filter_remainder
+#check SAQG.Full.Dynamics.winding_nonzero_coefficient
+#print axioms SAQG.Full.Dynamics.winding_nonzero_coefficient
+#check SAQG.Full.Dynamics.winding_normalized_tail_limit
+#print axioms SAQG.Full.Dynamics.winding_normalized_tail_limit
+#check SAQG.Full.Dynamics.winding_pair_harmonic_integral_limit
+#print axioms SAQG.Full.Dynamics.winding_pair_harmonic_integral_limit
+#check SAQG.Full.Dynamics.winding_pair_twist_phase
+#print axioms SAQG.Full.Dynamics.winding_pair_twist_phase
+#check SAQG.Gravity.ReggeAdaptiveAggregation.adaptive_four_five
+#print axioms SAQG.Gravity.ReggeAdaptiveAggregation.adaptive_four_five
+#check SAQG.Gravity.ReggeAdaptiveAggregation.adaptive_weighted_error
+#print axioms SAQG.Gravity.ReggeAdaptiveAggregation.adaptive_weighted_error
+#check SAQG.Gravity.ReggeAdaptiveAggregation.sum_le_owner_volume
+#print axioms SAQG.Gravity.ReggeAdaptiveAggregation.sum_le_owner_volume
+#check SAQG.Gravity.ReggeTwoScaleLimit.tendsto_of_localized_flat_limits
+#print axioms SAQG.Gravity.ReggeTwoScaleLimit.tendsto_of_localized_flat_limits
+#check SAQG.Quantum.PreparedMass.channel_determinant
+#print axioms SAQG.Quantum.PreparedMass.channel_determinant
+#check SAQG.Quantum.PreparedMass.channel_spectral
+#print axioms SAQG.Quantum.PreparedMass.channel_spectral
+#check SAQG.Quantum.PreparedMass.measured_endpoint_and_euler
+#print axioms SAQG.Quantum.PreparedMass.measured_endpoint_and_euler
+#check SAQG.Quantum.SpectralPort.actual_pair_calibration
+#print axioms SAQG.Quantum.SpectralPort.actual_pair_calibration
+#check SAQG.Quantum.SpectralPort.dynamics_T
+#print axioms SAQG.Quantum.SpectralPort.dynamics_T
+#check SAQG.Quantum.SpectralPort.exact_positive_decomposition
+#print axioms SAQG.Quantum.SpectralPort.exact_positive_decomposition
+#check SAQG.Quantum.SpectralPort.w_nonneg
+#print axioms SAQG.Quantum.SpectralPort.w_nonneg
+#check SAQG.Quantum.SpectralPort.w_unit
+#print axioms SAQG.Quantum.SpectralPort.w_unit
+#check SAQG.Quantum.compact_orientation_strictly_smaller
+#print axioms SAQG.Quantum.compact_orientation_strictly_smaller
+#check SAQG.Quantum.imaginary_bracket_flip
+#print axioms SAQG.Quantum.imaginary_bracket_flip
+#check SAQG.Quantum.rectangular_mass_mark_word
+#print axioms SAQG.Quantum.rectangular_mass_mark_word
+#check SAQG.Quantum.section14ActualCompactChartRate
+#print axioms SAQG.Quantum.section14ActualCompactChartRate
+#check SAQG.Quantum.section14ActualFspec_as_same_exposure
+#print axioms SAQG.Quantum.section14ActualFspec_as_same_exposure
+#check SAQG.Quantum.section14ActualFspec_hasDeriv
+#print axioms SAQG.Quantum.section14ActualFspec_hasDeriv
+#check SAQG.Quantum.section14ActualFspec_pos
+#print axioms SAQG.Quantum.section14ActualFspec_pos
+#check SAQG.Quantum.section14ActualFspec_strict_slope
+#print axioms SAQG.Quantum.section14ActualFspec_strict_slope
+#check SAQG.Quantum.section14ActualFspec_weighted_coupling
+#print axioms SAQG.Quantum.section14ActualFspec_weighted_coupling
+#check SAQG.Quantum.section14ActualNonlinearPair_strict
+#print axioms SAQG.Quantum.section14ActualNonlinearPair_strict
+#check SAQG.Quantum.section14ActualPhasePair
+#print axioms SAQG.Quantum.section14ActualPhasePair
+#check SAQG.Quantum.section14ActualPhaseRatios
+#print axioms SAQG.Quantum.section14ActualPhaseRatios
+#check SAQG.Quantum.section14ActualSector_noCurvatureMatching
+#print axioms SAQG.Quantum.section14ActualSector_noCurvatureMatching
+#check SAQG.Quantum.section14ActualSpatialChartRate
+#print axioms SAQG.Quantum.section14ActualSpatialChartRate
+#check SAQG.Quantum.section14ActualSpectralRatio_fourthBound
+#print axioms SAQG.Quantum.section14ActualSpectralRatio_fourthBound
+#check SAQG.Quantum.section14ActualSpectralRatio_strict_anisotropy
+#print axioms SAQG.Quantum.section14ActualSpectralRatio_strict_anisotropy
+#check SAQG.Quantum.section14AxisRotation_orthogonal
+#print axioms SAQG.Quantum.section14AxisRotation_orthogonal
+#check SAQG.Quantum.section14AxisStrain_rate
+#print axioms SAQG.Quantum.section14AxisStrain_rate
+#check SAQG.Quantum.section14AxisTest_actual_strict
+#print axioms SAQG.Quantum.section14AxisTest_actual_strict
+#check SAQG.Quantum.section14ChartCubic_polarization
+#print axioms SAQG.Quantum.section14ChartCubic_polarization
+#check SAQG.Quantum.section14ChartFirstJet_forces_secondDerivative_zero
+#print axioms SAQG.Quantum.section14ChartFirstJet_forces_secondDerivative_zero
+#check SAQG.Quantum.section14ChartIsometry_kineticQuotient
+#print axioms SAQG.Quantum.section14ChartIsometry_kineticQuotient
+#check SAQG.Quantum.section14ChartMap_Hessian_symm
+#print axioms SAQG.Quantum.section14ChartMap_Hessian_symm
+#check SAQG.Quantum.section14ChartMap_firstSlope
+#print axioms SAQG.Quantum.section14ChartMap_firstSlope
+#check SAQG.Quantum.section14ChartMap_rate_firstSlope
+#print axioms SAQG.Quantum.section14ChartMap_rate_firstSlope
+#check SAQG.Quantum.section14ChartMap_rate_secondSlope
+#print axioms SAQG.Quantum.section14ChartMap_rate_secondSlope
+#check SAQG.Quantum.section14ChartMap_third_symm₁
+#print axioms SAQG.Quantum.section14ChartMap_third_symm₁
+#check SAQG.Quantum.section14ChartMap_third_symm₂
+#print axioms SAQG.Quantum.section14ChartMap_third_symm₂
+#check SAQG.Quantum.section14ChartReadback_inverse
+#print axioms SAQG.Quantum.section14ChartReadback_inverse
+#check SAQG.Quantum.section14ChiralMass_actual_commonGap
+#print axioms SAQG.Quantum.section14ChiralMass_actual_commonGap
+#check SAQG.Quantum.section14ChiralMass_isHermitian
+#print axioms SAQG.Quantum.section14ChiralMass_isHermitian
+#check SAQG.Quantum.section14CompactChartMetric_eq_actual_reading
+#print axioms SAQG.Quantum.section14CompactChartMetric_eq_actual_reading
+#check SAQG.Quantum.section14CompactChartPoint_groupRepresentative
+#print axioms SAQG.Quantum.section14CompactChartPoint_groupRepresentative
+#check SAQG.Quantum.section14CompactChartPoint_hasFDeriv
+#print axioms SAQG.Quantum.section14CompactChartPoint_hasFDeriv
+#check SAQG.Quantum.section14CompactChart_has_recenter
+#print axioms SAQG.Quantum.section14CompactChart_has_recenter
+#check SAQG.Quantum.section14CompactChart_recenter_metric
+#print axioms SAQG.Quantum.section14CompactChart_recenter_metric
+#check SAQG.Quantum.section14CompactExponential_congruenceRepresentative
+#print axioms SAQG.Quantum.section14CompactExponential_congruenceRepresentative
+#check SAQG.Quantum.section14CompactFrobenius_congruence
+#print axioms SAQG.Quantum.section14CompactFrobenius_congruence
+#check SAQG.Quantum.section14CompactLocalLog_traceFree
+#print axioms SAQG.Quantum.section14CompactLocalLog_traceFree
+#check SAQG.Quantum.section14CompactOrbitGauss_actual
+#print axioms SAQG.Quantum.section14CompactOrbitGauss_actual
+#check SAQG.Quantum.section14CompactOrbitRay_acceleration
+#print axioms SAQG.Quantum.section14CompactOrbitRay_acceleration
+#check SAQG.Quantum.section14CompactOrbitSecondForm_transports
+#print axioms SAQG.Quantum.section14CompactOrbitSecondForm_transports
+#check SAQG.Quantum.section14CompactRate_exact
+#print axioms SAQG.Quantum.section14CompactRate_exact
+#check SAQG.Quantum.section14CompactRay_acceleration
+#print axioms SAQG.Quantum.section14CompactRay_acceleration
+#check SAQG.Quantum.section14CompactReading_uniform_twoJet
+#print axioms SAQG.Quantum.section14CompactReading_uniform_twoJet
+#check SAQG.Quantum.section14CompactSecondForm_actual
+#print axioms SAQG.Quantum.section14CompactSecondForm_actual
+#check SAQG.Quantum.section14CompactSpectral_average_bound
+#print axioms SAQG.Quantum.section14CompactSpectral_average_bound
+#check SAQG.Quantum.section14CompactSpectral_weight_le
+#print axioms SAQG.Quantum.section14CompactSpectral_weight_le
+#check SAQG.Quantum.section14CompactTrace_ordered
+#print axioms SAQG.Quantum.section14CompactTrace_ordered
+#check SAQG.Quantum.section14Compact_actual_pointwise_Gauss
+#print axioms SAQG.Quantum.section14Compact_actual_pointwise_Gauss
+#check SAQG.Quantum.section14CoordMatrix_injective
+#print axioms SAQG.Quantum.section14CoordMatrix_injective
+#check SAQG.Quantum.section14EveryCompactReading_hasExactOrderedFrame
+#print axioms SAQG.Quantum.section14EveryCompactReading_hasExactOrderedFrame
+#check SAQG.Quantum.section14EveryMetricReading_hasExactOrderedFrame
+#print axioms SAQG.Quantum.section14EveryMetricReading_hasExactOrderedFrame
+#check SAQG.Quantum.section14ExpFD_actualLine
+#print axioms SAQG.Quantum.section14ExpFD_actualLine
+#check SAQG.Quantum.section14ExpFD_commutator
+#print axioms SAQG.Quantum.section14ExpFD_commutator
+#check SAQG.Quantum.section14ExpFD_commuting
+#print axioms SAQG.Quantum.section14ExpFD_commuting
+#check SAQG.Quantum.section14ExpFD_conjugation
+#print axioms SAQG.Quantum.section14ExpFD_conjugation
+#check SAQG.Quantum.section14ExpFD_diagonal
+#print axioms SAQG.Quantum.section14ExpFD_diagonal
+#check SAQG.Quantum.section14Exp_actualDiagonalLine
+#print axioms SAQG.Quantum.section14Exp_actualDiagonalLine
+#check SAQG.Quantum.section14ExposedGapLaw_moment_pos
+#print axioms SAQG.Quantum.section14ExposedGapLaw_moment_pos
+#check SAQG.Quantum.section14ExposedGapLaw_univ_pos
+#print axioms SAQG.Quantum.section14ExposedGapLaw_univ_pos
+#check SAQG.Quantum.section14FrobSq_congr_orthogonal
+#print axioms SAQG.Quantum.section14FrobSq_congr_orthogonal
+#check SAQG.Quantum.section14FrobSq_diagonalComm
+#print axioms SAQG.Quantum.section14FrobSq_diagonalComm
+#check SAQG.Quantum.section14HermitianDetExp
+#print axioms SAQG.Quantum.section14HermitianDetExp
+#check SAQG.Quantum.section14HomogeneousCompactReading_frame
+#print axioms SAQG.Quantum.section14HomogeneousCompactReading_frame
+#check SAQG.Quantum.section14HomogeneousMetricReading_frame
+#print axioms SAQG.Quantum.section14HomogeneousMetricReading_frame
+#check SAQG.Quantum.section14Isotropic_shearWeight
+#print axioms SAQG.Quantum.section14Isotropic_shearWeight
+#check SAQG.Quantum.section14LeftRightMass_actualDerivative
+#print axioms SAQG.Quantum.section14LeftRightMass_actualDerivative
+#check SAQG.Quantum.section14LiteralShearVertex
+#print axioms SAQG.Quantum.section14LiteralShearVertex
+#check SAQG.Quantum.section14MarkedWord_is_actualDiagonalMatrix
+#print axioms SAQG.Quantum.section14MarkedWord_is_actualDiagonalMatrix
+#check SAQG.Quantum.section14MatrixExp_fderiv_at_origin
+#print axioms SAQG.Quantum.section14MatrixExp_fderiv_at_origin
+#check SAQG.Quantum.section14MatrixLogNearIdentity_exp
+#print axioms SAQG.Quantum.section14MatrixLogNearIdentity_exp
+#check SAQG.Quantum.section14MatrixLogNearIdentity_smooth
+#print axioms SAQG.Quantum.section14MatrixLogNearIdentity_smooth
+#check SAQG.Quantum.section14MatrixLogNearIdentity_transpose
+#print axioms SAQG.Quantum.section14MatrixLogNearIdentity_transpose
+#check SAQG.Quantum.section14MatrixLogNearIdentity_unitary
+#print axioms SAQG.Quantum.section14MatrixLogNearIdentity_unitary
+#check SAQG.Quantum.section14MetricHalfRate_exact
+#print axioms SAQG.Quantum.section14MetricHalfRate_exact
+#check SAQG.Quantum.section14MetricReading_uniform_twoJet
+#print axioms SAQG.Quantum.section14MetricReading_uniform_twoJet
+#check SAQG.Quantum.section14MetricTrace_ordered
+#print axioms SAQG.Quantum.section14MetricTrace_ordered
+#check SAQG.Quantum.section14MetricTrace_same_actual_reading
+#print axioms SAQG.Quantum.section14MetricTrace_same_actual_reading
+#check SAQG.Quantum.section14NoCalibratedChartLocalIsometry
+#print axioms SAQG.Quantum.section14NoCalibratedChartLocalIsometry
+#check SAQG.Quantum.section14NoCalibratedChartSecondJet
+#print axioms SAQG.Quantum.section14NoCalibratedChartSecondJet
+#check SAQG.Quantum.section14NoCalibratedKineticChartIdentification
+#print axioms SAQG.Quantum.section14NoCalibratedKineticChartIdentification
+#check SAQG.Quantum.section14NoPhysicalChartLocalIsometry
+#print axioms SAQG.Quantum.section14NoPhysicalChartLocalIsometry
+#check SAQG.Quantum.section14NormalizedMetricLine_derivative
+#print axioms SAQG.Quantum.section14NormalizedMetricLine_derivative
+#check SAQG.Quantum.section14NormalizedMultiplierLimits
+#print axioms SAQG.Quantum.section14NormalizedMultiplierLimits
+#check SAQG.Quantum.section14OrbitCurvature_noMatching
+#print axioms SAQG.Quantum.section14OrbitCurvature_noMatching
+#check SAQG.Quantum.section14PhysicalMetrics_at_calibration
+#print axioms SAQG.Quantum.section14PhysicalMetrics_at_calibration
+#check SAQG.Quantum.section14PositiveScaledOrbitContractions_strict
+#print axioms SAQG.Quantum.section14PositiveScaledOrbitContractions_strict
+#check SAQG.Quantum.section14RealDiagonalization
+#print axioms SAQG.Quantum.section14RealDiagonalization
+#check SAQG.Quantum.section14RealLocalLog_traceFree
+#print axioms SAQG.Quantum.section14RealLocalLog_traceFree
+#check SAQG.Quantum.section14RegularOrbitFrames_origin
+#print axioms SAQG.Quantum.section14RegularOrbitFrames_origin
+#check SAQG.Quantum.section14SPDChristoffel_congruence
+#print axioms SAQG.Quantum.section14SPDChristoffel_congruence
+#check SAQG.Quantum.section14SPDChristoffel_congruence_deriv
+#print axioms SAQG.Quantum.section14SPDChristoffel_congruence_deriv
+#check SAQG.Quantum.section14SPDCurvatureIdentity_actual
+#print axioms SAQG.Quantum.section14SPDCurvatureIdentity_actual
+#check SAQG.Quantum.section14SPDMetric_compatible_identity
+#print axioms SAQG.Quantum.section14SPDMetric_compatible_identity
+#check SAQG.Quantum.section14SPDMetric_congruence
+#print axioms SAQG.Quantum.section14SPDMetric_congruence
+#check SAQG.Quantum.section14SPDOrbitCurvature_actual_contraction
+#print axioms SAQG.Quantum.section14SPDOrbitCurvature_actual_contraction
+#check SAQG.Quantum.section14SPDOrbitCurvature_transport
+#print axioms SAQG.Quantum.section14SPDOrbitCurvature_transport
+#check SAQG.Quantum.section14SPD_actual_pointwise_curvature
+#print axioms SAQG.Quantum.section14SPD_actual_pointwise_curvature
+#check SAQG.Quantum.section14ScaledCompactMetric
+#print axioms SAQG.Quantum.section14ScaledCompactMetric
+#check SAQG.Quantum.section14ScaledMetricJet
+#print axioms SAQG.Quantum.section14ScaledMetricJet
+#check SAQG.Quantum.section14ScaledSpatialMetric
+#print axioms SAQG.Quantum.section14ScaledSpatialMetric
+#check SAQG.Quantum.section14Shear_squared_trace_and_density
+#print axioms SAQG.Quantum.section14Shear_squared_trace_and_density
+#check SAQG.Quantum.section14Sinc_sq_fourthBound
+#print axioms SAQG.Quantum.section14Sinc_sq_fourthBound
+#check SAQG.Quantum.section14Sinhc_sq_fourthBound
+#print axioms SAQG.Quantum.section14Sinhc_sq_fourthBound
+#check SAQG.Quantum.section14SpatialChartMetric_eq_actual_reading
+#print axioms SAQG.Quantum.section14SpatialChartMetric_eq_actual_reading
+#check SAQG.Quantum.section14SpatialChartPoint_hasFDeriv
+#print axioms SAQG.Quantum.section14SpatialChartPoint_hasFDeriv
+#check SAQG.Quantum.section14SpatialChart_has_recenter
+#print axioms SAQG.Quantum.section14SpatialChart_has_recenter
+#check SAQG.Quantum.section14SpatialChart_recenter_metric
+#print axioms SAQG.Quantum.section14SpatialChart_recenter_metric
+#check SAQG.Quantum.section14SpatialGram_rate
+#print axioms SAQG.Quantum.section14SpatialGram_rate
+#check SAQG.Quantum.section14SymmTraceFreeMatrix_exactlyFive
+#print axioms SAQG.Quantum.section14SymmTraceFreeMatrix_exactlyFive
+#check SAQG.Quantum.section14SymmTraceFreeMatrix_properties
+#print axioms SAQG.Quantum.section14SymmTraceFreeMatrix_properties
+#check SAQG.Quantum.section14Triplet_actual_rotation
+#print axioms SAQG.Quantum.section14Triplet_actual_rotation
+#check SAQG.Quantum.section14UnequalSharing_actualMassDerivative
+#print axioms SAQG.Quantum.section14UnequalSharing_actualMassDerivative
+#check SAQG.Quantum.section14UnimodularSPD_congruenceRepresentative
+#print axioms SAQG.Quantum.section14UnimodularSPD_congruenceRepresentative
+#check SAQG.Quantum.section14VectorLike_mass_cancels
+#print axioms SAQG.Quantum.section14VectorLike_mass_cancels
+#check SAQG.Quantum.section14_absolute_weight_detects_unequal_sharing
+#print axioms SAQG.Quantum.section14_absolute_weight_detects_unequal_sharing
+#check SAQG.Quantum.section14_actual_equal_norm_on_tracefree
+#print axioms SAQG.Quantum.section14_actual_equal_norm_on_tracefree
+#check SAQG.Quantum.section14_compactGauss_contraction
+#print axioms SAQG.Quantum.section14_compactGauss_contraction
+#check SAQG.Quantum.section14_doubleComm_contraction
+#print axioms SAQG.Quantum.section14_doubleComm_contraction
+#check SAQG.Quantum.section14_halfVsUnequal_actual_weight
+#print axioms SAQG.Quantum.section14_halfVsUnequal_actual_weight
+#check SAQG.Quantum.section14_no_pointwise_curvatureMatching
+#print axioms SAQG.Quantum.section14_no_pointwise_curvatureMatching
+#check SAQG.Quantum.section14_noncommutingWitness
+#print axioms SAQG.Quantum.section14_noncommutingWitness
+#check SAQG.Quantum.section14_ratio_fourthBound_from_average
+#print axioms SAQG.Quantum.section14_ratio_fourthBound_from_average
+#check SAQG.Quantum.section14_relativeMidpoint_translation
+#print axioms SAQG.Quantum.section14_relativeMidpoint_translation
+#check SAQG.Quantum.section14_symmetricPolar_linearComparison
+#print axioms SAQG.Quantum.section14_symmetricPolar_linearComparison
+#check SAQG.Quantum.section14_symmetricSpace_curvatureSignAlgebra
+#print axioms SAQG.Quantum.section14_symmetricSpace_curvatureSignAlgebra
+#check SAQG.Quantum.section14_trace_mode_dark_actual
+#print axioms SAQG.Quantum.section14_trace_mode_dark_actual
+#check SAQG.Quantum.section14_twoComparisons_exact
+#print axioms SAQG.Quantum.section14_twoComparisons_exact
+#check SAQG.Quantum.section14_twoComparisons_unique
+#print axioms SAQG.Quantum.section14_twoComparisons_unique
+#check SAQG.Quantum.tripletU_is_special_unitary
+#print axioms SAQG.Quantum.tripletU_is_special_unitary
+#check SAQG.Release.AbelClosedSourceChart.extension_zero_lipschitz
+#print axioms SAQG.Release.AbelClosedSourceChart.extension_zero_lipschitz
+#check SAQG.Release.AbelClosedSourceChart.inverse_lipschitz_on_exact_image
+#print axioms SAQG.Release.AbelClosedSourceChart.inverse_lipschitz_on_exact_image
+#check SAQG.Release.AbelClosedSourceChart.sourceClamp_lipschitz
+#print axioms SAQG.Release.AbelClosedSourceChart.sourceClamp_lipschitz
+#check SAQG.Release.AbelTranslation.sqrtInv_integrable
+#print axioms SAQG.Release.AbelTranslation.sqrtInv_integrable
+#check SAQG.Release.AbelTranslation.translatedAbel_lipschitz
+#print axioms SAQG.Release.AbelTranslation.translatedAbel_lipschitz
+#check SAQG.Release.ActualIncomingProfiles.actual_profile_sq_integrable
+#print axioms SAQG.Release.ActualIncomingProfiles.actual_profile_sq_integrable
+#check SAQG.Release.ActualIncomingProfiles.canonicalAmplitude_l2
+#print axioms SAQG.Release.ActualIncomingProfiles.canonicalAmplitude_l2
+#check SAQG.Release.ActualIncomingProfiles.scalarWeight_integrable
+#print axioms SAQG.Release.ActualIncomingProfiles.scalarWeight_integrable
+#check SAQG.Release.ActualInverseMoments.inverse_moments_of_every_actual_retarded_presentation
+#print axioms SAQG.Release.ActualInverseMoments.inverse_moments_of_every_actual_retarded_presentation
+#check SAQG.Release.ActualInverseMoments.normalized_actual_clamped_probability
+#print axioms SAQG.Release.ActualInverseMoments.normalized_actual_clamped_probability
+#check SAQG.Release.ActualInverseVariance.actual_normalized_clamped_inverse_variance_strict
+#print axioms SAQG.Release.ActualInverseVariance.actual_normalized_clamped_inverse_variance_strict
+#check SAQG.Release.ActualInverseVariance.inverse_variance_pos_on_two_intervals
+#print axioms SAQG.Release.ActualInverseVariance.inverse_variance_pos_on_two_intervals
+#check SAQG.Release.ActualPhysicalCentreMass.actual_physical_centre_deSitter
+#print axioms SAQG.Release.ActualPhysicalCentreMass.actual_physical_centre_deSitter
+#check SAQG.Release.ActualPhysicalCentreMass.actual_physical_centre_mass
+#print axioms SAQG.Release.ActualPhysicalCentreMass.actual_physical_centre_mass
+#check SAQG.Release.ActualRecordConversionLip.measured_recordT_lower_lip
+#print axioms SAQG.Release.ActualRecordConversionLip.measured_recordT_lower_lip
+#check SAQG.Release.ActualRecordConversionLip.recordA_same_retarded_inverse
+#print axioms SAQG.Release.ActualRecordConversionLip.recordA_same_retarded_inverse
+#check SAQG.Release.ActualReleaseCertificate.actual_joint_released_spectrum_certificate
+#print axioms SAQG.Release.ActualReleaseCertificate.actual_joint_released_spectrum_certificate
+#check SAQG.Release.AllBandExposure.exposureProfile_lipschitz
+#print axioms SAQG.Release.AllBandExposure.exposureProfile_lipschitz
+#check SAQG.Release.AllBandExposure.exposure_sum_density
+#print axioms SAQG.Release.AllBandExposure.exposure_sum_density
+#check SAQG.Release.AllBandKallenAbel.actual_weighted_abel_ennreal
+#print axioms SAQG.Release.AllBandKallenAbel.actual_weighted_abel_ennreal
+#check SAQG.Release.AllBandRegularity.actual_weighted_lipschitz
+#print axioms SAQG.Release.AllBandRegularity.actual_weighted_lipschitz
+#check SAQG.Release.AllBandRegularity.compact_actual_pair
+#print axioms SAQG.Release.AllBandRegularity.compact_actual_pair
+#check SAQG.Release.CanonicalActualVacuum.actual_canonical_vacuum_without_origin_envelope
+#print axioms SAQG.Release.CanonicalActualVacuum.actual_canonical_vacuum_without_origin_envelope
+#check SAQG.Release.CanonicalActualVacuum.channelStrength_tendsto
+#print axioms SAQG.Release.CanonicalActualVacuum.channelStrength_tendsto
+#check SAQG.Release.CanonicalActualVacuum.weight_is_strength
+#print axioms SAQG.Release.CanonicalActualVacuum.weight_is_strength
+#check SAQG.Release.CanonicalTransverseC4.canonicalQ_not_c4
+#print axioms SAQG.Release.CanonicalTransverseC4.canonicalQ_not_c4
+#check SAQG.Release.CanonicalTransverseC4.left_zero_c4_littleO
+#print axioms SAQG.Release.CanonicalTransverseC4.left_zero_c4_littleO
+#check SAQG.Release.CanonicalTransverseC4.transverse_modulus_not_c4
+#print axioms SAQG.Release.CanonicalTransverseC4.transverse_modulus_not_c4
+#check SAQG.Release.CanonicalTransverseTail.actual_canonical_transverse_tail
+#print axioms SAQG.Release.CanonicalTransverseTail.actual_canonical_transverse_tail
+#check SAQG.Release.CanonicalTransverseTail.canonicalQ_ge_margin
+#print axioms SAQG.Release.CanonicalTransverseTail.canonicalQ_ge_margin
+#check SAQG.Release.CanonicalTransverseTail.canonicalQ_tendsto_margin
+#print axioms SAQG.Release.CanonicalTransverseTail.canonicalQ_tendsto_margin
+#check SAQG.Release.CanonicalTransverseTail.decaying_nonzero_not_polynomial
+#print axioms SAQG.Release.CanonicalTransverseTail.decaying_nonzero_not_polynomial
+#check SAQG.Release.CanonicalTransverseTail.profile_log_coefficient
+#print axioms SAQG.Release.CanonicalTransverseTail.profile_log_coefficient
+#check SAQG.Release.CanonicalTransverseTail.transverse_scale_atTop
+#print axioms SAQG.Release.CanonicalTransverseTail.transverse_scale_atTop
+#check SAQG.Release.CanonicalVacuumCutoff.canonical_vacuum_without_origin_envelope
+#print axioms SAQG.Release.CanonicalVacuumCutoff.canonical_vacuum_without_origin_envelope
+#check SAQG.Release.CanonicalVacuumCutoff.exact_cutoff_full_part
+#print axioms SAQG.Release.CanonicalVacuumCutoff.exact_cutoff_full_part
+#check SAQG.Release.CanonicalVacuumCutoff.exact_cutoff_high_part
+#print axioms SAQG.Release.CanonicalVacuumCutoff.exact_cutoff_high_part
+#check SAQG.Release.CentreFibreMeasure.geometricVectorGreen_bound
+#print axioms SAQG.Release.CentreFibreMeasure.geometricVectorGreen_bound
+#check SAQG.Release.CentreFibreMeasure.geometricVectorGreen_closed_future
+#print axioms SAQG.Release.CentreFibreMeasure.geometricVectorGreen_closed_future
+#check SAQG.Release.CentreRetardedMultiplier.centreRetarded_norm
+#print axioms SAQG.Release.CentreRetardedMultiplier.centreRetarded_norm
+#check SAQG.Release.CentreRetardedMultiplier.centreRetarded_past
+#print axioms SAQG.Release.CentreRetardedMultiplier.centreRetarded_past
+#check SAQG.Release.CentreRetardedMultiplier.centreRetarded_spectral
+#print axioms SAQG.Release.CentreRetardedMultiplier.centreRetarded_spectral
+#check SAQG.Release.CentreRetardedMultiplier.compactSine_continuous
+#print axioms SAQG.Release.CentreRetardedMultiplier.compactSine_continuous
+#check SAQG.Release.CentreStrongGroupLimit.composition_strong_limit
+#print axioms SAQG.Release.CentreStrongGroupLimit.composition_strong_limit
+#check SAQG.Release.CentreStrongGroupLimit.norm_preserving_group_limit
+#print axioms SAQG.Release.CentreStrongGroupLimit.norm_preserving_group_limit
+#check SAQG.Release.CentreUnitaryCutoff.centreFrequency_times_spectrum
+#print axioms SAQG.Release.CentreUnitaryCutoff.centreFrequency_times_spectrum
+#check SAQG.Release.CentreUnitaryCutoff.cutoffEvolution_eq_exp
+#print axioms SAQG.Release.CentreUnitaryCutoff.cutoffEvolution_eq_exp
+#check SAQG.Release.CentreUnitaryCutoff.cutoffEvolution_hasDerivAt
+#print axioms SAQG.Release.CentreUnitaryCutoff.cutoffEvolution_hasDerivAt
+#check SAQG.Release.CentreUnitaryCutoff.cutoffEvolution_strong_group_exists
+#print axioms SAQG.Release.CentreUnitaryCutoff.cutoffEvolution_strong_group_exists
+#check SAQG.Release.CentreUnitaryCutoff.cutoffEvolution_unitary_group_exists
+#print axioms SAQG.Release.CentreUnitaryCutoff.cutoffEvolution_unitary_group_exists
+#check SAQG.Release.CentreUnitaryCutoff.cutoffPhase_add
+#print axioms SAQG.Release.CentreUnitaryCutoff.cutoffPhase_add
+#check SAQG.Release.CentreUnitaryCutoff.cutoffPhase_continuous
+#print axioms SAQG.Release.CentreUnitaryCutoff.cutoffPhase_continuous
+#check SAQG.Release.CentreUnitaryCutoff.cutoffPhase_norm
+#print axioms SAQG.Release.CentreUnitaryCutoff.cutoffPhase_norm
+#check SAQG.Release.CentreUnitaryCutoff.weightedFrequencyOp_estimate
+#print axioms SAQG.Release.CentreUnitaryCutoff.weightedFrequencyOp_estimate
+#check SAQG.Release.CentreUnitaryCutoff.weighted_centreGenerator_cutoff
+#print axioms SAQG.Release.CentreUnitaryCutoff.weighted_centreGenerator_cutoff
+#check SAQG.Release.CentreUnitaryCutoff.weighted_cutoffPhase_difference
+#print axioms SAQG.Release.CentreUnitaryCutoff.weighted_cutoffPhase_difference
+#check SAQG.Release.CompactPlaneWavePairing.compact_pairing_uniform
+#print axioms SAQG.Release.CompactPlaneWavePairing.compact_pairing_uniform
+#check SAQG.Release.CompactPlaneWavePairing.expRemainder_exact
+#print axioms SAQG.Release.CompactPlaneWavePairing.expRemainder_exact
+#check SAQG.Release.CompactPlaneWavePairing.pairing_wave_contDiff
+#print axioms SAQG.Release.CompactPlaneWavePairing.pairing_wave_contDiff
+#check SAQG.Release.CompactPlaneWavePairing.pairing_wave_derivative
+#print axioms SAQG.Release.CompactPlaneWavePairing.pairing_wave_derivative
+#check SAQG.Release.CompactPlaneWavePairing.slice_seminorm_uniform
+#print axioms SAQG.Release.CompactPlaneWavePairing.slice_seminorm_uniform
+#check SAQG.Release.ConformalScalarKG.centreDeSitterSpatial_closed_future
+#print axioms SAQG.Release.ConformalScalarKG.centreDeSitterSpatial_closed_future
+#check SAQG.Release.ConformalScalarKG.centreDeSitterSpatial_fourier_exchange
+#print axioms SAQG.Release.ConformalScalarKG.centreDeSitterSpatial_fourier_exchange
+#check SAQG.Release.ConformalScalarKG.centreDeSitterSpatial_integrable
+#print axioms SAQG.Release.ConformalScalarKG.centreDeSitterSpatial_integrable
+#check SAQG.Release.ConformalScalarKG.chosenSlabGreen_mass_continuous
+#print axioms SAQG.Release.ConformalScalarKG.chosenSlabGreen_mass_continuous
+#check SAQG.Release.ConformalScalarKG.compact_future_closed
+#print axioms SAQG.Release.ConformalScalarKG.compact_future_closed
+#check SAQG.Release.ConformalScalarKG.conformal_future_patch_closed
+#print axioms SAQG.Release.ConformalScalarKG.conformal_future_patch_closed
+#check SAQG.Release.ConformalScalarKG.conformal_mode_values
+#print axioms SAQG.Release.ConformalScalarKG.conformal_mode_values
+#check SAQG.Release.ConformalScalarKG.conformal_reach_iff
+#print axioms SAQG.Release.ConformalScalarKG.conformal_reach_iff
+#check SAQG.Release.ConformalScalarKG.conformal_tangent_iff
+#print axioms SAQG.Release.ConformalScalarKG.conformal_tangent_iff
+#check SAQG.Release.ConformalScalarKG.curvedRetarded_past
+#print axioms SAQG.Release.ConformalScalarKG.curvedRetarded_past
+#check SAQG.Release.ConformalScalarKG.deSitter_all_mass_local_green
+#print axioms SAQG.Release.ConformalScalarKG.deSitter_all_mass_local_green
+#check SAQG.Release.ConformalScalarKG.deSitter_joint_shared_modes
+#print axioms SAQG.Release.ConformalScalarKG.deSitter_joint_shared_modes
+#check SAQG.Release.ConformalScalarKG.deSitter_joint_slab_green
+#print axioms SAQG.Release.ConformalScalarKG.deSitter_joint_slab_green
+#check SAQG.Release.ConformalScalarKG.deSitter_local_massive_solution
+#print axioms SAQG.Release.ConformalScalarKG.deSitter_local_massive_solution
+#check SAQG.Release.ConformalScalarKG.deSitter_shared_mode_duhamel
+#print axioms SAQG.Release.ConformalScalarKG.deSitter_shared_mode_duhamel
+#check SAQG.Release.ConformalScalarKG.deSitter_slab_spectral_integrable
+#print axioms SAQG.Release.ConformalScalarKG.deSitter_slab_spectral_integrable
+#check SAQG.Release.ConformalScalarKG.deSitter_spatial_certificate
+#print axioms SAQG.Release.ConformalScalarKG.deSitter_spatial_certificate
+#check SAQG.Release.ConformalScalarKG.deSitter_tuned
+#print axioms SAQG.Release.ConformalScalarKG.deSitter_tuned
+#check SAQG.Release.ConformalScalarKG.deSitter_tuned_spatial_finite_speed
+#print axioms SAQG.Release.ConformalScalarKG.deSitter_tuned_spatial_finite_speed
+#check SAQG.Release.ConformalScalarKG.deSitter_weak_green
+#print axioms SAQG.Release.ConformalScalarKG.deSitter_weak_green
+#check SAQG.Release.ConformalScalarKG.divergence_mode
+#print axioms SAQG.Release.ConformalScalarKG.divergence_mode
+#check SAQG.Release.ConformalScalarKG.energy_control
+#print axioms SAQG.Release.ConformalScalarKG.energy_control
+#check SAQG.Release.ConformalScalarKG.metric_volume
+#print axioms SAQG.Release.ConformalScalarKG.metric_volume
+#check SAQG.Release.ConformalScalarKG.mode_duhamel
+#print axioms SAQG.Release.ConformalScalarKG.mode_duhamel
+#check SAQG.Release.ConformalScalarKG.normalized_tangent_metric
+#print axioms SAQG.Release.ConformalScalarKG.normalized_tangent_metric
+#check SAQG.Release.ConformalScalarKG.patch_genuinely_curved
+#print axioms SAQG.Release.ConformalScalarKG.patch_genuinely_curved
+#check SAQG.Release.ConformalScalarKG.rescaled_second
+#print axioms SAQG.Release.ConformalScalarKG.rescaled_second
+#check SAQG.Release.ConformalScalarKG.shared_modes_massive_spatial_speed
+#print axioms SAQG.Release.ConformalScalarKG.shared_modes_massive_spatial_speed
+#check SAQG.Release.ConformalScalarKG.shifted_mode_derivatives
+#print axioms SAQG.Release.ConformalScalarKG.shifted_mode_derivatives
+#check SAQG.Release.ConformalScalarKG.slab_uniform_impulse
+#print axioms SAQG.Release.ConformalScalarKG.slab_uniform_impulse
+#check SAQG.Release.ConformalScalarKG.spatialMode_mass_continuousClipped
+#print axioms SAQG.Release.ConformalScalarKG.spatialMode_mass_continuousClipped
+#check SAQG.Release.ConformalScalarKG.spatial_free_sine_spherical
+#print axioms SAQG.Release.ConformalScalarKG.spatial_free_sine_spherical
+#check SAQG.Release.ConformalScalarKG.tunedSpatial_eq_spherical
+#print axioms SAQG.Release.ConformalScalarKG.tunedSpatial_eq_spherical
+#check SAQG.Release.HalfLineOptical.actual_fixed_lip
+#print axioms SAQG.Release.HalfLineOptical.actual_fixed_lip
+#check SAQG.Release.HalfLineOptical.actual_halfDensity_pos
+#print axioms SAQG.Release.HalfLineOptical.actual_halfDensity_pos
+#check SAQG.Release.HalfLineOptical.actual_lip_at_radius
+#print axioms SAQG.Release.HalfLineOptical.actual_lip_at_radius
+#check SAQG.Release.HalfLineOptical.actual_released_halfLine
+#print axioms SAQG.Release.HalfLineOptical.actual_released_halfLine
+#check SAQG.Release.HalfLineOptical.fixedLip_measurable
+#print axioms SAQG.Release.HalfLineOptical.fixedLip_measurable
+#check SAQG.Release.HalfLineOptical.halfDensity_measurable
+#print axioms SAQG.Release.HalfLineOptical.halfDensity_measurable
+#check SAQG.Release.MassGraphCongruence.transform_adjoint
+#print axioms SAQG.Release.MassGraphCongruence.transform_adjoint
+#check SAQG.Release.MassGraphCongruence.transform_self_adj_graph
+#print axioms SAQG.Release.MassGraphCongruence.transform_self_adj_graph
+#check SAQG.Release.MeasuredCrossingBand.finite_crossing_from_coherent_model
+#print axioms SAQG.Release.MeasuredCrossingBand.finite_crossing_from_coherent_model
+#check SAQG.Release.MeasuredCrossingBand.fixed_upper_crossing_from_coherent_model
+#print axioms SAQG.Release.MeasuredCrossingBand.fixed_upper_crossing_from_coherent_model
+#check SAQG.Release.MeasuredCrossingBand.model_band_below_measured
+#print axioms SAQG.Release.MeasuredCrossingBand.model_band_below_measured
+#check SAQG.Release.MeasuredCrossingBand.unit_scaled_band_integral
+#print axioms SAQG.Release.MeasuredCrossingBand.unit_scaled_band_integral
+#check SAQG.Release.MeasuredFirstPhase.actual_first_opening_phase
+#print axioms SAQG.Release.MeasuredFirstPhase.actual_first_opening_phase
+#check SAQG.Release.MeasuredFullOptical.actual_full_lower_lip
+#print axioms SAQG.Release.MeasuredFullOptical.actual_full_lower_lip
+#check SAQG.Release.MeasuredFullOptical.actual_measured_weighted_regular
+#print axioms SAQG.Release.MeasuredFullOptical.actual_measured_weighted_regular
+#check SAQG.Release.MeasuredFullOptical.actual_optical_rep_pos
+#print axioms SAQG.Release.MeasuredFullOptical.actual_optical_rep_pos
+#check SAQG.Release.MeasuredFullOptical.actual_released_optical_on_band
+#print axioms SAQG.Release.MeasuredFullOptical.actual_released_optical_on_band
+#check SAQG.Release.MeasuredFullOptical.all_physical_optical_bands
+#print axioms SAQG.Release.MeasuredFullOptical.all_physical_optical_bands
+#check SAQG.Release.MeasuredOpticalFromRegularity.actual_full_lower_lip
+#print axioms SAQG.Release.MeasuredOpticalFromRegularity.actual_full_lower_lip
+#check SAQG.Release.MeasuredOpticalFromRegularity.actual_optical_rep_pos
+#print axioms SAQG.Release.MeasuredOpticalFromRegularity.actual_optical_rep_pos
+#check SAQG.Release.MeasuredOpticalFromRegularity.actual_released_optical_on_band
+#print axioms SAQG.Release.MeasuredOpticalFromRegularity.actual_released_optical_on_band
+#check SAQG.Release.MeasuredOpticalFromRegularity.all_physical_optical_bands
+#print axioms SAQG.Release.MeasuredOpticalFromRegularity.all_physical_optical_bands
+#check SAQG.Release.MinkowskiSphere.angular_continuous
+#print axioms SAQG.Release.MinkowskiSphere.angular_continuous
+#check SAQG.Release.MinkowskiSphere.angular_probability_moment
+#print axioms SAQG.Release.MinkowskiSphere.angular_probability_moment
+#check SAQG.Release.MinkowskiSphere.average_fourierInv
+#print axioms SAQG.Release.MinkowskiSphere.average_fourierInv
+#check SAQG.Release.MinkowskiSphere.average_planeChar
+#print axioms SAQG.Release.MinkowskiSphere.average_planeChar
+#check SAQG.Release.MinkowskiSphere.axial_surface_moment
+#print axioms SAQG.Release.MinkowskiSphere.axial_surface_moment
+#check SAQG.Release.MinkowskiSphere.axial_surface_uniform
+#print axioms SAQG.Release.MinkowskiSphere.axial_surface_uniform
+#check SAQG.Release.MinkowskiSphere.ball3_slices
+#print axioms SAQG.Release.MinkowskiSphere.ball3_slices
+#check SAQG.Release.MinkowskiSphere.ball_axial_moment
+#print axioms SAQG.Release.MinkowskiSphere.ball_axial_moment
+#check SAQG.Release.MinkowskiSphere.homogeneous_polar_moment
+#print axioms SAQG.Release.MinkowskiSphere.homogeneous_polar_moment
+#check SAQG.Release.MinkowskiSphere.spectralProfile_bound
+#print axioms SAQG.Release.MinkowskiSphere.spectralProfile_bound
+#check SAQG.Release.MinkowskiSphere.spectralProfile_integrable
+#print axioms SAQG.Release.MinkowskiSphere.spectralProfile_integrable
+#check SAQG.Release.MinkowskiSphere.spectral_duhamel_exchange
+#print axioms SAQG.Release.MinkowskiSphere.spectral_duhamel_exchange
+#check SAQG.Release.MinkowskiSphere.spherical_sinc
+#print axioms SAQG.Release.MinkowskiSphere.spherical_sinc
+#check SAQG.Release.NativeTransverseDistribution.actual_no_compact_distribution
+#print axioms SAQG.Release.NativeTransverseDistribution.actual_no_compact_distribution
+#check SAQG.Release.NativeTransverseDistribution.cutoff_exists
+#print axioms SAQG.Release.NativeTransverseDistribution.cutoff_exists
+#check SAQG.Release.NativeTransverseDistribution.nativeFourierLine_contDiff
+#print axioms SAQG.Release.NativeTransverseDistribution.nativeFourierLine_contDiff
+#check SAQG.Release.NativeTransverseDistribution.nativeFourierLine_independent
+#print axioms SAQG.Release.NativeTransverseDistribution.nativeFourierLine_independent
+#check SAQG.Release.NativeTransverseDistribution.nativeFourierLine_no_canonical_profile
+#print axioms SAQG.Release.NativeTransverseDistribution.nativeFourierLine_no_canonical_profile
+#check SAQG.Release.NativeTransverseDistribution.supportedIn_iff_isVanishingOn
+#print axioms SAQG.Release.NativeTransverseDistribution.supportedIn_iff_isVanishingOn
+#check SAQG.Release.OnePhysicalSpectrum.unique_actual_inverse_with_both_measured_bands
+#print axioms SAQG.Release.OnePhysicalSpectrum.unique_actual_inverse_with_both_measured_bands
+#check SAQG.Release.PhysicalAbelCharts.opening_lipschitz_bounded
+#print axioms SAQG.Release.PhysicalAbelCharts.opening_lipschitz_bounded
+#check SAQG.Release.PhysicalAbelCharts.separation_floor
+#print axioms SAQG.Release.PhysicalAbelCharts.separation_floor
+#check SAQG.Release.PhysicalAbelCharts.transverse_edge_lipschitz
+#print axioms SAQG.Release.PhysicalAbelCharts.transverse_edge_lipschitz
+#check SAQG.Release.PhysicalMassHilbert.centreMass_selfAdjoint
+#print axioms SAQG.Release.PhysicalMassHilbert.centreMass_selfAdjoint
+#check SAQG.Release.PhysicalMassHilbert.physical_centre_deSitter_spatial
+#print axioms SAQG.Release.PhysicalMassHilbert.physical_centre_deSitter_spatial
+#check SAQG.Release.PhysicalMassHilbert.physical_centre_retarded_green
+#print axioms SAQG.Release.PhysicalMassHilbert.physical_centre_retarded_green
+#check SAQG.Release.PhysicalMassHilbert.physical_energy_integral
+#print axioms SAQG.Release.PhysicalMassHilbert.physical_energy_integral
+#check SAQG.Release.PhysicalOpticalCertificate.unique_full_physical_optical_certificate
+#print axioms SAQG.Release.PhysicalOpticalCertificate.unique_full_physical_optical_certificate
+#check SAQG.Release.RecordBandEdge.actual_fixed_edge_below_massless
+#print axioms SAQG.Release.RecordBandEdge.actual_fixed_edge_below_massless
+#check SAQG.Release.RecordBandEdge.literal_edge_strict_massless
+#print axioms SAQG.Release.RecordBandEdge.literal_edge_strict_massless
+#check SAQG.Release.RecordBandEdge.literal_edge_trace
+#print axioms SAQG.Release.RecordBandEdge.literal_edge_trace
+#check SAQG.Release.RecordBandOptics.cubic_coupling_readout
+#print axioms SAQG.Release.RecordBandOptics.cubic_coupling_readout
+#check SAQG.Release.RecordBandOptics.elastic_weight_exact
+#print axioms SAQG.Release.RecordBandOptics.elastic_weight_exact
+#check SAQG.Release.RecordBandOptics.weightedProfile_copy_scale
+#print axioms SAQG.Release.RecordBandOptics.weightedProfile_copy_scale
+#check SAQG.Release.RecordBandOptics.weightedProfile_measurable
+#print axioms SAQG.Release.RecordBandOptics.weightedProfile_measurable
+#check SAQG.Release.RecordKineticPair.exposure_sq_le
+#print axioms SAQG.Release.RecordKineticPair.exposure_sq_le
+#check SAQG.Release.RecordKineticPair.kinetic_two_channels_equiv
+#print axioms SAQG.Release.RecordKineticPair.kinetic_two_channels_equiv
+#check SAQG.Release.RecordKineticPair.kinetic_two_channels_positive
+#print axioms SAQG.Release.RecordKineticPair.kinetic_two_channels_positive
+#check SAQG.Release.RecordMassGraph.diagonalEnergyDomain_dense
+#print axioms SAQG.Release.RecordMassGraph.diagonalEnergyDomain_dense
+#check SAQG.Release.RecordMassGraph.diagonalEnergySubmodule_closed
+#print axioms SAQG.Release.RecordMassGraph.diagonalEnergySubmodule_closed
+#check SAQG.Release.RecordMassGraph.multiplicationSubmodule_closed
+#print axioms SAQG.Release.RecordMassGraph.multiplicationSubmodule_closed
+#check SAQG.Release.RecordMassGraph.multiplication_domain_dense
+#print axioms SAQG.Release.RecordMassGraph.multiplication_domain_dense
+#check SAQG.Release.RecordMassGraph.physicalShiftLinear_apply
+#print axioms SAQG.Release.RecordMassGraph.physicalShiftLinear_apply
+#check SAQG.Release.RecordMassGraph.physicalShiftLinear_inv
+#print axioms SAQG.Release.RecordMassGraph.physicalShiftLinear_inv
+#check SAQG.Release.RecordMassGraph.shiftedEnergyDomain_dense
+#print axioms SAQG.Release.RecordMassGraph.shiftedEnergyDomain_dense
+#check SAQG.Release.RecordMassGraph.shiftedEnergyGraph_single_valued
+#print axioms SAQG.Release.RecordMassGraph.shiftedEnergyGraph_single_valued
+#check SAQG.Release.RecordMassGraph.shiftedEnergySubmodule_closed
+#print axioms SAQG.Release.RecordMassGraph.shiftedEnergySubmodule_closed
+#check SAQG.Release.RecordPositiveMetric.coefficient_identities
+#print axioms SAQG.Release.RecordPositiveMetric.coefficient_identities
+#check SAQG.Release.RecordPositiveMetric.coordinateEquiv
+#print axioms SAQG.Release.RecordPositiveMetric.coordinateEquiv
+#check SAQG.Release.RecordPositiveMetric.coordinateLinear_left_inv
+#print axioms SAQG.Release.RecordPositiveMetric.coordinateLinear_left_inv
+#check SAQG.Release.RecordPositiveMetric.coordinateLinear_right_inv
+#print axioms SAQG.Release.RecordPositiveMetric.coordinateLinear_right_inv
+#check SAQG.Release.RecordPositiveMetric.coordinate_inner
+#print axioms SAQG.Release.RecordPositiveMetric.coordinate_inner
+#check SAQG.Release.RecordShiftVector.real_record_shift_vector_exists
+#print axioms SAQG.Release.RecordShiftVector.real_record_shift_vector_exists
+#check SAQG.Release.RecordShiftVector.shift_profile_memLp
+#print axioms SAQG.Release.RecordShiftVector.shift_profile_memLp
+#check SAQG.Release.RecordShiftVector.shift_profile_norm_exact
+#print axioms SAQG.Release.RecordShiftVector.shift_profile_norm_exact
+#check SAQG.Release.ReleasedLocalStrip.actual_inverse_im_bound_of_local_mass
+#print axioms SAQG.Release.ReleasedLocalStrip.actual_inverse_im_bound_of_local_mass
+#check SAQG.Release.ReleasedRetardedStrip.released_ac_above_actual_edge
+#print axioms SAQG.Release.ReleasedRetardedStrip.released_ac_above_actual_edge
+#check SAQG.Release.ReleasedRetardedStrip.released_restrict_ac_of_physical_mass_floor
+#print axioms SAQG.Release.ReleasedRetardedStrip.released_restrict_ac_of_physical_mass_floor
+#check SAQG.Release.ShiftedMassSelfAdjoint.graphResolvent_denseRange
+#print axioms SAQG.Release.ShiftedMassSelfAdjoint.graphResolvent_denseRange
+#check SAQG.Release.ShiftedMassSelfAdjoint.graphResolvent_injective
+#print axioms SAQG.Release.ShiftedMassSelfAdjoint.graphResolvent_injective
+#check SAQG.Release.ShiftedMassSelfAdjoint.graph_deSitter_spatial
+#print axioms SAQG.Release.ShiftedMassSelfAdjoint.graph_deSitter_spatial
+#check SAQG.Release.ShiftedMassSelfAdjoint.representedMass_form_identity
+#print axioms SAQG.Release.ShiftedMassSelfAdjoint.representedMass_form_identity
+#check SAQG.Release.ShiftedMassSelfAdjoint.representedMass_nonnegative
+#print axioms SAQG.Release.ShiftedMassSelfAdjoint.representedMass_nonnegative
+#check SAQG.Release.ShiftedMassSelfAdjoint.representedMass_selfAdjoint
+#print axioms SAQG.Release.ShiftedMassSelfAdjoint.representedMass_selfAdjoint
+#check SAQG.Release.ShiftedMassSelfAdjoint.retarded_from_contractive_graph
+#print axioms SAQG.Release.ShiftedMassSelfAdjoint.retarded_from_contractive_graph
+#check SAQG.Release.ShiftedMassSelfAdjoint.selfAdjoint_of_shift_onto
+#print axioms SAQG.Release.ShiftedMassSelfAdjoint.selfAdjoint_of_shift_onto
+#check SAQG.Release.SpatialPotentialCone.exterior_of_duhamel
+#print axioms SAQG.Release.SpatialPotentialCone.exterior_of_duhamel
+#check SAQG.Release.TransferKernels.crossed_transfer_deriv
+#print axioms SAQG.Release.TransferKernels.crossed_transfer_deriv
+#check SAQG.Release.TransferKernels.crossed_wigner_factor_cancel
+#print axioms SAQG.Release.TransferKernels.crossed_wigner_factor_cancel
+#check SAQG.Release.TransferKernels.direct_transfer_deriv
+#print axioms SAQG.Release.TransferKernels.direct_transfer_deriv
+#check SAQG.Release.TransferKernels.jacobi_transfer_deriv
+#print axioms SAQG.Release.TransferKernels.jacobi_transfer_deriv
+#check SAQG.Release.TransferKernels.remainder_from_even_hard_transfer
+#print axioms SAQG.Release.TransferKernels.remainder_from_even_hard_transfer
+#check SAQG.Release.WeightedVolterra.SlabData.half_contracts
+#print axioms SAQG.Release.WeightedVolterra.SlabData.half_contracts
+#check SAQG.Release.WeightedVolterra.SlabData.joint_linear_slab
+#print axioms SAQG.Release.WeightedVolterra.SlabData.joint_linear_slab
+#check SAQG.Release.WeightedVolterra.continuous_primitive
+#print axioms SAQG.Release.WeightedVolterra.continuous_primitive
+#check SAQG.Release.WeightedVolterra.weighted_integral_half
+#print axioms SAQG.Release.WeightedVolterra.weighted_integral_half
+#check SAQG.Sections.Gravity.Collision.actual_charge_memory_with_potential
+#print axioms SAQG.Sections.Gravity.Collision.actual_charge_memory_with_potential
+#check SAQG.Sections.Gravity.Collision.actual_finite_beacon_area_bulk
+#print axioms SAQG.Sections.Gravity.Collision.actual_finite_beacon_area_bulk
+#check SAQG.Sections.Gravity.Collision.actual_integrated_charge_memory
+#print axioms SAQG.Sections.Gravity.Collision.actual_integrated_charge_memory
+#check SAQG.Sections.Gravity.Collision.actual_positive_affine_beacon_log
+#print axioms SAQG.Sections.Gravity.Collision.actual_positive_affine_beacon_log
+#check SAQG.Sections.Gravity.Collision.actual_rectangle_mixed_ftc
+#print axioms SAQG.Sections.Gravity.Collision.actual_rectangle_mixed_ftc
+#check SAQG.Sections.Gravity.GeodesicBVP.EdgeTube.recomputed_chart_curve_velocity_eq
+#print axioms SAQG.Sections.Gravity.GeodesicBVP.EdgeTube.recomputed_chart_curve_velocity_eq
+#check SAQG.Sections.Gravity.GeodesicBVP.EdgeTube.recomputed_chart_energy_eq
+#print axioms SAQG.Sections.Gravity.GeodesicBVP.EdgeTube.recomputed_chart_energy_eq
+#check SAQG.Sections.Gravity.GeodesicBVP.EdgeTube.transformed_curves_solve
+#print axioms SAQG.Sections.Gravity.GeodesicBVP.EdgeTube.transformed_curves_solve
+#check SAQG.Sections.Gravity.GeodesicRescaled.UniformChart.reindex
+#print axioms SAQG.Sections.Gravity.GeodesicRescaled.UniformChart.reindex
+#check SAQG.Sections.Gravity.GeodesicRescaled.UniformChart.reindexed_normalizedEnergy
+#print axioms SAQG.Sections.Gravity.GeodesicRescaled.UniformChart.reindexed_normalizedEnergy
+#check SAQG.Sections.Gravity.GeodesicRescaled.actualGeodesicTriangleArea_eq
+#print axioms SAQG.Sections.Gravity.GeodesicRescaled.actualGeodesicTriangleArea_eq
+#check SAQG.Sections.Gravity.GeodesicRescaled.actualGeodesicTriangleArea_shift
+#print axioms SAQG.Sections.Gravity.GeodesicRescaled.actualGeodesicTriangleArea_shift
+#check SAQG.Sections.Gravity.GeodesicRescaled.actual_strict_weighted_hinge_remainder
+#print axioms SAQG.Sections.Gravity.GeodesicRescaled.actual_strict_weighted_hinge_remainder
+#check SAQG.Sections.Gravity.GeodesicRescaled.trueGeodesicLengthVector_eq
+#print axioms SAQG.Sections.Gravity.GeodesicRescaled.trueGeodesicLengthVector_eq
+#check SAQG.Sections.Gravity.GeodesicRescaled.trueGeodesicLengthVector_near_flat
+#print axioms SAQG.Sections.Gravity.GeodesicRescaled.trueGeodesicLengthVector_near_flat
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.DevelopedPivots
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.DevelopedPivots
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.JointChart
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.JointChart
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.JointKuhnControl
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.JointKuhnControl
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.JointKuhnControl.template
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.JointKuhnControl.template
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.KuhnJetTemplate
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.KuhnJetTemplate
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.KuhnJetTemplate.actual_area_at
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.KuhnJetTemplate.actual_area_at
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.KuhnJetTemplate.compact_weightedArea_variation_jets
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.KuhnJetTemplate.compact_weightedArea_variation_jets
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.KuhnJetTemplate.ofJointChart
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.KuhnJetTemplate.ofJointChart
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.KuhnJetTemplate.testAreaSlice_C3
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.KuhnJetTemplate.testAreaSlice_C3
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.SampledKuhnRegistration
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.SampledKuhnRegistration
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.SampledKuhnRegistration.actual_test_area
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.SampledKuhnRegistration.actual_test_area
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.VariationSlices
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.VariationSlices
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.actual_intrinsic_affine_annihilation
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.actual_intrinsic_affine_annihilation
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.ambientSchur_hinge_left
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.ambientSchur_hinge_left
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.ambientSchur_hinge_right
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.ambientSchur_hinge_right
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.ambientSchur_pivot_expansion
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.ambientSchur_pivot_expansion
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.ambientSchur_symm
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.ambientSchur_symm
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.calibrated_finite_kuhn_variation
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.calibrated_finite_kuhn_variation
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.calibrated_joint_kuhn_action
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.calibrated_joint_kuhn_action
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.compact_agreement_tube
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.compact_agreement_tube
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.compact_strict_angle_tube
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.compact_strict_angle_tube
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.developed_pivot_expansion
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.developed_pivot_expansion
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.exactKuhnDefect
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.exactKuhnDefect
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.exactLengthFamily
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.exactLengthFamily
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.exact_kuhn_defect_slice_C3
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.exact_kuhn_defect_slice_C3
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.exact_kuhn_defect_variation_jets
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.exact_kuhn_defect_variation_jets
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.exact_length_at_zero
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.exact_length_at_zero
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.finite_kuhn_common_jet_bounds
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.finite_kuhn_common_jet_bounds
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.finite_reference_strict_angle_tubes
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.finite_reference_strict_angle_tubes
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.hingeSideEdge
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.hingeSideEdge
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.intrinsic_defect_cutoff
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.intrinsic_defect_cutoff
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.isOpen_strictLengthDomain
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.isOpen_strictLengthDomain
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.jointAngleChart
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.jointAngleChart
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.jointAreaChart
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.jointAreaChart
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.joint_chart_energy
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.joint_chart_energy
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.matchedKuhnJets
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.matchedKuhnJets
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.movedRay
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.movedRay
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.movedRay_next
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.movedRay_next
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.movedSchur
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.movedSchur
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.movedSchur_continuousAt_zero
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.movedSchur_continuousAt_zero
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.movedSchur_pivots
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.movedSchur_pivots
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.moved_continuous
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.moved_continuous
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.moved_intrinsic_defect_zero_near
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.moved_intrinsic_defect_zero_near
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.moved_intrinsic_defect_zero_of_geometry
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.moved_intrinsic_defect_zero_of_geometry
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.moved_pivot_hinge
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.moved_pivot_hinge
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.moved_wedge_gram
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.moved_wedge_gram
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.orientedPivotNumerator
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.orientedPivotNumerator
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.orientedPivotNumerator_pos_near
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.orientedPivotNumerator_pos_near
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.orientedPivotNumerator_pos_zero
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.orientedPivotNumerator_pos_zero
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.pivot_orientation_from_pairings
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.pivot_orientation_from_pairings
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.refW
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.refW
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.refW_expansion
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.refW_expansion
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.registers_developed_angle
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.registers_developed_angle
+#check SAQG.Sections.Gravity.IntrinsicKuhnAngle.strictLengthDomain
+#print axioms SAQG.Sections.Gravity.IntrinsicKuhnAngle.strictLengthDomain
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_CK_det_of_native_readings
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_CK_det_of_native_readings
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_CK_matrix_represents_readout
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_CK_matrix_represents_readout
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_arc_normal_hessian
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_arc_normal_hessian
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_azimuthal_projection_hessian_zero
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_azimuthal_projection_hessian_zero
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_base_R0_off
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_base_R0_off
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_compact_mixed_covariant_response
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_compact_mixed_covariant_response
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_delta_f_lowered_spatial_reading
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_delta_f_lowered_spatial_reading
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_equator_P_all_coordinate_tangents
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_equator_P_all_coordinate_tangents
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_f_shift_cross_normal_metric
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_f_shift_cross_normal_metric
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_f_shift_metric_pair
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_f_shift_metric_pair
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_f_shift_quadratic_metric
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_f_shift_quadratic_metric
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_laboratory_offset_rate
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_laboratory_offset_rate
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_latitude_gram_pair
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_latitude_gram_pair
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_latitude_lowered_spatial_reading
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_latitude_lowered_spatial_reading
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_latitude_quadratic_metric
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_latitude_quadratic_metric
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_literal_f_shift_compact_norm
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_literal_f_shift_compact_norm
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_literal_quiet_thirteen_rows_nonsingular
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_literal_quiet_thirteen_rows_nonsingular
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_moving_body_second_tangent
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_moving_body_second_tangent
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_moving_body_tangent
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_moving_body_tangent
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_moving_compact_SU3
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_moving_compact_SU3
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_moving_full_target_analytic
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_moving_full_target_analytic
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_native_tangent_rows_read_lifted_controls
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_native_tangent_rows_read_lifted_controls
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_offblock_transverse_zero
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_offblock_transverse_zero
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_phase_gram_pair
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_phase_gram_pair
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_phase_lowered_spatial_reading_zero
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_phase_lowered_spatial_reading_zero
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_phase_quadratic_metric
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_phase_quadratic_metric
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_CK_Q_is_registered
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_CK_Q_is_registered
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_CK_mark_rows_are_registered
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_CK_mark_rows_are_registered
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_angular_squared_compact_second
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_angular_squared_compact_second
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_ck_spatial_map_on_decoded_column
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_ck_spatial_map_on_decoded_column
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_ck_tangent_map_on_decoded_column
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_ck_tangent_map_on_decoded_column
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_equator_full_offset
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_equator_full_offset
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_lab_offset_tangent
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_lab_offset_tangent
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_measured_spatial_rank_six
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_measured_spatial_rank_six
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_nonsingular_from_measured_native_block
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_nonsingular_from_measured_native_block
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_offblock_mixed_spatial_rows
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_offblock_mixed_spatial_rows
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_offblock_yy_row
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_offblock_yy_row
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_offset_Q
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_offset_Q
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_offset_S
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_offset_S
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_spatial_angular_compact_second
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_spatial_angular_compact_second
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_time_registration_zero
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_time_registration_zero
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_transverse_second_is_block
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_quiet_transverse_second_is_block
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_radial_column_is_native
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_radial_column_is_native
+#check SAQG.Sections.Gravity.MaterialGramConnection.actual_radial_meridian_projection_hessian
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_radial_meridian_projection_hessian
+#check SAQG.Sections.Gravity.MaterialGramConnection.complex_three_det_deriv_at_identity
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.complex_three_det_deriv_at_identity
+#check SAQG.Sections.Gravity.MaterialGramConnection.curvature_pair_exchange
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.curvature_pair_exchange
+#check SAQG.Sections.Gravity.MaterialGramConnection.exact_literal_f_shift
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.exact_literal_f_shift
+#check SAQG.Sections.Gravity.MaterialGramConnection.exact_literal_latitude_shift
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.exact_literal_latitude_shift
+#check SAQG.Sections.Gravity.MaterialGramConnection.exact_nonlinear_block_first_jet_metric
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.exact_nonlinear_block_first_jet_metric
+#check SAQG.Sections.Gravity.MaterialGramConnection.exact_nonlinear_phase_first_jet_metric
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.exact_nonlinear_phase_first_jet_metric
+#check SAQG.Sections.Gravity.MaterialGramConnection.f_shift_source_norm_exact
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.f_shift_source_norm_exact
+#check SAQG.Sections.Gravity.MaterialGramConnection.latitude_actual_compact_norm
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.latitude_actual_compact_norm
+#check SAQG.Sections.Gravity.MaterialGramConnection.latitude_actual_lab_velocity
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.latitude_actual_lab_velocity
+#check SAQG.Sections.Gravity.MaterialGramConnection.latitude_actual_reference_operator
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.latitude_actual_reference_operator
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_compensated_third_control_is_native
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_compensated_third_control_is_native
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_deck_compact_velocity
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_deck_compact_velocity
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_f_shift_lab_quadratic
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_f_shift_lab_quadratic
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_f_shift_lab_rate_actual
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_f_shift_lab_rate_actual
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_f_shift_line_is_affine
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_f_shift_line_is_affine
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_full_native_quiet_time_tangent
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_full_native_quiet_time_tangent
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_latitude_control_is_native
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_latitude_control_is_native
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_mark_and_same_ambient_acceleration
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_mark_and_same_ambient_acceleration
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_mark_deck_invariant
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_mark_deck_invariant
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_meridian_control_is_native
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_meridian_control_is_native
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_normalized_phase_control_is_native
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_normalized_phase_control_is_native
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_offblock_control_is_native
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_offblock_control_is_native
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_CK_normalized_mark_controls
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_CK_normalized_mark_controls
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_E3_registration_zero
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_E3_registration_zero
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_H0_registration
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_H0_registration
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_angular_body
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_angular_body
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_angular_compact_current
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_angular_compact_current
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_compact_equals_native_family
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_compact_equals_native_family
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_compact_separated
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_compact_separated
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_meridian_registration
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_meridian_registration
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_middle_inverse
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_middle_inverse
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_reference_CK_nonsingular
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_reference_CK_nonsingular
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_tangent_basis
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_tangent_basis
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_time_compact_zero
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_time_compact_zero
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_transverse_body_is_block
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_transverse_body_is_block
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_transverse_compact_currents
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_transverse_compact_currents
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_two_registration_readings
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_quiet_two_registration_readings
+#check SAQG.Sections.Gravity.MaterialGramConnection.literal_relative_slip_is_native
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.literal_relative_slip_is_native
+#check SAQG.Sections.Gravity.MaterialGramConnection.measured_actual_compensated_third_spatial_rows_zero
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.measured_actual_compensated_third_spatial_rows_zero
+#check SAQG.Sections.Gravity.MaterialGramConnection.measured_actual_phase_spatial_rows_zero
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.measured_actual_phase_spatial_rows_zero
+#check SAQG.Sections.Gravity.MaterialGramConnection.measured_actual_slip_spatial_rows_zero
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.measured_actual_slip_spatial_rows_zero
+#check SAQG.Sections.Gravity.MaterialGramConnection.measured_native_six_spatial_block
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.measured_native_six_spatial_block
+#check SAQG.Sections.Gravity.MaterialGramConnection.measured_offblock_column_exact
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.measured_offblock_column_exact
+#check SAQG.Sections.Gravity.MaterialGramConnection.measured_quiet_delta_f_column_exact
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.measured_quiet_delta_f_column_exact
+#check SAQG.Sections.Gravity.MaterialGramConnection.measured_quiet_latitude_column_exact
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.measured_quiet_latitude_column_exact
+#check SAQG.Sections.Gravity.MaterialGramConnection.measured_quiet_mixed_minor_nonsingular
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.measured_quiet_mixed_minor_nonsingular
+#check SAQG.Sections.Gravity.MaterialGramConnection.measured_quiet_radial_column_exact
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.measured_quiet_radial_column_exact
+#check SAQG.Sections.Gravity.MaterialGramConnection.measured_quiet_whole_meridian_column_exact
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.measured_quiet_whole_meridian_column_exact
+#check SAQG.Sections.Gravity.MaterialGramConnection.measured_quiet_width_column_exact
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.measured_quiet_width_column_exact
+#check SAQG.Sections.Gravity.MaterialGramConnection.moving_normal_variation_is_lowered_spatial_row
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.moving_normal_variation_is_lowered_spatial_row
+#check SAQG.Sections.Gravity.MaterialGramConnection.normal_first_variation_is_lowered_spatial_row
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.normal_first_variation_is_lowered_spatial_row
+#check SAQG.Sections.Gravity.MaterialGramConnection.phase_actual_lab_velocity
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.phase_actual_lab_velocity
+#check SAQG.Sections.Gravity.MaterialGramConnection.physical_f_shift_compact_first_rates
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.physical_f_shift_compact_first_rates
+#check SAQG.Sections.Gravity.MaterialGramConnection.physical_f_shift_quad_first_rates
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.physical_f_shift_quad_first_rates
+#check SAQG.Sections.Gravity.MaterialGramConnection.quiet_lab_offset_pair
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.quiet_lab_offset_pair
+#check SAQG.Sections.Gravity.MaterialGramConnection.quiet_native_lab_frame_is_literal
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.quiet_native_lab_frame_is_literal
+#check SAQG.Sections.Gravity.MaterialGramConnection.quiet_native_lab_tangent_actual
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.quiet_native_lab_tangent_actual
+#check SAQG.Sections.Gravity.MaterialGramConnection.quiet_native_to_actual_isometry
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.quiet_native_to_actual_isometry
+#check SAQG.Sections.Gravity.MaterialGramConnection.quiet_phase_actual_compact_norm
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.quiet_phase_actual_compact_norm
+#check SAQG.Sections.Gravity.MaterialGramConnection.quiet_phase_actual_reference_operator
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.quiet_phase_actual_reference_operator
+#check SAQG.Sections.Gravity.MaterialGramConnection.quiet_signed_readout_eq_scaled_product
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.quiet_signed_readout_eq_scaled_product
+#check SAQG.Sections.Gravity.MaterialGramConnection.quiet_source_height_offset_deriv
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.quiet_source_height_offset_deriv
+#check SAQG.Sections.Gravity.MaterialGramConnection.raised_target_curvature
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.raised_target_curvature
+#check SAQG.Sections.Gravity.MaterialGramConnection.recover_actual_Gram_on_tube
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.recover_actual_Gram_on_tube
+#check SAQG.Sections.Gravity.MaterialGramConnection.registered_deck_on_line
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.registered_deck_on_line
+#check SAQG.Sections.Gravity.MaterialGramConnection.secondForm_chart_chain
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.secondForm_chart_chain
+#check SAQG.Sections.Gravity.MaterialGramConnection.separated_compact_mixed_response_of_normal
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.separated_compact_mixed_response_of_normal
+#check SAQG.Sections.Gravity.MaterialGramConnection.solved_CK_coordinate_conversion
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.solved_CK_coordinate_conversion
+#check SAQG.Sections.Gravity.MaterialGramConnection.solved_CK_rows_exact
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.solved_CK_rows_exact
+#check SAQG.Sections.Gravity.MaterialGramConnection.solved_literal_CK_rows
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.solved_literal_CK_rows
+#check SAQG.Sections.Gravity.MaterialGramConnection.source_return_involutive
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.source_return_involutive
+#check SAQG.Sections.Gravity.MaterialGramConnection.transported_current_right_derivative
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.transported_current_right_derivative
+#check SAQG.Sections.Gravity.MaterialMarkRemainder.connection_angular_correction_order
+#print axioms SAQG.Sections.Gravity.MaterialMarkRemainder.connection_angular_correction_order
+#check SAQG.Sections.Gravity.MaterialMarkRemainder.local_jet_Q_eq
+#print axioms SAQG.Sections.Gravity.MaterialMarkRemainder.local_jet_Q_eq
+#check SAQG.Sections.Gravity.MaterialMarkRemainder.mark_order_two_normal_form
+#print axioms SAQG.Sections.Gravity.MaterialMarkRemainder.mark_order_two_normal_form
+#check SAQG.Sections.Gravity.MaterialMarkRemainder.prescribed_P_flux
+#print axioms SAQG.Sections.Gravity.MaterialMarkRemainder.prescribed_P_flux
+#check SAQG.Sections.Gravity.QuietAnalyticMeridian.actual_meridian_deriv_deriv_zero
+#print axioms SAQG.Sections.Gravity.QuietAnalyticMeridian.actual_meridian_deriv_deriv_zero
+#check SAQG.Sections.Gravity.QuietAnalyticMeridian.actual_meridian_first_rates_second_derivatives
+#print axioms SAQG.Sections.Gravity.QuietAnalyticMeridian.actual_meridian_first_rates_second_derivatives
+#check SAQG.Sections.Gravity.QuietMaterialReference.quiet_fAct
+#print axioms SAQG.Sections.Gravity.QuietMaterialReference.quiet_fAct
+#check SAQG.Sections.Gravity.QuietMaterialReference.quiet_mark_zero
+#print axioms SAQG.Sections.Gravity.QuietMaterialReference.quiet_mark_zero
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.all_triangle_jump_flux
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.all_triangle_jump_flux
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.cap_jump_flux
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.cap_jump_flux
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.conormal_is_lower
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.conormal_is_lower
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.conormal_triangle
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.conormal_triangle
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.conormal_unit
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.conormal_unit
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.incidenceJet
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.incidenceJet
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.jumpBilin_decomposition
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.jumpBilin_decomposition
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.jumpBilin_symmetric
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.jumpBilin_symmetric
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.jumpForm
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.jumpForm
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.jump_flux_sum
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.jump_flux_sum
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.lower_chart_actual_vertex
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.lower_chart_actual_vertex
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.lower_chart_endpoint_in_cell
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.lower_chart_endpoint_in_cell
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.lower_chart_literal_coercivity
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.lower_chart_literal_coercivity
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.lower_jump_flux
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.lower_jump_flux
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.mixed
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.mixed
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.normal_conormal
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.normal_conormal
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.normal_from_edge_gram
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.normal_from_edge_gram
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.normal_in_lower_chart
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.normal_in_lower_chart
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.normal_norm_of_lower_facet_coercive
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.normal_norm_of_lower_facet_coercive
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.normal_split
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.normal_split
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.normal_triangle
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.normal_triangle
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.normal_triangle_complete
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.normal_triangle_complete
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.raised
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.raised
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.raised_pairing
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.raised_pairing
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.restVector_is_raised
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.restVector_is_raised
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.rest_contracted_component
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.rest_contracted_component
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.same_vertices
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.same_vertices
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.signed_triangle_crossing
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.signed_triangle_crossing
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.tangent_is_true_span
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.tangent_is_true_span
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.tangential_jump_zero
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.tangential_jump_zero
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.testedTriangleFlux
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.testedTriangleFlux
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.testedTriangleFlux_crossing
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.testedTriangleFlux_crossing
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.trace_and_normal_cancel
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.trace_and_normal_cancel
+#check SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.triangle_is_lower
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AdjacentSpacelikeFacet.triangle_is_lower
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.along
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.along
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.along_bound
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.along_bound
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.along_continuous
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.along_continuous
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.boundary_apex_pair
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.boundary_apex_pair
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.boundary_normal_perp
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.boundary_normal_perp
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.boundary_normal_unit
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.boundary_normal_unit
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.capProperParam_embed
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.capProperParam_embed
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.capProper_vertex
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.capProper_vertex
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.cap_apex_is_vertex_difference
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.cap_apex_is_vertex_difference
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.cap_directionCoeff
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.cap_directionCoeff
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.cap_projected_integral
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.cap_projected_integral
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.cap_proper_flux
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.cap_proper_flux
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.chartMap_reference_vertex
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.chartMap_reference_vertex
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.dir
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.dir
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.faceTestFlux_proper
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.faceTestFlux_proper
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.fullGram_apply
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.fullGram_apply
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.fullGram_density
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.fullGram_density
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.fullGram_det
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.fullGram_det
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.fullGram_det_neg
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.fullGram_det_neg
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.fullGram_pair
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.fullGram_pair
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.inverse_shape_abs_det_bound
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.inverse_shape_abs_det_bound
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.jacobian_eq_abs_det_normalized
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.jacobian_eq_abs_det_normalized
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.jacobian_pos
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.jacobian_pos
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.lowerFaceCofactor_diag
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.lowerFaceCofactor_diag
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.lowerFaceCofactor_pair
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.lowerFaceCofactor_pair
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.lowerProperParam_embed
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.lowerProperParam_embed
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.lowerProperParam_gram
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.lowerProperParam_gram
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.lower_apex_is_vertex_difference
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.lower_apex_is_vertex_difference
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.lower_apex_outward_pair
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.lower_apex_outward_pair
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.lower_proper_flux
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.lower_proper_flux
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.normalizedLabelSpokes_eq_rebase
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.normalizedLabelSpokes_eq_rebase
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.normalizedLabelSpokes_injective
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.normalizedLabelSpokes_injective
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.normalizedRebasedSpokes_lorentz_margin
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.normalizedRebasedSpokes_lorentz_margin
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.outwardLorentzLower_contraction
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.outwardLorentzLower_contraction
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.outwardLorentzLower_unit
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.outwardLorentzLower_unit
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.outwardLower_perp
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.outwardLower_perp
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.outwardNormal_from_apex
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.outwardNormal_from_apex
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.physical_direction_coeffs
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.physical_direction_coeffs
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.raw_shape_jacobian_lower_at_hinge
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.raw_shape_jacobian_lower_at_hinge
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.rebase_chartMap
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.rebase_chartMap
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.rebase_jacobian
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.rebase_jacobian
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.rebase_physicalLinear
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.rebase_physicalLinear
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.scale_comparable_shared_edge
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.scale_comparable_shared_edge
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.scale_four_le_volume
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.scale_four_le_volume
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.side_length_le
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.side_length_le
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.side_length_lower_of_shape
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.side_length_lower_of_shape
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.side_vector
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.side_vector
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.simplex_subset_ball
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.simplex_subset_ball
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.smoothChart_vertexJacobian_error
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.smoothChart_vertexJacobian_error
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.spoke_bound
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.spoke_bound
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.transportCell
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.transportCell
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.transportCell_inverse_bound
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.transportCell_inverse_bound
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.transportCell_vertex
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.transportCell_vertex
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.vertex
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.vertex
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.vertexJacobian_approx_of_secants
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.vertexJacobian_approx_of_secants
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.volume_real_eq_jacobian
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineCell.volume_real_eq_jacobian
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineRegisteredBulk
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineRegisteredBulk
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineRegisteredBulk.bulkWeak
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineRegisteredBulk.bulkWeak
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineRegisteredBulk.smoothLimit
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineRegisteredBulk.smoothLimit
+#check SAQG.Sections.Gravity.ReggeInterpolation.AffineRegisteredBulk.toRegisteredPartition
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.AffineRegisteredBulk.toRegisteredPartition
+#check SAQG.Sections.Gravity.ReggeInterpolation.ComponentField
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ComponentField
+#check SAQG.Sections.Gravity.ReggeInterpolation.FacetLabel
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.FacetLabel
+#check SAQG.Sections.Gravity.ReggeInterpolation.GeodesicHingePath.defect_zero
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.GeodesicHingePath.defect_zero
+#check SAQG.Sections.Gravity.ReggeInterpolation.GeodesicHingePath.first_deriv
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.GeodesicHingePath.first_deriv
+#check SAQG.Sections.Gravity.ReggeInterpolation.GeodesicHingePath.intrinsicArea_differentiable
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.GeodesicHingePath.intrinsicArea_differentiable
+#check SAQG.Sections.Gravity.ReggeInterpolation.GeodesicHingePath.intrinsicArea_flat
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.GeodesicHingePath.intrinsicArea_flat
+#check SAQG.Sections.Gravity.ReggeInterpolation.GeodesicHingePath.sideDatum_differentiable
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.GeodesicHingePath.sideDatum_differentiable
+#check SAQG.Sections.Gravity.ReggeInterpolation.GeodesicHingePath.sideDatum_flat
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.GeodesicHingePath.sideDatum_flat
+#check SAQG.Sections.Gravity.ReggeInterpolation.GeodesicHingePath.threeSideData_flat
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.GeodesicHingePath.threeSideData_flat
+#check SAQG.Sections.Gravity.ReggeInterpolation.MeshFaceIncidences.actualAdaptiveHingeGeometry
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.MeshFaceIncidences.actualAdaptiveHingeGeometry
+#check SAQG.Sections.Gravity.ReggeInterpolation.MeshFaceIncidences.actualAfterCell_matches
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.MeshFaceIncidences.actualAfterCell_matches
+#check SAQG.Sections.Gravity.ReggeInterpolation.MeshFaceIncidences.afterOccurrenceTag_cell
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.MeshFaceIncidences.afterOccurrenceTag_cell
+#check SAQG.Sections.Gravity.ReggeInterpolation.MeshFaceIncidences.indexedActualAfterCell_matches
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.MeshFaceIncidences.indexedActualAfterCell_matches
+#check SAQG.Sections.Gravity.ReggeInterpolation.MeshFaceIncidences.localHingeScale_four_le_owner_volume
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.MeshFaceIncidences.localHingeScale_four_le_owner_volume
+#check SAQG.Sections.Gravity.ReggeInterpolation.MeshFaceIncidences.localHingeScale_le_global_max
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.MeshFaceIncidences.localHingeScale_le_global_max
+#check SAQG.Sections.Gravity.ReggeInterpolation.MeshFaceIncidences.maxHingeOwner_matches
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.MeshFaceIncidences.maxHingeOwner_matches
+#check SAQG.Sections.Gravity.ReggeInterpolation.MeshFaceIncidences.maxHingeOwner_scale
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.MeshFaceIncidences.maxHingeOwner_scale
+#check SAQG.Sections.Gravity.ReggeInterpolation.MeshFaceIncidences.ownerLocalLabel_injOn
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.MeshFaceIncidences.ownerLocalLabel_injOn
+#check SAQG.Sections.Gravity.ReggeInterpolation.MeshFaceIncidences.ownerOccurrence_cell
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.MeshFaceIncidences.ownerOccurrence_cell
+#check SAQG.Sections.Gravity.ReggeInterpolation.MeshFaceIncidences.owner_fiber_card_le_twenty
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.MeshFaceIncidences.owner_fiber_card_le_twenty
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalCellWalk.after_at_last
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalCellWalk.after_at_last
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalCellWalk.after_eq_before_succ
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalCellWalk.after_eq_before_succ
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalCellWalk.after_rotate
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalCellWalk.after_rotate
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalCellWalk.before_head
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalCellWalk.before_head
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalCellWalk.eq_of_nil
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalCellWalk.eq_of_nil
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.actual_geodesic_length_defect_first_deriv
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.actual_geodesic_length_defect_first_deriv
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.anchorTriangle_gram_pos
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.anchorTriangle_gram_pos
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.anchor_triangle_first_spoke_ne
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.anchor_triangle_first_spoke_ne
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.defect_as_list
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.defect_as_list
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.defect_constant_metric_zero
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.defect_constant_metric_zero
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.defect_eq_affineTaylorResidual
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.defect_eq_affineTaylorResidual
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.defect_indexed
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.defect_indexed
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.defect_sub
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.defect_sub
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.defect_sum
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.defect_sum
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.exists_max_incident
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.exists_max_incident
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.hingeWalkLength_pos
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.hingeWalkLength_pos
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.holonomy_gauge
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.holonomy_gauge
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.indexedAfter_hinge_scale_ratio
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.indexedAfter_hinge_scale_ratio
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.indexedAfter_size_le_hingeScale
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.indexedAfter_size_le_hingeScale
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.indexedBefore_size_le_hingeScale
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.indexedBefore_size_le_hingeScale
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.indexedIncidence_after
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.indexedIncidence_after
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.indexedIncidence_before
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.indexedIncidence_before
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.indexedIncidence_facet_label
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.indexedIncidence_facet_label
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.indexedIncidence_matches
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.indexedIncidence_matches
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.indexedIncidence_transition
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.indexedIncidence_transition
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.localHingeScale_pos
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.localHingeScale_pos
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.maxOwnerIncidence_registered
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.maxOwnerIncidence_registered
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.transported_incident_scale_maximum
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.transported_incident_scale_maximum
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.triangle_in_indexed_before_ball
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.triangle_in_indexed_before_ball
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.triangle_tangent_le_localHingeScale
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalDevelopedRegistry.triangle_tangent_le_localHingeScale
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalFiniteRefinement.geodesicIntrinsicSampledAction_first_deriv
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalFiniteRefinement.geodesicIntrinsicSampledAction_first_deriv
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalFiniteRefinement.geodesicSampledAction_first_deriv
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalFiniteRefinement.geodesicSampledAction_first_deriv
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalFiniteRefinement.interpolation_ae_registered
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalFiniteRefinement.interpolation_ae_registered
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalFiniteRefinement.measurable_interpolation
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalFiniteRefinement.measurable_interpolation
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.centered_taylor_comparison_eq_sampledLinear
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.centered_taylor_comparison_eq_sampledLinear
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.frozenLengths_sub_flat_bound
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.frozenLengths_sub_flat_bound
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.hingeArea_eq_scale
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.hingeArea_eq_scale
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.koszul_centered_metric_compatibility
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.koszul_centered_metric_compatibility
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.quadraticPullback_first_jet_zero
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.quadraticPullback_first_jet_zero
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.squaredEdges_C3
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.squaredEdges_C3
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.taylorCircuit_actual
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.taylorCircuit_actual
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.taylorCircuit_affine_zero_at_flat
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.taylorCircuit_affine_zero_at_flat
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.taylorCircuit_linear_actual
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.taylorCircuit_linear_actual
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.taylorFrozenLengths_eq_constant
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.taylorFrozenLengths_eq_constant
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.taylorFrozen_defect_zero
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.taylorFrozen_defect_zero
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.taylorPathError_bound_of_actual_tubes
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.taylorPathError_bound_of_actual_tubes
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.taylorPathError_component_eq
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalGeodesicHistory.taylorPathError_component_eq
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.actualConstantSchur
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.actualConstantSchur
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.actualEdgeSchur_contDiffAt
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.actualEdgeSchur_contDiffAt
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.actualEdgeSchur_first_deriv
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.actualEdgeSchur_first_deriv
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.actualEdgeSchur_flat
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.actualEdgeSchur_flat
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.actualEdgeWedge_first_deriv
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.actualEdgeWedge_first_deriv
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.actualEdgeWedge_smoothAt
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.actualEdgeWedge_smoothAt
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.constantSchur_normalMetricPair
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.constantSchur_normalMetricPair
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.edgeGramPacket_contDiffAt
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.edgeGramPacket_contDiffAt
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.edgeTangentDet_contDiff
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.edgeTangentDet_contDiff
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.flatEdgeData_strict
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.flatEdgeData_strict
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.flatNormalizedWedgeGram_apply
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.flatNormalizedWedgeGram_apply
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.flatNormalizedWedgeGram_packet
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.flatNormalizedWedgeGram_packet
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.flatNormalizedWedgeGram_tangent_det
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.flatNormalizedWedgeGram_tangent_det
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.isOpen_strictEdgeWedge
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.isOpen_strictEdgeWedge
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.metric_pair
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.metric_pair
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.normalized_constant_metric_wedge_gram
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.normalized_constant_metric_wedge_gram
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.normalized_wedge_frame_lorentz_det_ne
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.normalized_wedge_frame_lorentz_det_ne
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.ofIncidence
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.ofIncidence
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.pair_triangle_zero
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.pair_triangle_zero
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.physical_coordinate
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.physical_coordinate
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.physical_pair
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.physical_pair
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.rest_frame_packet_eq_constantSchur
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.rest_frame_packet_eq_constantSchur
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.schurPencil_jet
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.schurPencil_jet
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.schurPencil_zero
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.schurPencil_zero
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.wedgePencil_jet
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalNormalPlane.wedgePencil_jet
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalRefinementTest.hingeSum_equal_bulk
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalRefinementTest.hingeSum_equal_bulk
+#check SAQG.Sections.Gravity.ReggeInterpolation.PhysicalRefinementTest.toTestedRefinement
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PhysicalRefinementTest.toTestedRefinement
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.actual_lower_gram_det_is_anchor
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.actual_lower_gram_det_is_anchor
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.afterHingeVertex_physical
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.afterHingeVertex_physical
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.after_transport
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.after_transport
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.axis_coordinates
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.axis_coordinates
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.axis_tangent
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.axis_tangent
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.before_transport
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.before_transport
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.conormal_axis_ne_zero
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.conormal_axis_ne_zero
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.conormal_coordinates
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.conormal_coordinates
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.lower_chart_base_is_hinge_vertex
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.lower_chart_base_is_hinge_vertex
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.lower_chart_tangent_to_hinge
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.lower_chart_tangent_to_hinge
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.normal_coordinates
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.normal_coordinates
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.physical_normalizedRay_from_cell_spoke
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.physical_normalizedRay_from_cell_spoke
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.physical_ray_norm_sq_of_lower_facet_margin
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.physical_ray_norm_sq_of_lower_facet_margin
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.rayRate_jump
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.rayRate_jump
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.ray_future_axis
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.ray_future_axis
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.ray_swap
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.ray_swap
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.ray_unit
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.ray_unit
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.registered_star_size_comparable
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.registered_star_size_comparable
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.signedNormalizedRayCoefficient_sq
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.signedNormalizedRayCoefficient_sq
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.trace_match
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.trace_match
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.transitionExistsUnique
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.transitionExistsUnique
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.transition_eq_registered
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.transition_eq_registered
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.transition_matches
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.transition_matches
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.transition_physical_jump
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.transition_physical_jump
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.transition_sub
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.transition_sub
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.transition_transport
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.transition_transport
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.triangle_in_after_ball
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.triangle_in_after_ball
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.triangle_in_after_simplex
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.triangle_in_after_simplex
+#check SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.triangle_tangent_le_two_scale
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.PlaneIncidence.triangle_tangent_le_two_scale
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.affineVertexImage
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.affineVertexImage
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.affineVertexImage_sub_true_bound
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.affineVertexImage_sub_true_bound
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.chart_sample_is_affine_image
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.chart_sample_is_affine_image
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.density
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.density
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.embed
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.embed
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.embed_barycentric
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.embed_barycentric
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.embed_continuous
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.embed_continuous
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.embed_rebased
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.embed_rebased
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.equal_of_embed_eq
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.equal_of_embed_eq
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.form
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.form
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.gram
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.gram
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.gram_apply
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.gram_apply
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.image_solid_eq_vertexHull
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.image_solid_eq_vertexHull
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.integral_measure
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.integral_measure
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.measure
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.measure
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.measure_finite
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.measure_finite
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.normalized_gram_bounds_from_actual_spokes
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.normalized_gram_bounds_from_actual_spokes
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.properArea_eq_intrinsic
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.properArea_eq_intrinsic
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.rebaseParam
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.rebaseParam
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.rebase_density
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.rebase_density
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.rebase_exact_gram_det
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.rebase_exact_gram_det
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.rebase_gram
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.rebase_gram
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.rebase_testedArea
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.rebase_testedArea
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.same_vertices_measure
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.same_vertices_measure
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.same_vertices_proper_test
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.same_vertices_proper_test
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.same_vertices_rebased
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.same_vertices_rebased
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.sampled_test_chart_interpolation_error
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.sampled_test_chart_interpolation_error
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.spoke_norm_le_cell_size
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.spoke_norm_le_cell_size
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.squaredSides_gram
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.squaredSides_gram
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.tangent_norm_le_dimensions
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.tangent_norm_le_dimensions
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.testDerivative_zero_of_disjoint
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.testDerivative_zero_of_disjoint
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.testedArea
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.testedArea
+#check SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.vertex
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ProperParam.vertex
+#check SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.baryWeight
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.baryWeight
+#check SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.baryWeight_affine
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.baryWeight_affine
+#check SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.baryWeight_total
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.baryWeight_total
+#check SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.constantWeight
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.constantWeight
+#check SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.linearWeight
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.linearWeight
+#check SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.mem_solid_iff_bary
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.mem_solid_iff_bary
+#check SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.rebase
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.rebase
+#check SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.rebaseLinear
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.rebaseLinear
+#check SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.rebase_baryWeight
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.rebase_baryWeight
+#check SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.rebase_component
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.rebase_component
+#check SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.rebase_hasFDerivAt
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.rebase_hasFDerivAt
+#check SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.rebase_injective
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.rebase_injective
+#check SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.rebase_integral_invariant
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.rebase_integral_invariant
+#check SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.rebase_inverse
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.rebase_inverse
+#check SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.rebase_jacobian_one
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.rebase_jacobian_one
+#check SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.rebase_mem_solid
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.rebase_mem_solid
+#check SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.rebase_solid
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.rebase_solid
+#check SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.solid_positive_real_volume
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SimplexStokes.solid_positive_real_volume
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.actual_normalized_lower_face_margins
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.actual_normalized_lower_face_margins
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.all_triangles_stokes
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.all_triangles_stokes
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.capArea_conormal_integral
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.capArea_conormal_integral
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.capOutward
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.capOutward
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.capProperMeasure
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.capProperMeasure
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.capProperParam
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.capProperParam
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.capProper_embed
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.capProper_embed
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.capProper_vertex
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.capProper_vertex
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.cap_projected_test_independent
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.cap_projected_test_independent
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.cofactor
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.cofactor
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.cofactor_diag
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.cofactor_diag
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.cofactor_pair
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.cofactor_pair
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.computedNormal_future
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.computedNormal_future
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.computedNormal_perp
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.computedNormal_perp
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.computedNormal_unit
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.computedNormal_unit
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.gram_cofactor
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.gram_cofactor
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lowerAreaMeasure
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lowerAreaMeasure
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lowerArea_conormal_integral
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lowerArea_conormal_integral
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lowerDensity
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lowerDensity
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lowerGram
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lowerGram
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lowerGram_pos
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lowerGram_pos
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lowerProperParam
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lowerProperParam
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lowerProper_density
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lowerProper_density
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lowerProper_embed
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lowerProper_embed
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lowerProper_measure
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lowerProper_measure
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lowerProper_test
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lowerProper_test
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lowerTriangleParam
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lowerTriangleParam
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lower_conormal_flux
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lower_conormal_flux
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lower_proper_gram_eq
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.lower_proper_gram_eq
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.normal_unique
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.normal_unique
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.normalizedOutwardCoefficient_sq
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.normalizedOutwardCoefficient_sq
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.normalizedOutwardCoefficient_sq_bounds
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.normalizedOutwardCoefficient_sq_bounds
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.outwardLower
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.outwardLower
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.outwardLowerCoordinate_sq_mul_det
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.outwardLowerCoordinate_sq_mul_det
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.outwardLower_eq_normalized_spoke_mod_hinge
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.outwardLower_eq_normalized_spoke_mod_hinge
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.outwardLower_orthogonal
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.outwardLower_orthogonal
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.outwardLower_points_out
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.outwardLower_points_out
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.outwardLower_unit
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.outwardLower_unit
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.physical_conormal_norm_sq_of_coercive
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.physical_conormal_norm_sq_of_coercive
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.relabel
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.relabel
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.relabel_density
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.relabel_density
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.relabel_embed
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.relabel_embed
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.residual_is_future
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.residual_is_future
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.residual_is_timelike
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.residual_is_timelike
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.residual_perp
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.residual_perp
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.tangent_pair
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.tangent_pair
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.timeResidual_negative_pair_lower
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.timeResidual_negative_pair_lower
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.timeResidual_norm_of_coercive
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.timeResidual_norm_of_coercive
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.time_projection_pair
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.time_projection_pair
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.toProperParam
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.toProperParam
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.toProperParam_density
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.toProperParam_density
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.toProperParam_gram_eq
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.toProperParam_gram_eq
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.triangleConormal
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.triangleConormal
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.triangleMeasure
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.triangleMeasure
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.triangleMeasure_from_chart
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.triangleMeasure_from_chart
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.triangleProperParam
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.triangleProperParam
+#check SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.triangleProper_gram_pos
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.SpacelikeAffineFacet.triangleProper_gram_pos
+#check SAQG.Sections.Gravity.ReggeInterpolation.TestedBulkPatch
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.TestedBulkPatch
+#check SAQG.Sections.Gravity.ReggeInterpolation.TestedBulkPatch.smoothValue
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.TestedBulkPatch.smoothValue
+#check SAQG.Sections.Gravity.ReggeInterpolation.TestedBulkPatch.weakLimit
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.TestedBulkPatch.weakLimit
+#check SAQG.Sections.Gravity.ReggeInterpolation.TestedBulkPatch.weakValue
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.TestedBulkPatch.weakValue
+#check SAQG.Sections.Gravity.ReggeInterpolation.TestedRefinement
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.TestedRefinement
+#check SAQG.Sections.Gravity.ReggeInterpolation.TriangleLabel
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.TriangleLabel
+#check SAQG.Sections.Gravity.ReggeInterpolation.TrueInteriorFace.actual_lower_margins_from_literal_cell
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.TrueInteriorFace.actual_lower_margins_from_literal_cell
+#check SAQG.Sections.Gravity.ReggeInterpolation.TrueInteriorFace.future_facet_literal_coercivity
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.TrueInteriorFace.future_facet_literal_coercivity
+#check SAQG.Sections.Gravity.ReggeInterpolation.TrueInteriorFace.past_facet_literal_coercivity
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.TrueInteriorFace.past_facet_literal_coercivity
+#check SAQG.Sections.Gravity.ReggeInterpolation.TrueInteriorFace.properMeasure_eq
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.TrueInteriorFace.properMeasure_eq
+#check SAQG.Sections.Gravity.ReggeInterpolation.TrueInteriorFace.scalar_face_pair
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.TrueInteriorFace.scalar_face_pair
+#check SAQG.Sections.Gravity.ReggeInterpolation.UniformCausalShape.actual_normalized_margins
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.UniformCausalShape.actual_normalized_margins
+#check SAQG.Sections.Gravity.ReggeInterpolation.UniformCausalShape.registered_normal_conormal_bounds
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.UniformCausalShape.registered_normal_conormal_bounds
+#check SAQG.Sections.Gravity.ReggeInterpolation.UniformCausalShape.uniform_actual_frozen_admissibility
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.UniformCausalShape.uniform_actual_frozen_admissibility
+#check SAQG.Sections.Gravity.ReggeInterpolation.UniformCausalShape.uniform_flat_primitive_wedges
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.UniformCausalShape.uniform_flat_primitive_wedges
+#check SAQG.Sections.Gravity.ReggeInterpolation.UniformCausalShape.uniform_registered_frozen_rest_cone
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.UniformCausalShape.uniform_registered_frozen_rest_cone
+#check SAQG.Sections.Gravity.ReggeInterpolation.Vtx
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.Vtx
+#check SAQG.Sections.Gravity.ReggeInterpolation.abs_matrix_det_le_factorial_bound
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.abs_matrix_det_le_factorial_bound
+#check SAQG.Sections.Gravity.ReggeInterpolation.actualNormalizedLengthDefect_annihilates_affine_at_eta
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.actualNormalizedLengthDefect_annihilates_affine_at_eta
+#check SAQG.Sections.Gravity.ReggeInterpolation.actualNormalizedLengthDefect_compactTube
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.actualNormalizedLengthDefect_compactTube
+#check SAQG.Sections.Gravity.ReggeInterpolation.actualNormalizedLengthDefect_contDiffOn
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.actualNormalizedLengthDefect_contDiffOn
+#check SAQG.Sections.Gravity.ReggeInterpolation.actualNormalizedLengthDefect_contDiffOn_physicalGram
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.actualNormalizedLengthDefect_contDiffOn_physicalGram
+#check SAQG.Sections.Gravity.ReggeInterpolation.actualNormalizedLengthDefect_fderiv_moments
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.actualNormalizedLengthDefect_fderiv_moments
+#check SAQG.Sections.Gravity.ReggeInterpolation.actualNormalizedLengthDefect_flatStrict
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.actualNormalizedLengthDefect_flatStrict
+#check SAQG.Sections.Gravity.ReggeInterpolation.actualNormalizedLengthDefect_flatZero
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.actualNormalizedLengthDefect_flatZero
+#check SAQG.Sections.Gravity.ReggeInterpolation.actual_circuit_uniform_physical_Gram_taylor_ball
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.actual_circuit_uniform_physical_Gram_taylor_ball
+#check SAQG.Sections.Gravity.ReggeInterpolation.actual_conormal_lorentz_margin_from_normalized_cell
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.actual_conormal_lorentz_margin_from_normalized_cell
+#check SAQG.Sections.Gravity.ReggeInterpolation.actual_flat_edge_family_energy
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.actual_flat_edge_family_energy
+#check SAQG.Sections.Gravity.ReggeInterpolation.actual_flat_wedge_primitive_determinants
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.actual_flat_wedge_primitive_determinants
+#check SAQG.Sections.Gravity.ReggeInterpolation.actual_local_hinge_quadrature
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.actual_local_hinge_quadrature
+#check SAQG.Sections.Gravity.ReggeInterpolation.actual_wedge_spoke_rebase
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.actual_wedge_spoke_rebase
+#check SAQG.Sections.Gravity.ReggeInterpolation.adaptedTriangleAxis
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.adaptedTriangleAxis
+#check SAQG.Sections.Gravity.ReggeInterpolation.ae_only_physicalCell
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.ae_only_physicalCell
+#check SAQG.Sections.Gravity.ReggeInterpolation.affineCell_interpolant_sub
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.affineCell_interpolant_sub
+#check SAQG.Sections.Gravity.ReggeInterpolation.affineCell_moment_sub
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.affineCell_moment_sub
+#check SAQG.Sections.Gravity.ReggeInterpolation.affineTaylorAt_continuous
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.affineTaylorAt_continuous
+#check SAQG.Sections.Gravity.ReggeInterpolation.affineTaylorResidual_component_fderiv
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.affineTaylorResidual_component_fderiv
+#check SAQG.Sections.Gravity.ReggeInterpolation.affineTaylorResidual_lipschitz
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.affineTaylorResidual_lipschitz
+#check SAQG.Sections.Gravity.ReggeInterpolation.affineTaylorResidual_zero
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.affineTaylorResidual_zero
+#check SAQG.Sections.Gravity.ReggeInterpolation.axis_expansion_sum
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.axis_expansion_sum
+#check SAQG.Sections.Gravity.ReggeInterpolation.backgroundGram_apply
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.backgroundGram_apply
+#check SAQG.Sections.Gravity.ReggeInterpolation.backgroundGram_det
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.backgroundGram_det
+#check SAQG.Sections.Gravity.ReggeInterpolation.barycentric_partition_nonnegative
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.barycentric_partition_nonnegative
+#check SAQG.Sections.Gravity.ReggeInterpolation.boostJet_rayRate
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.boostJet_rayRate
+#check SAQG.Sections.Gravity.ReggeInterpolation.bulk_weak_interpolation
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.bulk_weak_interpolation
+#check SAQG.Sections.Gravity.ReggeInterpolation.capSwap
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.capSwap
+#check SAQG.Sections.Gravity.ReggeInterpolation.capSwap_component
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.capSwap_component
+#check SAQG.Sections.Gravity.ReggeInterpolation.capSwap_insert
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.capSwap_insert
+#check SAQG.Sections.Gravity.ReggeInterpolation.cellPlanePencil_derivative
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.cellPlanePencil_derivative
+#check SAQG.Sections.Gravity.ReggeInterpolation.classicalFlatScalar
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.classicalFlatScalar
+#check SAQG.Sections.Gravity.ReggeInterpolation.coefficient_error
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.coefficient_error
+#check SAQG.Sections.Gravity.ReggeInterpolation.coefficients
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.coefficients
+#check SAQG.Sections.Gravity.ReggeInterpolation.coefficients_diag
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.coefficients_diag
+#check SAQG.Sections.Gravity.ReggeInterpolation.coefficients_symm
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.coefficients_symm
+#check SAQG.Sections.Gravity.ReggeInterpolation.coercive_column_norm_bound
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.coercive_column_norm_bound
+#check SAQG.Sections.Gravity.ReggeInterpolation.coercive_positive_gram_det_lower
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.coercive_positive_gram_det_lower
+#check SAQG.Sections.Gravity.ReggeInterpolation.common_normal_metric_angle_sum_zero
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.common_normal_metric_angle_sum_zero
+#check SAQG.Sections.Gravity.ReggeInterpolation.compactRestReference_isCompact
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.compactRestReference_isCompact
+#check SAQG.Sections.Gravity.ReggeInterpolation.compactRestReference_isStrict
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.compactRestReference_isStrict
+#check SAQG.Sections.Gravity.ReggeInterpolation.compactWedgeClass_of_geometric_Gram_determinants
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.compactWedgeClass_of_geometric_Gram_determinants
+#check SAQG.Sections.Gravity.ReggeInterpolation.compact_coordinate_localize_test
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.compact_coordinate_localize_test
+#check SAQG.Sections.Gravity.ReggeInterpolation.compact_coordinate_smooth_partition
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.compact_coordinate_smooth_partition
+#check SAQG.Sections.Gravity.ReggeInterpolation.compact_localized_tests_uniform_chart_margin
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.compact_localized_tests_uniform_chart_margin
+#check SAQG.Sections.Gravity.ReggeInterpolation.component_test_convergence
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.component_test_convergence
+#check SAQG.Sections.Gravity.ReggeInterpolation.connectionQuadraticPart_bound
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.connectionQuadraticPart_bound
+#check SAQG.Sections.Gravity.ReggeInterpolation.derivativeIn
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.derivativeIn
+#check SAQG.Sections.Gravity.ReggeInterpolation.derivativeIn_compact
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.derivativeIn_compact
+#check SAQG.Sections.Gravity.ReggeInterpolation.developedAlong_gauge
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.developedAlong_gauge
+#check SAQG.Sections.Gravity.ReggeInterpolation.developedAlong_gauge_closed
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.developedAlong_gauge_closed
+#check SAQG.Sections.Gravity.ReggeInterpolation.developedAlong_is_boost
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.developedAlong_is_boost
+#check SAQG.Sections.Gravity.ReggeInterpolation.directional_contDiff_one
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.directional_contDiff_one
+#check SAQG.Sections.Gravity.ReggeInterpolation.directional_double_transfer
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.directional_double_transfer
+#check SAQG.Sections.Gravity.ReggeInterpolation.exact_physical_facets_developed_defect
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.exact_physical_facets_developed_defect
+#check SAQG.Sections.Gravity.ReggeInterpolation.exists_equiv_of_linear_lower
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.exists_equiv_of_linear_lower
+#check SAQG.Sections.Gravity.ReggeInterpolation.finite_hinges_from_matching_physical_vertices
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.finite_hinges_from_matching_physical_vertices
+#check SAQG.Sections.Gravity.ReggeInterpolation.finite_physical_hinge_regroup
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.finite_physical_hinge_regroup
+#check SAQG.Sections.Gravity.ReggeInterpolation.firstRegion_contains
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.firstRegion_contains
+#check SAQG.Sections.Gravity.ReggeInterpolation.firstRegion_eq_iff
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.firstRegion_eq_iff
+#check SAQG.Sections.Gravity.ReggeInterpolation.firstRegion_priority
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.firstRegion_priority
+#check SAQG.Sections.Gravity.ReggeInterpolation.flatDual_pair
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.flatDual_pair
+#check SAQG.Sections.Gravity.ReggeInterpolation.flatNormalizedCircuitData_denormalize
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.flatNormalizedCircuitData_denormalize
+#check SAQG.Sections.Gravity.ReggeInterpolation.flatPair_apply
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.flatPair_apply
+#check SAQG.Sections.Gravity.ReggeInterpolation.flatPair_comm
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.flatPair_comm
+#check SAQG.Sections.Gravity.ReggeInterpolation.flatPair_nondegenerate_left
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.flatPair_nondegenerate_left
+#check SAQG.Sections.Gravity.ReggeInterpolation.flatPair_tilt
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.flatPair_tilt
+#check SAQG.Sections.Gravity.ReggeInterpolation.flatScalarDensity_eq_classicalFlatScalar
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.flatScalarDensity_eq_classicalFlatScalar
+#check SAQG.Sections.Gravity.ReggeInterpolation.flatScalarDensity_eq_weight
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.flatScalarDensity_eq_weight
+#check SAQG.Sections.Gravity.ReggeInterpolation.flat_normalized_physical_wedge_Gram_eq_frame
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.flat_normalized_physical_wedge_Gram_eq_frame
+#check SAQG.Sections.Gravity.ReggeInterpolation.form_in_frame
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.form_in_frame
+#check SAQG.Sections.Gravity.ReggeInterpolation.future_timelike_pair_neg
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.future_timelike_pair_neg
+#check SAQG.Sections.Gravity.ReggeInterpolation.gram_of_normalJetPath_derivative
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.gram_of_normalJetPath_derivative
+#check SAQG.Sections.Gravity.ReggeInterpolation.indexed_actual_geodesic_wedges_first_deriv
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.indexed_actual_geodesic_wedges_first_deriv
+#check SAQG.Sections.Gravity.ReggeInterpolation.indexed_actual_length_wedges_first_deriv
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.indexed_actual_length_wedges_first_deriv
+#check SAQG.Sections.Gravity.ReggeInterpolation.indexed_actual_wedge_pencil_total_jet
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.indexed_actual_wedge_pencil_total_jet
+#check SAQG.Sections.Gravity.ReggeInterpolation.indexed_constant_metric_length_wedges_zero
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.indexed_constant_metric_length_wedges_zero
+#check SAQG.Sections.Gravity.ReggeInterpolation.indexed_flat_length_wedges_zero
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.indexed_flat_length_wedges_zero
+#check SAQG.Sections.Gravity.ReggeInterpolation.indexed_transition_zero_of_vertex_strain
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.indexed_transition_zero_of_vertex_strain
+#check SAQG.Sections.Gravity.ReggeInterpolation.indexed_wedge_rate_sum
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.indexed_wedge_rate_sum
+#check SAQG.Sections.Gravity.ReggeInterpolation.insertZeroCLM_axis
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.insertZeroCLM_axis
+#check SAQG.Sections.Gravity.ReggeInterpolation.insertZero_refAxis
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.insertZero_refAxis
+#check SAQG.Sections.Gravity.ReggeInterpolation.interpBilinear
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.interpBilinear
+#check SAQG.Sections.Gravity.ReggeInterpolation.interpBilinear_symm
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.interpBilinear_symm
+#check SAQG.Sections.Gravity.ReggeInterpolation.interpolant
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.interpolant
+#check SAQG.Sections.Gravity.ReggeInterpolation.interpolant_direction_moment
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.interpolant_direction_moment
+#check SAQG.Sections.Gravity.ReggeInterpolation.interpolant_frame_eval
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.interpolant_frame_eval
+#check SAQG.Sections.Gravity.ReggeInterpolation.interpolant_physical_edge
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.interpolant_physical_edge
+#check SAQG.Sections.Gravity.ReggeInterpolation.interpolant_pointwise_error
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.interpolant_pointwise_error
+#check SAQG.Sections.Gravity.ReggeInterpolation.invariantVolumeFactor_pos
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.invariantVolumeFactor_pos
+#check SAQG.Sections.Gravity.ReggeInterpolation.inverseBackground_raises
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.inverseBackground_raises
+#check SAQG.Sections.Gravity.ReggeInterpolation.inverseBackground_symm
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.inverseBackground_symm
+#check SAQG.Sections.Gravity.ReggeInterpolation.inverseFirstVariation_bound
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.inverseFirstVariation_bound
+#check SAQG.Sections.Gravity.ReggeInterpolation.isOpen_normalizedCircuitDomain
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.isOpen_normalizedCircuitDomain
+#check SAQG.Sections.Gravity.ReggeInterpolation.isOpen_restConeStrict
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.isOpen_restConeStrict
+#check SAQG.Sections.Gravity.ReggeInterpolation.isOpen_strictGramPackets
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.isOpen_strictGramPackets
+#check SAQG.Sections.Gravity.ReggeInterpolation.linearRicci_bound
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.linearRicci_bound
+#check SAQG.Sections.Gravity.ReggeInterpolation.linearRicci_sub
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.linearRicci_sub
+#check SAQG.Sections.Gravity.ReggeInterpolation.linear_norm_lower_of_close
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.linear_norm_lower_of_close
+#check SAQG.Sections.Gravity.ReggeInterpolation.lowerCapSwap_insert
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.lowerCapSwap_insert
+#check SAQG.Sections.Gravity.ReggeInterpolation.lowerCapSwap_linear_component
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.lowerCapSwap_linear_component
+#check SAQG.Sections.Gravity.ReggeInterpolation.loweredFirstConnection_bound
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.loweredFirstConnection_bound
+#check SAQG.Sections.Gravity.ReggeInterpolation.map_axis_expansion
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.map_axis_expansion
+#check SAQG.Sections.Gravity.ReggeInterpolation.measurable_firstRegion_comp
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.measurable_firstRegion_comp
+#check SAQG.Sections.Gravity.ReggeInterpolation.measurable_selectPhysicalInterpolation
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.measurable_selectPhysicalInterpolation
+#check SAQG.Sections.Gravity.ReggeInterpolation.mesh_exact_linearized_compact_interior
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.mesh_exact_linearized_compact_interior
+#check SAQG.Sections.Gravity.ReggeInterpolation.mesh_exact_linearized_hinge_formula
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.mesh_exact_linearized_hinge_formula
+#check SAQG.Sections.Gravity.ReggeInterpolation.mesh_weak_proper_faces
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.mesh_weak_proper_faces
+#check SAQG.Sections.Gravity.ReggeInterpolation.metricFromSquaredEdges_constant
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.metricFromSquaredEdges_constant
+#check SAQG.Sections.Gravity.ReggeInterpolation.metricFromSquaredEdges_contDiff
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.metricFromSquaredEdges_contDiff
+#check SAQG.Sections.Gravity.ReggeInterpolation.metricFromSquaredEdges_first_deriv
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.metricFromSquaredEdges_first_deriv
+#check SAQG.Sections.Gravity.ReggeInterpolation.metricFromSquaredEdges_flat
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.metricFromSquaredEdges_flat
+#check SAQG.Sections.Gravity.ReggeInterpolation.metricGramByPhysicalFrame_dist_bound
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.metricGramByPhysicalFrame_dist_bound
+#check SAQG.Sections.Gravity.ReggeInterpolation.metricLipschitzOn
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.metricLipschitzOn
+#check SAQG.Sections.Gravity.ReggeInterpolation.metricLipschitzOn_of_derivative
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.metricLipschitzOn_of_derivative
+#check SAQG.Sections.Gravity.ReggeInterpolation.moment
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.moment
+#check SAQG.Sections.Gravity.ReggeInterpolation.moment_error
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.moment_error
+#check SAQG.Sections.Gravity.ReggeInterpolation.moment_reverse
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.moment_reverse
+#check SAQG.Sections.Gravity.ReggeInterpolation.moment_same
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.moment_same
+#check SAQG.Sections.Gravity.ReggeInterpolation.move_mesh_sum
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.move_mesh_sum
+#check SAQG.Sections.Gravity.ReggeInterpolation.normalJetPath_axis
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.normalJetPath_axis
+#check SAQG.Sections.Gravity.ReggeInterpolation.normalJetPath_time
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.normalJetPath_time
+#check SAQG.Sections.Gravity.ReggeInterpolation.normalJetPath_zero
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.normalJetPath_zero
+#check SAQG.Sections.Gravity.ReggeInterpolation.normalReframe_orientedArea
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.normalReframe_orientedArea
+#check SAQG.Sections.Gravity.ReggeInterpolation.normalReframe_pair
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.normalReframe_pair
+#check SAQG.Sections.Gravity.ReggeInterpolation.normal_is_signed
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.normal_is_signed
+#check SAQG.Sections.Gravity.ReggeInterpolation.normal_scalar_density_remainder
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.normal_scalar_density_remainder
+#check SAQG.Sections.Gravity.ReggeInterpolation.normal_tetrahedron_span
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.normal_tetrahedron_span
+#check SAQG.Sections.Gravity.ReggeInterpolation.normalizedWedgeFrame_coeff_of_physical_bounds
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.normalizedWedgeFrame_coeff_of_physical_bounds
+#check SAQG.Sections.Gravity.ReggeInterpolation.normalized_physical_wedge_packet
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.normalized_physical_wedge_packet
+#check SAQG.Sections.Gravity.ReggeInterpolation.normalized_physical_wedge_tangent_det
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.normalized_physical_wedge_tangent_det
+#check SAQG.Sections.Gravity.ReggeInterpolation.partition_bulk_from_affine_tests
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.partition_bulk_from_affine_tests
+#check SAQG.Sections.Gravity.ReggeInterpolation.physicalAdaptiveCountConstant_nonneg
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.physicalAdaptiveCountConstant_nonneg
+#check SAQG.Sections.Gravity.ReggeInterpolation.physicalMoment
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.physicalMoment
+#check SAQG.Sections.Gravity.ReggeInterpolation.physicalMoment_first_variation
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.physicalMoment_first_variation
+#check SAQG.Sections.Gravity.ReggeInterpolation.physicalMoment_normalize
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.physicalMoment_normalize
+#check SAQG.Sections.Gravity.ReggeInterpolation.physical_actual_geodesic_sampled_first_variation
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.physical_actual_geodesic_sampled_first_variation
+#check SAQG.Sections.Gravity.ReggeInterpolation.physical_adaptive_chart_sample_replacement
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.physical_adaptive_chart_sample_replacement
+#check SAQG.Sections.Gravity.ReggeInterpolation.physical_adaptive_geodesic_sampled_first_variation
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.physical_adaptive_geodesic_sampled_first_variation
+#check SAQG.Sections.Gravity.ReggeInterpolation.physical_adaptive_sampled_from_affine_cancellation
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.physical_adaptive_sampled_from_affine_cancellation
+#check SAQG.Sections.Gravity.ReggeInterpolation.physical_adaptive_sampled_hinge_error
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.physical_adaptive_sampled_hinge_error
+#check SAQG.Sections.Gravity.ReggeInterpolation.physical_adaptive_sampled_linearized_weak_limit
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.physical_adaptive_sampled_linearized_weak_limit
+#check SAQG.Sections.Gravity.ReggeInterpolation.physical_bulk_linearized_weak_limit
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.physical_bulk_linearized_weak_limit
+#check SAQG.Sections.Gravity.ReggeInterpolation.physical_cell_scales_four_le_volume
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.physical_cell_scales_four_le_volume
+#check SAQG.Sections.Gravity.ReggeInterpolation.physical_cell_sum_real_volume
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.physical_cell_sum_real_volume
+#check SAQG.Sections.Gravity.ReggeInterpolation.physical_circuit_domain_eq_normalized_actual
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.physical_circuit_domain_eq_normalized_actual
+#check SAQG.Sections.Gravity.ReggeInterpolation.physical_geodesicSampled_first_variation_weak_limit
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.physical_geodesicSampled_first_variation_weak_limit
+#check SAQG.Sections.Gravity.ReggeInterpolation.physical_geodesic_adaptive_third
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.physical_geodesic_adaptive_third
+#check SAQG.Sections.Gravity.ReggeInterpolation.physical_geodesic_adaptive_third_of_actual_controls
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.physical_geodesic_adaptive_third_of_actual_controls
+#check SAQG.Sections.Gravity.ReggeInterpolation.physical_geodesic_weighted_taylor_sum_from_literal_mesh
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.physical_geodesic_weighted_taylor_sum_from_literal_mesh
+#check SAQG.Sections.Gravity.ReggeInterpolation.physical_geodesic_weighted_taylor_sum_from_primitive_margins
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.physical_geodesic_weighted_taylor_sum_from_primitive_margins
+#check SAQG.Sections.Gravity.ReggeInterpolation.physical_linear_defect_scale_two
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.physical_linear_defect_scale_two
+#check SAQG.Sections.Gravity.ReggeInterpolation.physical_partition_weighted_remainder
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.physical_partition_weighted_remainder
+#check SAQG.Sections.Gravity.ReggeInterpolation.physical_registered_adaptive_four_five
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.physical_registered_adaptive_four_five
+#check SAQG.Sections.Gravity.ReggeInterpolation.physical_registered_adaptive_weighted_error
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.physical_registered_adaptive_weighted_error
+#check SAQG.Sections.Gravity.ReggeInterpolation.properFace_tangent_perp_match
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.properFace_tangent_perp_match
+#check SAQG.Sections.Gravity.ReggeInterpolation.properPlane_match
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.properPlane_match
+#check SAQG.Sections.Gravity.ReggeInterpolation.quadraticMetricChart_coLip
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.quadraticMetricChart_coLip
+#check SAQG.Sections.Gravity.ReggeInterpolation.quadraticMetricChart_differential
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.quadraticMetricChart_differential
+#check SAQG.Sections.Gravity.ReggeInterpolation.quadraticRicci_bound
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.quadraticRicci_bound
+#check SAQG.Sections.Gravity.ReggeInterpolation.raisedConnection_bound
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.raisedConnection_bound
+#check SAQG.Sections.Gravity.ReggeInterpolation.rayRapidity_jet
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.rayRapidity_jet
+#check SAQG.Sections.Gravity.ReggeInterpolation.rebaseLinear_injective
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.rebaseLinear_injective
+#check SAQG.Sections.Gravity.ReggeInterpolation.rebaseLinear_inverse
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.rebaseLinear_inverse
+#check SAQG.Sections.Gravity.ReggeInterpolation.rebase_reference_vertex
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.rebase_reference_vertex
+#check SAQG.Sections.Gravity.ReggeInterpolation.rebase_vertex_diff
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.rebase_vertex_diff
+#check SAQG.Sections.Gravity.ReggeInterpolation.refVertex
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.refVertex
+#check SAQG.Sections.Gravity.ReggeInterpolation.referenceCellVolume_pos
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.referenceCellVolume_pos
+#check SAQG.Sections.Gravity.ReggeInterpolation.reference_bary_vertex
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.reference_bary_vertex
+#check SAQG.Sections.Gravity.ReggeInterpolation.reference_edge_norm_lower
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.reference_edge_norm_lower
+#check SAQG.Sections.Gravity.ReggeInterpolation.reference_triangle_real_volume_one_half
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.reference_triangle_real_volume_one_half
+#check SAQG.Sections.Gravity.ReggeInterpolation.reference_vertex4_eq
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.reference_vertex4_eq
+#check SAQG.Sections.Gravity.ReggeInterpolation.reference_vertex_in_solid
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.reference_vertex_in_solid
+#check SAQG.Sections.Gravity.ReggeInterpolation.regionIndices_mem
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.regionIndices_mem
+#check SAQG.Sections.Gravity.ReggeInterpolation.regionIndices_nonempty
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.regionIndices_nonempty
+#check SAQG.Sections.Gravity.ReggeInterpolation.registered_bulk_weak_from_interpolation
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.registered_bulk_weak_from_interpolation
+#check SAQG.Sections.Gravity.ReggeInterpolation.rescalingEquiv
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.rescalingEquiv
+#check SAQG.Sections.Gravity.ReggeInterpolation.rescalingEquiv_apply
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.rescalingEquiv_apply
+#check SAQG.Sections.Gravity.ReggeInterpolation.rescalingEquiv_symm_apply
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.rescalingEquiv_symm_apply
+#check SAQG.Sections.Gravity.ReggeInterpolation.scalarSchur_first_deriv
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.scalarSchur_first_deriv
+#check SAQG.Sections.Gravity.ReggeInterpolation.selectPhysicalCell_ae
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.selectPhysicalCell_ae
+#check SAQG.Sections.Gravity.ReggeInterpolation.selectPhysicalCell_contains
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.selectPhysicalCell_contains
+#check SAQG.Sections.Gravity.ReggeInterpolation.selectedInterpolation
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.selectedInterpolation
+#check SAQG.Sections.Gravity.ReggeInterpolation.shared_facet_tangential_match
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.shared_facet_tangential_match
+#check SAQG.Sections.Gravity.ReggeInterpolation.signedAngleMap_differentiable
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.signedAngleMap_differentiable
+#check SAQG.Sections.Gravity.ReggeInterpolation.signedAngleMap_smoothAt
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.signedAngleMap_smoothAt
+#check SAQG.Sections.Gravity.ReggeInterpolation.signed_gram_angle_jet
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.signed_gram_angle_jet
+#check SAQG.Sections.Gravity.ReggeInterpolation.signed_gram_angle_of_matching_jet
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.signed_gram_angle_of_matching_jet
+#check SAQG.Sections.Gravity.ReggeInterpolation.strict_Gram_compact_angle_tube
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.strict_Gram_compact_angle_tube
+#check SAQG.Sections.Gravity.ReggeInterpolation.strict_local_length_angle_smooth
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.strict_local_length_angle_smooth
+#check SAQG.Sections.Gravity.ReggeInterpolation.sumCoordinate4_unpack
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.sumCoordinate4_unpack
+#check SAQG.Sections.Gravity.ReggeInterpolation.tangentialVector
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.tangentialVector
+#check SAQG.Sections.Gravity.ReggeInterpolation.uniform_nearby_frozen_rest_cones
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.uniform_nearby_frozen_rest_cones
+#check SAQG.Sections.Gravity.ReggeInterpolation.weakFlatScalar
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.weakFlatScalar
+#check SAQG.Sections.Gravity.ReggeInterpolation.weakFlatScalarOn_eq_of_support
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.weakFlatScalarOn_eq_of_support
+#check SAQG.Sections.Gravity.ReggeInterpolation.weakFlatScalar_eq_smooth_integral
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.weakFlatScalar_eq_smooth_integral
+#check SAQG.Sections.Gravity.ReggeInterpolation.wedgeCoordinateFrame_det_spoke_change
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.wedgeCoordinateFrame_det_spoke_change
+#check SAQG.Sections.Gravity.ReggeInterpolation.wedgeFacet_det_eq
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.wedgeFacet_det_eq
+#check SAQG.Sections.Gravity.ReggeInterpolation.wedgeGramInFrame_det_spoke_change
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.wedgeGramInFrame_det_spoke_change
+#check SAQG.Sections.Gravity.ReggeInterpolation.wedge_discriminant_full_det
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.wedge_discriminant_full_det
+#check SAQG.Sections.Gravity.ReggeInterpolation.weight
+#print axioms SAQG.Sections.Gravity.ReggeInterpolation.weight
+#check SAQG.Sections.Gravity.RegisteredHingeArea.gramDet_sub_bound
+#print axioms SAQG.Sections.Gravity.RegisteredHingeArea.gramDet_sub_bound
+#check SAQG.Sections.Gravity.RegisteredHingeArea.hingeArea_scale_bound
+#print axioms SAQG.Sections.Gravity.RegisteredHingeArea.hingeArea_scale_bound
+#check SAQG.Sections.Gravity.RegisteredHingeArea.hingeArea_scale_sub_bound
+#print axioms SAQG.Sections.Gravity.RegisteredHingeArea.hingeArea_scale_sub_bound
+#check SAQG.Sections.Gravity.RegisteredHingeArea.hingeArea_scale_sub_order_two
+#print axioms SAQG.Sections.Gravity.RegisteredHingeArea.hingeArea_scale_sub_order_two
+#check SAQG.Sections.Gravity.RegisteredHingeArea.hingeMixed_bound
+#print axioms SAQG.Sections.Gravity.RegisteredHingeArea.hingeMixed_bound
+#check SAQG.Sections.Gravity.RegisteredHingeArea.hingeMixed_sub_bound
+#print axioms SAQG.Sections.Gravity.RegisteredHingeArea.hingeMixed_sub_bound
+#check SAQG.Sections.Gravity.boost_parameter_unique
+#print axioms SAQG.Sections.Gravity.boost_parameter_unique
+#check SAQG.Sections.Gravity.boost_parameters_cancel
+#print axioms SAQG.Sections.Gravity.boost_parameters_cancel
+#check SAQG.Sections.Gravity.compact_open_defect_derivatives
+#print axioms SAQG.Sections.Gravity.compact_open_defect_derivatives
+#check SAQG.Sections.Gravity.flatChart_commutes_boost
+#print axioms SAQG.Sections.Gravity.flatChart_commutes_boost
+#check SAQG.Sections.Gravity.flatChart_inverse
+#print axioms SAQG.Sections.Gravity.flatChart_inverse
+#check SAQG.Sections.Gravity.flatChart_isometry
+#print axioms SAQG.Sections.Gravity.flatChart_isometry
+#check SAQG.Sections.Gravity.gauged_transition
+#print axioms SAQG.Sections.Gravity.gauged_transition
+#check SAQG.Sections.Gravity.gauged_transition_unique
+#print axioms SAQG.Sections.Gravity.gauged_transition_unique
+#check SAQG.Sections.Gravity.lengthDifferential_lipschitz_on_convex
+#print axioms SAQG.Sections.Gravity.lengthDifferential_lipschitz_on_convex
+#check SAQG.Sections.Gravity.lengthRay_iteratedDerivative
+#print axioms SAQG.Sections.Gravity.lengthRay_iteratedDerivative
+#check SAQG.Sections.Gravity.lengthRay_iteratedDerivative_bound
+#print axioms SAQG.Sections.Gravity.lengthRay_iteratedDerivative_bound
+#check SAQG.Sections.Gravity.local_actual_first_second_variations
+#print axioms SAQG.Sections.Gravity.local_actual_first_second_variations
+#check SAQG.Sections.Gravity.matchesRay_existsUnique
+#print axioms SAQG.Sections.Gravity.matchesRay_existsUnique
+#check SAQG.Sections.Gravity.matchesRay_iff
+#print axioms SAQG.Sections.Gravity.matchesRay_iff
+#check SAQG.Sections.Gravity.normalized_lengthRay_second_remainder
+#print axioms SAQG.Sections.Gravity.normalized_lengthRay_second_remainder
+#check SAQG.Sections.Gravity.product_einstein_blocks
+#print axioms SAQG.Sections.Gravity.product_einstein_blocks
+#check SAQG.Sections.Gravity.strict_branch_nonlinear_defect_error
+#print axioms SAQG.Sections.Gravity.strict_branch_nonlinear_defect_error
+#check SAQG.Sections.Gravity.transportFrom_is_boost
+#print axioms SAQG.Sections.Gravity.transportFrom_is_boost
+#check SAQG.Sections.Gravity.transport_gauge_closed
+#print axioms SAQG.Sections.Gravity.transport_gauge_closed
+#check SAQG.Sections.Gravity.transport_gauge_endpoints
+#print axioms SAQG.Sections.Gravity.transport_gauge_endpoints
+-- A numeric component in this private helper's kernel name is not Lean
+-- surface syntax for an identifier. Resolve the precise Name in the imported
+-- environment, check its kind and ask Lean for its transitive axiom set.
+open Lean Elab Command in
+run_cmd do
+  let idBase := Name.num `_private.Dynamics.Section16PoleFullDensity 0
+  let n := idBase ++ `SAQG.Full.Dynamics.Section16PoleFullDensity.mixedDensity_from_factor
+  let some (.thmInfo ti) := (← getEnv).find? n
+    | throwError "missing private Section 16 theorem {n}"
+  let axs ← Lean.collectAxioms n
+  logInfo m!"{n} : {ti.type}"
+  logInfo m!"'{n}' depends on axioms: {axs.toList}"

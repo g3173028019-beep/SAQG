@@ -1,0 +1,15 @@
+import Dynamics.RingSeamExperimentPersistence
+import Dynamics.Section23SeamRemainderAudit
+#print axioms SAQG.Full.Dynamics.physicalPair_parameter_pushforward
+#print axioms SAQG.Full.Dynamics.physical_phase_cosine_integral_zero
+#print axioms SAQG.Full.Dynamics.original_mass_window_weighted_heat
+#print axioms SAQG.Full.Dynamics.original_nonzero_image_time_window
+#print axioms SAQG.Full.Dynamics.original_null_image_fubini
+#print axioms SAQG.Full.Dynamics.original_nonzero_image_window
+#print axioms SAQG.Full.Dynamics.original_null_density_window
+#print axioms SAQG.Full.Dynamics.original_quartet_null_hasDerivAt
+#print axioms SAQG.Full.Dynamics.original_quartet_uniform_hasDerivWithinAt
+#print axioms SAQG.Full.Dynamics.seamMeanDensity_perturbation
+#print axioms SAQG.Full.Dynamics.infiniteRingDensity_perturbation
+#print axioms SAQG.Full.Dynamics.seamAxialTension_eq_of_log_stationary
+#print axioms SAQG.Full.Dynamics.original_quartet_first_harmonic_persists_in_mass_window

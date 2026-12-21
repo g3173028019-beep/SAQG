@@ -2,6 +2,8 @@
 
 # Questions for a technical reader
 
+[Six joint Lean results](../formal/v6/checks/JointSix.txt) · [§17 correction](ERRATUM-17.md). In the joint statements, identify which hypotheses supply the reference charge, the registered area and the estimates for variations.
+
 ## Which parts of the evolution are exact?
 
 [Paper 01, §1](../papers/overview/manuscript.pdf#page=2) gives a stationary contact Hamiltonian. Check the endpoint commutators, radial measure and unitary map. [Paper 02, §12](../papers/theory/manuscript.pdf#page=46) treats a reduced quadratic mode. Which constraints survive a change of cut, and which boundary records must be retained?

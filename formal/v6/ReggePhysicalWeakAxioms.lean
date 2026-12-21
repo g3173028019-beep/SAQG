@@ -1,0 +1,20 @@
+import Gravity.ReggePhysicalWeakLimit
+
+open SAQG.Sections.Gravity.ReggeInterpolation
+
+#print axioms regionIndices_mem
+#print axioms regionIndices_nonempty
+#print axioms firstRegion_contains
+#print axioms firstRegion_priority
+#print axioms firstRegion_eq_iff
+#print axioms measurable_firstRegion_comp
+#print axioms selectPhysicalCell_contains
+#print axioms measurable_selectPhysicalInterpolation
+#print axioms ae_only_physicalCell
+#print axioms selectPhysicalCell_ae
+#print axioms PhysicalRefinementTest.toTestedRefinement
+#print axioms PhysicalFiniteRefinement.measurable_interpolation
+#print axioms PhysicalFiniteRefinement.interpolation_ae_registered
+#print axioms weakFlatScalarOn_eq_of_support
+#print axioms PhysicalRefinementTest.hingeSum_equal_bulk
+#print axioms physical_bulk_linearized_weak_limit

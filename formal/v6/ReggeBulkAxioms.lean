@@ -1,0 +1,60 @@
+import Gravity.ReggeInterpolation
+import Gravity.ReggeDistribution
+import Gravity.ReggePartitionBulk
+import Gravity.ReggeFacetTrace
+open SAQG.Sections.Gravity.ReggeInterpolation
+#print axioms Vtx
+#print axioms refVertex
+#print axioms AffineCell
+#print axioms AffineCell.dir
+#print axioms AffineCell.vertex
+#print axioms AffineCell.along
+#print axioms AffineCell.side_vector
+#print axioms AffineCell.side_length_le
+#print axioms AffineCell.spoke_bound
+#print axioms AffineCell.simplex_subset_ball
+#print axioms AffineCell.along_bound
+#print axioms AffineCell.along_continuous
+#print axioms moment
+#print axioms physicalMoment
+#print axioms physicalMoment_normalize
+#print axioms moment_same
+#print axioms moment_reverse
+#print axioms coefficients
+#print axioms interpolant
+#print axioms coefficients_symm
+#print axioms coefficients_diag
+#print axioms interpolant_frame_eval
+#print axioms interpolant_direction_moment
+#print axioms metricLipschitzOn
+#print axioms metricLipschitzOn_of_derivative
+#print axioms moment_error
+#print axioms coefficient_error
+#print axioms form_in_frame
+#print axioms interpolant_pointwise_error
+#print axioms selectedInterpolation
+#print axioms component_test_convergence
+#print axioms derivativeIn
+#print axioms directional_contDiff_one
+#print axioms derivativeIn_compact
+#print axioms directional_double_transfer
+#print axioms ComponentField
+#print axioms weight
+#print axioms weakFlatScalar
+#print axioms classicalFlatScalar
+#print axioms weakFlatScalar_eq_smooth_integral
+#print axioms TestedRefinement
+#print axioms bulk_weak_interpolation
+#print axioms registered_bulk_weak_from_interpolation
+#print axioms TestedBulkPatch
+#print axioms TestedBulkPatch.weakValue
+#print axioms TestedBulkPatch.smoothValue
+#print axioms TestedBulkPatch.weakLimit
+#print axioms partition_bulk_from_affine_tests
+#print axioms interpBilinear
+#print axioms interpBilinear_symm
+#print axioms interpolant_physical_edge
+#print axioms physicalMoment_first_variation
+#print axioms FacetLabel
+#print axioms tangentialVector
+#print axioms shared_facet_tangential_match

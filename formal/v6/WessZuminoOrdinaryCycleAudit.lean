@@ -1,0 +1,20 @@
+import Foundation.WessZuminoSimplexHomotopy
+import Foundation.WessZuminoFiniteCycleDeformation
+import Foundation.WessZuminoDuffyMeasure
+#print axioms SAQG.Foundation.WessZumino.wzLocalAvoidedDomain_open
+#print axioms SAQG.Foundation.WessZumino.wzLocalAvoidedDomain_contains
+#print axioms SAQG.Foundation.WessZumino.wzLocalAvoidedParam_smooth
+#print axioms SAQG.Foundation.WessZumino.wzLocalAvoidedFlow_smooth
+#print axioms SAQG.Foundation.WessZumino.wzLocalAvoidedFlow_specialUnitary
+#print axioms SAQG.Foundation.WessZumino.wzLocalAvoidedSimplex_has_global_representative
+#print axioms SAQG.Foundation.WessZumino.wzLocalSimplexFamily_common_global_representatives
+#print axioms SAQG.Foundation.WessZumino.wzDuffy3_boxFace_mem
+#print axioms SAQG.Foundation.WessZumino.wzDuffySimplexFace_mem
+#print axioms SAQG.Foundation.WessZumino.wzLocalFiniteSmoothCycle_deforms_without_changing_integral
+#print axioms SAQG.Foundation.WessZumino.wzSimplexTopAffine_differentiable
+#print axioms SAQG.Foundation.WessZumino.wzSimplexTopAffine_volume_zero
+#print axioms SAQG.Foundation.WessZumino.wzOpenSimplex3_ae_eq_closed
+#print axioms SAQG.Foundation.WessZumino.wzOpenSimplex3_isOpen
+#print axioms SAQG.Foundation.WessZumino.wzOpenCube3_isOpen
+#print axioms SAQG.Foundation.WessZumino.wzOpenCube3_ae_eq_closed
+#print axioms SAQG.Foundation.WessZumino.wzDuffy_integral_changeVariables

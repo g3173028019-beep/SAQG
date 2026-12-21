@@ -1,0 +1,38 @@
+import Dynamics.MovingGapReserve
+import Dynamics.MovingGapMidpoint
+import Dynamics.MovingGapPacket
+import Dynamics.MovingGapSquare
+import Dynamics.MovingGapTangent
+import Dynamics.MovingGapFrameFlux
+import Dynamics.MovingGapPhysicalPacket
+import Dynamics.MovingGapMeasuredVariance
+import Dynamics.MovingGapTailLimit
+import Dynamics.MovingGapWindowScale
+
+open SAQG.Full.Dynamics
+#print axioms aperture_complex_channel_completion
+#print axioms aperture_complex_channel_clamp
+#print axioms aperture_complex_channel_minimum
+#print axioms aperture_finite_complex_kinetic_iff
+#print axioms pairRealFactor_eq_measured
+#print axioms positive_shear_tendsto_zero
+#print axioms actual_pair_with_deficit_unique_zero
+#print axioms saturated_reserve_tangent
+#print axioms saturated_reserve_hessian_nonnegative
+#print axioms actual_guide_positive_gap_derivative_exact
+#print axioms fixed_charge_cannot_track_interior
+#print axioms ordinary_frame_box_charge_flux
+#print axioms phasedCentre_density
+#print axioms phasedCentre_deriv_density
+#print axioms actual_saturated_pair_has_low_side_negative_interval
+#print axioms actual_measured_negative_packet_unbounded
+#print axioms actual_pair_packet_minimum_reserve
+#print axioms actual_pair_narrow_pointwise_remainder
+#print axioms actual_pair_narrow_packet_variance
+#print axioms positive_multiplication_zero_expectation
+#print axioms actual_loaded_density_and_inertia_tail
+#print axioms physical_low_side_transfer_window
+#print axioms actual_copy_window_square_and_energy_bounds
+#print axioms equal_springs_static_pin
+#print axioms differential_inverse_from_minimum
+#print axioms actual_differential_pair_midpoint

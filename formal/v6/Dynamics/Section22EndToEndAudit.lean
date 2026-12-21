@@ -1,0 +1,63 @@
+import Dynamics.DoubleArmPhysicalGapLimit
+import Dynamics.DoubleArmComplexFirstPhysical
+import Dynamics.DoubleArmQuietHessian
+import Dynamics.DoubleArmHessianCalibration
+import Dynamics.DoubleArmCoherentReserve
+import Dynamics.DoubleArmTiltReserve
+import Dynamics.DoubleArmSharedKernel
+import Dynamics.DoubleArmComplexForm
+import Dynamics.DoubleArmIntegerKinetic
+import Dynamics.DoubleArmPhysicalCompactness
+
+/-! Replay the long-paper §22 proof map through the original finite
+guide at the pinned source revision. Model premises and explicitly
+open sidebands/continuum prescriptions are not reclassified. -/
+open SAQG.Full.Dynamics.DoubleArm
+#print axioms physical_split_and_overlap
+#print axioms doubleGuideMeasure_finite
+#print axioms doubleGuideMeasure_gap
+#print axioms doubleGuideMeasure_ne_zero
+#print axioms measured_split_guide_transform
+#print axioms actual_quiet_tilt_probability
+#print axioms actual_normalized_arm_mean
+#print axioms actual_split_guide_and_reserve
+#print axioms actual_guideWork_hasDeriv
+#print axioms actual_guideWork_secondDeriv
+#print axioms actual_quiet_split_hessian
+#print axioms physical_phase_lock_balance_hessian
+#print axioms conserved_scalar_split_identity
+#print axioms actual_normalized_coherent_reserve
+#print axioms actual_complete_separation_local
+#print axioms actual_strict_radial_tension_and_transmission
+#print axioms actual_shared_exchange_exact_normal_charge
+#print axioms actual_matched_reserve_second_derivative
+#print axioms actual_matched_quiet_hessian_is_tilted_moment
+#print axioms actual_quietQuadratic_matched_guide_fraction
+#print axioms actual_normalized_coordinates_noncommute
+#print axioms actual_normalized_casimir_complex
+#print axioms actual_ordered_guide_operator_complex
+#print axioms actual_shared_kinetic_complex_positive_and_expands
+#print axioms coherentDirectionOne_exact_eigenvalue
+#print axioms actual_coherent_tension_and_reserve_errors
+#print axioms actual_integer_center_minimizes_bare_guide
+#print axioms actual_integer_center_kinetic_matched_error
+#print axioms physical_copy_count_load
+#print axioms physical_ground_state
+#print axioms physical_ground_reflection_and_zero_mean
+#print axioms physical_ground_unavoidable_variance
+#print axioms actual_stationary_spin_ground_uniform
+#print axioms actual_rescaled_commutator_number_error
+#print axioms actual_rescaled_position_momentum_number_identity
+#print axioms actual_guide_hamiltonian_arbitrary_finite_core_limit
+#print axioms actual_finite_polarized_number_tail
+#print axioms actual_finite_guide_bounded_energy_number_compactness
+#print axioms actual_moving_guide_spin_squeeze_lower
+#print axioms actual_fixed_guide_bottom_liminf_barrier
+#print axioms actual_fixed_guide_bottom_limsup_barrier
+#print axioms actual_loaded_guide_stationary_ground_work_tendsto
+#print axioms squeezed_finite_parity_rayleigh_tendsto
+#print axioms actual_physical_two_lowest_complex
+#print axioms actual_finite_guide_first_upper_number_cut_lower
+#print axioms actual_fixed_guide_first_liminf_barrier
+#print axioms actual_fixed_guide_first_limsup_barrier
+#print axioms actual_loaded_guide_stationary_first_spacing_tendsto

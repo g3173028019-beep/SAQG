@@ -1,0 +1,8 @@
+import Causal.ActualWardPhysicalAction
+#print axioms SAQG.Causal.FacetTransport.actual_middle_glued_hessian_is_stationary
+#print axioms SAQG.Causal.FacetTransport.actual_ward_step_middle_stationary
+#print axioms SAQG.Causal.FacetTransport.actual_ward_mixed_block_physical_only
+#print axioms SAQG.Causal.FacetTransport.actual_ward_matched_endpoint_phases_cancel
+#print axioms SAQG.Causal.FacetTransport.actual_ward_QQ_is_source_mixed
+#print axioms SAQG.Causal.FacetTransport.actual_ward_step_source_endpoint_split
+#print axioms SAQG.Causal.FacetTransport.actual_ward_arbitrary_anchor_mixed_block

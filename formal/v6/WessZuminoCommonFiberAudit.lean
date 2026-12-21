@@ -1,0 +1,11 @@
+import Foundation.WessZuminoSU3DeformationSmooth
+import Foundation.WessZuminoSU3CommonFiber
+#print axioms SAQG.Foundation.WessZumino.su3PoleParameter_contDiff
+#print axioms SAQG.Foundation.WessZumino.su3PoleDeformBase_contDiffOn
+#print axioms SAQG.Foundation.WessZumino.su3PoleDeformSection_contDiffOn
+#print axioms SAQG.Foundation.WessZumino.su3PoleDeformFiber_contDiffOn
+#print axioms SAQG.Foundation.WessZumino.su3PoleDeform_contDiffOn
+#print axioms SAQG.Foundation.WessZumino.su3TranslatedParameter_contDiff
+#print axioms SAQG.Foundation.WessZumino.su3TranslatedPoleDeform_contDiffOn
+#print axioms SAQG.Foundation.WessZumino.su3Simplex3_common_fiber
+#print axioms SAQG.Foundation.WessZumino.su3TranslatedPoleDeform_matched_face

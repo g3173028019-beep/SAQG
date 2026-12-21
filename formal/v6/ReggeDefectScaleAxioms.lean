@@ -1,0 +1,15 @@
+import Gravity.ReggeDefectScale
+
+open SAQG.Sections.Gravity.ReggeInterpolation
+
+#print axioms affineCell_moment_sub
+#print axioms affineCell_interpolant_sub
+#print axioms PlaneIncidence.transition_sub
+#print axioms PhysicalDevelopedRegistry.defect_as_list
+#print axioms PhysicalDevelopedRegistry.defect_sub
+#print axioms affineTaylorAt_continuous
+#print axioms affineTaylorResidual_zero
+#print axioms affineTaylorResidual_component_fderiv
+#print axioms affineTaylorResidual_lipschitz
+#print axioms PhysicalDevelopedRegistry.defect_eq_affineTaylorResidual
+#print axioms physical_linear_defect_scale_two

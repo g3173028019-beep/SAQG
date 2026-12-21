@@ -1,0 +1,18 @@
+import CalibrationChain
+import FullBridge
+import PartitionBridge
+import UnifiedResponse
+import UnifiedSpectrum
+
+#check SAQG.Comparison.same_preparation_calibration
+#print axioms SAQG.Comparison.same_preparation_calibration
+#check SAQG.Comparison.prepared_pair_and_weak_action
+#print axioms SAQG.Comparison.prepared_pair_and_weak_action
+#check SAQG.Comparison.prepared_pair_and_partitioned_action
+#print axioms SAQG.Comparison.prepared_pair_and_partitioned_action
+#check SAQG.Comparison.joint_response_and_variations
+#print axioms SAQG.Comparison.joint_response_and_variations
+#check SAQG.Comparison.joint_response_and_weak_action
+#print axioms SAQG.Comparison.joint_response_and_weak_action
+#check SAQG.Comparison.prepared_complex_and_geometric_comparison
+#print axioms SAQG.Comparison.prepared_complex_and_geometric_comparison

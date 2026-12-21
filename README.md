@@ -6,12 +6,16 @@
   <a href="papers/overview/manuscript.pdf"><strong>Read the framework paper</strong></a>　·　
   <a href="docs/REVIEW.md">Check a calculation</a>　·　
   <a href="README.zh-CN.md">中文导读</a>　·　
-  <a href="https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.20.6">Download this edition</a>
+  <a href="https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.21.6.1">Download this edition</a>
 </p>
 
 # Shared-Area Quantum Gravity
 
-**Sixth edition, revised · 20 December 2026 · Two revised papers and one companion · 174 pages**
+**Sixth edition · 20 December 2026 · Two revised papers and one companion · 174 pages**
+
+**21 December update** · [Technical paper correction, §17](docs/ERRATUM-17.md) · [Lean 4.37.1 project](formal/v6/) · [Six joint results](formal/v6/checks/JointSix.txt)
+
+The correction restores a missing factor in the intermediate inverse on page 67. Equation (17.3) and the ordering of the responses are unchanged. The formal project records the axiom dependencies of 2,980 named declarations, including prerequisites. The six joint results relate a common calibration to spectral response and a conditional geometric limit.
 
 Can the quantum motion of two ends sharing an area determine the strength of gravity? At a junction the overlap generates a change of shape. An occupied ribbon carries energy between junctions. The proposed dynamics relates its tension to the response of a moving support and to the focusing of light.
 
@@ -31,7 +35,7 @@ Can the quantum motion of two ends sharing an area determine the strength of gra
 
 These AI-assisted working papers are open for independent review. [Paper 03](papers/return/) studies recovery when radiation reaches a receiver. General evaporation remains open.
 
-[Review guide](docs/REVIEW.md) · [Build and integrity checks](docs/BUILD.md) · [Earlier Lean results](formal/README.md) · [Edition history](docs/PROVENANCE.md)
+[Review guide](docs/REVIEW.md) · [Build and integrity checks](docs/BUILD.md) · [Lean sources and verification](formal/README.md) · [Edition history](docs/PROVENANCE.md)
 
 The [fifth edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.16.5) preserves the previous framework and technical papers. The [clock](papers/clock/) and [scattering](papers/scattering/) studies remain available as historical companions.
 

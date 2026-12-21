@@ -1,20 +1,20 @@
 # Lean checks for shared-area gravity
 
-**Scope.** This formal companion belongs to the [earlier editions](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.15.4). The fifth and sixth editions add no Lean proofs. The metric dynamics, spectral comparisons and nonlinear tests in the sixth edition are analytical arguments for review.
+[Sixth-edition project](v6/) · [Six joint results](v6/checks/JointSix.txt) · [2,980 named checks](v6/checks/Verified.tsv) · [Page 67 correction](../docs/ERRATUM-17.md)
 
-[SAQGChecks.lean](SAQGChecks.lean) contains 16 theorems in the `SAQGChecks` namespace. The file imports only mathlib. It checks individual implications in the papers, with every input to those implications stated in Lean.
+The [V6 project](v6/) pins Lean 4.37.1 and its dependencies. Its README explains how to rebuild the sources and compare axiom sets. The [build report](v6/checks/BUILD.md) distinguishes compiled modules, imported prerequisites and named checks.
 
-## Running the checks
+## Earlier companion
 
-Use a mathlib project with Lean **4.33.0**. The reference project pins mathlib to `db584cd6d46c92f209a44c0f1c829460d327499d`. With that dependency available, run the following from the project root, replacing the path with the one on your machine.
+[SAQGChecks.lean](SAQGChecks.lean) contains 16 separate theorems from the [earlier editions](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.15.4). The original run used Lean 4.33.0. For the 4.37.1 replay, first make the dependencies available as described in the [V6 guide](v6/), then run the following from the v6 directory.
 
 ```sh
-lake env lean path/to/SAQGChecks.lean
+lake env lean -DmaxRecDepth=8192 ../SAQGChecks.lean
 ```
 
-A successful run prints an axiom dependency report for each theorem. In the reference run the only reported dependencies were `propext`, `Classical.choice` and `Quot.sound`.
+The larger recursion limit lets Lean elaborate the nine-letter argument. The proof file is unchanged. All 16 dependency reports use only the usual Lean axioms.
 
-## Scope
+## Scope of those 16 statements
 
 - **Projection onto a cut.** For an orthogonally projectable complex Hilbert subspace, `aperture_deficit` identifies the missing norm after an isometry. `intermediate_cut` and `no_lost_term` show precisely what an intermediate projection removes. Invariance of a physical sector still needs a separate argument.
 - **Work and mass.** From the supplied balance equation, `work_remainder`, `unique_minimum` and `adjacent_gap` check the exact square remainder, uniqueness on the positive branch and the neighboring charge gap. `komar_split` verifies the integrated expressions for density, pressure and total mass given the assumed count of the hollow annulus. It accepts those integrals in evaluated form.

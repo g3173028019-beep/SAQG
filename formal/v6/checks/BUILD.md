@@ -1,0 +1,33 @@
+# Independent source rebuild · 21 December 2026
+
+[Project guide](../README.md) · [Joint theorem signatures](JointSix.txt) · [All reported names](Verified.tsv) · [Source digests](Sources.tsv)
+
+We rebuilt the supplied project on Debian under WSL 2 from an empty project build directory. The workspace used the nine pinned Git revisions in [the manifest](../lake-manifest.json). Only external dependencies used precompiled cache files. No SAQG build products were imported from the original proof sessions.
+
+```text
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+```
+
+## Reproduction record
+
+| Test | Result |
+|---|---|
+| Input package | 2,429 manifest entries matched. Of 1,446 Lean files, 1,445 have their original digests. One has two explicit instance names. |
+| Joint chain | 41 source modules including the five joint files. The six named results passed a separate Lean invocation with warnings treated as errors. |
+| Full build | Lake completed all requested targets. All 1,445 expected module outputs were present. |
+| Alternative historical entry | The remaining §35 spatial audit file compiled separately. It has the same module basename as a root audit. |
+| Named replay | One import environment, 2,974 distinct archived names plus six joint results. The axiom sets for the archived names match the supplied index. |
+| Earlier companion | The original 16 checks passed separately with `-DmaxRecDepth=8192`. They are excluded from the 2,980. |
+
+## Axioms reported for the 2,980 names
+
+| Exact reported set | Count |
+|---|---:|
+| (none) | 4 |
+| Classical.choice,Quot.sound,propext | 2975 |
+| propext | 1 |
+
+The local source archive and reference paper are identified in [reference.json](reference.json). The build configuration declares `allowNonModules = true` to prevent repeated mixed-module import warnings. This is the only change to the supplied Lake configuration. The original aggregate failed when importing both first-jet modules because Lean generated the same local matrix instance names. We [named the two phase instances](instance-names.diff) and rebuilt their dependents. The types, values, priorities, statements and proof bodies are unchanged. Source linter warnings were retained. We did not globally promote style diagnostics to errors or weaken proof obligations. The bundled `IntegrationAudit` checks the declarations imported by its own entry point. The independent name replay has a separate scope and includes the six joint results.
+
+These checks concern elaboration, kernel checking and recorded axiom dependencies. They do not validate the physical premises, independently reconstruct the experiments or certify every sentence in the paper. See [the corrected inverse](../../../docs/ERRATUM-17.md).

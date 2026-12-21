@@ -1,0 +1,35 @@
+import Dynamics.RingUniformHolonomyFourier
+import Dynamics.RingUniformHolonomyGround
+import Dynamics.RingUniformHolonomyMoments
+import Dynamics.RingUniformHolonomyFluctuations
+
+/-! Named audit for original §23 continuous holonomy lines 6921–6932. -/
+open SAQG.Full.Dynamics
+
+#print axioms holonomyPeriod_pos
+#print axioms uniformHolonomyAverage_interval
+#print axioms uniformHolonomyAverage_const
+#print axioms uniformHolonomyAverage_scale
+#print axioms uniformHolonomyAverage_shiftedCos
+#print axioms uniformHolonomyAverage_cos
+#print axioms uniformHolonomyAverage_cos_first_product
+#print axioms uniformHolonomyAverage_tsum
+#print axioms uniformHolonomy_winding_series
+#print axioms uniformHolonomy_winding_first_cosine
+#print axioms original_uniform_holonomy_ground_density
+#print axioms original_uniform_holonomy_actual_null_stress
+#print axioms original_holonomy_ground_first_cosine
+#print axioms original_holonomy_ground_first_cosine_pos
+#print axioms original_loaded_uniform_holonomy_ground
+#print axioms original_mobile_holonomy_nonconstant_ground
+#print axioms flux_sector_preparation_strict_variance
+#print axioms original_uniform_holonomy_ordered_moment
+#print axioms original_uniform_holonomy_propagating_quotient
+#print axioms original_uniform_holonomy_homogeneous_Taylor
+#print axioms original_holonomy_pressure_first_cosine_pos
+#print axioms original_uniform_holonomy_nullStress_variance_pos
+#print axioms ringAxialNullStress_image_sum
+#print axioms ring_original_image_iteratedDeriv
+#print axioms ringImage_pos
+#print axioms ringPressureImage_pos
+#print axioms ring_zero_winding_moment

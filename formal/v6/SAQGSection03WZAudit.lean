@@ -1,0 +1,3 @@
+import Foundation.WessZuminoGlobalFinitePeriod
+#print axioms SAQG.Foundation.WessZumino.wzActualSU2_closed_chain_compact_test_comparison
+#print axioms SAQG.Foundation.WessZumino.wzActualSU3_closed_chain_integerPeriod

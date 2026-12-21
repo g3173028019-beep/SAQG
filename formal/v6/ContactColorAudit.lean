@@ -1,0 +1,38 @@
+import Foundation.ContactColorCap
+import Foundation.ContactColorTorque
+import Foundation.ContactColorSewing
+import Foundation.LoadedContactColorSewing
+#print axioms SAQG.Foundation.WessZumino.contactColorSinglet_trace
+#print axioms SAQG.Foundation.WessZumino.contactColorSinglet_idempotent
+#print axioms SAQG.Foundation.WessZumino.contactColorSinglet_star
+#print axioms SAQG.Foundation.WessZumino.contactColorSinglet_pair
+#print axioms SAQG.Foundation.WessZumino.contactColorSinglet_conjugation
+#print axioms SAQG.Foundation.WessZumino.contactColorHamiltonian_hasDerivAt
+#print axioms SAQG.Foundation.WessZumino.contactRealPair_smul_right
+#print axioms SAQG.Foundation.WessZumino.contactColorHamiltonian_pair
+#print axioms SAQG.Foundation.WessZumino.capColor_state_variation
+#print axioms SAQG.Foundation.WessZumino.contactRealPair_mul_rightAdjoint
+#print axioms SAQG.Foundation.WessZumino.capColorEuler_split
+#print axioms SAQG.Foundation.WessZumino.capColorEuler_vanishes_iff
+#print axioms SAQG.Foundation.WessZumino.capDiagonalCharge_mem
+#print axioms SAQG.Foundation.WessZumino.capDiagonalCharge_pair
+#print axioms SAQG.Foundation.WessZumino.capColor_connection_variation
+#print axioms SAQG.Foundation.WessZumino.capColorFrequency_skew
+#print axioms SAQG.Foundation.WessZumino.capColorAmplitude_star
+#print axioms SAQG.Foundation.WessZumino.capColorVelocity_of_Euler
+#print axioms SAQG.Foundation.WessZumino.capComm_star
+#print axioms SAQG.Foundation.WessZumino.capColorDensity_velocity
+#print axioms SAQG.Foundation.WessZumino.capColor_rightDensity_velocity
+#print axioms SAQG.Foundation.WessZumino.capColorCharge_from_density_velocity
+#print axioms SAQG.Foundation.WessZumino.capColor_end_momenta
+#print axioms SAQG.Foundation.WessZumino.capColor_diagonal_momentum
+#print axioms SAQG.Foundation.WessZumino.StationaryColorCap.charge_derivative
+#print axioms SAQG.Foundation.WessZumino.joinedCapGaussDefect_derivative
+#print axioms SAQG.Foundation.WessZumino.joinedCapGaussDefect_in_frame
+#print axioms SAQG.Foundation.WessZumino.joinedCapGaussDefect_integrated
+#print axioms SAQG.Foundation.WessZumino.joinedCapGaussDefect_zero_iff_balanced
+#print axioms SAQG.Foundation.WessZumino.joinedCapGaussDefect_zero_iff_matched_flux
+#print axioms SAQG.Foundation.WessZumino.loadedCapSewing_preservation_iff_flux
+#print axioms SAQG.Foundation.WessZumino.loadedCapOwner_charge_mem
+#print axioms SAQG.Foundation.WessZumino.loadedCapDiagonalVariation_is_pairing
+#print axioms SAQG.Foundation.WessZumino.loadedCapDiagonalVariation_zero_iff

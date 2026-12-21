@@ -4,7 +4,7 @@
 
 The sixth edition is the overview, technical manuscript and information study, in the stable directories `overview`, `theory` and `return`. The earlier clock and scattering papers remain at their original paths for archival use. All five folders are covered by the repository checksum tool.
 
-The two revised papers (16 and 124 pages) were rebuilt from standalone sources. Their page text, outlines and link targets agree with the local review copies apart from the cover designation. Paper 03 retains its original 34-page PDF and source from the fifth edition. The release ZIP includes all three pairs, a guide and checksums. External links have not been verified exhaustively.
+The 21 December update changes one line of the technical source and the corresponding expression on page 67. The corrected PDF retains 124 pages, 166 outline entries and 314 links. The 16-page framework and 34-page information papers are unchanged. The paper ZIP includes the three standalone sources and PDFs. The Lean project is available separately.
 
 ## Check the distributed files
 
@@ -32,6 +32,6 @@ The script runs three passes with shell escape disabled and writes the results u
 
 ## Check the formal statements
 
-Read the [Lean instructions and hypotheses](../formal/README.md) before running [SAQGChecks.lean](../formal/SAQGChecks.lean). Matching a formal conclusion to a physical application also requires checking that the model actually supplies the hypotheses.
+The [Lean guide](../formal/README.md) covers the full project and earlier companion. In the [V6 directory](../formal/v6/), run `python3 verify.py --hashes` for the local distribution, `python3 verify.py --six` for the joint chain or `python3 verify.py` for the complete check. The project has its own [checksum manifest](../formal/v6/SHA256SUMS).
 
 [Review questions](REVIEW.md) · [Provenance](PROVENANCE.md)

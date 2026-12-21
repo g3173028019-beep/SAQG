@@ -1,0 +1,8 @@
+import Foundation.WessZuminoSimplexHomotopy
+#print axioms SAQG.Foundation.WessZumino.wzLocalAvoidedDomain_open
+#print axioms SAQG.Foundation.WessZumino.wzLocalAvoidedDomain_contains
+#print axioms SAQG.Foundation.WessZumino.wzLocalAvoidedParam_smooth
+#print axioms SAQG.Foundation.WessZumino.wzLocalAvoidedFlow_smooth
+#print axioms SAQG.Foundation.WessZumino.wzLocalAvoidedFlow_specialUnitary
+#print axioms SAQG.Foundation.WessZumino.wzLocalAvoidedSimplex_has_global_representative
+#print axioms SAQG.Foundation.WessZumino.wzLocalSimplexFamily_common_global_representatives

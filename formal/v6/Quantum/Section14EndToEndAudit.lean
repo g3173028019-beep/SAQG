@@ -1,0 +1,104 @@
+import Quantum.Section14
+import Quantum.Section14OrbitObstruction
+import Quantum.Section14LocalIsometryPremise
+import Quantum.Section14DerivativeCovariance
+
+/-! Source §14, lines 4133–4273 of main.tex at 45f0de419440aa86d08b2ddceabcf7a812ec4e9f.
+Replay the actual math for the measured triplet and nonlinear orbit obstruction.
+The chart transfer is displayed as an unproved named proposition, not a theorem. -/
+open SAQG.Quantum
+#print axioms tripletU_is_special_unitary
+#print axioms rectangular_mass_mark_word
+#print axioms imaginary_bracket_flip
+#print axioms compact_orientation_strictly_smaller
+#print axioms section14_twoComparisons_exact
+#print axioms section14_relativeMidpoint_translation
+#print axioms section14SpatialGram_rate
+#print axioms section14SymmTraceFreeMatrix_properties
+#print axioms section14Isotropic_shearWeight
+#print axioms section14_twoComparisons_unique
+#print axioms section14_symmetricPolar_linearComparison
+#print axioms section14LeftRightMass_actualDerivative
+#print axioms section14LiteralShearVertex
+#print axioms section14Shear_squared_trace_and_density
+#print axioms section14ChiralMass_isHermitian
+#print axioms section14ChiralMass_actual_commonGap
+#print axioms section14Triplet_actual_rotation
+#print axioms section14MarkedWord_is_actualDiagonalMatrix
+#print axioms section14VectorLike_mass_cancels
+#print axioms section14NormalizedMetricLine_derivative
+#print axioms section14SymmTraceFreeMatrix_exactlyFive
+#print axioms section14ActualPhasePair
+#print axioms section14ActualPhaseRatios
+#print axioms section14_trace_mode_dark_actual
+#print axioms section14UnequalSharing_actualMassDerivative
+#print axioms section14_halfVsUnequal_actual_weight
+#print axioms section14_actual_equal_norm_on_tracefree
+#print axioms section14_absolute_weight_detects_unequal_sharing
+#print axioms section14ExpFD_commuting
+#print axioms section14ExpFD_commutator
+#print axioms section14ExpFD_diagonal
+#print axioms section14Exp_actualDiagonalLine
+#print axioms section14MetricHalfRate_exact
+#print axioms section14CompactRate_exact
+#print axioms section14MetricTrace_same_actual_reading
+#print axioms section14MetricTrace_ordered
+#print axioms section14CompactTrace_ordered
+#print axioms section14ActualNonlinearPair_strict
+#print axioms section14NormalizedMultiplierLimits
+#print axioms section14AxisRotation_orthogonal
+#print axioms section14AxisStrain_rate
+#print axioms section14AxisTest_actual_strict
+#print axioms section14ActualFspec_as_same_exposure
+#print axioms section14ActualFspec_hasDeriv
+#print axioms section14ActualFspec_weighted_coupling
+#print axioms section14ExposedGapLaw_univ_pos
+#print axioms section14ExposedGapLaw_moment_pos
+#print axioms section14ActualFspec_pos
+#print axioms section14ActualFspec_strict_slope
+#print axioms section14Sinc_sq_fourthBound
+#print axioms section14Sinhc_sq_fourthBound
+#print axioms section14_ratio_fourthBound_from_average
+#print axioms section14CompactSpectral_average_bound
+#print axioms section14ActualSpectralRatio_fourthBound
+#print axioms section14CompactSpectral_weight_le
+#print axioms section14ActualSpectralRatio_strict_anisotropy
+#print axioms section14_doubleComm_contraction
+#print axioms section14_compactGauss_contraction
+#print axioms section14_symmetricSpace_curvatureSignAlgebra
+#print axioms section14_noncommutingWitness
+#print axioms section14SPDMetric_compatible_identity
+#print axioms section14SPDCurvatureIdentity_actual
+#print axioms section14SPD_actual_pointwise_curvature
+#print axioms section14CompactRay_acceleration
+#print axioms section14CompactSecondForm_actual
+#print axioms section14Compact_actual_pointwise_Gauss
+#print axioms section14_no_pointwise_curvatureMatching
+#print axioms section14SPDMetric_congruence
+#print axioms section14CompactFrobenius_congruence
+#print axioms section14RealDiagonalization
+#print axioms section14SPDChristoffel_congruence
+#print axioms section14SPDChristoffel_congruence_deriv
+#print axioms section14SPDOrbitCurvature_transport
+#print axioms section14SPDOrbitCurvature_actual_contraction
+#print axioms section14CompactOrbitRay_acceleration
+#print axioms section14CompactOrbitSecondForm_transports
+#print axioms section14CompactOrbitGauss_actual
+#print axioms section14UnimodularSPD_congruenceRepresentative
+#print axioms section14CompactExponential_congruenceRepresentative
+#print axioms section14OrbitCurvature_noMatching
+#print axioms section14ActualSector_noCurvatureMatching
+#print axioms section14ExpFD_actualLine
+#print axioms section14ExpFD_conjugation
+#print axioms section14HomogeneousMetricReading_frame
+#print axioms section14EveryMetricReading_hasExactOrderedFrame
+#print axioms section14HomogeneousCompactReading_frame
+#print axioms section14EveryCompactReading_hasExactOrderedFrame
+#print axioms section14ActualSpatialChartRate
+#print axioms section14ActualCompactChartRate
+#print axioms section14RegularOrbitFrames_origin
+#print axioms section14PositiveScaledOrbitContractions_strict
+#check Section14LocalChartIsometry
+#check Section14RegularOrbitFramesAt
+#check Section14ChartCurvatureTransfer
+#print Section14ChartCurvatureTransfer

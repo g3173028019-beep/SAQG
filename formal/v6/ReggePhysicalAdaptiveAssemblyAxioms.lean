@@ -1,0 +1,28 @@
+import Gravity.ReggePhysicalAdaptiveAssembly
+open SAQG.Sections.Gravity.ReggeInterpolation
+#print axioms referenceCellVolume_pos
+#print axioms AffineCell.volume_real_eq_jacobian
+#print axioms AffineCell.jacobian_eq_abs_det_normalized
+#print axioms AffineCell.inverse_shape_abs_det_bound
+#print axioms AffineCell.scale_four_le_volume
+#print axioms physical_cell_sum_real_volume
+#print axioms physical_cell_scales_four_le_volume
+#print axioms MeshFaceIncidences.actualAfterCell_matches
+#print axioms MeshFaceIncidences.indexedActualAfterCell_matches
+#print axioms PhysicalDevelopedRegistry.hingeWalkLength_pos
+#print axioms PhysicalDevelopedRegistry.exists_max_incident
+#print axioms PhysicalDevelopedRegistry.localHingeScale_pos
+#print axioms PhysicalDevelopedRegistry.indexedAfter_size_le_hingeScale
+#print axioms PhysicalDevelopedRegistry.indexedBefore_size_le_hingeScale
+#print axioms MeshFaceIncidences.maxHingeOwner_matches
+#print axioms MeshFaceIncidences.maxHingeOwner_scale
+#print axioms MeshFaceIncidences.localHingeScale_le_global_max
+#print axioms PhysicalDevelopedRegistry.maxOwnerIncidence_registered
+#print axioms MeshFaceIncidences.afterOccurrenceTag_cell
+#print axioms MeshFaceIncidences.ownerOccurrence_cell
+#print axioms MeshFaceIncidences.ownerLocalLabel_injOn
+#print axioms MeshFaceIncidences.owner_fiber_card_le_twenty
+#print axioms physicalAdaptiveCountConstant_nonneg
+#print axioms MeshFaceIncidences.localHingeScale_four_le_owner_volume
+#print axioms physical_registered_adaptive_four_five
+#print axioms physical_registered_adaptive_weighted_error

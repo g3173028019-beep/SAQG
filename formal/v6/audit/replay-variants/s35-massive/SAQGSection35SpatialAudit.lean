@@ -1,0 +1,12 @@
+import Release.DeSitterMassiveSpatial
+import Release.DeSitterSpectralSlab
+import Release.DeSitterNonflat
+import Release.PhysicalCentreRetardedSubmodule
+
+#print axioms SAQG.Release.PhysicalMassHilbert.physical_centre_retarded_green
+#print axioms SAQG.Release.ConformalScalarKG.deSitter_joint_shared_modes
+#print axioms SAQG.Release.ConformalScalarKG.deSitter_joint_slab_green
+#print axioms SAQG.Release.ConformalScalarKG.chosenSlabGreen_mass_continuous
+#print axioms SAQG.Release.ConformalScalarKG.deSitter_slab_spectral_integrable
+
+#print axioms SAQG.Release.ConformalScalarKG.shared_modes_massive_spatial_speed

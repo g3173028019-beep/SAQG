@@ -1,0 +1,234 @@
+import Dynamics.MixedPairBoundary
+import Dynamics.MixedPairMeasure
+import Dynamics.Moments
+import Dynamics.OrderedPairSlopeScalar
+import Dynamics.OrderedUnequalSpinTrace
+import Dynamics.PairDensity
+import Dynamics.PairSpectrum
+import Dynamics.Shear
+import Dynamics.ShearAffineActualMixingWitness
+import Dynamics.ShearAffineDiagonalCoincidence
+import Dynamics.ShearAffinePairDensityAtLoad
+import Dynamics.ShearAffinePairExposure
+import Dynamics.ShearAffinePairResolvent
+import Dynamics.ShearAffineReferenceScale
+import Dynamics.ShearAffineResponseCalibration
+import Dynamics.ShearAffineRightDifference
+import Dynamics.ShearAffineTraceRectangle
+import Dynamics.ShearAffineTraceStatic
+import Dynamics.ShearAffineWholeOffset
+import Dynamics.ShearAtomicForward
+import Dynamics.ShearClampedInterval
+import Dynamics.ShearClosedForm
+import Dynamics.ShearClosedFormPhysical
+import Dynamics.ShearCommutingBoundaryRegular
+import Dynamics.ShearCommutingCausalSign
+import Dynamics.ShearCommutingDensity
+import Dynamics.ShearCommutingDensityMeasure
+import Dynamics.ShearCommutingDensityTail
+import Dynamics.ShearCommutingExactEdge
+import Dynamics.ShearCommutingFirstMoment
+import Dynamics.ShearCommutingInverse
+import Dynamics.ShearCommutingLog
+import Dynamics.ShearCommutingMeasuredAmplification
+import Dynamics.ShearCommutingMoments
+import Dynamics.ShearCommutingOptical
+import Dynamics.ShearCommutingPrintedDensity
+import Dynamics.ShearCommutingPrintedTail
+import Dynamics.ShearCommutingRealizedDynamics
+import Dynamics.ShearCommutingRetardedTail
+import Dynamics.ShearCommutingSharpInverse
+import Dynamics.ShearCommutingSingletonBridge
+import Dynamics.ShearCommutingSourcePropagator
+import Dynamics.ShearCommutingSpacetimeEnergy
+import Dynamics.ShearCommutingTrace
+import Dynamics.ShearCommutingTransfer
+import Dynamics.ShearCommutingVelocity
+import Dynamics.ShearFiniteAbsorptionCutoff
+import Dynamics.ShearForwardIdentity
+import Dynamics.ShearInertiaObstructions
+import Dynamics.ShearInverseCompactLimit
+import Dynamics.ShearLoadEdges
+import Dynamics.ShearMassMixExposure
+import Dynamics.ShearMassMixMeasuredMoment
+import Dynamics.ShearMassOperator
+import Dynamics.ShearMassWave
+import Dynamics.ShearMatrixLogDivided
+import Dynamics.ShearMatrixLogIntegral
+import Dynamics.ShearMatrixLogResolvent
+import Dynamics.ShearMatrixLogSpectral
+import Dynamics.ShearMatrixTraceVariation
+import Dynamics.ShearMeasuredFirstMoment
+import Dynamics.ShearMixedChannels
+import Dynamics.ShearOpticalGeneric
+import Dynamics.ShearReleasedApproximation
+import Dynamics.ShearReleasedAtomicSigns
+import Dynamics.ShearReleasedForward
+import Dynamics.ShearRetardedGeneric
+import Dynamics.ShearSpacelikeBounds
+import Dynamics.ShearSpacetimeEnergy
+import Dynamics.ShearUnequalSlopeComparison
+
+#print axioms SAQG.Full.Dynamics.MeasuredFirstShearMoment.mixed_loaded_first_moment_not_integrable
+#print axioms SAQG.Full.Dynamics.ShearClampedInterval.actual_clamped_interval_jump_normalization
+#print axioms SAQG.Full.Dynamics.ShearClampedInterval.clamped_weighted_absorption_interval
+#print axioms SAQG.Full.Dynamics.ShearForwardIdentity.original_released_forward_distribution
+#print axioms SAQG.Full.Dynamics.ShearForwardIdentity.original_released_forward_retarded
+#print axioms SAQG.Full.Dynamics.ShearOpticalGeneric.shear_open_band_intervals
+#print axioms SAQG.Full.Dynamics.ShearOpticalGeneric.shear_open_band_measure
+#print axioms SAQG.Full.Dynamics.ShearRetardedGeneric.shear_retarded_from_actual_euclidean
+#print axioms SAQG.Full.Dynamics.actual_affine_diagonal_moving_prescriptions_agree
+#print axioms SAQG.Full.Dynamics.actual_affine_ordered_pair_spectral_density
+#print axioms SAQG.Full.Dynamics.actual_affine_pair_work_uses_ordered_masses
+#print axioms SAQG.Full.Dynamics.actual_affine_static_trace_reference_scale_cancels
+#print axioms SAQG.Full.Dynamics.actual_commuting_complete_released_optical_measure
+#print axioms SAQG.Full.Dynamics.actual_commuting_complex_sign_and_basal_analyticity
+#print axioms SAQG.Full.Dynamics.actual_commuting_compliance_limit_zero
+#print axioms SAQG.Full.Dynamics.actual_commuting_density_all_levels
+#print axioms SAQG.Full.Dynamics.actual_commuting_density_pos_after_true_edge
+#print axioms SAQG.Full.Dynamics.actual_commuting_density_rectangle
+#print axioms SAQG.Full.Dynamics.actual_commuting_edge_lip_nonzero
+#print axioms SAQG.Full.Dynamics.actual_commuting_exact_edge_ae
+#print axioms SAQG.Full.Dynamics.actual_commuting_exact_support
+#print axioms SAQG.Full.Dynamics.actual_commuting_extra_positive_inertia_exceeds
+#print axioms SAQG.Full.Dynamics.actual_commuting_gamma_absolute
+#print axioms SAQG.Full.Dynamics.actual_commuting_guideJ_trace_difference
+#print axioms SAQG.Full.Dynamics.actual_commuting_kernel_atTop
+#print axioms SAQG.Full.Dynamics.actual_commuting_level_eq_measured_singleton
+#print axioms SAQG.Full.Dynamics.actual_commuting_logarithmic_remainder
+#print axioms SAQG.Full.Dynamics.actual_commuting_lower_lip
+#print axioms SAQG.Full.Dynamics.actual_commuting_only_truncation_pole
+#print axioms SAQG.Full.Dynamics.actual_commuting_physical_full_open_cut
+#print axioms SAQG.Full.Dynamics.actual_commuting_physical_open_optical
+#print axioms SAQG.Full.Dynamics.actual_commuting_physical_released_density_tail
+#print axioms SAQG.Full.Dynamics.actual_commuting_positive_retarded
+#print axioms SAQG.Full.Dynamics.actual_commuting_realized_closed_positive_dynamics
+#print axioms SAQG.Full.Dynamics.actual_commuting_realized_held_minimizer
+#print axioms SAQG.Full.Dynamics.actual_commuting_released_from_true_edge
+#print axioms SAQG.Full.Dynamics.actual_commuting_released_high_tail_integrable
+#print axioms SAQG.Full.Dynamics.actual_commuting_released_positive_no_compliance
+#print axioms SAQG.Full.Dynamics.actual_commuting_rho_printed_ae
+#print axioms SAQG.Full.Dynamics.actual_commuting_same_measure_density
+#print axioms SAQG.Full.Dynamics.actual_commuting_source_local_coefficients
+#print axioms SAQG.Full.Dynamics.actual_commuting_spacelike_amplification
+#print axioms SAQG.Full.Dynamics.actual_commuting_spacetime_energy
+#print axioms SAQG.Full.Dynamics.actual_commuting_timelike_log_coefficient
+#print axioms SAQG.Full.Dynamics.actual_finite_released_positive_inverse
+#print axioms SAQG.Full.Dynamics.actual_full_commuting_first_moment_not_integrable
+#print axioms SAQG.Full.Dynamics.actual_full_commuting_first_moment_top
+#print axioms SAQG.Full.Dynamics.actual_integrated_matrix_log_direction_entry
+#print axioms SAQG.Full.Dynamics.actual_loaded_mass_mixing_strict_slope
+#print axioms SAQG.Full.Dynamics.actual_matrix_log_divided_scalar
+#print axioms SAQG.Full.Dynamics.actual_measured_pair_spacelike_amplification
+#print axioms SAQG.Full.Dynamics.actual_mixed_absolute_gamma_vs_guide_offset
+#print axioms SAQG.Full.Dynamics.actual_mixed_closed_form_unique_domain
+#print axioms SAQG.Full.Dynamics.actual_mixed_mass_inverse_moment_is_pair_slope
+#print axioms SAQG.Full.Dynamics.actual_mixed_resolved_pushforward_eq
+#print axioms SAQG.Full.Dynamics.actual_mixed_trace_log_divided_difference
+#print axioms SAQG.Full.Dynamics.actual_mixed_trace_log_real_weight
+#print axioms SAQG.Full.Dynamics.actual_noncommuting_matrix_log_frechet
+#print axioms SAQG.Full.Dynamics.actual_pair_offset_inverse_square
+#print axioms SAQG.Full.Dynamics.actual_positive_affine_matrix_log_scale
+#print axioms SAQG.Full.Dynamics.actual_positive_hermitian_matrix_log
+#print axioms SAQG.Full.Dynamics.actual_positive_inverse_from_finite_laws
+#print axioms SAQG.Full.Dynamics.actual_positive_shear_spacelike_bracket
+#print axioms SAQG.Full.Dynamics.actual_printed_commuting_clamped_tail
+#print axioms SAQG.Full.Dynamics.actual_released_inverse_static_limit
+#print axioms SAQG.Full.Dynamics.actual_trace_log_first_direction_local
+#print axioms SAQG.Full.Dynamics.actual_true_load_exposure_mixing_slope
+#print axioms SAQG.Full.Dynamics.actual_unequal_pair_slope_offset_comparison
+#print axioms SAQG.Full.Dynamics.affine_complex_mixing_concrete_positive_witness
+#print axioms SAQG.Full.Dynamics.affine_equal_load_visible_unequal
+#print axioms SAQG.Full.Dynamics.affine_genuine_noncommuting_loads_distinguish_original_models
+#print axioms SAQG.Full.Dynamics.affine_loaded_source_strict_slope_comparison
+#print axioms SAQG.Full.Dynamics.affine_moving_models_same_static
+#print axioms SAQG.Full.Dynamics.affine_moving_transfer_original_right_derivative
+#print axioms SAQG.Full.Dynamics.affine_original_gamma_compares_to_measured_offset
+#print axioms SAQG.Full.Dynamics.affine_original_moving_models_distinguished
+#print axioms SAQG.Full.Dynamics.affine_original_moving_models_same_massless_residue
+#print axioms SAQG.Full.Dynamics.affine_original_source_ordinary_offset_and_gamma
+#print axioms SAQG.Full.Dynamics.affine_pair_right_difference_actual_domination
+#print axioms SAQG.Full.Dynamics.affine_pair_right_difference_actual_frame
+#print axioms SAQG.Full.Dynamics.affine_pair_right_difference_actual_limit
+#print axioms SAQG.Full.Dynamics.affine_pair_work_actual_frame
+#print axioms SAQG.Full.Dynamics.affine_physical_common_static_normalization
+#print axioms SAQG.Full.Dynamics.affine_positive_trace_hlogh_first
+#print axioms SAQG.Full.Dynamics.affine_positive_trace_log_hessian_is_static_response
+#print axioms SAQG.Full.Dynamics.affine_source_slope_actual_entries
+#print axioms SAQG.Full.Dynamics.affine_source_unequal_law_at_load
+#print axioms SAQG.Full.Dynamics.affine_static_response_is_guide_rectangle
+#print axioms SAQG.Full.Dynamics.clamped_pair_density
+#print axioms SAQG.Full.Dynamics.commuting_actual_hessian_pushforward
+#print axioms SAQG.Full.Dynamics.commuting_control_literal_diagonal
+#print axioms SAQG.Full.Dynamics.commuting_each_physical_level_density_tail
+#print axioms SAQG.Full.Dynamics.commuting_half_vacuum_mixed_derivative
+#print axioms SAQG.Full.Dynamics.commuting_load_rectangle_trace_difference
+#print axioms SAQG.Full.Dynamics.commuting_measured_first_second_guide_coefficients
+#print axioms SAQG.Full.Dynamics.commuting_pair_density_literal_rho
+#print axioms SAQG.Full.Dynamics.commuting_physical_budget
+#print axioms SAQG.Full.Dynamics.commuting_physical_inverse_moment
+#print axioms SAQG.Full.Dynamics.commuting_physical_transfer
+#print axioms SAQG.Full.Dynamics.commuting_resolved_hessian_nonlinear_frequency
+#print axioms SAQG.Full.Dynamics.commuting_threeHalves_contDiff_positive
+#print axioms SAQG.Full.Dynamics.commuting_velocity_hasDerivAt
+#print axioms SAQG.Full.Dynamics.compact_inverse_extract_inertia
+#print axioms SAQG.Full.Dynamics.compact_inverse_positive_weak_limit
+#print axioms SAQG.Full.Dynamics.compact_inverse_static_forbids_zero_pole
+#print axioms SAQG.Full.Dynamics.continuousAt_affine_pair_work
+#print axioms SAQG.Full.Dynamics.continuum_released_positive_inverse
+#print axioms SAQG.Full.Dynamics.exact_load_log_divided_difference
+#print axioms SAQG.Full.Dynamics.finite_positive_mass_inertia_variance
+#print axioms SAQG.Full.Dynamics.mixedExposure_ac
+#print axioms SAQG.Full.Dynamics.mixedExposure_response
+#print axioms SAQG.Full.Dynamics.mixedPairComplex_euclidean
+#print axioms SAQG.Full.Dynamics.mixedPair_full_lowerLip
+#print axioms SAQG.Full.Dynamics.mixedPair_inverse_lowerLip
+#print axioms SAQG.Full.Dynamics.mixedPair_silent_below_gap
+#print axioms SAQG.Full.Dynamics.mixed_scalar_amplitude_square
+#print axioms SAQG.Full.Dynamics.mixed_shear_positive_aligned_load
+#print axioms SAQG.Full.Dynamics.no_finite_shear_inertia_from_positive_quadratic_absorption
+#print axioms SAQG.Full.Dynamics.optimal_preparation
+#print axioms SAQG.Full.Dynamics.optimal_unique
+#print axioms SAQG.Full.Dynamics.ordered_dirac_plus_scalar_numerator
+#print axioms SAQG.Full.Dynamics.ordered_pseudoscalar_spin_trace
+#print axioms SAQG.Full.Dynamics.original_released_law_positive_forward
+#print axioms SAQG.Full.Dynamics.pairKernel_single_shear_measure
+#print axioms SAQG.Full.Dynamics.pairPole_threshold
+#print axioms SAQG.Full.Dynamics.pairPole_threshold_attained
+#print axioms SAQG.Full.Dynamics.pair_spectrum_density
+#print axioms SAQG.Full.Dynamics.plane_pair_feynman
+#print axioms SAQG.Full.Dynamics.positive_pair_response
+#print axioms SAQG.Full.Dynamics.printed_commuting_density_strict_open
+#print axioms SAQG.Full.Dynamics.printed_commuting_rn_representative
+#print axioms SAQG.Full.Dynamics.quadratic_point_absorption_exhausts_shear_at_finite_cutoff
+#print axioms SAQG.Full.Dynamics.released_actual_atomic_approximation
+#print axioms SAQG.Full.Dynamics.released_finite_denominator_upper
+#print axioms SAQG.Full.Dynamics.released_finite_inverse_positive_simple_residue
+#print axioms SAQG.Full.Dynamics.resolvedPairKernel_exact
+#print axioms SAQG.Full.Dynamics.shear_actual_local_spacetime_energy
+#print axioms SAQG.Full.Dynamics.shear_actual_resolvent_norm_bound
+#print axioms SAQG.Full.Dynamics.shear_common_energy_form_closed
+#print axioms SAQG.Full.Dynamics.shear_common_line_has_one_dimension
+#print axioms SAQG.Full.Dynamics.shear_energy_graph_relative_form
+#print axioms SAQG.Full.Dynamics.shear_form_gap_orthogonal
+#print axioms SAQG.Full.Dynamics.shear_gamma_vanishes_at_a_common_gap_edge
+#print axioms SAQG.Full.Dynamics.shear_load_edge_fixes_absolute_gamma
+#print axioms SAQG.Full.Dynamics.shear_log_resolvent_actual_entry
+#print axioms SAQG.Full.Dynamics.shear_log_resolvent_actual_frechet
+#print axioms SAQG.Full.Dynamics.shear_mass_operator_kernel_common_line
+#print axioms SAQG.Full.Dynamics.shear_mass_operator_positive_and_gap
+#print axioms SAQG.Full.Dynamics.shear_mass_operator_self_adjoint
+#print axioms SAQG.Full.Dynamics.shear_moments_bound
+#print axioms SAQG.Full.Dynamics.shear_regular_mode_energy_nonneg_and_constant
+#print axioms SAQG.Full.Dynamics.shear_relative_range_dense
+#print axioms SAQG.Full.Dynamics.shear_resolvent_integral_is_spectral_log
+#print axioms SAQG.Full.Dynamics.shear_response_remainder
+#print axioms SAQG.Full.Dynamics.shear_uniform_resolvent_gap_ball
+#print axioms SAQG.Full.Dynamics.shear_unique_decomposition_if_first_moment_infinite
+#print axioms SAQG.Full.Dynamics.shifted_released_inverse_positive_atomic
+#print axioms SAQG.Full.Dynamics.source_actual_commuting_released_certificate
+#print axioms SAQG.Full.Dynamics.source_actual_commuting_released_propagator
+#print axioms SAQG.Full.Dynamics.source_commuting_released_density_strict
+#print axioms SAQG.Full.Dynamics.source_commuting_released_measure_support
+#print axioms SAQG.Full.Dynamics.true_loaded_common_offset_derivative
+#print axioms SAQG.Full.Dynamics.two_gap_radial_squared_equals_feynman_slope

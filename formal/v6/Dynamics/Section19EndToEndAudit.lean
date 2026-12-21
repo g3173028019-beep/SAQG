@@ -1,0 +1,162 @@
+import Dynamics.FractionsAxialPhaseSpace
+import Dynamics.FractionsAxialSpectrum
+import Dynamics.FractionsAzimuthContinuous
+import Dynamics.FractionsChosenSupport
+import Dynamics.FractionsConservedPreparation
+import Dynamics.FractionsContinuousEdge
+import Dynamics.FractionsContinuousTriangle
+import Dynamics.FractionsFiniteEdge
+import Dynamics.FractionsFinitePreparedInertia
+import Dynamics.FractionsGuideContinuousEdge
+import Dynamics.FractionsGuideMixture
+import Dynamics.FractionsGuideNoAtoms
+import Dynamics.FractionsGuideSupport
+import Dynamics.FractionsJacobiCompression
+import Dynamics.FractionsJacobiConstruction
+import Dynamics.FractionsJacobiMeasure
+import Dynamics.FractionsJacobiPaths
+import Dynamics.FractionsJacobiSpectral
+import Dynamics.FractionsMidpoint
+import Dynamics.FractionsOrthogonalPolynomials
+import Dynamics.FractionsOrthonormalPolynomial
+import Dynamics.FractionsProductMidpoint
+import Dynamics.FractionsReferenceIntegrability
+import Dynamics.FractionsResolution
+import Dynamics.FractionsResolutionLimit
+import Dynamics.FractionsRigidCalibration
+import Dynamics.FractionsSection19
+import Dynamics.FractionsSpinPreparation
+import Dynamics.FractionsSupportPreparation
+import Dynamics.FractionsTerminatingJacobi
+import Dynamics.Section16LoadedPoles
+import Dynamics.RingShiftedAxial
+
+/-! Named end-to-end replay for original SAQG §19 at revision 45f0de419440aa86d08b2ddceabcf7a812ec4e9f. -/
+open SAQG.Full.Dynamics.Fractions
+
+#print axioms original_rigid_axial_positive_frequency_pushforward
+#print axioms original_equal_mass_pseudoscalar_weight
+#print axioms original_equal_mass_rigid_axial_density
+#print axioms rigidAxialLine_nonnegative
+#print axioms rigidAxialInertiaKernel_integral
+#print axioms rigidAxialInertia_line
+#print axioms finiteRigidAxialSpectrum_true_inertia
+#print axioms finiteRigidAxialSpectrum_first_edge
+#print axioms actual_uniform_azimuth_second_shear
+#print axioms actual_isotropic_unscaled_transverse_conditional
+#print axioms measured_jacobi_resolvent_spectral
+#print axioms actual_guide_residual_resolvent_change
+#print axioms actual_guide_chosen_jacobi_spec
+#print axioms conserved_two_point_actual
+#print axioms preparation_weights_probability
+#print axioms independent_preparation_weights
+#print axioms continuous_edge_triangle_factor
+#print axioms residual_edge_ratio_tends_zero
+#print axioms reducedContinuousAxial_edge_coefficient
+#print axioms cutoff_inverse_sqrt_bin
+#print axioms exact_continuous_rigid_axial_rectangle
+#print axioms actual_prepared_rigid_first_edge
+#print axioms finitePreparedRigidAxial_inertia
+#print axioms original_guide_continuous_rigid_axial_local
+#print axioms original_guide_continuous_rigid_axial_edge
+#print axioms actual_guide_bottom_positive
+#print axioms actual_guide_atom_pos_le_one
+#print axioms actual_guide_residual_support
+#print axioms actual_guide_residual_isFinite
+#print axioms actual_guide_measure_atom_residual
+#print axioms actual_guide_integral_atom_residual
+#print axioms guideCDF_continuousAt_above
+#print axioms guide_residual_no_atoms
+#print axioms guide_transformed_residual_no_atoms
+#print axioms actual_guide_residual_rank_mass
+#print axioms actual_guide_transformed_support
+#print axioms actual_guide_transformed_probability
+#print axioms actual_transformed_resolvent_identity
+#print axioms transformed_resolvent_moment_series
+#print axioms measured_support_cutoff_original_prefactor
+#print axioms MeasuredJacobi.cutMatrix_actual_multiplication
+#print axioms MeasuredJacobi.cutMatrix_rayleigh_actual
+#print axioms measuredJacobi_adjacent_pair
+#print axioms measuredJacobi_recurrence_polynomial
+#print axioms actualMeasuredJacobi
+#print axioms measuredJacobiUpper_pos
+#print axioms measuredJacobiDiagonal_nonneg
+#print axioms measuredJacobi_curve_recurrence
+#print axioms measuredOrthoPoly_zero
+#print axioms transformedMoment_bounds
+#print axioms MeasuredJacobi.path_measured_coeff
+#print axioms MeasuredJacobi.path_measured_moment
+#print axioms MeasuredJacobi.compressed_moment_order
+#print axioms positive_geometric_moment_tail
+#print axioms MeasuredJacobi.physical_support_cutoff_tail
+#print axioms JacobiCoefficients.cutPath_le_path
+#print axioms JacobiCoefficients.path_zero_of_steps_lt_site
+#print axioms JacobiCoefficients.cutPath_eq_path_of_return_budget
+#print axioms JacobiCoefficients.cutMatrix_symmetric
+#print axioms JacobiCoefficients.cutMatrix_action
+#print axioms JacobiCoefficients.cutPath_eq_compressed_power
+#print axioms JacobiCoefficients.compressed_first_moments
+#print axioms JacobiCoefficients.cutMatrix_hermitian
+#print axioms jacobi_compressedMoment_spectral
+#print axioms jacobiWeight_nonnegative
+#print axioms jacobiWeights_sum
+#print axioms MeasuredJacobi.jacobiNode_strict
+#print axioms MeasuredJacobi.jacobiGap_strict_above_atom
+#print axioms MeasuredJacobi.actual_gap_matrix_eigen
+#print axioms reciprocal_midpoint_exact_residual
+#print axioms reciprocal_midpoint_cell_bounds
+#print axioms reciprocal_midpoint_bounds
+#print axioms atomless_polynomial_square_pos
+#print axioms coordinatePolynomial_coeff
+#print axioms momentHankel_real_posDef
+#print axioms measuredMonicOrthogonal_determined_degree
+#print axioms measuredMonicOrthogonal_kills_lower_monomials
+#print axioms coordinatePolynomial_nonzero
+#print axioms measuredMonicNorm_pos
+#print axioms measuredOrthoPoly_coeff_top
+#print axioms measuredMonicOrthogonal_kills_all_lower
+#print axioms measuredOrthoPoly_orthonormal
+#print axioms measuredPolyPair_integrable
+#print axioms measuredPolyPair_comm
+#print axioms measuredPolyPair_C_mul
+#print axioms measuredPolyPair_sub
+#print axioms measuredPolyPair_pos
+#print axioms measuredOrthoPoly_coeff_above
+#print axioms measuredOrthoPoly_kills_all_lower
+#print axioms measuredOrthoPoly_unit
+#print axioms midpointFraction_mem_unit
+#print axioms reciprocal_unit_integral_log
+#print axioms original_two_fraction_midpoint_bounds
+#print axioms continuousTwoFractionResponse_measurable
+#print axioms continuousTwoFractionResponse_bounded
+#print axioms continuousTwoFractionResponse_integrable
+#print axioms exact_twoMidpoint_support_error
+#print axioms original_rigid_positive_resolution_bound
+#print axioms section19_resolution_errors_tend_zero
+#print axioms rigid_chiralFixedMassSquared
+#print axioms rigid_pseudoscalar_vertex_derivative
+#print axioms calibrated_four_spoke_vertex
+#print axioms conditional_four_spoke_fourier
+#print axioms directed_cardinals_zero
+#print axioms isotropic_unscaled_transverse_weight
+#print axioms same_domain_mode_cancellation
+#print axioms movingSpinPreparedMass_posDef
+#print axioms section19_original_finite_resolution
+#print axioms section19_original_scalar_resolution
+#print axioms symmetricExposure_eq_magnetic
+#print axioms symmetricExposure_eq_schwinger_actions
+#print axioms preparedSinglet_reduced_left
+#print axioms preparedSinglet_normalized
+#print axioms preparedSinglet_total_magnetic_zero
+#print axioms preparedSinglet_total_schwinger_hop_zero
+#print axioms independent_singlet_register_weights
+#print axioms conditional_four_spoke_shear
+#print axioms exact_oneSupportRegister_norm
+#print axioms exact_oneSupportRegister_atom
+#print axioms exact_oneSupportRegister_spectral_weights
+#print axioms JacobiCoefficients.terminated_cutPath_eq_path
+#print axioms MeasuredJacobi.terminated_all_moments
+#print axioms SAQG.Full.Dynamics.ordered_pseudoscalar_spin_trace
+#print axioms SAQG.Full.Dynamics.ordered_dirac_plus_scalar_numerator
+#print axioms SAQG.Full.Dynamics.Section16LoadedPoles.actual_pole_edge_strict
+#print axioms SAQG.Full.Dynamics.actual_axial_pair_heat_images

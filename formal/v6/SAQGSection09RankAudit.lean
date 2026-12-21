@@ -1,0 +1,2 @@
+import Gravity.MaterialLiteralQuietRank13
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.actual_literal_quiet_thirteen_rows_nonsingular

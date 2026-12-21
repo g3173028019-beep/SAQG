@@ -1,10 +1,14 @@
 <p align="center"><img src="assets/cover.svg" width="100%" alt="SAQG 共享面积量子引力"></p>
 
-[English](README.md) · [阅读核心论文](papers/overview/manuscript.pdf) · [下载第六版](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.20.6) · [技术审阅](docs/REVIEW.md)
+[English](README.md) · [阅读核心论文](papers/overview/manuscript.pdf) · [下载第六版](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.21.6.1) · [技术审阅](docs/REVIEW.md)
 
 # 共享面积量子引力
 
 **第六版 · 2026 年 12 月 20 日 · 两篇修订稿和一篇沿用的专题论文，共 174 页**
+
+**12 月 21 日更新** · [第 17 节勘误](docs/ERRATUM-17.md) · [Lean 4.37.1 工程](formal/v6/) · [六个联合定理的完整陈述和公理依赖](formal/v6/checks/JointSix.txt)
+
+长稿第 67 页补上中间逆式遗漏的因子，式（17.3）及响应排序不变。工程列出 2,980 个具名声明的公理依赖，包含上游引理。六个联合定理在给定制备、校准和几何估计的条件下，将剪切响应、零动量斜率和几何作用量的弱极限联系起来。
 
 两个端点共享一块面积时，它们的量子运动能否决定引力的强度？SAQG 从端点相遇时的形变出发，研究共享带如何携带能量，以及同一组微观参数如何决定材料对剪切的响应和光束的聚焦。
 
@@ -22,4 +26,4 @@
 
 [长稿第五部分](papers/theory/manuscript.pdf#page=113)解释了所检验的非线性延拓为何失败。即使真实粒子产生受到抑制，弹性引力子散射振幅仍会增长。线性响应结果保留，文中在明确的色散与红外条件下给出了有限能区的角动量约束。完整紫外理论与一般黑洞蒸发仍待研究。
 
-人类确定研究目标，AI 参与构造、推导和写作。欢迎独立审阅。[构建与校验](docs/BUILD.md) · [早期 Lean 证明](formal/README.md) · [版本与来源](docs/PROVENANCE.md)
+人类确定研究目标，AI 参与构造、推导和写作。欢迎独立审阅。[构建与校验](docs/BUILD.md) · [Lean 源码与复编](formal/README.md) · [版本与来源](docs/PROVENANCE.md)

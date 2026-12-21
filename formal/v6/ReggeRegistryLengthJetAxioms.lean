@@ -1,0 +1,16 @@
+import Gravity.ReggeRegistryLengthJet
+open SAQG.Sections.Gravity.ReggeInterpolation
+#print axioms PhysicalCellWalk.before_head
+#print axioms PhysicalCellWalk.eq_of_nil
+#print axioms PhysicalCellWalk.after_at_last
+#print axioms PhysicalCellWalk.after_eq_before_succ
+#print axioms PhysicalCellWalk.after_rotate
+#print axioms PlaneIncidence.before_transport
+#print axioms PlaneIncidence.after_transport
+#print axioms PlaneIncidence.transition_transport
+#print axioms PhysicalDevelopedRegistry.indexedIncidence_before
+#print axioms PhysicalDevelopedRegistry.indexedIncidence_after
+#print axioms PhysicalDevelopedRegistry.indexedIncidence_transition
+#print axioms PhysicalDevelopedRegistry.indexedIncidence_matches
+#print axioms PhysicalDevelopedRegistry.defect_indexed
+#print axioms PhysicalDevelopedRegistry.actual_geodesic_length_defect_first_deriv

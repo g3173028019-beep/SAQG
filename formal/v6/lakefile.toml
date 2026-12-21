@@ -1,0 +1,16 @@
+name = "saqg_full"
+allowNonModules = true
+version = "0.3.0"
+defaultTargets = ["SAQGFull", "SAQG"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf"
+
+[[lean_lib]]
+name = "SAQGFull"
+globs = ["ActualStrictHingeRemainderAxioms", "CalibrationChain", "CartanOpenFluxAudit", "ContactColorAudit", "DevelopedHingeAxioms", "FullBridge", "IntegrationAudit", "IntrinsicKuhnRegistrationAxioms", "KuhnVariationAxioms", "LoadedCompactEulerAudit", "PartitionBridge", "PhysicalHingeFluxAxioms", "ReggeAdaptiveSampledLimitAxioms", "ReggeBulkAxioms", "ReggeChartBarycenterAudit", "ReggeChartShapeTransportAxioms", "ReggeDefectScaleAxioms", "ReggeFourDimensionalAxioms", "ReggeGeodesicVariationAxioms", "ReggeIntrinsicLengthJetAxioms", "ReggeLocalExactConnectionsAxioms", "ReggeLocalGeometryAxioms", "ReggePhysicalAdaptiveAssemblyAxioms", "ReggePhysicalWeakAxioms", "ReggeRegisteredBulkAxioms", "ReggeRegistryLengthJetAxioms", "SAQGDeveloping", "SAQGFollowing", "SAQGFull", "SAQGLatest", "SAQGNext", "SAQGPhysicalMilestoneAudit", "SAQGProgress", "SAQGSection03WZAudit", "SAQGSection06Audit", "SAQGSection09RankAudit", "SAQGSection12WardAudit", "SAQGSection13Audit", "SAQGSection17Audit", "SAQGSection20Audit", "SAQGSection21Audit", "SAQGSection24Audit", "SAQGSection35CurvedAudit", "SAQGSection35SpatialAudit", "UnifiedResponse", "UnifiedSpectrum", "WessZuminoAffineIntegralAudit", "WessZuminoCommonFiberAudit", "WessZuminoDuffyStokesAudit", "WessZuminoFaceGeometryAudit", "WessZuminoFiberChartAudit", "WessZuminoFiniteChainAudit", "WessZuminoOrdinaryCycleAudit", "WessZuminoPoleSectionAudit", "WessZuminoSU2LocalizationAudit", "WessZuminoSignedSheetAudit", "WessZuminoSimplexHomotopyAudit", "WessZuminoSimplexInputsAudit", "WessZuminoStereoCoreAudit", "WessZuminoTranslatedChartAudit", "Causal.+", "Dynamics.+", "Foundation.+", "Gravity.+", "Quantum.+", "Release.+"]
+[[lean_lib]]
+name = "SAQG"
+globs = ["SAQG.+"]

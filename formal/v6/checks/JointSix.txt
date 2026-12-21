@@ -1,0 +1,116 @@
+SAQG.Comparison.same_preparation_calibration {H T : Type} [DecidableEq H] (mesh : SAQG.Sections.Gravity.Mesh)
+  (P : SAQG.Full.Dynamics.Support ℝ) (M x a b δ ρ ℓ : ℝ) (hx : 0 ≤ x) (ha : 0 ≤ a) (hb : 0 ≤ b) (hδ : 0 < δ)
+  (hgap : ∀ j ∈ P.levels, δ ≤ j.mass ^ 2) (hr : ρ ≠ 0) (hℓ : ℓ ≠ 0)
+  (hq : mesh.charge mesh.reference = ρ * M * (ℓ * SAQG.Full.Dynamics.guideWorkJ P x a b))
+  (hA : mesh.registeredArea mesh.reference = 2 * Real.pi * ρ * ℓ) (h : H) :
+  have F := mesh.charge h / (2 * mesh.registeredArea h);
+  F = M * SAQG.Full.Dynamics.guideWorkJ P x a b / (4 * Real.pi) ∧
+    HasDerivWithinAt (SAQG.Full.Dynamics.pairKernelZ P M x a b) F (Set.Ioi 0) 0
+'SAQG.Comparison.same_preparation_calibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+SAQG.Comparison.prepared_pair_and_weak_action.{u} {ι : Type u} [Fintype ι] [DecidableEq ι] {G Guide Record : Type u}
+  (P : SAQG.Quantum.PreparedMass ι G Guide Record) (R : SAQG.Sections.Gravity.SampledHistory)
+  (L : SAQG.Sections.Gravity.LocalChartEstimates R) (M rho ell : ℝ) (hrho : rho ≠ 0) (hell : ell ≠ 0) (hF : 0 ≤ R.F)
+  (hq :
+    (R.mesh 0 0).charge (R.mesh 0 0).reference =
+      rho * M * (ell * P.port.guideJ P.preparation.loads.x P.preparation.loads.a P.preparation.loads.b))
+  (hA : (R.mesh 0 0).registeredArea (R.mesh 0 0).reference = 2 * Real.pi * rho * ell) (t : ℝ) :
+  have x := P.preparation.loads.x;
+  have a := P.preparation.loads.a;
+  have b := P.preparation.loads.b;
+  have F := M * P.port.guideJ x a b / (4 * Real.pi);
+  HasDerivWithinAt (SAQG.Full.Dynamics.pairKernelZ P.port.dynamics M x a b) F (Set.Ioi 0) 0 ∧
+    SAQG.Gravity.converges (fun n => R.action n t) (F * L.smoothIntegral t)
+'SAQG.Comparison.prepared_pair_and_weak_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+SAQG.Comparison.prepared_pair_and_partitioned_action.{u} {ι : Type u} [Fintype ι] [DecidableEq ι]
+  {G Guide Record : Type u} (P : SAQG.Quantum.PreparedMass ι G Guide Record) (R : SAQG.Sections.Gravity.SampledHistory)
+  {U T X Y : Type} [MeasurableSpace X] [MeasurableSpace Y] (Q : SAQG.Sections.Gravity.RegisteredPartition U T X Y R)
+  (pos : 0 < Q.chartRadius) (scale : ℕ → ℝ) (Mc C : ℝ) (hMc : 0 ≤ Mc) (hC : 0 ≤ C) (target : ℝ → ℝ)
+  (remCount : ∀ (n : ℕ) (t : ℝ), (SAQG.Gravity.tot (R.mesh n t).hinges fun x => 1) * scale n ^ 4 ≤ Mc)
+  (nonlinear :
+    ∀ (t r : ℝ),
+      0 < r →
+        r ≤ Q.chartRadius →
+          ∃ M,
+            ∀ (n : ℕ),
+              M ≤ n →
+                ∀ h ∈ (R.mesh n t).hinges,
+                  SAQG.Gravity.close (C * scale n ^ 4 * (r * r))
+                    (2 * (R.test n t h * ((R.mesh n t).registeredArea h * (R.wedges n t).defect h)))
+                    (Q.linearizedTerm n t r h))
+  (continuum : ∀ (t r : ℝ), 0 < r → r ≤ Q.chartRadius → SAQG.Gravity.close (Mc * C * (r * r)) (target t) (Q.limit t r))
+  (M rho ell : ℝ) (hrho : rho ≠ 0) (hell : ell ≠ 0) (hF : 0 ≤ R.F)
+  (hq :
+    (R.mesh 0 0).charge (R.mesh 0 0).reference =
+      rho * M * (ell * P.port.guideJ P.preparation.loads.x P.preparation.loads.a P.preparation.loads.b))
+  (hA : (R.mesh 0 0).registeredArea (R.mesh 0 0).reference = 2 * Real.pi * rho * ell) (t : ℝ) :
+  have x := P.preparation.loads.x;
+  have a := P.preparation.loads.a;
+  have b := P.preparation.loads.b;
+  have F := M * P.port.guideJ x a b / (4 * Real.pi);
+  HasDerivWithinAt (SAQG.Full.Dynamics.pairKernelZ P.port.dynamics M x a b) F (Set.Ioi 0) 0 ∧
+    SAQG.Gravity.converges (fun n => R.action n t) (F * target t)
+'SAQG.Comparison.prepared_pair_and_partitioned_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+SAQG.Comparison.joint_response_and_variations.{u} {ι : Type u} [Fintype ι] [DecidableEq ι] {G Guide Record : Type u}
+  (P : SAQG.Quantum.PreparedMass ι G Guide Record) (R : SAQG.Sections.Gravity.SampledHistory)
+  (L : SAQG.Sections.Gravity.LocalChartEstimates R) (M rho ell r C : ℝ) (hrho : rho ≠ 0) (hell : ell ≠ 0) (hF : 0 ≤ R.F)
+  (hr : 0 < r) (hC : 0 ≤ C)
+  (hq :
+    (R.mesh 0 0).charge (R.mesh 0 0).reference =
+      rho * M * (ell * P.port.guideJ P.preparation.loads.x P.preparation.loads.a P.preparation.loads.b))
+  (hA : (R.mesh 0 0).registeredArea (R.mesh 0 0).reference = 2 * Real.pi * rho * ell)
+  (meshSmooth : ∀ (n : ℕ), ContDiff ℝ 3 (R.action n)) (bulkSmooth : ContDiff ℝ 3 fun t => R.F * L.smoothIntegral t)
+  (meshBound : ∀ (n : ℕ) (t : ℝ), |t| ≤ r → |iteratedDeriv 3 (R.action n) t| ≤ C)
+  (bulkBound : ∀ (t : ℝ), |t| ≤ r → |iteratedDeriv 3 (fun t => R.F * L.smoothIntegral t) t| ≤ C) :
+  have x := P.preparation.loads.x;
+  have a := P.preparation.loads.a;
+  have b := P.preparation.loads.b;
+  have F := M * P.port.guideJ x a b / (4 * Real.pi);
+  ∃ μ,
+    (∀ z ≥ 0, SAQG.Full.Dynamics.pairKernelZ P.port.dynamics M x a b z = z * (M / (32 * Real.pi ^ 2)) * μ.response z) ∧
+      HasDerivWithinAt (SAQG.Full.Dynamics.pairKernelZ P.port.dynamics M x a b) F (Set.Ioi 0) 0 ∧
+        Filter.Tendsto (fun n => iteratedDeriv 1 (R.action n) 0) Filter.atTop
+            (nhds (iteratedDeriv 1 (fun t => F * L.smoothIntegral t) 0)) ∧
+          Filter.Tendsto (fun n => iteratedDeriv 2 (R.action n) 0) Filter.atTop
+            (nhds (iteratedDeriv 2 (fun t => F * L.smoothIntegral t) 0))
+'SAQG.Comparison.joint_response_and_variations' depends on axioms: [propext, Classical.choice, Quot.sound]
+SAQG.Comparison.joint_response_and_weak_action.{u} {ι : Type u} [Fintype ι] [DecidableEq ι] {G Guide Record : Type u}
+  (P : SAQG.Quantum.PreparedMass ι G Guide Record) (R : SAQG.Sections.Gravity.SampledHistory)
+  (L : SAQG.Sections.Gravity.LocalChartEstimates R) (M rho ell : ℝ) (hrho : rho ≠ 0) (hell : ell ≠ 0) (hF : 0 ≤ R.F)
+  (hq :
+    (R.mesh 0 0).charge (R.mesh 0 0).reference =
+      rho * M * (ell * P.port.guideJ P.preparation.loads.x P.preparation.loads.a P.preparation.loads.b))
+  (hA : (R.mesh 0 0).registeredArea (R.mesh 0 0).reference = 2 * Real.pi * rho * ell) :
+  have x := P.preparation.loads.x;
+  have a := P.preparation.loads.a;
+  have b := P.preparation.loads.b;
+  have F := M * P.port.guideJ x a b / (4 * Real.pi);
+  ∃ μ,
+    (∀ z ≥ 0, SAQG.Full.Dynamics.pairKernelZ P.port.dynamics M x a b z = z * (M / (32 * Real.pi ^ 2)) * μ.response z) ∧
+      HasDerivWithinAt (SAQG.Full.Dynamics.pairKernelZ P.port.dynamics M x a b) F (Set.Ioi 0) 0 ∧
+        ∀ (t : ℝ), SAQG.Gravity.converges (fun n => R.action n t) (F * L.smoothIntegral t)
+'SAQG.Comparison.joint_response_and_weak_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+SAQG.Comparison.prepared_complex_and_geometric_comparison.{u} {ι : Type u} [Fintype ι] [DecidableEq ι]
+  {G Guide Record : Type u} (P : SAQG.Quantum.PreparedMass ι G Guide Record) (R : SAQG.Sections.Gravity.SampledHistory)
+  (L : SAQG.Sections.Gravity.LocalChartEstimates R) (M rho ell δ : ℝ) (hM : 0 < M) (hrho : rho ≠ 0) (hell : ell ≠ 0)
+  (ha : 0 < P.preparation.loads.a) (hb : 0 < P.preparation.loads.b) (hd : 0 < δ) (hg : ∀ (i : ι), δ ≤ P.port.mass i ^ 2)
+  (hF : 0 ≤ R.F)
+  (hq :
+    (R.mesh 0 0).charge (R.mesh 0 0).reference =
+      rho * M * (ell * P.port.guideJ P.preparation.loads.x P.preparation.loads.a P.preparation.loads.b))
+  (hA : (R.mesh 0 0).registeredArea (R.mesh 0 0).reference = 2 * Real.pi * rho * ell) :
+  have x := P.preparation.loads.x;
+  have a := P.preparation.loads.a;
+  have b := P.preparation.loads.b;
+  have F := M * P.port.guideJ x a b / (4 * Real.pi);
+  ∃ μ,
+    μ.mu.AbsolutelyContinuous MeasureTheory.volume ∧
+      (∀ (z : ℝ),
+          0 ≤ z →
+            SAQG.Full.Dynamics.pairResponseComplex μ M ↑z =
+              ↑(SAQG.Full.Dynamics.pairKernelZ P.port.dynamics M x a b z)) ∧
+        AnalyticOn ℂ (SAQG.Full.Dynamics.pairResponseComplex μ M) (SAQG.Full.Dynamics.pairComplexDomain μ) ∧
+          HasDerivWithinAt (SAQG.Full.Dynamics.pairKernelZ P.port.dynamics M x a b) F (Set.Ioi 0) 0 ∧
+            Filter.Tendsto (fun z => z * (SAQG.Full.Dynamics.pairResponseComplex μ M z)⁻¹) (nhdsWithin 0 {0}ᶜ)
+                (nhds (↑F)⁻¹) ∧
+              ∀ (t : ℝ), SAQG.Gravity.converges (fun n => R.action n t) (F * L.smoothIntegral t)
+'SAQG.Comparison.prepared_complex_and_geometric_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
