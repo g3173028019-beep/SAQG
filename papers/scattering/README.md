@@ -2,7 +2,7 @@
 
 # When a finite quantum system returns all its information to radiation
 
-York Quantum Geometry Project · 15 December 2026 · [Archived third-edition text](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.15.4), outside the current collection · 13 pages
+York Quantum Geometry Project · 15 December 2026 · [Archived third-edition text](https://github.com/g3173028019-beep/SAQG-Shared-Area-Quantum-Gravity/releases/tag/v2026.12.15.4), outside the current collection · 13 pages
 
 [Read PDF](manuscript.pdf) · [Standalone LaTeX](main.tex)
 

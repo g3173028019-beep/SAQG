@@ -2,7 +2,7 @@
 
 # A common clock for shared area and quantum radiation
 
-York Quantum Geometry Project · 15 December 2026 · [Archived third-edition text](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.15.4), outside the current collection · 59 pages
+York Quantum Geometry Project · 15 December 2026 · [Archived third-edition text](https://github.com/g3173028019-beep/SAQG-Shared-Area-Quantum-Gravity/releases/tag/v2026.12.15.4), outside the current collection · 59 pages
 
 [Read PDF](manuscript.pdf) · [Standalone LaTeX](main.tex)
 

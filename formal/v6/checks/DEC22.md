@@ -2,7 +2,7 @@
 
 [Project](../README.md) · [Names by source group](Dec22Names.tsv) · [Modules by source group](Dec22Modules.tsv) · [Lean audit](Dec22.lean) · [Merged declaration index](Verified.tsv)
 
-This update uses [the technical paper](../../../papers/theory/manuscript.pdf). Its section numbers and text in the ranges below agree with the source at [45f0de4](https://github.com/g3173028019-beep/SAQG/blob/45f0de419440aa86d08b2ddceabcf7a812ec4e9f/papers/theory/main.tex). The only manuscript change since that reference was in §17. Section 9 was excluded. See the subsequent [§9 integration](SECTION-09.md).
+This update uses [the technical paper](../../../papers/theory/manuscript.pdf). Its section numbers and text in the ranges below agree with the source at [45f0de4](https://github.com/g3173028019-beep/SAQG-Shared-Area-Quantum-Gravity/blob/45f0de419440aa86d08b2ddceabcf7a812ec4e9f/papers/theory/main.tex). The only manuscript change since that reference was in §17. Section 9 was excluded. See the subsequent [§9 integration](SECTION-09.md).
 
 ## Proof map
 
@@ -34,4 +34,4 @@ Run `python3 verify.py --dec22` from the [project directory](../). The command b
 
 The two section archives contribute 2,972 distinct reported names. The local §8 additions contribute 127 named results. The audit checks their union of 3,099 names, including 755 already indexed. Of the 1,266 source paths, 579 are new, including 33 local §8 modules. The [source tail bounds](../Release/CanonicalSourceTails.lean) use the incoming version, which removes an unused inner-product assumption from two estimates. The local §35 proof of square integrability needs that generality. The [half-line norm](../Release/CanonicalHalflineNorm.lean) retains the existing binder spelling. The other 685 shared sources match exactly.
 
-The previous [4,625-name baseline](https://github.com/g3173028019-beep/SAQG/tree/0533c473b914d4fd0d28c8da97caa0273bb98359/formal/v6) and the current incremental audit yield 6,969 distinct names. No full rebuild was performed for this update. The combined index records declarations and supporting lemmas. It is not a count of independent physical results or a certification of entire sections.
+The previous [4,625-name baseline](https://github.com/g3173028019-beep/SAQG-Shared-Area-Quantum-Gravity/tree/0533c473b914d4fd0d28c8da97caa0273bb98359/formal/v6) and the current incremental audit yield 6,969 distinct names. No full rebuild was performed for this update. The combined index records declarations and supporting lemmas. It is not a count of independent physical results or a certification of entire sections.

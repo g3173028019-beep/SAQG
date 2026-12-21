@@ -2,7 +2,7 @@
 
 [Project guide](../README.md) · [Section-to-name index](SectionNames.tsv) · [Module index](SectionModules.tsv) · [Joint audit](Sections25to31.lean) · [Recorded axiom sets](Verified.tsv)
 
-The seven source snapshots refer to the [original sixth-edition text](https://github.com/g3173028019-beep/SAQG/blob/45f0de419440aa86d08b2ddceabcf7a812ec4e9f/papers/theory/main.tex#L7093-L8645). The subsequent correction on line 5003 left these sections unchanged. The extension starts from [5db9b55](https://github.com/g3173028019-beep/SAQG/tree/5db9b55e11df54c344969d7519f919190c31d55a/formal/v6) and uses the same Lean 4.37.1 toolchain and pinned dependency revisions.
+The seven source snapshots refer to the [original sixth-edition text](https://github.com/g3173028019-beep/SAQG-Shared-Area-Quantum-Gravity/blob/45f0de419440aa86d08b2ddceabcf7a812ec4e9f/papers/theory/main.tex#L7093-L8645). The subsequent correction on line 5003 left these sections unchanged. The extension starts from [5db9b55](https://github.com/g3173028019-beep/SAQG-Shared-Area-Quantum-Gravity/tree/5db9b55e11df54c344969d7519f919190c31d55a/formal/v6) and uses the same Lean 4.37.1 toolchain and pinned dependency revisions.
 
 ## Where to read the proofs
 

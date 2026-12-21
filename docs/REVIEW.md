@@ -30,4 +30,4 @@ Trace the tension of the occupied guide through the [normal charge](../papers/th
 
 [Paper 03](../papers/return/manuscript.pdf) follows the system entangled with a reference. Compare distinguishability of two histories with recovery of their relative phase. Which outgoing degrees of freedom are accessible?
 
-[Submit a technical comment](https://github.com/g3173028019-beep/SAQG/issues/new) with the assumed state, location in the text and calculation at issue.
+[Submit a technical comment](https://github.com/g3173028019-beep/SAQG-Shared-Area-Quantum-Gravity/issues/new) with the assumed state, location in the text and calculation at issue.

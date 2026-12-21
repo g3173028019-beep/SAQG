@@ -24,7 +24,7 @@ Run `python3 verify.py --sections-25-31` from `formal/v6` to reproduce the incre
 
 ## Earlier companion
 
-[SAQGChecks.lean](SAQGChecks.lean) contains 16 separate theorems from the [earlier editions](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.15.4). The original run used Lean 4.33.0. For the 4.37.1 replay, first make the dependencies available as described in the [V6 guide](v6/), then run the following from the v6 directory.
+[SAQGChecks.lean](SAQGChecks.lean) contains 16 separate theorems from the [earlier editions](https://github.com/g3173028019-beep/SAQG-Shared-Area-Quantum-Gravity/releases/tag/v2026.12.15.4). The original run used Lean 4.33.0. For the 4.37.1 replay, first make the dependencies available as described in the [V6 guide](v6/), then run the following from the v6 directory.
 
 ```sh
 lake env lean -DmaxRecDepth=8192 ../SAQGChecks.lean

@@ -6,7 +6,7 @@
   <a href="papers/overview/manuscript.pdf"><strong>Read the framework paper</strong></a>　·　
   <a href="docs/REVIEW.md">Check a calculation</a>　·　
   <a href="README.zh-CN.md">中文导读</a>　·　
-  <a href="https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.21.6.1">Download the papers</a>
+  <a href="https://github.com/g3173028019-beep/SAQG-Shared-Area-Quantum-Gravity/releases/tag/v2026.12.21.6.1">Download the papers</a>
 </p>
 
 # Shared-Area Quantum Gravity
@@ -41,6 +41,6 @@ These AI-assisted working papers are open for independent review. [Paper 03](pap
 
 [Review guide](docs/REVIEW.md) · [Build and integrity checks](docs/BUILD.md) · [Lean sources and verification](formal/README.md) · [Edition history](docs/PROVENANCE.md)
 
-The [fifth edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.16.5) preserves the previous framework and technical papers. The [clock](papers/clock/) and [scattering](papers/scattering/) studies remain available as historical companions.
+The [fifth edition](https://github.com/g3173028019-beep/SAQG-Shared-Area-Quantum-Gravity/releases/tag/v2026.12.16.5) preserves the previous framework and technical papers. The [clock](papers/clock/) and [scattering](papers/scattering/) studies remain available as historical companions.
 
-[Report a correction](https://github.com/g3173028019-beep/SAQG/issues/new) with the paper, equation and physical assumptions involved.
+[Report a correction](https://github.com/g3173028019-beep/SAQG-Shared-Area-Quantum-Gravity/issues/new) with the paper, equation and physical assumptions involved.

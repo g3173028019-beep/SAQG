@@ -1,6 +1,6 @@
 # Erratum to §17 of The dynamics of shared area
 
-**21 December 2026 · Sixth edition · [Corrected page 67](../papers/theory/manuscript.pdf#page=67) · [Original text](https://github.com/g3173028019-beep/SAQG/blob/45f0de419440aa86d08b2ddceabcf7a812ec4e9f/papers/theory/main.tex#L4997-L5011)**
+**21 December 2026 · Sixth edition · [Corrected page 67](../papers/theory/manuscript.pdf#page=67) · [Original text](https://github.com/g3173028019-beep/SAQG-Shared-Area-Quantum-Gravity/blob/45f0de419440aa86d08b2ddceabcf7a812ec4e9f/papers/theory/main.tex#L4997-L5011)**
 
 The intermediate inverse immediately before equation (17.3) omitted the factor $v_0$ in its imaginary part. In the convention of the displayed squared resolvent, the free compressed resolvent is $R_0=u_0\Gamma_0+i\sqrt{\lambda}\,v_0\mathbf{1}$. Since $\Gamma_0^2=\mathbf{1}$, the correct inverse is
 

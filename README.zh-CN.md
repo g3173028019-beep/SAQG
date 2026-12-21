@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/cover.svg" width="100%" alt="SAQG 共享面积量子引力"></p>
 
-[English](README.md) · [阅读核心论文](papers/overview/manuscript.pdf) · [下载第六版论文](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.21.6.1) · [技术审阅](docs/REVIEW.md)
+[English](README.md) · [阅读核心论文](papers/overview/manuscript.pdf) · [下载第六版论文](https://github.com/g3173028019-beep/SAQG-Shared-Area-Quantum-Gravity/releases/tag/v2026.12.21.6.1) · [技术审阅](docs/REVIEW.md)
 
 # 共享面积量子引力
 

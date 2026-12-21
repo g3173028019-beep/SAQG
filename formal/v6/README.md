@@ -2,7 +2,7 @@
 
 **[Six joint theorems](checks/JointSix.lean) · [Statements and axiom reports](checks/JointSix.txt) · [Declaration index](checks/Verified.tsv) · [§17 erratum](../../docs/ERRATUM-17.md)**
 
-The project checks mathematical statements associated with [the technical paper](../../papers/theory/manuscript.pdf). Its reference is [45f0de4](https://github.com/g3173028019-beep/SAQG/blob/45f0de419440aa86d08b2ddceabcf7a812ec4e9f/papers/theory/main.tex), including a counterexample to an intermediate formula on page 67. The corrected edition changes that line only.
+The project checks mathematical statements associated with [the technical paper](../../papers/theory/manuscript.pdf). Its reference is [45f0de4](https://github.com/g3173028019-beep/SAQG-Shared-Area-Quantum-Gravity/blob/45f0de419440aa86d08b2ddceabcf7a812ec4e9f/papers/theory/main.tex), including a counterexample to an intermediate formula on page 67. The corrected edition changes that line only.
 
 ## Section map and the reference ring
 
@@ -20,7 +20,7 @@ That snapshot contained 2,368 Lean sources and 6,969 named declarations, includi
 
 [Section guide and checked scope](checks/SECTIONS-25-31.md) · [Name index](checks/SectionNames.tsv) · [Module index](checks/SectionModules.tsv)
 
-The preceding inventory contained 1,789 Lean source files and 4,625 distinct named declarations. That update used eight targeted Lake entry points, including two for §30. The update checks 1,756 names from the section logs, including 1,644 additions, and one locally proved §27 lemma. The [earlier release](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.21.6.1) preserves the preceding 2,980-name snapshot.
+The preceding inventory contained 1,789 Lean source files and 4,625 distinct named declarations. That update used eight targeted Lake entry points, including two for §30. The update checks 1,756 names from the section logs, including 1,644 additions, and one locally proved §27 lemma. The [earlier release](https://github.com/g3173028019-beep/SAQG-Shared-Area-Quantum-Gravity/releases/tag/v2026.12.21.6.1) preserves the preceding 2,980-name snapshot.
 
 ## Start with the shared coefficient
 
