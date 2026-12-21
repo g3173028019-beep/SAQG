@@ -1,0 +1,29 @@
+import Atlas8Automatic
+import Atlas8Tail
+import Atlas8Obstruction
+import Atlas8Orientation
+
+open SAQG.Sections.Gravity.ReggeInterpolation
+
+#print axioms original_actual_normalized_global_weak_fitted
+#print axioms registered_fixed_radius_forces_zero_reference
+#print axioms original_actual_physical_weak_limit_on_fitted_partial_atlas
+#print axioms original_actual_normalized_global_weak_and_two_variations_fitted
+#print axioms automatic_fitted_local_comparison_uniform
+#print axioms interior_conforming_tail_of_open_patch
+#print axioms registered_linear_from_fitted_stars
+#print axioms fitted_mesh_uniform
+#print axioms FittedMesh.collar_fields
+#print axioms normalized_frozen_edge_injectivity
+#print axioms registered_fixed_radius_forces_eventual_flat_samples
+#print axioms ActualPartialStarPhysicalData.mono_radius_tolerance
+#print axioms fitted_star_family
+#print axioms uniform_retained_primitive
+#print axioms uniform_retained_tangent_strict
+#print axioms uniform_retained_star_physical_data
+#print axioms InteriorConformingTail.actualTail
+#print axioms UniformCausalShape.atFittedTail
+#print axioms fitted_tail_mesh_uniform
+#print axioms automatic_fitted_tail_uniform
+#print axioms same_facet_same_registered_hinge_side
+#print axioms native_signed_mesh

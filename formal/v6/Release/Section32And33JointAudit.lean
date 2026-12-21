@@ -1,0 +1,140 @@
+import Release.Section32ActualResidualLeibniz
+import Release.Section32ActualResidualAction
+import Release.Section32DerivedDressedExchange
+import Release.Section32FiniteDeterminantDiagnostic
+import Release.Section32FirstPhaseDerivative
+import Release.Section33TidalTensor
+import Release.Section33AngularReadout
+import Release.Section33SignedSpectralMoments
+import Release.Section33ActualTidalTail
+import Release.MetricContinuum
+import Release.ActualReleaseCertificate
+import Release.MeasuredFirstPhase
+import Release.LogDispersion
+import Release.LogDispersionEuclidean
+import Release.HighEnergyPV
+import Release.RecordBandOptics
+import Release.Scattering
+import Release.Ricci
+import Release.Section33PlaneWaveWeyl
+import Release.Section32ActualTreeCancellation
+import Release.Section33RetardedOscillator
+import Release.Section33RetardedClampedMixture
+import Release.Section33PhysicalTimeConvolution
+import Release.Section32ActualOpeningRatio
+import Release.Section32ActualOpeningAbelC1
+import Release.Section32ActualPhaseFromRealPV
+import Release.Section32CenteredPVDini
+import Release.Section32FixedPVTail
+import Release.Section32AbelWeightedCompact
+import Release.Section32MovingPVAnnulus
+import Release.Section32PhysicalPVCoreHolder
+import Release.Section32OpeningCuspProduct
+import Release.Section32ActualCuspPVJoin
+import Release.Section32ActualMeasuredPhasePositive
+import Release.Section32OriginalMetricOnlyExclusion
+
+#print axioms SAQG.Release.Section32.actual_residual_product_mixed_derivative
+#print axioms SAQG.Release.Section32.actual_quadratic_residual_product
+#print axioms SAQG.Release.Section32.actual_on_shell_cubic_residual_product
+#print axioms SAQG.Release.Section32.actual_on_shell_quartic_residual_product
+#print axioms SAQG.Release.Section32.original_actual_ricci_Hessian_from_residual_action
+#print axioms SAQG.Release.Section32.original_actual_ricci_cubic_from_residual_action
+#print axioms SAQG.Release.Section32.original_actual_ricci_quartic_three_contacts
+#print axioms SAQG.Release.Section32.original_actual_ricci_derives_hessian_and_source
+#print axioms SAQG.Release.Section32.original_ricci_actual_tested_production_no_extra_pole
+#print axioms SAQG.Release.Section32.original_ricci_cubic_residual_remainder_inactive
+#print axioms SAQG.Release.Section32.original_ricci_quartic_residual_remainder_inactive
+#print axioms SAQG.Release.Section32.original_reserved_finite_metric_determinant_negative
+#print axioms SAQG.Release.Section32.original_gaussian_record_determinant_retained
+#print axioms SAQG.Release.Section32.original_first_window_phase_derivative_positive
+#print axioms SAQG.Release.Section33.actual_tidal_mixed_operator_exact
+#print axioms SAQG.Release.Section33.actual_tidal_current_transverse_traceless
+#print axioms SAQG.Release.Section33.exact_spin_two_axial_contraction
+#print axioms SAQG.Release.Section33.original_spin_two_tidal_exchange_coefficient
+#print axioms SAQG.Release.Section33.original_on_axis_spin_two_probability
+#print axioms SAQG.Release.Section33.original_crossing_symmetric_ten_derivative_contact_no_spin_two
+#print axioms SAQG.Release.Section33.actual_cubic_drive_euclidean_leading
+#print axioms SAQG.Release.Section33.original_three_signed_spectral_moments
+#print axioms SAQG.Release.Section33.actual_cubic_tidal_boundary_decay
+#print axioms SAQG.Release.Section33.original_actual_measured_cubic_tidal_tail
+#print axioms SAQG.Release.MetricContinuum.central_optical_exact
+#print axioms SAQG.Release.MetricContinuum.central_optical_exact_pos
+#print axioms SAQG.Release.MetricContinuum.clamped_at_zero
+#print axioms SAQG.Release.MetricContinuum.euclidean_phase_by_parts
+#print axioms SAQG.Release.MetricContinuum.first_window_metric_cut_negative
+#print axioms SAQG.Release.MetricContinuum.clamped_ratio_bound
+#print axioms SAQG.Release.MetricContinuum.clamped_im_positive
+#print axioms SAQG.Release.ActualReleaseCertificate.actual_joint_released_spectrum_certificate
+#print axioms SAQG.Release.MeasuredFirstPhase.actual_first_opening_phase
+#print axioms SAQG.Release.LogDispersion.lower_boundary_unique
+#print axioms SAQG.Release.LogDispersion.phase_cauchy_integrable
+#print axioms SAQG.Release.LogDispersion.phase_poisson_identity
+#print axioms SAQG.Release.LogDispersion.phase_poisson_limit
+#print axioms SAQG.Release.LogDispersion.phase_cauchy_im_bounds
+#print axioms SAQG.Release.LogDispersion.phase_cauchy_zero
+#print axioms SAQG.Release.LogDispersion.subtracted_log_dispersion
+#print axioms SAQG.Release.LogDispersionEuclidean.phase_cauchy_euclidean
+#print axioms SAQG.Release.LogDispersionEuclidean.euclidean_two_log_forms
+#print axioms SAQG.Release.HighEnergyPV.exterior_tends_to_mass
+#print axioms SAQG.Release.HighEnergyPV.interior_bound
+#print axioms SAQG.Release.HighEnergyPV.high_energy_pv
+#print axioms SAQG.Release.HighEnergyPV.high_energy_pv_smooth
+#print axioms SAQG.Release.HighEnergyPV.spin_two_lower_lip
+#print axioms SAQG.Release.HighEnergyPV.spin_two_high_energy
+#print axioms SAQG.Release.HighEnergyPV.elastic_smooth_tail_exits_disk
+#print axioms SAQG.Release.HighEnergyPV.positive_elastic_weight_of_mixed_readout
+#print axioms SAQG.Release.HighEnergyPV.elastic_smooth_tail_exits_disk_of_readout
+#print axioms SAQG.Release.HighEnergyPV.squared_density_profile
+#print axioms SAQG.Release.HighEnergyPV.absorption_tends_to_zero
+#print axioms SAQG.Release.RecordBandOptics.elastic_weight_exact
+#print axioms SAQG.Release.RecordBandOptics.weightedProfile_measurable
+#print axioms SAQG.Release.RecordBandOptics.weightedProfile_copy_scale
+#print axioms SAQG.Release.RecordBandOptics.cubic_coupling_readout
+#print axioms SAQG.Release.Scattering.released_density
+#print axioms SAQG.Release.Scattering.drive_cube
+#print axioms SAQG.Release.Scattering.absorption_nonnegative
+#print axioms SAQG.Release.Scattering.disk_real_bound
+#print axioms SAQG.Release.Scattering.growth_exits_disk
+#print axioms SAQG.Release.Scattering.central_optical_positive
+#print axioms SAQG.Release.ricci_propagator_source
+#print axioms SAQG.Release.ricci_exchange
+#print axioms SAQG.Release.ricci_exchange_minus_contact
+#print axioms SAQG.Release.Section33.original_plane_curvature_is_linearized_riemann
+#print axioms SAQG.Release.Section33.original_plane_curvature_Ricci_zero
+#print axioms SAQG.Release.Section33.original_same_helicity_Weyl_absolute
+#print axioms SAQG.Release.Section33.original_opposite_helicity_Weyl_zero
+#print axioms SAQG.Release.Section32.actual_test_hessian_transpose
+#print axioms SAQG.Release.Section32.original_actual_one_channel_exchange_shift
+#print axioms SAQG.Release.Section32.original_actual_ricci_four_graviton_tree_unchanged
+#print axioms SAQG.Release.Section33.oscillator_norm_bound
+#print axioms SAQG.Release.Section33.original_oscillator_retarded_laplace
+#print axioms SAQG.Release.Section33.original_retarded_frequency_sign
+#print axioms SAQG.Release.Section33.original_clamped_retarded_time_support
+#print axioms SAQG.Release.Section33.original_clamped_mixture_retarded_laplace
+#print axioms SAQG.Release.Section33.original_clamped_resolvent_is_unmatched_fraction
+#print axioms SAQG.Release.Section33.original_tidal_kernel_causal
+#print axioms SAQG.Release.Section33.original_retarded_cubic_is_physical_causal_convolution
+#print axioms SAQG.Release.Section33.original_retarded_physical_drive_exact
+#print axioms SAQG.Release.Section32.original_actual_opening_ratio_smooth
+#print axioms SAQG.Release.Section32.original_actual_abel_average_derivative
+#print axioms SAQG.Release.Section32.original_abel_average_contDiffAt
+#print axioms SAQG.Release.Section32.original_measured_opening_abel_factor_C1
+#print axioms SAQG.Release.Section32.original_first_phase_from_real_and_abel_C1
+#print axioms SAQG.Release.Section32.original_measured_first_phase_if_real_pv_C1
+#print axioms SAQG.Release.Section32.opening_cusp_hasDerivAt
+#print axioms SAQG.Release.Section32.opening_cusp_derivative_half_holder
+#print axioms SAQG.Release.Section32.actual_pv_translated_core_outer
+#print axioms SAQG.Release.Section32.actual_translated_pv_core_hasDerivAt
+#print axioms SAQG.Release.Section32.actual_fixed_pv_tail_C1
+#print axioms SAQG.Release.Section32.actual_weighted_abel_average_contDiffOn
+#print axioms SAQG.Release.Section32.original_measured_abel_factor_every_finite_order
+#print axioms SAQG.Release.Section32.actual_moving_pv_annulus_C1
+#print axioms SAQG.Release.Section32.actual_moving_pv_outer_is_annulus_plus_tail
+#print axioms SAQG.Release.Section32.reciprocal_sqrt_abs_integrable
+#print axioms SAQG.Release.Section32.actual_translated_pv_core_C1_of_half_holder
+#print axioms SAQG.Release.Section32.actual_opening_cusp_product_modulus
+#print axioms SAQG.Release.Section32.actual_weighted_cusp_principalValue_C1
+#print axioms SAQG.Release.Section32.original_actual_measured_first_phase_strict_derivative
+#print axioms SAQG.Release.Section32.first_window_cut_derives_negative_from_positive_phase
+#print axioms SAQG.Release.Section32.original_actual_first_window_metric_only_exclusion

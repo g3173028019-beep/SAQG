@@ -1,0 +1,42 @@
+import Release.Section35UniformSlabEnergy
+import Release.Section35CompactMetricEnergyControls
+import Release.Section35ActualOrthogonalEnergyChart
+import Release.Section35ActualMassDifference
+import Release.Section35MassFamilyObservation
+import Release.Section35ActualCompactSlabEstimate
+import Release.Section35EnergyObservedWeakTest
+import Release.Section35ActualCompactSpacetimeL2
+import Release.Section35ActualL2MassFamily
+import Release.Section35ActualSpacetimeWeakTests
+#print axioms SAQG.Release.Section35.original_mass_slice_balance_exact
+#print axioms SAQG.Release.Section35.original_mass_slice_uniform_upper
+#print axioms SAQG.Release.Section35.original_averaged_mass_flux_energy_inequality
+#print axioms SAQG.Release.Section35.original_zero_past_slab_gronwall
+#print axioms SAQG.Release.Section35.compact_positive_coefficients_relative_bounds
+#print axioms SAQG.Release.Section35.compact_quadratic_relative_bound
+#print axioms SAQG.Release.Section35.compact_spatial_flux_matrix_relative_bound
+#print axioms SAQG.Release.Section35.original_orthogonal_inverse_flux_coefficients
+#print axioms SAQG.Release.Section35.original_orthogonal_chart_mass_slice_from_physical_wave
+#print axioms SAQG.Release.Section35.original_metric_flux_difference
+#print axioms SAQG.Release.Section35.original_physical_scalar_mass_difference
+#print axioms SAQG.Release.Section35.original_mass_difference_force_energy_bound
+#print axioms SAQG.Release.Section35.original_mass_difference_force_integral_bound
+#print axioms SAQG.Release.Section35.original_slab_comparison_at_final
+#print axioms SAQG.Release.Section35.original_mass_difference_gronwall_scales
+#print axioms SAQG.Release.Section35.original_mass_observation_uniform_and_lipschitz
+#print axioms SAQG.Release.Section35.original_mass_observation_strongly_measurable
+#print axioms SAQG.Release.Section35.energyControlledExternalScalarGreenReadout
+#print axioms SAQG.Release.Section35.original_compact_slab_energy_comparison
+#print axioms SAQG.Release.Section35.original_compact_slab_integrated_energy_bound
+#print axioms SAQG.Release.Section35.compact_energy_observer_integrable
+#print axioms SAQG.Release.Section35.original_energy_observed_centre_weak_test
+#print axioms SAQG.Release.Section35.original_half_density_energy_pointwise
+#print axioms SAQG.Release.Section35.original_spacetime_half_density_norm_le_slice_energy
+#print axioms SAQG.Release.Section35.original_same_chart_compact_green_L2
+#print axioms SAQG.Release.Section35.original_half_density_difference
+#print axioms SAQG.Release.Section35.original_same_chart_compact_L2_test
+#print axioms SAQG.Release.Section35.original_same_chart_signal_bound
+#print axioms SAQG.Release.Section35.original_same_chart_signal_sub
+#print axioms SAQG.Release.Section35.original_actual_compact_spacetime_green_mass_observations
+#print axioms SAQG.Release.Section35.compact_common_signal_test_integrable
+#print axioms SAQG.Release.Section35.original_actual_spacetime_observed_centre_weak_test

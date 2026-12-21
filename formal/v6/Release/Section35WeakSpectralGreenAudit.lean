@@ -1,0 +1,13 @@
+import Release.Section35ActualCovariantPrincipal
+import Release.Section35NormallyHyperbolicHypotheses
+import Release.Section35ExternalScalarGreenLift
+import Release.Section35WeakSpectralGreenTests
+
+#print axioms SAQG.Release.Section35.original_lorentz_volume_and_flux_regular
+#print axioms SAQG.Release.Section35.original_scalar_wave_principal_from_actual_divergence
+#print axioms SAQG.Release.Section35.original_smooth_scalar_normal_hypotheses
+#print axioms SAQG.Release.Section35.original_actual_vector_measure_green_transfer
+#print axioms SAQG.Release.Section35.external_green_lifts_same_mass_graph
+#print axioms SAQG.Release.Section35.original_physical_centre_external_scalar_green
+#print axioms SAQG.Release.Section35.original_spectral_green_minimal_weak_test
+#print axioms SAQG.Release.Section35.original_physical_centre_weak_spectral_green

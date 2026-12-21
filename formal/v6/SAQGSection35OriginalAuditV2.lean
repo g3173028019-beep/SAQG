@@ -1,0 +1,48 @@
+import Release.ActualPhysicalCentreDeSitter
+import Release.Section35PhysicalWave
+import Release.ActualRecordPencilReduction
+import Release.Section35ActualStationary
+import Release.CanonicalActualVacuum
+import Release.Section35CanonicalHalfLine
+import Release.NativeTransverseDistribution
+import Release.LocalSwitch
+import Release.Section35GaussianPencil
+import Release.Section35CanonicalPhysicalReadback
+
+#print axioms SAQG.Release.ActualPhysicalCentreMass.actual_physical_centre_mass
+#print axioms SAQG.Release.PhysicalMassHilbert.actual_kinetic_inner
+#print axioms SAQG.Release.PhysicalMassHilbert.physicalEnergyGraph_closed
+#print axioms SAQG.Release.PhysicalMassHilbert.centreMass_selfAdjoint
+#print axioms SAQG.Release.PhysicalMassHilbert.actual_physical_mass_strong_fixed_momentum_wave
+#print axioms SAQG.Release.PhysicalMassHilbert.physical_centre_retarded_green
+#print axioms SAQG.Release.ConformalScalarKG.shared_modes_massive_spatial_speed
+#print axioms SAQG.Release.ActualPhysicalCentreMass.actual_physical_centre_deSitter
+#print axioms SAQG.Release.ActualRecordInverseCalibration.actual_record_inverse_calibrated
+#print axioms SAQG.Release.ActualRecordPencilReduction.literal_record_pencil_has_denominator
+#print axioms SAQG.Release.ActualRecordConversionLip.measured_recordT_lower_lip
+#print axioms SAQG.Release.ActualIncidentConversionLip.actual_incident_V_lower_lip
+#print axioms SAQG.Release.RecordConversionProbability.optical_gap
+#print axioms SAQG.Release.ActualConversionProbability.actual_physical_conversion_lips_bound
+#print axioms SAQG.Release.RecordConversionProbability.true_profile_channel_ratio
+#print axioms SAQG.Release.Section35Stationary.actual_two_orientation_transition
+#print axioms SAQG.Release.Section35Stationary.actual_same_pencil_flux_reverse
+#print axioms SAQG.Release.Section35Stationary.actual_split_incident_reverse_probability
+#print axioms SAQG.Release.Section35Stationary.original_same_body_forward_reverse_conversion
+#print axioms SAQG.Release.InverseMoments.saturated_cut_integral
+#print axioms SAQG.Release.InverseMoments.no_additive_cut
+#print axioms SAQG.Release.InverseMoments.gapless_cutoff_log_bounds
+#print axioms SAQG.Release.CanonicalActualVacuum.actual_canonical_vacuum_without_origin_envelope
+#print axioms SAQG.Release.CanonicalVacuumCutoff.exact_cutoff_full_part
+#print axioms SAQG.Release.Canonical.actual_canonical_output_square_integrable
+#print axioms SAQG.Release.Canonical.actual_canonical_l2_identity
+#print axioms SAQG.Release.Canonical.original_canonical_halfline_all_square_integrable
+#print axioms SAQG.Release.ProfileThreshold.measured_threshold_littleO
+#print axioms SAQG.Release.CanonicalTransverseTail.actual_canonical_transverse_tail
+#print axioms SAQG.Release.NativeTransverseDistribution.actual_no_compact_distribution
+#print axioms SAQG.Release.Detector.no_exactly_dark_local_effect
+#print axioms SAQG.Release.LocalSwitch.no_local_separated_switch
+#print axioms SAQG.Release.Section35Gaussian.actual_two_family_columns_gram
+#print axioms SAQG.Release.Section35Gaussian.source_normalized_gaussian_det
+#print axioms SAQG.Release.Section35Gaussian.original_finite_gaussian_kinetic_normalized_ratio
+#print axioms SAQG.Release.Canonical.original_canonical_psi_readback
+#print axioms SAQG.Release.Canonical.original_positive_halfline_recovers_overlap

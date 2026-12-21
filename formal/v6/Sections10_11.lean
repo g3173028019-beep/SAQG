@@ -1,0 +1,181 @@
+import Causal.Section10ClosedCartesianDomain
+import Causal.Section10ClosedOrientation
+import Causal.Section10CutHilbert
+import Causal.Section10DifferentialConstraint
+import Causal.Section10EndpointDilation
+import Causal.Section10GeneratorRegistration
+import Causal.Section10GeometricCharge
+import Causal.Section10GroupAveraging
+import Causal.Section10HarmonicOrientation
+import Causal.Section10HarmonicRadialEnergy
+import Causal.Section10HarmonicStrip
+import Causal.Section10LiveCap
+import Causal.Section10PlanarEnergy
+import Causal.Section10PlanarOrientation
+import Causal.Section10RadialGraphClosure
+import Causal.Section10RadialJetProjection
+import Causal.Section10RemainingFinite
+import Causal.Section10TriadJets
+import Causal.Section10TriadMomentum
+import Gravity.Section11ActualCircleInverse
+import Gravity.Section11ActualCurrentPullback
+import Gravity.Section11CircleDifferential
+import Gravity.Section11CircleEnergy
+import Gravity.Section11CircleGreen
+import Gravity.Section11ContactIdentifiability
+import Gravity.Section11ContactMeasure
+import Gravity.Section11DriveReadback
+import Gravity.Section11FiniteCoarea
+import Gravity.Section11GaussianStateTransport
+import Gravity.Section11PeriodicInverse
+import Gravity.Section11Pfaffian
+import Gravity.Section11ResolvedRows
+import Gravity.Section11SolutionMeasure
+import Gravity.Section11TTNoise
+import Gravity.Section11TemperateChirp
+
+/-! Joint ordinary-axiom audit of all original §10–11 endpoints. -/
+
+#print axioms SAQG.Causal.Section10.actual_densitized_cofactor_first
+#print axioms SAQG.Causal.Section10.actual_endpoint_Boost_action_on_QP
+#print axioms SAQG.Causal.Section10.actual_harmonic_forms_give_physical_strip
+#print axioms SAQG.Causal.Section10.actual_radial_form_negative_end_bound
+#print axioms SAQG.Causal.Section10.actual_triad_spatial_metric_first
+#print axioms SAQG.Causal.Section10.actual_triad_volume_first
+#print axioms SAQG.Causal.Section10.integrable_of_physical_strip_moments
+#print axioms SAQG.Causal.Section10.original_actual_Hilbert_radial_half_boost
+#print axioms SAQG.Causal.Section10.original_actual_radial_jet_norm_contraction
+#print axioms SAQG.Causal.Section10.original_actual_smooth_planar_folded_boost_impossible
+#print axioms SAQG.Causal.Section10.original_actual_smooth_planar_positive_orientation_impossible
+#print axioms SAQG.Causal.Section10.original_affine_outward_area_vectors
+#print axioms SAQG.Causal.Section10.original_affine_tetra_cell_gauge_leaves_common_mismatch
+#print axioms SAQG.Causal.Section10.original_affine_tetra_cofactors_close
+#print axioms SAQG.Causal.Section10.original_antisymmetric_frame_rate_has_no_spatial_momentum
+#print axioms SAQG.Causal.Section10.original_area_transition_measured_phase
+#print axioms SAQG.Causal.Section10.original_boundary_field_space_exact_differential
+#print axioms SAQG.Causal.Section10.original_cartesian_finite_forms_give_analytic_slices
+#print axioms SAQG.Causal.Section10.original_cartesian_forms_give_radial_forms_ae
+#print axioms SAQG.Causal.Section10.original_cartesian_radial_chain_rule
+#print axioms SAQG.Causal.Section10.original_closed_radial_graph_has_analytic_halfDensity
+#print axioms SAQG.Causal.Section10.original_closed_ray_measured_Fourier_readback
+#print axioms SAQG.Causal.Section10.original_connected_cell_gauge_mismatch_propagates
+#print axioms SAQG.Causal.Section10.original_differential_constraint_is_radial_momentum_minus_two_charge
+#print axioms SAQG.Causal.Section10.original_dressed_cut_joint_composition
+#print axioms SAQG.Causal.Section10.original_dressed_cut_step_preserves_relative_frame
+#print axioms SAQG.Causal.Section10.original_dressed_group_average_inner
+#print axioms SAQG.Causal.Section10.original_dressed_translation_readback
+#print axioms SAQG.Causal.Section10.original_endpoint_K_is_ordered_euler
+#print axioms SAQG.Causal.Section10.original_endpoint_directed_determinant_and_face_charge
+#print axioms SAQG.Causal.Section10.original_entire_cartesian_closed_form_has_analytic_radial_slices
+#print axioms SAQG.Causal.Section10.original_entire_finite_harmonic_form_rejects_folded_boost
+#print axioms SAQG.Causal.Section10.original_entire_finite_harmonic_form_rejects_sharp_orientation
+#print axioms SAQG.Causal.Section10.original_exponential_integrability_gives_full_strip
+#print axioms SAQG.Causal.Section10.original_fixed_area_modular_shift_invisible
+#print axioms SAQG.Causal.Section10.original_folded_harmonic_boost_impossible
+#print axioms SAQG.Causal.Section10.original_full_triad_momentum_with_true_derivatives
+#print axioms SAQG.Causal.Section10.original_geometric_charge_on_actual_eigenrepresentative
+#print axioms SAQG.Causal.Section10.original_harmonic_form_no_sharp_positive_orientation
+#print axioms SAQG.Causal.Section10.original_harmonic_forms_folded_boost_impossible
+#print axioms SAQG.Causal.Section10.original_live_cap_cylinder_mode_spectrum
+#print axioms SAQG.Causal.Section10.original_live_cap_gap_recovers_charge
+#print axioms SAQG.Causal.Section10.original_live_cap_ordered_operator_on_half_density
+#print axioms SAQG.Causal.Section10.original_live_cap_scale_minimum
+#print axioms SAQG.Causal.Section10.original_live_cap_selected_angular_mode
+#print axioms SAQG.Causal.Section10.original_live_cap_selection_energy
+#print axioms SAQG.Causal.Section10.original_no_frame_propagation_unique
+#print axioms SAQG.Causal.Section10.original_oriented_radial_fourier_no_window
+#print axioms SAQG.Causal.Section10.original_physical_area_registration_and_matching
+#print axioms SAQG.Causal.Section10.original_planar_finite_forms_Fourier_slice_readback
+#print axioms SAQG.Causal.Section10.original_product_collar_curvature_integral
+#print axioms SAQG.Causal.Section10.original_product_collar_measures_charge
+#print axioms SAQG.Causal.Section10.original_radial_derivative_bounded_by_planar_kinetic
+#print axioms SAQG.Causal.Section10.original_radial_energy_graph_has_AC_limit
+#print axioms SAQG.Causal.Section10.original_radial_jet_graph_readback
+#print axioms SAQG.Causal.Section10.original_ray_L2_primitive_continuous
+#print axioms SAQG.Causal.Section10.original_seam_common_boost_moment
+#print axioms SAQG.Causal.Section10.original_sharp_constraint_representative_not_l2
+#print axioms SAQG.Causal.Section10.original_sharp_positive_harmonic_orientation_impossible
+#print axioms SAQG.Causal.Section10.original_spatial_momentum_from_actual_cofactor_jets
+#print axioms SAQG.Causal.Section10.original_strip_identity_from_real_window
+#print axioms SAQG.Causal.Section10.original_strong_cut_generator_passthrough
+#print axioms SAQG.Causal.Section10.original_test_surjects_physical_fibre
+#print axioms SAQG.Causal.Section10.original_translation_average_inner
+#print axioms SAQG.Causal.Section10.original_variable_face_mismatch_forces_equal_coefficients
+#print axioms SAQG.Causal.Section10.original_zero_momentum_fibre
+#print axioms SAQG.Causal.Section10.physical_area_phase_derivative
+#print axioms SAQG.Causal.Section10.positive_triad_proper_volume
+#print axioms SAQG.Causal.Section10.radialDress
+#print axioms SAQG.Causal.Section10.strong_frame_phase_jointly_continuous
+#print axioms SAQG.Foundation.EndpointGeometry.negative_end_bracket
+#print axioms SAQG.Foundation.EndpointGeometry.opposite_end_cross
+#print axioms SAQG.Foundation.EndpointGeometry.positive_end_bracket
+#print axioms SAQG.Foundation.LogPolar.logPolarUnitary
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.original_actual_metric_work_boundary_product_rule
+#print axioms SAQG.Sections.Gravity.MaterialGramConnection.original_material_improvement_on_shell_variation
+#print axioms SAQG.Sections.Gravity.Section11.actual_circle_radius_pos
+#print axioms SAQG.Sections.Gravity.Section11.actual_circle_radius_second_contraction
+#print axioms SAQG.Sections.Gravity.Section11.actual_contact_damped_kernel_closed_cont
+#print axioms SAQG.Sections.Gravity.Section11.actual_contact_damped_kernel_uniform_bound
+#print axioms SAQG.Sections.Gravity.Section11.actual_contact_damped_point_bound
+#print axioms SAQG.Sections.Gravity.Section11.actual_contact_delta_lives_on_constraint
+#print axioms SAQG.Sections.Gravity.Section11.actual_rotating_circle_registration
+#print axioms SAQG.Sections.Gravity.Section11.actual_rotating_q_negative_derivative
+#print axioms SAQG.Sections.Gravity.Section11.actual_rotating_row_determinant
+#print axioms SAQG.Sections.Gravity.Section11.actual_turning_rate_from_unit_row
+#print axioms SAQG.Sections.Gravity.Section11.circleGreen
+#print axioms SAQG.Sections.Gravity.Section11.contact_chirp_temperate
+#print axioms SAQG.Sections.Gravity.Section11.original_Gaussian_same_for_every_null_lift
+#print axioms SAQG.Sections.Gravity.Section11.original_TT_absolute_endpoint_noise
+#print axioms SAQG.Sections.Gravity.Section11.original_TT_gaussian_lowest_mode_equation
+#print axioms SAQG.Sections.Gravity.Section11.original_TT_ground_measure_is_actual_gaussian
+#print axioms SAQG.Sections.Gravity.Section11.original_TT_measured_noise
+#print axioms SAQG.Sections.Gravity.Section11.original_TT_noise_and_independent_null_response
+#print axioms SAQG.Sections.Gravity.Section11.original_absolute_literal_pfaffian_congruence
+#print axioms SAQG.Sections.Gravity.Section11.original_actual_sample_mark_independent
+#print axioms SAQG.Sections.Gravity.Section11.original_all_real_drive_quadratic_ratio_forces_constant_weight
+#print axioms SAQG.Sections.Gravity.Section11.original_any_nonzero_metric_factor_cancels_in_contact_ratio
+#print axioms SAQG.Sections.Gravity.Section11.original_auxiliary_contact_no_propagating_pole
+#print axioms SAQG.Sections.Gravity.Section11.original_boundary_current_pullback_via_true_second_jet
+#print axioms SAQG.Sections.Gravity.Section11.original_canonical_contact_phase_ratio
+#print axioms SAQG.Sections.Gravity.Section11.original_chirp_fourier_closed_shape
+#print axioms SAQG.Sections.Gravity.Section11.original_circle_DDadj_factorization
+#print axioms SAQG.Sections.Gravity.Section11.original_circle_green_preserves_actual_periodicity
+#print axioms SAQG.Sections.Gravity.Section11.original_circle_turn_potential_uniform_positive
+#print axioms SAQG.Sections.Gravity.Section11.original_contact_one_sample_exact_phase
+#print axioms SAQG.Sections.Gravity.Section11.original_contact_real_drive_frequency_is_exact
+#print axioms SAQG.Sections.Gravity.Section11.original_contact_second_class_delta_cancels
+#print axioms SAQG.Sections.Gravity.Section11.original_contact_total_drive_identifies_constant_tempered_weight
+#print axioms SAQG.Sections.Gravity.Section11.original_finite_flat_slide_coarea
+#print axioms SAQG.Sections.Gravity.Section11.original_finite_flat_slide_simultaneous_scaling
+#print axioms SAQG.Sections.Gravity.Section11.original_finite_liouville_density_transport
+#print axioms SAQG.Sections.Gravity.Section11.original_finite_symplectic_coordinate_pullback
+#print axioms SAQG.Sections.Gravity.Section11.original_green_inverts_constant_positive_circle_operator
+#print axioms SAQG.Sections.Gravity.Section11.original_green_sup_norm_bound
+#print axioms SAQG.Sections.Gravity.Section11.original_history_sign_transport
+#print axioms SAQG.Sections.Gravity.Section11.original_history_stationary_amplitude_normalization
+#print axioms SAQG.Sections.Gravity.Section11.original_history_weighted_lebesgue_pushforward
+#print axioms SAQG.Sections.Gravity.Section11.original_horizontal_mark_chart
+#print axioms SAQG.Sections.Gravity.Section11.original_lift_solution_quotient_measure_same_state
+#print axioms SAQG.Sections.Gravity.Section11.original_lifted_on_shell_boundary_symplectic_equals_physical
+#print axioms SAQG.Sections.Gravity.Section11.original_literal_liouville_measure_pushforward
+#print axioms SAQG.Sections.Gravity.Section11.original_mark_gram_positive
+#print axioms SAQG.Sections.Gravity.Section11.original_material_current_null_iff_output_kernel
+#print axioms SAQG.Sections.Gravity.Section11.original_measured_finite_circle_coarea_scale
+#print axioms SAQG.Sections.Gravity.Section11.original_normalized_TT_mode_kinetic
+#print axioms SAQG.Sections.Gravity.Section11.original_periodic_circle_DDadj_kernel_trivial_in_period
+#print axioms SAQG.Sections.Gravity.Section11.original_periodic_circle_energy_exact
+#print axioms SAQG.Sections.Gravity.Section11.original_real_drive_gaussian_damped_fourier
+#print axioms SAQG.Sections.Gravity.Section11.original_registered_periodic_circle_DDadj_has_inverse
+#print axioms SAQG.Sections.Gravity.Section11.original_resolved_actual_volume_readback
+#print axioms SAQG.Sections.Gravity.Section11.original_resolved_exact_cotangent_pairing
+#print axioms SAQG.Sections.Gravity.Section11.original_resolved_local_row_readout
+#print axioms SAQG.Sections.Gravity.Section11.original_resolved_m_reads_q_plus_du
+#print axioms SAQG.Sections.Gravity.Section11.original_resolved_reciprocal_jacobian
+#print axioms SAQG.Sections.Gravity.Section11.original_resolved_triangular_abs_jacobian
+#print axioms SAQG.Sections.Gravity.Section11.original_resolved_triangular_det
+#print axioms SAQG.Sections.Gravity.Section11.original_resolved_triangular_regular
+#print axioms SAQG.Sections.Gravity.Section11.original_same_gaussian_on_common_lifted_weyl_observables
+#print axioms SAQG.Sections.Gravity.Section11.original_same_sample_uniform_tilt_scale
+#print axioms SAQG.Sections.Gravity.Section11.original_signed_pfaffian_congruence
+#print axioms SAQG.Sections.Gravity.Section11.original_tempered_contact_chirp_fourier
+#print axioms SAQG.Sections.Gravity.Section11.original_variable_positive_circle_poisson

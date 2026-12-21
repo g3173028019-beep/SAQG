@@ -1,0 +1,20 @@
+import Release.OriginalCrossingCopyScale
+import Release.OriginalCrossingLargeCircle
+import Release.OriginalSpokeDensity
+import Release.OriginalSpokeGain
+
+/-! Joint kernel audit of the original section 34 claim chain. -/
+#print axioms SAQG.Release.TransferKernels.crossed_wigner_factor_cancel
+#print axioms SAQG.Release.Angular.signedAngular_split
+#print axioms SAQG.Release.OriginalHardTransfer.original_hard_transfer_signed_moment
+#print axioms SAQG.Release.OriginalHardTransfer.original_crossing_signed_hard_null
+#print axioms SAQG.Release.OriginalHardTransfer.original_actual_crossing_finite_band
+#print axioms SAQG.Release.OriginalHardTransfer.original_crossing_copy_eventual_spin_four
+#print axioms SAQG.Release.OriginalHardTransfer.original_uniform_fourth_reduced_large_circle_negligible
+#print axioms SAQG.Release.OriginalSpoke.original_spin_below_four_cannot_form_opposite_helicity
+#print axioms SAQG.Release.OriginalSpoke.original_common_spoke_spherical_angular_density
+#print axioms SAQG.Release.OriginalSpoke.original_common_spoke_equal_gain_strict
+#print axioms SAQG.Release.OriginalSpoke.original_common_spoke_occupied_cancellation_requires_gain
+#print axioms SAQG.Release.SpokeExtremizers.critical_complex_equality_unique
+#print axioms SAQG.Release.SpokeExtremizers.spokePoly_cancel_iff
+#print axioms SAQG.Release.SpokeExtremizers.spinFour_cartesian_harmonic

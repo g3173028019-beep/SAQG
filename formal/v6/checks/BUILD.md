@@ -1,8 +1,16 @@
 # Build and audit record · 21 December 2026
 
-## Incremental build of §§25–31
+## 22 December · Targeted verification
 
-The [section guide](SECTIONS-25-31.md) records the eight entry points and their scope. This extension reuses the previously built dependencies. It contributes 343 new sources, 1,644 new names from the input and one locally proved lemma to the base below. The merged index contains 4,625 distinct names. Of these, 4,619 use the three standard axioms, one uses only `propext`, and five report no axioms. The counts combine the two checked inventories. This update did not run a new full build.
+[Sections 2–8, 10–12 and 32–36](DEC22.md) · [Names](Dec22Names.tsv) · [Source inventory](Dec22Modules.tsv)
+
+Lean 4.37.1 checked 579 added modules against the existing dependencies and replayed 3,099 named declarations in one environment. Of these, 2,344 were new to the index. Section 9 remained outside the update. The command was `python3 verify.py --dec22`. The previous and current imports were also loaded together to check namespace compatibility. This was an incremental verification.
+
+Across the combined 6,969-name inventory, 6,951 entries report all three standard axioms, 13 report none, three report only `propext`, one reports only `Quot.sound` and one reports `Quot.sound` and `propext`. The individual reports are in [Verified.tsv](Verified.tsv).
+
+## Previous incremental build of §§25–31
+
+The [section guide](SECTIONS-25-31.md) records the eight entry points and their scope. This extension reuses the previously built dependencies. It contributes 343 new sources, 1,644 new names from the input and one locally proved lemma to the base below. At that stage the merged index contained 4,625 distinct names. Of these, 4,619 use the three standard axioms, one uses only `propext`, and five report no axioms. The counts combine the two checked inventories. This update did not run a new full build.
 
 ## Original 2,980-name source rebuild
 

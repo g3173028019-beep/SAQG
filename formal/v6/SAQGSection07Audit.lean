@@ -1,0 +1,113 @@
+import Quantum.Section07ActualStaticGround
+import Quantum.Section07ChargeClock
+import Quantum.Section07ChargePacket
+import Quantum.Section07CopyLift
+import Quantum.Section07ElasticVisibility
+import Quantum.Section07Extensive
+import Quantum.Section07FiniteRail
+import Quantum.Section07FirstClassGraph
+import Quantum.Section07ForceEigenbranch
+import Quantum.Section07ForceGroundChart
+import Quantum.Section07GroundProjection
+import Quantum.Section07InertiaWindow
+import Quantum.Section07LorentzUncertainty
+import Quantum.Section07MacroscopicScale
+import Quantum.Section07MarkedRapidity
+import Quantum.Section07MeasuredGround
+import Quantum.Section07Minimum
+import Quantum.Section07OriginalFibre
+import Quantum.Section07OriginalUpper
+import Quantum.Section07ProductGround
+import Quantum.Section07RailRate
+import Quantum.Section07RailSecondMoment
+import Quantum.Section07SharedReadout
+import Quantum.Section07SharingGraph
+import Quantum.Section07StaticSusceptibility
+import Quantum.Section07TetrahedralCharge
+import Quantum.Section07TransitionSpectrum
+import Quantum.Section07UniformCylinderClock
+import Quantum.Section07UniformCylinderPacket
+
+#print axioms SAQG.Quantum.Section07.original_actual_finite_ground_susceptibility
+#print axioms SAQG.Quantum.Section07.original_rapidity_charge_fourier
+#print axioms SAQG.Quantum.Section07.original_rail_actual_quadratic_contact
+#print axioms SAQG.Quantum.Section07.original_actual_integrated_return_constant
+#print axioms SAQG.Quantum.Section07.original_actual_integrated_return_composition
+#print axioms SAQG.Quantum.Section07.original_actual_integrated_return_dynamics
+#print axioms SAQG.Quantum.Section07.actual_charge_packet_normalization
+#print axioms SAQG.Quantum.Section07.original_actual_shifted_product_mismatch
+#print axioms SAQG.Quantum.Section07.original_actual_normalizable_packet_upper
+#print axioms SAQG.Quantum.Section07.componentLift_inner
+#print axioms SAQG.Quantum.Section07.componentLift_expectation
+#print axioms SAQG.Quantum.Section07.componentGroundSlot
+#print axioms SAQG.Quantum.Section07.actualCopiedGroundSlot
+#print axioms SAQG.Quantum.Section07.original_actual_finite_copy_bound
+#print axioms SAQG.Quantum.Section07.actual_signed_turn_unitary
+#print axioms SAQG.Quantum.Section07.actual_elastic_rejection_identity
+#print axioms SAQG.Quantum.Section07.original_actual_elastic_visibility
+#print axioms SAQG.Quantum.Section07.original_extensive_specific_charge_arithmetic
+#print axioms SAQG.Quantum.Section07.original_actual_fixed_specific_charge_extensive
+#print axioms SAQG.Quantum.Section07.finite_lever_weights_mass
+#print axioms SAQG.Quantum.Section07.original_actual_rail_expectation
+#print axioms SAQG.Quantum.Section07.original_actual_lever_expectation
+#print axioms SAQG.Quantum.Section07.original_actual_rail_charge_deviation
+#print axioms SAQG.Quantum.Section07.original_actual_rail_is_nonnegative
+#print axioms SAQG.Quantum.Section07.original_momentum_functions_poisson_commute
+#print axioms SAQG.Quantum.Section07.original_edge_constraints_commute
+#print axioms SAQG.Quantum.Section07.original_actual_edge_hamilton_flow
+#print axioms SAQG.Quantum.Section07.original_actual_affine_force_eigenbranch
+#print axioms SAQG.Quantum.Section07.original_force_constraint_derivative
+#print axioms SAQG.Quantum.Section07.original_force_constraint_invertible
+#print axioms SAQG.Quantum.Section07.original_arbitrary_state_excited_probability
+#print axioms SAQG.Quantum.Section07.original_arbitrary_state_single_guide_bound
+#print axioms SAQG.Quantum.Section07.original_arbitrary_entangled_guide_bound
+#print axioms SAQG.Quantum.Section07.original_actual_general_inertia_rates
+#print axioms SAQG.Quantum.Section07.original_inertia_window_limits
+#print axioms SAQG.Quantum.Section07.original_lorentz_ROBERTSON
+#print axioms SAQG.Quantum.Section07.original_common_rotation_singlet_has_zero_relative_mean
+#print axioms SAQG.Quantum.Section07.original_relative_mean_forces_variance
+#print axioms SAQG.Quantum.Section07.original_charge_scaling_arithmetic
+#print axioms SAQG.Quantum.Section07.original_copy_cube_root
+#print axioms SAQG.Quantum.Section07.original_minimizing_actual_copy_scale
+#print axioms SAQG.Quantum.Section07.original_marked_rapidity_joint_frame
+#print axioms SAQG.Quantum.Section07.original_marked_rapidity_boost_reading
+#print axioms SAQG.Quantum.Section07.original_marked_rapidity_tangent
+#print axioms SAQG.Quantum.Section07.original_centered_ground_lever_orthogonal
+#print axioms SAQG.Quantum.Section07.original_finite_guide_excited_form
+#print axioms SAQG.Quantum.Section07.guideGroundSlotFromRay
+#print axioms SAQG.Quantum.Section07.original_continuous_fibre_excess
+#print axioms SAQG.Quantum.Section07.original_actual_minimum_over_charge_sectors
+#print axioms SAQG.Quantum.Section07.actualOccupiedGuideClock
+#print axioms SAQG.Quantum.Section07.original_occupied_guide_excess_split
+#print axioms SAQG.Quantum.Section07.original_actual_fixed_fibre_charge_selection
+#print axioms SAQG.Quantum.Section07.original_actual_product_trial_upper
+#print axioms SAQG.Quantum.Section07.original_actual_occupied_variational_upper
+#print axioms SAQG.Quantum.Section07.original_actual_ground_ray_trial
+#print axioms SAQG.Quantum.Section07.original_product_wave_inner
+#print axioms SAQG.Quantum.Section07.original_copied_operator_on_actual_product
+#print axioms SAQG.Quantum.Section07.original_copied_excitation_product_orthogonal
+#print axioms SAQG.Quantum.Section07.original_product_centered_lever_variance
+#print axioms SAQG.Quantum.Section07.original_rail_derivative
+#print axioms SAQG.Quantum.Section07.original_rail_rate_sq_le
+#print axioms SAQG.Quantum.Section07.original_actual_fibre_rate_sq_le
+#print axioms SAQG.Quantum.Section07.original_actual_squared_mismatch
+#print axioms SAQG.Quantum.Section07.original_actual_rail_upper_from_mismatch
+#print axioms SAQG.Quantum.Section07.original_specific_charge_error_to_normal_readout
+#print axioms SAQG.Quantum.Section07.original_actual_minimum_normal_readout
+#print axioms SAQG.Quantum.Section07.original_calibrated_prepared_charge_exact
+#print axioms SAQG.Quantum.Section07.original_shared_graph_velocity_gauge
+#print axioms SAQG.Quantum.Section07.original_shared_graph_velocity_total
+#print axioms SAQG.Quantum.Section07.original_shared_graph_opening_derivative
+#print axioms SAQG.Quantum.Section07.original_shared_graph_multiplier_derivative
+#print axioms SAQG.Quantum.Section07.original_graph_cyclic_charge_conservation
+#print axioms SAQG.Quantum.Section07.original_graph_reduced_one_form
+#print axioms SAQG.Quantum.Section07.original_affine_force_response
+#print axioms SAQG.Quantum.Section07.original_static_susceptibility_lower
+#print axioms SAQG.Quantum.Section07.original_tetra_facet_normal_rank_three
+#print axioms SAQG.Quantum.Section07.original_tetra_shared_specific_charge
+#print axioms SAQG.Quantum.Section07.original_same_face_propagates_specific_charge
+#print axioms SAQG.Quantum.Section07.original_actual_spectral_transition_form
+#print axioms SAQG.Quantum.Section07.original_actual_finite_static_susceptibility
+#print axioms SAQG.Quantum.Section07.original_actual_rail_annihilates_lever_eigenray
+#print axioms SAQG.Quantum.Section07.original_actual_uniform_cylinder_zero_rail
+#print axioms SAQG.Quantum.Section07.original_actual_uniform_cylinder_packet

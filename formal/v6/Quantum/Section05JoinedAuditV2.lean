@@ -1,0 +1,136 @@
+import Quantum.Section05ActualSchur
+import Quantum.Section05CalibratedComparison
+import Quantum.Section05CliffordSigns
+import Quantum.Section05ConformalHodge
+import Quantum.Section05CopyCalibration
+import Quantum.Section05CurvatureFreedom
+import Quantum.Section05ExposureComparison
+import Quantum.Section05FiniteCopySaddle
+import Quantum.Section05HodgeConstruction
+import Quantum.Section05HodgeMultiplicity
+import Quantum.Section05HodgeShell
+import Quantum.Section05InertiaReadout
+import Quantum.Section05InheritedAudit
+import Quantum.Section05IsolatedInertia
+import Quantum.Section05JunctionIncidence
+import Quantum.Section05MeasuredSchur
+import Quantum.Section05NormalReduction
+import Quantum.Section05OddCalibration
+import Quantum.Section05OpenClifford
+import Quantum.Section05RadiativeMismatch
+import Quantum.Section05ShiftedResolvent
+import Quantum.Section05SideOperators
+import Quantum.Section05SpinRest
+import Quantum.Section05SpringComparison
+import Quantum.Section05TransferVariance
+
+#print axioms SAQG.Quantum.Section05.actual_contact_static_mass_positive
+#print axioms SAQG.Quantum.Section05.actual_shifted_contact_entry
+#print axioms SAQG.Quantum.Section05.actual_block_schur_re_im
+#print axioms SAQG.Quantum.Section05.actual_block_schur_inverse_compliance
+#print axioms SAQG.Quantum.Section05.actual_block_matched_static_strict
+#print axioms SAQG.Quantum.Section05.physical_log_is_exposure
+#print axioms SAQG.Quantum.Section05.actual_static_matching_calibration
+#print axioms SAQG.Quantum.Section05.matched_static_euler_exact
+#print axioms SAQG.Quantum.Section05.actual_opposite_first_order_eigenspaces
+#print axioms SAQG.Quantum.Section05.actual_conformal_exterior_complex
+#print axioms SAQG.Quantum.Section05.actual_conformal_codifferential_star
+#print axioms SAQG.Quantum.Section05.actual_conformal_codifferential_complex
+#print axioms SAQG.Quantum.Section05.actual_conformal_hodge_intertwining
+#print axioms SAQG.Quantum.Section05.actual_positive_guide_work
+#print axioms SAQG.Quantum.Section05.actual_spherical_calibration_copy_count
+#print axioms SAQG.Quantum.Section05.actual_nonminimal_flat_operator
+#print axioms SAQG.Quantum.Section05.actual_nonminimal_flat_spectral_polynomial
+#print axioms SAQG.Quantum.Section05.actual_four_scalar_nonminimal_a1_shift
+#print axioms SAQG.Quantum.Section05.exposure_moment_integrable
+#print axioms SAQG.Quantum.Section05.physical_exposure_moment_strict
+#print axioms SAQG.Quantum.Section05.physical_exposure_derivative
+#print axioms SAQG.Quantum.Section05.common_hessian_extensive
+#print axioms SAQG.Quantum.Section05.common_actual_saddle_propagator
+#print axioms SAQG.Quantum.Section05.common_actual_one_loop_order_one
+#print axioms SAQG.Quantum.Section05.HodgeSheetMaps.fromOrientedStars
+#print axioms SAQG.Quantum.Section05.actual_oriented_conformal_star_transition
+#print axioms SAQG.Quantum.Section05.actualPositiveHodgeShellEquiv
+#print axioms SAQG.Quantum.Section05.hodge_common_cutoff_euler
+#print axioms SAQG.Quantum.Section05.hodge_normal_comparison_euler_shift
+#print axioms SAQG.Quantum.Section05.actual_isolated_signed_dot_entry
+#print axioms SAQG.Quantum.Section05.actual_isolated_signed_eigenframe
+#print axioms SAQG.Quantum.Section05.actual_signed_inertia_unsquared_limit
+#print axioms SAQG.Quantum.Section05.actual_isolated_inertia_lowers_frequency
+#print axioms SAQG.Quantum.loaded_row_no_ordinary_scalar_partner
+#print axioms SAQG.Quantum.CurvatureProperTime.four_arm_weights
+#print axioms SAQG.Quantum.CurvatureProperTime.actual_loaded_square_posDef
+#print axioms SAQG.Quantum.CurvatureProperTime.actual_curvature_proper_time
+#print axioms SAQG.Quantum.CurvatureProperTime.physical_curvature_calibration
+#print axioms SAQG.Quantum.MicroscopicHeat.flatDensity_log_residue
+#print axioms SAQG.Quantum.MicroscopicHeat.flatDensity_mixed_not_integrable
+#print axioms SAQG.Quantum.MicroscopicHeat.realMixedRelativeLog_tail
+#print axioms SAQG.Quantum.GuideHodge.actual_two_component_gamma
+#print axioms SAQG.Quantum.GuideHodge.normal_projection_potential
+#print axioms SAQG.Quantum.GuideHodge.euler_response_derivative
+#print axioms SAQG.Quantum.RotatingContact.scalar_same_regulator_matches_affine
+#print axioms SAQG.Quantum.RotatingContact.majorana_same_regulator_matches_affine
+#print axioms SAQG.Quantum.RotatingBridge.scalar_hessian_pair_continuum
+#print axioms SAQG.Quantum.RotatingBridge.majorana_hessian_pair_continuum
+#print axioms SAQG.Quantum.normal_guide_scalar_diagonal
+#print axioms SAQG.Quantum.normal_guide_majorana_diagonal
+#print axioms SAQG.Quantum.euler_kinetic_bound
+#print axioms SAQG.Full.Gravity.ProductScreen.physical_total_copy_count
+#print axioms SAQG.Quantum.Section05.actual_isolated_mass_square
+#print axioms SAQG.Quantum.Section05.actual_isolated_signed_dot_square
+#print axioms SAQG.Quantum.Section05.actual_isolated_square_dot_is_one
+#print axioms SAQG.Quantum.Section05.actual_isolated_signed_majorana_inertia
+#print axioms SAQG.Quantum.Section05.actual_arm_boundary_forces_return
+#print axioms SAQG.Quantum.Section05.actual_registered_arm_return
+#print axioms SAQG.Quantum.Section05.actual_arm_plus_subspace
+#print axioms SAQG.Quantum.Section05.actual_arm_minus_subspace
+#print axioms SAQG.Quantum.Section05.actual_arm_eigenspace_multiplicities
+#print axioms SAQG.Quantum.Section05.actual_registered_return_counts
+#print axioms SAQG.Quantum.Section05.actual_original_support_frequency_column
+#print axioms SAQG.Quantum.Section05.actual_original_support_frequency_T
+#print axioms SAQG.Quantum.Section05.source_contact_column_unit
+#print axioms SAQG.Quantum.Section05.actual_block_T_is_measured_port
+#print axioms SAQG.Quantum.Section05.actual_block_measured_static_strict
+#print axioms SAQG.Quantum.Section05.physical_unit_normal_connection
+#print axioms SAQG.Quantum.Section05.physical_normal_project_before_square
+#print axioms SAQG.Quantum.Section05.actual_projected_proca_constraint
+#print axioms SAQG.Quantum.Section05.actual_projected_proca_scalar_terms
+#print axioms SAQG.Quantum.Section05.actual_static_matching_odd_ratio
+#print axioms SAQG.Quantum.Section05.actual_open_mass_square_extends
+#print axioms SAQG.Quantum.Section05.actual_open_mass_forces_anticommutator
+#print axioms SAQG.Quantum.Section05.actual_open_linear_mass_needs_octets
+#print axioms SAQG.Quantum.Section05.actual_scalar_mismatch_heat_O3
+#print axioms SAQG.Quantum.Section05.actual_scalar_mismatch_heat_exact_lead
+#print axioms SAQG.Quantum.Section05.actual_scalar_mismatch_flat_log_residue
+#print axioms SAQG.Quantum.Section05.actual_scalar_mismatch_UV_not_integrable
+#print axioms SAQG.Quantum.Section05.actual_squared_support_posDef
+#print axioms SAQG.Quantum.Section05.actual_shifted_support_inverse
+#print axioms SAQG.Quantum.Section05.actual_shifted_support_isUnit
+#print axioms SAQG.Quantum.Section05.actual_inverse_weight_posDef
+#print axioms SAQG.Quantum.Section05.actual_shifted_reference_alpha_identity
+#print axioms SAQG.Quantum.Section05.actual_two_side_commuting_projectors
+#print axioms SAQG.Quantum.Section05.actual_side_interchange_builds_B
+#print axioms SAQG.Quantum.Section05.actual_side_return_eigenloads
+#print axioms SAQG.Quantum.Section05.actual_registered_arm_side_operator
+#print axioms SAQG.Quantum.Section05.actual_spin_cross_side_operator
+#print axioms SAQG.Quantum.Section05.actual_rest_fock_CAR
+#print axioms SAQG.Quantum.Section05.actual_exterior_Fock_creation_covariance
+#print axioms SAQG.Quantum.Section05.actual_rest_little_group_multiplication
+#print axioms SAQG.Quantum.Section05.actual_rest_occupancy_action
+#print axioms SAQG.Quantum.Section05.actual_pair_crossing_intertwines_little_group
+#print axioms SAQG.Quantum.Section05.actual_spin_singlet_determinant_character
+#print axioms SAQG.Quantum.Section05.actual_spin_singlet_invariant
+#print axioms SAQG.Quantum.Section05.actual_spin_middle_decomposition
+#print axioms SAQG.Quantum.Section05.actual_spin_crossing_eigenchannels
+#print axioms SAQG.Quantum.Section05.actual_spring_original_beta
+#print axioms SAQG.Quantum.Section05.actual_spring_det_lemma
+#print axioms SAQG.Quantum.Section05.actual_spring_same_support_strict_work
+#print axioms SAQG.Quantum.Section05.actual_port_centered_resolvent_variance
+#print axioms SAQG.Quantum.Section05.actual_port_Cauchy_eq_visible_mass
+#print axioms SAQG.Quantum.Section05.actual_contact_Cauchy_eq_eigenvector
+#print axioms SAQG.Quantum.original_frame_real_determinant
+#print axioms SAQG.Quantum.tensorMass_square
+
+#print axioms SAQG.Quantum.Section05.actualHodgeScalarTopShellEquiv
+#print axioms SAQG.Quantum.Section05.actual_positive_hodge_shell_multiplicity
+#print axioms SAQG.Quantum.Section05.actual_hodge_harmonic_mismatch

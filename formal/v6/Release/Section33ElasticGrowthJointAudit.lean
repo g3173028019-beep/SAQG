@@ -1,0 +1,81 @@
+import Release.Section33UnsubtractedUniqueness
+import Release.Section33ActualComplexNormalization
+import Release.Section33ActualCubicCut
+import Release.Section33ActualCutMatch
+import Release.Section33ActualCutCompact
+import Release.Section33ActualSignedHighCut
+import Release.Section33QuarticMoments
+import Release.Section33ActualAbsoluteMoments
+import Release.Section33ActualReleasedMoments
+import Release.Section33ImaginaryBoundaryUniqueness
+import Release.Section33SignedJointPoisson
+import Release.Section33SignedRealControl
+import Release.Section33PhysicalClampedDensity
+import Release.Section33PhysicalClampedControls
+import Release.Section33SignedRealJoint
+import Release.Section33SignedAnalyticContour
+import Release.Section33ActualClampedCubicContour
+import Release.Section33ActualUnsubtractedCubic
+import Release.Section33ActualSignedModel
+import Release.Section33ElasticCubicPolynomial
+import Release.Section33UniformPVHolder
+import Release.Section33ElasticHighPVHolder
+import Release.Section33ElasticCubicTrace
+import Release.Section33ActualElasticHolder
+import Release.Section33ActualElasticGrowth
+import Release.Section33PhysicalElasticVertical
+import Release.Section33ActualElasticLip
+import Release.Section33ActualElasticFormation
+import Release.Section33ActualElasticEndpoint
+#print axioms SAQG.Release.Section33.original_signed_resolvent_positive_axis_bound
+#print axioms SAQG.Release.Section33.original_signed_resolvent_positive_axis_decay
+#print axioms SAQG.Release.Section33.original_unsubtracted_cubic_from_signed_lip
+#print axioms SAQG.Release.Section33.original_actual_normalized_clamped_complex_U
+#print axioms SAQG.Release.Section33.original_actual_cubic_signed_cut_at_physical_lip
+#print axioms SAQG.Release.Section33.actualCutCoupling_measurable
+#print axioms SAQG.Release.Section33.actualSignedCutWeight_measurable
+#print axioms SAQG.Release.Section33.actual_fixed_cut_matches_high
+#print axioms SAQG.Release.Section33.original_actual_clamped_compact_cut_continuous
+#print axioms SAQG.Release.Section33.actual_cut_combination_zero_below
+#print axioms SAQG.Release.Section33.actual_squareCutWeight_measurable
+#print axioms SAQG.Release.Section33.original_actual_signed_cut_high_coefficient
+#print axioms SAQG.Release.Section33.finite_high_moments_of_quartic_density
+#print axioms SAQG.Release.Section33.actual_cut_coupling_tendsTo_zero
+#print axioms SAQG.Release.Section33.original_actual_cut_moments_absolute
+#print axioms SAQG.Release.Section33.original_actual_released_cubic_moments_finite
+#print axioms SAQG.Release.Section33.original_unique_actual_cubic_moment_model
+#print axioms SAQG.Release.Section33.imaginary_lower_unique_boundary_only
+#print axioms SAQG.Release.Section33.signed_poisson_complex_exact
+#print axioms SAQG.Release.Section33.signed_poisson_joint_boundary
+#print axioms SAQG.Release.Section33.signed_poisson_im_uniform_bound
+#print axioms SAQG.Release.Section33.signed_real_regularized_exact
+#print axioms SAQG.Release.Section33.signed_real_uniform_short_lipschitz
+#print axioms SAQG.Release.Section33.actual_clamped_regular_on_positive
+#print axioms SAQG.Release.Section33.actual_clamped_vanishes_through_edge
+#print axioms SAQG.Release.Section33.actual_clamped_high_density_pointwise
+#print axioms SAQG.Release.Section33.actual_clamped_density_uniform_controls
+#print axioms SAQG.Release.Section33.signed_joint_real_boundary
+#print axioms SAQG.Release.Section33.signed_resolvent_integrable_nonreal
+#print axioms SAQG.Release.Section33.signed_resolvent_differentiable_lower
+#print axioms SAQG.Release.Section33.signed_resolvent_decay_with_positive_real_part
+#print axioms SAQG.Release.Section33.lower_analytic_equality_from_imaginary_trace
+#print axioms SAQG.Release.Section33.actual_normalized_density_resolvent
+#print axioms SAQG.Release.Section33.original_actual_clamped_cubic_joint_lower
+#print axioms SAQG.Release.Section33.original_actual_unsubtracted_signed_cubic
+#print axioms SAQG.Release.Section33.original_unique_actual_unsubtracted_cubic_model
+#print axioms SAQG.Release.Section33.original_elastic_cubic_density_polynomial
+#print axioms SAQG.Release.Section33.original_actual_elastic_cubic_polynomial
+#print axioms SAQG.Release.Section33.signed_pv_uniform_half_holder
+#print axioms SAQG.Release.Section33.high_energy_pv_of_quartic_half_holder
+#print axioms SAQG.Release.Section33.eventually_integrable_pv_of_quartic_half_holder
+#print axioms SAQG.Release.Section33.actual_uLip_uniform_inverse_bound
+#print axioms SAQG.Release.Section33.original_actual_elastic_cubic_trace
+#print axioms SAQG.Release.Section33.original_actual_elastic_density_short_holder
+#print axioms SAQG.Release.Section33.original_actual_elastic_total_weight_in_density
+#print axioms SAQG.Release.Section33.original_actual_elastic_real_growth
+#print axioms SAQG.Release.Section33.signed_vertical_from_integrable_pv_remainder
+#print axioms SAQG.Release.Section33.original_actual_elastic_cut_globally_bounded
+#print axioms SAQG.Release.Section33.original_actual_elastic_lower_lip_readback
+#print axioms SAQG.Release.Section33.original_actual_elastic_formation_tends_zero
+#print axioms SAQG.Release.Section33.elastic_spin_two_imaginary_coefficient
+#print axioms SAQG.Release.Section33.original_actual_fixed_order_spin_two_escapes_disk

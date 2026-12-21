@@ -36,7 +36,7 @@ def sources():
         require(path not in names, 'Duplicate checksum entry: ' + path)
         names.add(path)
     pinned = {f for f in names if f.endswith('.lean') and not f.startswith('checks/')}
-    require(VARIANT in pinned and len(pinned) == 1789, 'Invalid source inventory')
+    require(VARIANT in pinned and len(pinned) == 2368, 'Invalid source inventory')
     print(f'Checked {len(names)} release files, including {len(pinned)} archived Lean sources.')
     return pinned
 
@@ -71,6 +71,7 @@ def main():
     parser.add_argument('--hashes', action='store_true', help='only verify distributed bytes')
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument('--sections-25-31', action='store_true', help='build only the eight section entry points and audit their names')
+    modes.add_argument('--dec22', action='store_true', help='only sections 2–8, 10–12 and 32–36')
     modes.add_argument('--six', action='store_true', help='build only the joint dependency chain and audit its six results')
     args = parser.parse_args()
     files = sources()
@@ -84,9 +85,14 @@ def main():
         rows = list(csv.reader(f, delimiter='\t'))[1:]
     full = {n: a for n, a, group in rows}
     six = {n: a for n, a, group in rows if group == 'JointSix'}
-    require(len(rows) == len(full) == 4625 and len(six) == 6, 'Unexpected named audit inventory')
+    require(len(rows) == len(full) == 6969 and len(six) == 6, 'Unexpected named audit inventory')
     os.environ.setdefault('LEAN_NUM_THREADS', '5')
-    if args.sections_25_31:
+    if args.dec22:
+        config = json.loads((CHECKS / 'reference.json').read_text(encoding='utf-8'))
+        targets = config['dec22']['entries']
+        require(len(set(targets)) == 29, 'Expected 29 entry points')
+        run('lake', 'build', *('+' + n for n in targets))
+    elif args.sections_25_31:
         config = json.loads((CHECKS / 'reference.json').read_text(encoding='utf-8'))
         targets = config['sections_25_to_31']['entries']
         require(len(set(targets)) == 8, 'Expected eight audit roots')
@@ -97,6 +103,22 @@ def main():
         path = ROOT / '.lake/packages' / pkg['name']
         actual = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=path, text=True).strip()
         require(actual == pkg['rev'], 'Dependency revision differs for ' + pkg['name'])
+    if args.dec22:
+        with (CHECKS / 'Dec22Names.tsv').open(encoding='utf-8') as f:
+            subset = list(csv.reader(f, delimiter='\t'))[1:]
+        expected = {n: full[n] for n, _, _ in subset}
+        require(len(subset) == len(expected) == 3099 and sum(t[2] == 'new' for t in subset) == 2344,
+                'Unexpected December 22 name inventory')
+        with (CHECKS / 'Dec22Modules.tsv').open(encoding='utf-8') as f:
+            inventory = list(csv.reader(f, delimiter='\t'))[1:]
+        require(len(inventory) == 1266 and sum(t[2] == 'new' for t in inventory) == 579,
+                'Unexpected December 22 source inventory')
+        missing = [n for n, _, _, _ in inventory if n not in files or not
+                   (ROOT / '.lake/build/lib/lean' / (n[:-5] + '.olean')).is_file()]
+        require(not missing, f'Unbuilt section files: {missing[:12]}')
+        audit('checks/Dec22.lean', expected)
+        print('Sections 2–8, 10–12 and 32–36: targeted build and named audit passed.')
+        return
     if args.sections_25_31:
         with (CHECKS / 'SectionNames.tsv').open(encoding='utf-8') as f:
             names = list(csv.reader(f, delimiter='\t'))[1:]

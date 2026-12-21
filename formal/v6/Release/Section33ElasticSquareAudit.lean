@@ -1,0 +1,9 @@
+import Release.Section33ActualElasticSquare
+import Release.Section33ActualElasticSquareFinal
+
+#print axioms SAQG.Release.Section33.original_released_L2_cauchy_explicit
+#print axioms SAQG.Release.Section33.original_actual_elastic_zero_bound_from_signed_readback
+#print axioms SAQG.Release.Section33.original_actual_elastic_square_strict
+#print axioms SAQG.Release.Section33.original_actual_elastic_bound_every_spacelike
+#print axioms SAQG.Release.Section33.original_zero_variance_cannot_realize_nonzero_cubic_drive
+#print axioms SAQG.Release.Section33.original_single_clamped_mass_cubic_obstruction

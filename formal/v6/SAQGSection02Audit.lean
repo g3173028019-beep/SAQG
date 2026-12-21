@@ -1,0 +1,40 @@
+import Foundation.OriginalSection02
+import Quantum.Section02CollarMemory
+import Quantum.Section02PhysicalCollar
+import Quantum.Section02ContinuousCollar
+import Quantum.Section02RecordCoherence
+import Quantum.Section02CausalReadout
+import Foundation.Section02EndpointChannels
+
+#print axioms SAQG.Foundation.WessZumino.original_comparison_calibration
+#print axioms SAQG.Foundation.WessZumino.actual_comparison_sheet_action_gauge
+#print axioms SAQG.Foundation.WessZumino.actual_comparison_sheet_reverse_orientation
+#print axioms SAQG.Foundation.WessZumino.actualPhysicalComparisonTotal_reindexed
+#print axioms SAQG.Foundation.WessZumino.actualPhysicalComparisonTotal_firstVariation
+#print axioms SAQG.Foundation.WessZumino.actual_original_shape_color_cap
+#print axioms SAQG.Foundation.WessZumino.original_neutral_whole_exposed_end
+#print axioms SAQG.Foundation.WessZumino.actualCommonCut_diagonalGauss_iff
+#print axioms SAQG.Foundation.WessZumino.finiteDiagonal_gauss_iff
+#print axioms SAQG.Foundation.WessZumino.loadedCapDiagonalVariation_zero_iff
+#print axioms SAQG.Foundation.WessZumino.loadedCapSewing_preservation_iff_flux
+#print axioms SAQG.Foundation.WessZumino.endpointSchrEq_of_endpointEulerResidual
+#print axioms SAQG.Quantum.Section02.original_actual_retained_collar_history
+#print axioms SAQG.Quantum.Section02.original_actual_eliminated_endpoint_memory
+#print axioms SAQG.Quantum.Section02.original_actual_hidden_collar_no_endpoint_only
+#print axioms SAQG.Quantum.Section02.original_actual_empty_collar_no_memoryless_step
+#print axioms SAQG.Quantum.Section02.original_directed_collar_inverse
+#print axioms SAQG.Quantum.Section02.original_directed_collar_probability_conserved
+#print axioms SAQG.Quantum.Section02.original_distant_termination_returns_only_after_flight
+#print axioms SAQG.Quantum.Section02.original_directed_collar_rejects_instantaneous_replacement
+#print axioms SAQG.Quantum.Section02.original_continuous_collar_variation_of_constants
+#print axioms SAQG.Quantum.Section02.actual_continuous_collar_joint_derivative
+#print axioms SAQG.Quantum.Section02.original_actual_continuous_eliminated_memory
+#print axioms SAQG.Quantum.Section02.original_record_resolved_interference
+#print axioms SAQG.Quantum.Section02.original_indistinguishable_record_coherent
+#print axioms SAQG.Quantum.Section02.original_distinguishable_record_incoherent
+#print axioms SAQG.Quantum.Section02.original_record_overlap_controls_coherent_cross_term
+#print axioms SAQG.Quantum.Section02.original_actual_left_readout_respects_roundtrip
+#print axioms SAQG.Quantum.Section02.original_actual_reflector_phase_changes_detected_probability
+#print axioms SAQG.Foundation.WessZumino.original_relative_end_angular_symmetric
+#print axioms SAQG.Foundation.WessZumino.original_actual_contact_channel_energy
+#print axioms SAQG.Foundation.WessZumino.original_actual_occupied_contact_energy_nonnegative

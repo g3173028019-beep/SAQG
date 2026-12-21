@@ -10,6 +10,12 @@ The papers are theoretical working drafts. Their derivations, physical assumptio
 
 ## Edition history
 
+### Lean extension for §§2–8, 10–12 and 32–36 · 22 December 2026
+
+[Targeted audit](../formal/v6/checks/DEC22.md) · [Input hashes](../formal/v6/checks/reference.json) · [Previous checkout](https://github.com/g3173028019-beep/SAQG/tree/0533c473b914d4fd0d28c8da97caa0273bb98359/formal/v6)
+
+The update integrates two section archives and the 33 local §8 proof modules. It leaves the existing §9 files and paper texts unchanged. The merged index combines the prior audit and this incremental verification.
+
 ### Lean extension for §§25–31 · 21 December 2026
 
 Starting from the [original V6 check set](https://github.com/g3173028019-beep/SAQG/tree/5db9b55e11df54c344969d7519f919190c31d55a/formal/v6), a targeted build added 343 modules and reused 176 unchanged modules from the previous proof set. A missing lemma on the open weld annulus was proved locally in [the signed-square module](../formal/v6/Gravity/Section27PillowSignedSquare.lean#L164). [Verification scope](../formal/v6/checks/SECTIONS-25-31.md) · [Input digests](../formal/v6/checks/reference.json). This update leaves the published papers unchanged.

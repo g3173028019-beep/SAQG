@@ -16,7 +16,7 @@ def incidentQ (χ : ℝ) (v : ℝ→G) (s : ℝ) : ℝ :=
 def incidentTail (v g : ℝ→G) (s : ℝ) : ℂ :=
   ∫ t in Ioi s, inner ℂ (v t) (g t)
 
-theorem incidentQ_derivative (χ : ℝ) (v : ℝ→G) (hc : Continuous v)
+omit [InnerProductSpace ℂ G] in theorem incidentQ_derivative (χ : ℝ) (v : ℝ→G) (hc : Continuous v)
     (hvi : Integrable (fun t => ‖v t‖^2)) (s : ℝ) :
     HasDerivAt (incidentQ χ v) (-χ*‖v s‖^2) s := by
   have hcont : Continuous (fun t => ‖v t‖^2) := hc.norm.pow 2
@@ -26,7 +26,7 @@ theorem incidentQ_derivative (χ : ℝ) (v : ℝ→G) (hc : Continuous v)
   · rfl
   · ring
 
-theorem incidentQ_bound (χ : ℝ) (v : ℝ→G)
+omit [InnerProductSpace ℂ G] in theorem incidentQ_bound (χ : ℝ) (v : ℝ→G)
     (hχ : 0≤χ) (hvi : IntegrableOn (fun t => ‖v t‖^2) (Ioi 0)) (s : ℝ) (hs : 0≤s) :
     1-χ*(∫ t in Ioi 0, ‖v t‖^2) ≤ incidentQ χ v s := by
   unfold incidentQ
@@ -61,7 +61,7 @@ theorem incidentTail_derivative (v g : ℝ→G) (hv : Continuous v) (hg : Contin
     change (∫ t in Ioi u, f t)=_
     rw [←eq,add_sub_cancel_left]
   rw [e]
-  convert (hasDerivAt_const s (∫ t in Ioi (0:ℝ), f t)).sub h using 1 <;> simp [f]
+  convert (hasDerivAt_const s (∫ t in Ioi (0:ℝ), f t)).sub h using 1; simp
 
 #print axioms incidentQ_derivative
 #print axioms incidentQ_bound
