@@ -1,0 +1,195 @@
+import Dynamics.MovingShearCentred
+import Dynamics.MovingShearBeta
+import Dynamics.MovingShearGapChart
+import Dynamics.MovingShearSpecimen
+import Dynamics.MovingShearRational
+import Dynamics.MovingShearRationalPoles
+import Dynamics.MovingShearFirstOptical
+import Dynamics.MovingShearEdgeJet
+import Dynamics.MovingShearEdgeOptical
+import Dynamics.MovingShearArcsine
+import Dynamics.MovingShearLoadReconstruction
+import Dynamics.MovingShearHarmonic
+import Dynamics.MovingShearPositiveIntercept
+import Dynamics.MovingShearSignCriterion
+import Dynamics.MovingShearOpticalRegularity
+import Dynamics.MovingShearPhysicalCarrier
+import Dynamics.MovingShearSpecimenOptical
+import Dynamics.MovingShearAbelInverse
+import Dynamics.MovingShearOpticalAbel
+import Dynamics.MovingShearStrictFirst
+import Dynamics.MovingShearReconstructionPreparation
+import Dynamics.MovingShearSpecimenSignal
+import Dynamics.MovingShearWatsonModel
+import Dynamics.MovingShearWatsonTail
+import Dynamics.MovingShearWatsonPhase
+import Dynamics.MovingShearWatsonMoments
+import Dynamics.MovingShearWatsonLimit
+import Dynamics.MovingShearWatsonSine
+import Dynamics.MovingShearWatsonRealReadout
+import Dynamics.MovingShearWatsonWeight
+import Dynamics.MovingShearWatsonAssemble
+import Dynamics.MovingShearWatsonCutoffRegular
+import Dynamics.MovingShearWatsonCutoffHalfline
+import Dynamics.MovingShearWatsonCutoffFinite
+import Dynamics.MovingShearWatsonCutoffTail
+import Dynamics.MovingShearWatsonCompact
+import Dynamics.MovingShearWatsonPhysical
+import Dynamics.MovingShearUVAnchor
+import Dynamics.MovingShearGuideCutoff
+import Dynamics.MovingShearUVScalar
+import Dynamics.MovingShearNuBase
+import Dynamics.MovingShearMixedThresholdCheck
+
+#print axioms SAQG.Full.Dynamics.MovingShearCentred.intercept_distinct
+#print axioms SAQG.Full.Dynamics.MovingShearCentred.intercept_projector_positive
+#print axioms SAQG.Full.Dynamics.MovingShearCentred.intercept_lowest_strict
+#print axioms SAQG.Full.Dynamics.MovingShearCentred.centred_coordinate_equation
+#print axioms SAQG.Full.Dynamics.MovingShearCentred.centred_port_sq
+#print axioms SAQG.Full.Dynamics.MovingShearCentred.original_centre_secular_tomography
+#print axioms SAQG.Full.Dynamics.MovingShearBeta.original_weighted_beta_integrable
+#print axioms SAQG.Full.Dynamics.MovingShearBeta.original_beta_first_moment
+#print axioms SAQG.Full.Dynamics.MovingShearBeta.original_normalized_beta_mean
+#print axioms SAQG.Full.Dynamics.MovingShearBeta.original_first_profile_pole_ratio
+#print axioms SAQG.Full.Dynamics.MovingShearBeta.original_specimen_strict_beta_contrast
+#print axioms SAQG.Full.Dynamics.MovingShearGapChart.actual_gapAt_pos
+#print axioms SAQG.Full.Dynamics.MovingShearGapChart.original_return_positive
+#print axioms SAQG.Full.Dynamics.MovingShearGapChart.original_rank_one_opening_data
+#print axioms SAQG.Full.Dynamics.MovingShearGapChart.original_window_ratio_centre
+#print axioms SAQG.Full.Dynamics.MovingShearGapChart.actual_return_derivative
+#print axioms SAQG.Full.Dynamics.MovingShearGapChart.slope_cont_at
+#print axioms SAQG.Full.Dynamics.MovingShearSpecimen.actual_firstOrderSpecimen_exists
+#print axioms SAQG.Full.Dynamics.MovingShearSpecimen.original_specimen_lowest_eigenvalue
+#print axioms SAQG.Full.Dynamics.MovingShearSpecimen.original_specimen_compliance_closed
+#print axioms SAQG.Full.Dynamics.MovingShearRational.original_tomography_rational_degrees
+#print axioms SAQG.Full.Dynamics.MovingShearRational.original_tomography_inverted_samples_unique
+#print axioms SAQG.Full.Dynamics.MovingShearRationalPoles.original_higher_pole_residue
+#print axioms SAQG.Full.Dynamics.MovingShearRationalPoles.original_unique_visible_pole_and_weight
+#print axioms SAQG.Full.Dynamics.MovingShearFirstOptical.original_window_below_other_poles
+#print axioms SAQG.Full.Dynamics.MovingShearFirstOptical.original_transmitted_pole_formula
+#print axioms SAQG.Full.Dynamics.MovingShearFirstOptical.original_physical_optical_ratio
+#print axioms SAQG.Full.Dynamics.MovingShearEdgeJet.actual_contact_ratio_exact_second_remainder
+#print axioms SAQG.Full.Dynamics.MovingShearEdgeJet.actual_contact_error_continuous
+#print axioms SAQG.Full.Dynamics.MovingShearEdgeJet.original_lowest_projector_curvature
+#print axioms SAQG.Full.Dynamics.MovingShearEdgeOptical.original_moving_optical_edge_jet
+#print axioms SAQG.Full.Dynamics.MovingShearArcsine.original_arcsine_kernel_integrable
+#print axioms SAQG.Full.Dynamics.MovingShearArcsine.original_arcsine_kernel_exact
+#print axioms SAQG.Full.Dynamics.MovingShearLoadReconstruction.actual_reconstruction_regular_integrand
+#print axioms SAQG.Full.Dynamics.MovingShearLoadReconstruction.original_load_reconstruction_exponential
+#print axioms SAQG.Full.Dynamics.MovingShearHarmonic.actual_edge_difference_slope_from_bigO
+#print axioms SAQG.Full.Dynamics.MovingShearHarmonic.original_inferred_harmonic_gap
+#print axioms SAQG.Full.Dynamics.MovingShearPositiveIntercept.original_positive_intercept_preparation
+#print axioms SAQG.Full.Dynamics.MovingShearPositiveIntercept.original_loaded_static_inverse_at_intercept
+#print axioms SAQG.Full.Dynamics.MovingShearSignCriterion.two_vanishing_moments_force_three_sign_changes
+#print axioms SAQG.Full.Dynamics.MovingShearOpticalRegularity.actual_centred_ratio_smooth_at
+#print axioms SAQG.Full.Dynamics.MovingShearOpticalRegularity.actual_normalized_profile_smooth
+#print axioms SAQG.Full.Dynamics.MovingShearOpticalRegularity.actual_normalized_profile_at_zero
+#print axioms SAQG.Full.Dynamics.MovingShearOpticalRegularity.actual_normalized_profile_on_physical_window
+#print axioms SAQG.Full.Dynamics.MovingShearSmoothDivision.actual_smooth_slope_all_orders
+#print axioms SAQG.Full.Dynamics.MovingShearSmoothDivision.actual_smooth_slope_exact
+#print axioms SAQG.Full.Dynamics.MovingShearSmoothDivision.actual_smooth_slope_zero
+#print axioms SAQG.Full.Dynamics.MovingShearPhysicalWindowTime.original_frequency_change
+#print axioms SAQG.Full.Dynamics.MovingShearPhysicalWindowTime.original_measured_time_amplitude_pointwise
+#print axioms SAQG.Full.Dynamics.MovingShearPhysicalWindowTime.original_time_amplitude_edge_normalization
+#print axioms SAQG.Full.Dynamics.MovingShearTimeCutoff.original_cutoff_amplitudes_compact_smooth
+#print axioms SAQG.Full.Dynamics.MovingShearTimeCutoff.original_compact_pair_and_difference_time_transforms
+#print axioms SAQG.Full.Dynamics.MovingShearTimeLeadSlope.original_normalized_profile_actual_derivative
+#print axioms SAQG.Full.Dynamics.MovingShearSpecimenOptical.original_specimen_ratio_factor
+#print axioms SAQG.Full.Dynamics.MovingShearSpecimenOptical.original_specimen_operating_thresholds
+#print axioms SAQG.Full.Dynamics.MovingShearSpecimenOptical.original_specimen_same_body_three_way_test
+#print axioms SAQG.Full.Dynamics.MovingShearAbelInverse.original_double_abel_primitive
+#print axioms SAQG.Full.Dynamics.MovingShearAbelInverse.original_abel_recovers_amplitude
+#print axioms SAQG.Full.Dynamics.MovingShearOpticalAbel.original_first_opening_is_abel
+#print axioms SAQG.Full.Dynamics.MovingShearOpticalAbel.original_actual_abel_inversion
+#print axioms SAQG.Full.Dynamics.MovingShearStrictFirst.original_actual_pair_strictly_below_pole_at_first_band
+#print axioms SAQG.Full.Dynamics.MovingShearPositiveVisible.original_positive_intercept_actual_first_order_mass_and_weight
+#print axioms SAQG.Full.Dynamics.MovingShearPositiveVisible.original_positive_intercept_same_loaded_family
+#print axioms SAQG.Full.Dynamics.MovingShearPositiveCalibration.original_positive_preparation_with_actual_compliance
+#print axioms SAQG.Full.Dynamics.MovingShearPositiveCalibration.original_positive_specimen_unchanged
+#print axioms SAQG.Full.Dynamics.MovingShearReturnJets.original_higher_return_jet_step
+#print axioms SAQG.Full.Dynamics.MovingShearReturnJets.original_higher_return_iterated_derivatives
+#print axioms SAQG.Full.Dynamics.MovingShearReturnJets.original_higher_return_all_derivatives_positive
+#print axioms SAQG.Full.Dynamics.MovingShearTuning.original_static_bubble_uniform
+#print axioms SAQG.Full.Dynamics.MovingShearTuning.original_tuning_actual_J_bounds
+#print axioms SAQG.Full.Dynamics.MovingShearDetuning.original_dimensionless_detuning
+#print axioms SAQG.Full.Dynamics.MovingShearDetuning.original_narrow_specimen_detuning_and_planck
+#print axioms SAQG.Full.Dynamics.MovingShearDetuning.original_fixed_tension_carrier_scale
+#print axioms SAQG.Full.Dynamics.MovingShearRescale.original_scaled_body_keeps_weight
+#print axioms SAQG.Full.Dynamics.MovingShearRescale.actual_scaled_port_resolvent
+#print axioms SAQG.Full.Dynamics.MovingShearRescale.original_scaled_guide_charge_linear
+#print axioms SAQG.Full.Dynamics.MovingShearRescale.original_aperture_rescaling
+#print axioms SAQG.Full.Dynamics.MovingShearOpticalTomography.original_same_optical_record_recovers_return
+#print axioms SAQG.Full.Dynamics.MovingShearSpecimenScale.original_specimen_frequency_resolution_scale
+#print axioms SAQG.Full.Dynamics.MovingShearSpecimenScale.original_specimen_absolute_transmitted_signal
+#print axioms SAQG.Full.Dynamics.MovingShearFarPole.original_far_pole_sensitivity
+#print axioms SAQG.Full.Dynamics.MovingShearFarPole.original_distinct_remote_poles_arbitrarily_close
+#print axioms SAQG.Full.Dynamics.MovingShearSpecimenSignal.original_actual_specimen_pair_and_difference_absolute_scale
+#print axioms SAQG.Full.Dynamics.Section30.Watson.damped_model_recurrence
+#print axioms SAQG.Full.Dynamics.Section30.Watson.damped_half_gaussian
+#print axioms SAQG.Full.Dynamics.Section30.Watson.damped_power_hasDerivAt
+#print axioms SAQG.Full.Dynamics.Section30.Watson.iterated_singular_remainder_bound
+#print axioms SAQG.Full.Dynamics.Section30.Watson.singular_fourier_bound
+#print axioms SAQG.Full.Dynamics.Section30.Watson.iterated_halfline_ibp
+#print axioms SAQG.Full.Dynamics.Section30.Watson.phase_norm
+#print axioms SAQG.Full.Dynamics.Section30.Watson.phase_hasDerivAt
+#print axioms SAQG.Full.Dynamics.Section30.Watson.halfline_ibp
+#print axioms SAQG.Full.Dynamics.Section30.Watson.initial_singular_bound
+#print axioms SAQG.Full.Dynamics.Section30.Watson.outer_singular_bound
+#print axioms SAQG.Full.Dynamics.Section30.Watson.model_natural_rescale
+#print axioms SAQG.Full.Dynamics.Section30.Watson.normalized_model_isBigO_sub
+#print axioms SAQG.Full.Dynamics.Section30.Watson.normalized_model_value
+#print axioms SAQG.Full.Dynamics.Section30.Watson.damped_power_integrable
+#print axioms SAQG.Full.Dynamics.Section30.Watson.damped_power_tendsto_top
+#print axioms SAQG.Full.Dynamics.Section30.Watson.damped_power_tendsto_zero
+#print axioms SAQG.Full.Dynamics.Section30.Watson.damped_general_half_moment
+#print axioms SAQG.Full.Dynamics.Section30.Watson.localized_watson_model
+#print axioms SAQG.Full.Dynamics.Section30.Watson.oscillatory_damped_exact
+#print axioms SAQG.Full.Dynamics.Section30.Watson.model_normalized_difference
+#print axioms SAQG.Full.Dynamics.Section30.Watson.damped_phase_asymptotic
+#print axioms SAQG.Full.Dynamics.Section30.Watson.gamma_five_halves
+#print axioms SAQG.Full.Dynamics.Section30.Watson.gamma_seven_halves
+#print axioms SAQG.Full.Dynamics.Section30.Watson.real_sine_from_complex_halfline
+#print axioms SAQG.Full.Dynamics.Section30.Watson.real_imag_preserves_oscillatory_error
+#print axioms SAQG.Full.Dynamics.Section30.Watson.printed_complex_real_im
+#print axioms SAQG.Full.Dynamics.Section30.Watson.physical_sine_asymptotic_from_complex
+#print axioms SAQG.Full.Dynamics.Section30.Watson.five_halves_readout
+#print axioms SAQG.Full.Dynamics.Section30.Watson.seven_halves_readout
+#print axioms SAQG.Full.Dynamics.Section30.Watson.weighted_power_right_boundary
+#print axioms SAQG.Full.Dynamics.Section30.Watson.weighted_power_integrable
+#print axioms SAQG.Full.Dynamics.Section30.Watson.weighted_power_step
+#print axioms SAQG.Full.Dynamics.Section30.Watson.weighted_power_ladder
+#print axioms SAQG.Full.Dynamics.Section30.Watson.weighted_power_norm
+#print axioms SAQG.Full.Dynamics.Section30.Watson.weighted_power_left_boundary
+#print axioms SAQG.Full.Dynamics.Section30.Watson.smoothed_weighted_ladder_asymptotic
+#print axioms SAQG.Full.Dynamics.Section30.Watson.cutoff_divided_difference_exact
+#print axioms SAQG.Full.Dynamics.Section30.Watson.cutoff_divided_difference_origin
+#print axioms SAQG.Full.Dynamics.Section30.Watson.actual_watson_cutoff_remainder_relation
+#print axioms SAQG.Full.Dynamics.Section30.Watson.actual_watson_cutoff_remainder_literal
+#print axioms SAQG.Full.Dynamics.Section30.Watson.actual_watson_cutoff_remainder_at_origin
+#print axioms SAQG.Full.Dynamics.Section30.Watson.watson_smooth_coefficient_next
+#print axioms SAQG.Full.Dynamics.Section30.Watson.cutoff_right_primitive_exact
+#print axioms SAQG.Full.Dynamics.Section30.Watson.cutoff_exists_finite_extension_from_right
+#print axioms SAQG.Full.Dynamics.Section30.Watson.cutoff_divided_difference_finite
+#print axioms SAQG.Full.Dynamics.Section30.Watson.actual_watson_cutoff_remainder_finite
+#print axioms SAQG.Full.Dynamics.Section30.Watson.actual_watson_cutoff_remainder_from_right
+#print axioms SAQG.Full.Dynamics.Section30.Watson.watson_smooth_coefficient_finite
+#print axioms SAQG.Full.Dynamics.Section30.Watson.actual_watson_cutoff_tail_polynomial
+#print axioms SAQG.Full.Dynamics.Section30.Watson.actual_watson_cutoff_weighted_tail_tendsto
+#print axioms SAQG.Full.Dynamics.Section30.Watson.actual_watson_right_cutoff_ladder
+#print axioms SAQG.Full.Dynamics.Section30.Watson.smooth_right_compact_sine_asymptotic
+#print axioms SAQG.Full.Dynamics.Section30.Watson.original_retarded_cut_phase_and_deficit
+#print axioms SAQG.Full.Dynamics.MovingShearUVAnchor.original_first_loaded_mass_moment
+#print axioms SAQG.Full.Dynamics.MovingShearUVAnchor.original_loaded_resolvent_log_primitive
+#print axioms SAQG.Full.Dynamics.MovingShearUVAnchor.original_loaded_log_renormalized_limit
+#print axioms SAQG.Full.Dynamics.MovingShearGuideCutoff.original_guide_image_open_cutoff
+#print axioms SAQG.Full.Dynamics.MovingShearGuideCutoff.original_compliance_cdf_finite_jacobian
+#print axioms SAQG.Full.Dynamics.MovingShearGuideCutoff.original_compliance_cdf_cutoff_length
+#print axioms SAQG.Full.Dynamics.MovingShearUVScalar.same_normalized_pair_clamped_density
+#print axioms SAQG.Full.Dynamics.MovingShearUVScalar.inv_sqrt_one_sub_lower_quadratic
+#print axioms SAQG.Full.Dynamics.MovingShearUVScalar.inv_sqrt_one_sub_upper_quadratic
+#print axioms SAQG.Full.Dynamics.MovingShearUVScalar.actual_pair_normalized_uv_upper
+#print axioms SAQG.Full.Dynamics.MovingShearUVScalar.actual_equal_gap_profile
+#print axioms SAQG.Full.Dynamics.MovingShearUVScalar.actual_compliance_pointwise_uv_lower
+#print axioms SAQG.Full.Dynamics.MovingShearNuBase.original_nu_ae_occupied
+#print axioms SAQG.Full.Dynamics.MovingShearNuBase.original_compliance_real_tail_eq
+#print axioms SAQG.Full.Dynamics.MovingShearMixedThresholdCheck.original_independent_mixed_threshold_reads_second_mass

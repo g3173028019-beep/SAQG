@@ -1,0 +1,61 @@
+import Dynamics.PressureShareLength
+import Dynamics.PressureShareMeasuredLine
+import Dynamics.PressureSharePhysicalRing
+import Dynamics.PressureShareIsotropic
+import Dynamics.PressureShareReciprocal
+import Dynamics.PressureSharePhysicalPort
+import Dynamics.PressureShareAlignedBridge
+import Dynamics.PressureShareSpring
+import Dynamics.PressureShareSpringDense
+import Dynamics.PressureShareReadings
+import Dynamics.PressureShareRigidDegeneracy
+import Dynamics.PressureShareRigidExposure
+import Dynamics.PressureShareRigidEdge
+import Dynamics.PressureSharePhysicalEdge
+import Dynamics.PressureShareComposition
+import Dynamics.PressureShareWeakLimit
+import Dynamics.AxialPressureVertex
+import Dynamics.AxialSingletAlgebra
+
+/-! Joint literal §25 dependency and theorem-level kernel audit. -/
+open SAQG.Full.Dynamics.PressureShare
+#print axioms material_strain_trace_normalized
+#print axioms material_strain_basis_spans_symmetric_traceless
+#print axioms actual_held_log_length_derivative
+#print axioms SAQG.Full.Dynamics.PressureLineMoments.real_strain_ray_normSq
+#print axioms SAQG.Full.Dynamics.AxialWindow.actual_ring_nullStress_eq_length_deriv
+#print axioms SAQG.Full.Dynamics.AxialWindow.actual_aligned_scalar_cut
+#print axioms SAQG.Full.Dynamics.AxialWindow.actual_aligned_majorana_cut
+#print axioms actual_quartet_line_weights
+#print axioms actual_loaded_ring_pressure_weights
+#print axioms actual_isotropic_pressure_eigenvalues
+#print axioms nonzero_axial_tension_changes_its_static_tensor
+#print axioms actual_aligned_pressure_W
+#print axioms SAQG.Full.Dynamics.PressureLineMoments.aligned_response_on_its_axis
+#print axioms SAQG.Full.Dynamics.PressureLineMoments.aligned_response_no_other_nonzero_eigenvalue
+#print axioms pressure_unique_positive_gain
+#print axioms physical_divider_rotation_angle
+#print axioms actual_aligned_measured_line_drives_the_same_divider
+#print axioms actual_degenerate_rotation_preserves_spectral_reading
+#print axioms actual_measured_pressure_divider
+#print axioms unchanged_full_phase_path_forces_no_line
+#print axioms actual_mounted_spring_graph_closed
+#print axioms actual_mounted_spring_dense_at_held_strain
+#print axioms actual_positive_oscillator_minimum
+#print axioms actual_perpendicular_share_reading
+#print axioms actual_parallel_share_reading
+#print axioms original_pair_and_pressure_calibrated_readings
+#print axioms calibrated_share_slopes_and_fourth_order
+#print axioms original_quiet_screen_complete_level_fraction
+#print axioms empty_region_limit_disables_held_share
+#print axioms original_unloaded_line_phase_same_normalized_measure
+#print axioms original_unloaded_common_first_inverse_moment
+#print axioms original_single_level_pair_is_rigid_exposed
+#print axioms actual_rigid_phase_measured_moment_ratio
+#print axioms actual_joint_weak_loading_pressure_discrepancy
+#print axioms actual_equal_small_shifts_line_phase_strict
+#print axioms original_phase_response_weak_loading_limit
+#print axioms original_single_rigid_loaded_phase_opens_three_halves
+#print axioms resolved_proper_frequency_stays_on_first_pressure_branch
+#print axioms actual_positive_pressure_share_changes_measured_opening
+#print axioms actual_one_rigid_level_nonzero_share_changes_opening

@@ -1,8 +1,14 @@
 # Lean checks for shared-area gravity
 
-[Sixth-edition project](v6/) · [Six joint results](v6/checks/JointSix.txt) · [2,980 named checks](v6/checks/Verified.tsv) · [Page 67 correction](../docs/ERRATUM-17.md)
+[Sixth-edition project](v6/) · [Six joint results](v6/checks/JointSix.txt) · [4,625 named checks](v6/checks/Verified.tsv) · [Page 67 correction](../docs/ERRATUM-17.md)
 
 The [V6 project](v6/) pins Lean 4.37.1 and its dependencies. Its README explains how to rebuild the sources and compare axiom sets. The [build report](v6/checks/BUILD.md) distinguishes compiled modules, imported prerequisites and named checks.
+
+## Sections 25–31
+
+[Section guide](v6/checks/SECTIONS-25-31.md) · [Names by section](v6/checks/SectionNames.tsv) · [Sources by section](v6/checks/SectionModules.tsv)
+
+Run `python3 verify.py --sections-25-31` from `formal/v6` to reproduce the incremental check. The extension adds 1,644 previously unlisted names and a locally supplied proof of the §27 weld identity. The previous 2,980 results remain in the merged index.
 
 ## Earlier companion
 

@@ -1,0 +1,1758 @@
+Lean declaration	Section logs	Audit entry sections	Origin
+SAQG.Foundation.WessZumino.coordBAction_actual_variation	26	26	shared
+SAQG.Foundation.WessZumino.coordKineticRawVariation_by_parts	26	26	new
+SAQG.Foundation.WessZumino.coordMetricPair_actual_variation	26	26	new
+SAQG.Foundation.WessZumino.nullEmbedCov_mixed	26	26	new
+SAQG.Foundation.WessZumino.nullMetricPair_derivative	26	26	new
+SAQG.Full.Dynamics.AxialWindow.actual_aligned_majorana_cut	25	25	shared
+SAQG.Full.Dynamics.AxialWindow.actual_aligned_scalar_cut	25	25	shared
+SAQG.Full.Dynamics.AxialWindow.actual_ring_nullStress_eq_length_deriv	25	25	shared
+SAQG.Full.Dynamics.LoadedBranchChart.branch_contDiffWithinAt	31		shared
+SAQG.Full.Dynamics.LoadedBranchChart.branch_hasDerivAt	31		shared
+SAQG.Full.Dynamics.LoadedBranchChart.physical_branch_local_chart	31		shared
+SAQG.Full.Dynamics.LoadedBranchChart.projector_pos	31		shared
+SAQG.Full.Dynamics.LoadedBranchChart.projector_zero	31		shared
+SAQG.Full.Dynamics.LoadedBranches.branch_spec	31		shared
+SAQG.Full.Dynamics.LoadedBranches.branch_strictMono_pos	31		shared
+SAQG.Full.Dynamics.LoadedBranches.labelled_mass_in_sector	31		shared
+SAQG.Full.Dynamics.LoadedBranches.labelled_zero_mass	31		shared
+SAQG.Full.Dynamics.LoadedSecular.eigenVec_orthogonal	30		new
+SAQG.Full.Dynamics.LoadedSecular.loaded_eigenvalue_avoids_base	30		new
+SAQG.Full.Dynamics.LoadedSecular.loaded_secular_equation	30		new
+SAQG.Full.Dynamics.LoadedSecular.loaded_simple	30		new
+SAQG.Full.Dynamics.LoadedSecular.loaded_weight_secular	30		new
+SAQG.Full.Dynamics.LoadedSecular.secular_hasDerivAt	30		new
+SAQG.Full.Dynamics.LowestLoadedChart.actual_lowest_local_chart	30		new
+SAQG.Full.Dynamics.LowestLoadedChart.chart_inverts_actual	30		new
+SAQG.Full.Dynamics.LowestLoadedChart.lowest_hasDerivAt	30		new
+SAQG.Full.Dynamics.LowestLoadedChart.lowest_strictMonoOn	30		new
+SAQG.Full.Dynamics.LowestLoadedChart.zero_first_weight	30		new
+SAQG.Full.Dynamics.LowestLoadedRatio.loadRatio_regular_eq	31		shared
+SAQG.Full.Dynamics.LowestLoadedRatio.lowest_ratio_regular	31		shared
+SAQG.Full.Dynamics.LowestLoadedRatio.regularRatio_diag	31		shared
+SAQG.Full.Dynamics.LowestLoadedRayleigh.energy_spectral	30		new
+SAQG.Full.Dynamics.LowestLoadedRayleigh.loaded_nonfirst_ge_base_second	30		new
+SAQG.Full.Dynamics.LowestLoadedRayleigh.lowest_in_first_gap	30		new
+SAQG.Full.Dynamics.LowestLoadedRayleigh.lowest_lip_domain	30		new
+SAQG.Full.Dynamics.LowestLoadedRayleigh.lowest_monotone	30		new
+SAQG.Full.Dynamics.LowestLoadedRayleigh.zero_load_first	30		new
+SAQG.Full.Dynamics.MovingShearAbelInverse.original_abel_recovers_amplitude	30	30	new
+SAQG.Full.Dynamics.MovingShearAbelInverse.original_double_abel_primitive	30	30	new
+SAQG.Full.Dynamics.MovingShearActualNuTail.original_compliance_cdf_mass_limit	30	30	new
+SAQG.Full.Dynamics.MovingShearActualNuTail.original_compliance_true_nu_inverse_square_tail	30	30	new
+SAQG.Full.Dynamics.MovingShearActualNuTail.original_compliance_true_nu_tail_envelope	30	30	new
+SAQG.Full.Dynamics.MovingShearArcsine.original_arcsine_kernel_exact	30	30	new
+SAQG.Full.Dynamics.MovingShearArcsine.original_arcsine_kernel_integrable	30	30	new
+SAQG.Full.Dynamics.MovingShearBeta.original_beta_first_moment	30,31	30	new
+SAQG.Full.Dynamics.MovingShearBeta.original_first_profile_pole_ratio	30,31	30	new
+SAQG.Full.Dynamics.MovingShearBeta.original_normalized_beta_mean	30,31	30	new
+SAQG.Full.Dynamics.MovingShearBeta.original_specimen_strict_beta_contrast	30,31	30	new
+SAQG.Full.Dynamics.MovingShearBeta.original_weighted_beta_integrable	30,31	30	new
+SAQG.Full.Dynamics.MovingShearCentred.centred_coordinate_equation	30,31	30	new
+SAQG.Full.Dynamics.MovingShearCentred.centred_port_sq	30,31	30	new
+SAQG.Full.Dynamics.MovingShearCentred.intercept_distinct	30,31	30	new
+SAQG.Full.Dynamics.MovingShearCentred.intercept_lowest_strict	30,31	30	new
+SAQG.Full.Dynamics.MovingShearCentred.intercept_projector_positive	30,31	30	new
+SAQG.Full.Dynamics.MovingShearCentred.original_centre_secular_tomography	30,31	30	new
+SAQG.Full.Dynamics.MovingShearCommonLogCutoff.original_compliance_log_cutoff	30	30	new
+SAQG.Full.Dynamics.MovingShearCommonLogCutoff.original_compliance_log_cutoff_limit	30	30	new
+SAQG.Full.Dynamics.MovingShearCommonMeans.original_cdf_integrable_on_finite_Ioo	30	30	new
+SAQG.Full.Dynamics.MovingShearCommonMeans.original_compliance_inverse_offset_limit	30	30	new
+SAQG.Full.Dynamics.MovingShearCommonMeans.original_guide_cutoff_endpoints	30	30	new
+SAQG.Full.Dynamics.MovingShearCommonMeans.original_truncated_compliance_missing_mass	30	30	new
+SAQG.Full.Dynamics.MovingShearComplianceTail.actual_visible_squared_mass_variance_pos	30	30	new
+SAQG.Full.Dynamics.MovingShearComplianceTail.original_compliance_missing_mass_inverse_square	30	30	new
+SAQG.Full.Dynamics.MovingShearComplianceTail.variance_centered	30	30	new
+SAQG.Full.Dynamics.MovingShearComplianceTail.weightedMean_affine	30	30	new
+SAQG.Full.Dynamics.MovingShearComplianceTail.weightedVariance_affine	30	30	new
+SAQG.Full.Dynamics.MovingShearDetuning.original_dimensionless_detuning	30	30	new
+SAQG.Full.Dynamics.MovingShearDetuning.original_fixed_tension_carrier_scale	30	30	new
+SAQG.Full.Dynamics.MovingShearDetuning.original_narrow_specimen_detuning_and_planck	30	30	new
+SAQG.Full.Dynamics.MovingShearEdgeJet.actual_contact_error_continuous	30,31	30	new
+SAQG.Full.Dynamics.MovingShearEdgeJet.actual_contact_ratio_exact_second_remainder	30,31	30	new
+SAQG.Full.Dynamics.MovingShearEdgeJet.original_lowest_projector_curvature	30,31	30	new
+SAQG.Full.Dynamics.MovingShearEdgeOptical.original_moving_optical_edge_jet	30,31	30	new
+SAQG.Full.Dynamics.MovingShearFarPole.original_distinct_remote_poles_arbitrarily_close	30	30	new
+SAQG.Full.Dynamics.MovingShearFarPole.original_far_pole_sensitivity	30	30	new
+SAQG.Full.Dynamics.MovingShearFirstOptical.original_physical_optical_ratio	30,31	30	new
+SAQG.Full.Dynamics.MovingShearFirstOptical.original_transmitted_pole_formula	30,31	30	new
+SAQG.Full.Dynamics.MovingShearFirstOptical.original_window_below_other_poles	30,31	30	new
+SAQG.Full.Dynamics.MovingShearGapChart.actual_gapAt_pos	30,31	30	new
+SAQG.Full.Dynamics.MovingShearGapChart.actual_return_derivative	30,31	30	new
+SAQG.Full.Dynamics.MovingShearGapChart.original_rank_one_opening_data	30,31	30	new
+SAQG.Full.Dynamics.MovingShearGapChart.original_return_positive	30,31	30	new
+SAQG.Full.Dynamics.MovingShearGapChart.original_window_ratio_centre	30,31	30	new
+SAQG.Full.Dynamics.MovingShearGapChart.slope_cont_at	30,31	30	new
+SAQG.Full.Dynamics.MovingShearGuideCutoff.original_compliance_cdf_cutoff_length	30	30	new
+SAQG.Full.Dynamics.MovingShearGuideCutoff.original_compliance_cdf_finite_jacobian	30	30	new
+SAQG.Full.Dynamics.MovingShearGuideCutoff.original_guide_image_open_cutoff	30	30	new
+SAQG.Full.Dynamics.MovingShearHarmonic.actual_edge_difference_slope_from_bigO	30	30	new
+SAQG.Full.Dynamics.MovingShearHarmonic.original_inferred_harmonic_gap	30	30	new
+SAQG.Full.Dynamics.MovingShearLoadReconstruction.actual_reconstruction_regular_integrand	30	30	new
+SAQG.Full.Dynamics.MovingShearLoadReconstruction.original_load_reconstruction_exponential	30	30	new
+SAQG.Full.Dynamics.MovingShearMixedThresholdCheck.original_independent_mixed_threshold_reads_second_mass	30	30	new
+SAQG.Full.Dynamics.MovingShearNuBase.original_compliance_real_tail_eq	30	30	new
+SAQG.Full.Dynamics.MovingShearNuBase.original_nu_ae_occupied	30	30	new
+SAQG.Full.Dynamics.MovingShearNuDivergence.original_nu_infinite_second_moment	30	30	new
+SAQG.Full.Dynamics.MovingShearNuDivergence.original_nu_truncated_second_moment_unbounded	30	30	new
+SAQG.Full.Dynamics.MovingShearNuFirstMean.actual_guide_minus_edge_atTop	30	30	new
+SAQG.Full.Dynamics.MovingShearNuFirstMean.original_measured_nu_first_mean	30	30	new
+SAQG.Full.Dynamics.MovingShearNuFirstMean.original_pair_and_compliance_share_first_mean	30	30	new
+SAQG.Full.Dynamics.MovingShearNuFirstTail.original_nu_uniform_first_tail	30	30	new
+SAQG.Full.Dynamics.MovingShearNuLogMean.original_pair_and_compliance_share_log_mean	30	30	new
+SAQG.Full.Dynamics.MovingShearOpticalAbel.original_actual_abel_inversion	30	30	new
+SAQG.Full.Dynamics.MovingShearOpticalAbel.original_first_opening_is_abel	30	30	new
+SAQG.Full.Dynamics.MovingShearOpticalRegularity.actual_centred_ratio_smooth_at	30	30	new
+SAQG.Full.Dynamics.MovingShearOpticalRegularity.actual_normalized_profile_at_zero	30	30	new
+SAQG.Full.Dynamics.MovingShearOpticalRegularity.actual_normalized_profile_on_physical_window	30	30	new
+SAQG.Full.Dynamics.MovingShearOpticalRegularity.actual_normalized_profile_smooth	30	30	new
+SAQG.Full.Dynamics.MovingShearOpticalTomography.original_same_optical_record_recovers_return	30	30	new
+SAQG.Full.Dynamics.MovingShearPhysicalWindowTime.original_frequency_change	30	30	new
+SAQG.Full.Dynamics.MovingShearPhysicalWindowTime.original_measured_time_amplitude_pointwise	30	30	new
+SAQG.Full.Dynamics.MovingShearPhysicalWindowTime.original_time_amplitude_edge_normalization	30	30	new
+SAQG.Full.Dynamics.MovingShearPositiveCalibration.original_positive_preparation_with_actual_compliance	30	30	new
+SAQG.Full.Dynamics.MovingShearPositiveCalibration.original_positive_specimen_unchanged	30	30	new
+SAQG.Full.Dynamics.MovingShearPositiveIntercept.original_loaded_static_inverse_at_intercept	30	30	new
+SAQG.Full.Dynamics.MovingShearPositiveIntercept.original_positive_intercept_preparation	30	30	new
+SAQG.Full.Dynamics.MovingShearPositiveVisible.original_positive_intercept_actual_first_order_mass_and_weight	30	30	new
+SAQG.Full.Dynamics.MovingShearPositiveVisible.original_positive_intercept_same_loaded_family	30	30	new
+SAQG.Full.Dynamics.MovingShearRational.original_tomography_inverted_samples_unique	30	30	new
+SAQG.Full.Dynamics.MovingShearRational.original_tomography_rational_degrees	30	30	new
+SAQG.Full.Dynamics.MovingShearRationalPoles.original_higher_pole_residue	30	30	new
+SAQG.Full.Dynamics.MovingShearRationalPoles.original_unique_visible_pole_and_weight	30	30	new
+SAQG.Full.Dynamics.MovingShearRescale.actual_scaled_port_resolvent	30	30	new
+SAQG.Full.Dynamics.MovingShearRescale.original_aperture_rescaling	30	30	new
+SAQG.Full.Dynamics.MovingShearRescale.original_scaled_body_keeps_weight	30	30	new
+SAQG.Full.Dynamics.MovingShearRescale.original_scaled_guide_charge_linear	30	30	new
+SAQG.Full.Dynamics.MovingShearReturnJets.original_higher_return_all_derivatives_positive	30	30	new
+SAQG.Full.Dynamics.MovingShearReturnJets.original_higher_return_iterated_derivatives	30	30	new
+SAQG.Full.Dynamics.MovingShearReturnJets.original_higher_return_jet_step	30	30	new
+SAQG.Full.Dynamics.MovingShearSignCriterion.two_vanishing_moments_force_three_sign_changes	30	30	new
+SAQG.Full.Dynamics.MovingShearSmoothDivision.actual_smooth_slope_all_orders	30	30	new
+SAQG.Full.Dynamics.MovingShearSmoothDivision.actual_smooth_slope_exact	30	30	new
+SAQG.Full.Dynamics.MovingShearSmoothDivision.actual_smooth_slope_zero	30	30	new
+SAQG.Full.Dynamics.MovingShearSpecimen.actual_firstOrderSpecimen_exists	30	30	new
+SAQG.Full.Dynamics.MovingShearSpecimen.original_specimen_compliance_closed	30	30	new
+SAQG.Full.Dynamics.MovingShearSpecimen.original_specimen_lowest_eigenvalue	30	30	new
+SAQG.Full.Dynamics.MovingShearSpecimenOptical.original_specimen_operating_thresholds	30	30	new
+SAQG.Full.Dynamics.MovingShearSpecimenOptical.original_specimen_ratio_factor	30	30	new
+SAQG.Full.Dynamics.MovingShearSpecimenOptical.original_specimen_same_body_three_way_test	30	30	new
+SAQG.Full.Dynamics.MovingShearSpecimenScale.original_specimen_absolute_transmitted_signal	30	30	new
+SAQG.Full.Dynamics.MovingShearSpecimenScale.original_specimen_frequency_resolution_scale	30	30	new
+SAQG.Full.Dynamics.MovingShearSpecimenSignal.original_actual_specimen_pair_and_difference_absolute_scale	30	30	new
+SAQG.Full.Dynamics.MovingShearStrictFirst.original_actual_pair_strictly_below_pole_at_first_band	30	30	new
+SAQG.Full.Dynamics.MovingShearTimeCutoff.original_compact_pair_and_difference_time_transforms	30	30	new
+SAQG.Full.Dynamics.MovingShearTimeCutoff.original_cutoff_amplitudes_compact_smooth	30	30	new
+SAQG.Full.Dynamics.MovingShearTimeLeadSlope.original_normalized_profile_actual_derivative	30	30	new
+SAQG.Full.Dynamics.MovingShearTuning.original_static_bubble_uniform	30	30	new
+SAQG.Full.Dynamics.MovingShearTuning.original_tuning_actual_J_bounds	30	30	new
+SAQG.Full.Dynamics.MovingShearUVActualPair.original_pair_sampler_actual_load_on_rectangle	30	30	new
+SAQG.Full.Dynamics.MovingShearUVActualPair.original_pair_sampler_actual_probe	30	30	new
+SAQG.Full.Dynamics.MovingShearUVActualPair.original_pair_sampler_first_moment_at_load	30	30	new
+SAQG.Full.Dynamics.MovingShearUVActualPair.original_pair_sampler_log_moment_at_load	30	30	new
+SAQG.Full.Dynamics.MovingShearUVActualPair.original_pair_sampler_mass_square_box	30	30	new
+SAQG.Full.Dynamics.MovingShearUVAnchor.original_first_loaded_mass_moment	30	30	new
+SAQG.Full.Dynamics.MovingShearUVAnchor.original_loaded_log_renormalized_limit	30	30	new
+SAQG.Full.Dynamics.MovingShearUVAnchor.original_loaded_resolvent_log_primitive	30	30	new
+SAQG.Full.Dynamics.MovingShearUVComplianceCorrected.correctedCompliance_measurable	30	30	new
+SAQG.Full.Dynamics.MovingShearUVComplianceCorrected.original_compliance_corrected_exposure_upper	30	30	new
+SAQG.Full.Dynamics.MovingShearUVComplianceCorrected.original_conditional_compliance_corrected_upper	30	30	new
+SAQG.Full.Dynamics.MovingShearUVComplianceCorrected.original_exposure_real_area	30	30	new
+SAQG.Full.Dynamics.MovingShearUVComplianceCorrected.original_nu_truncated_square_integrable	30	30	new
+SAQG.Full.Dynamics.MovingShearUVCumulativeIntegral.original_measured_compliance_cutoff	30	30	new
+SAQG.Full.Dynamics.MovingShearUVCumulativeIntegral.original_measured_pair_cutoff	30	30	new
+SAQG.Full.Dynamics.MovingShearUVCumulativeIntegral.original_signed_cumulative_is_same_spectra	30	30	new
+SAQG.Full.Dynamics.MovingShearUVCutoffSign.eventual_positive_cutoffs_to_zero_force_late_negative_probes	30	30	new
+SAQG.Full.Dynamics.MovingShearUVCutoffSign.two_true_cutoff_moments_force_three_probe_sign_changes	30	30	new
+SAQG.Full.Dynamics.MovingShearUVCutoffSignAE.true_ae_cutoff_moments_force_three_probe_sign_changes	30	30	new
+SAQG.Full.Dynamics.MovingShearUVEarlyQuiet.original_quiet_gap_edges	30	30	new
+SAQG.Full.Dynamics.MovingShearUVEarlyQuiet.original_uv_early_true_positive	30	30	new
+SAQG.Full.Dynamics.MovingShearUVExposureMeans.original_compliance_gap_exposure_probe	30	30	new
+SAQG.Full.Dynamics.MovingShearUVExposureMeans.original_compliance_log_sample_integrable	30	30	new
+SAQG.Full.Dynamics.MovingShearUVExposureMeans.original_exposure_pair_and_compliance_first_mean	30	30	new
+SAQG.Full.Dynamics.MovingShearUVExposureMeans.original_exposure_pair_and_compliance_log_mean	30	30	new
+SAQG.Full.Dynamics.MovingShearUVExposureMeans.original_pair_log_sample_integrable	30	30	new
+SAQG.Full.Dynamics.MovingShearUVExposureMeans.original_pair_sampler_real_exposure_probe	30	30	new
+SAQG.Full.Dynamics.MovingShearUVMeasuredDifference.density_mass_certificate	30	30	new
+SAQG.Full.Dynamics.MovingShearUVMeasuredDifference.originalComplianceGaps_finite	30	30	new
+SAQG.Full.Dynamics.MovingShearUVMeasuredDifference.original_compliance_density_quiet	30	30	new
+SAQG.Full.Dynamics.MovingShearUVMeasuredDifference.original_compliance_gaps_floor	30	30	new
+SAQG.Full.Dynamics.MovingShearUVMeasuredDifference.original_compliance_measure_mass_eq_guide	30	30	new
+SAQG.Full.Dynamics.MovingShearUVMeasuredDifference.original_signed_shear_integrable_and_zero_static	30	30	new
+SAQG.Full.Dynamics.MovingShearUVMeasuredDifference.original_signed_shear_locally_weighted_integrable	30	30	new
+SAQG.Full.Dynamics.MovingShearUVMeasuredDifference.original_signed_shear_nonneg_below_compliance_edge	30	30	new
+SAQG.Full.Dynamics.MovingShearUVMeasuredDifference.original_signed_shear_zero_nonpositive	30	30	new
+SAQG.Full.Dynamics.MovingShearUVPairCorrected.original_pair_corrected_residual_average_lower	30	30	new
+SAQG.Full.Dynamics.MovingShearUVPairCorrected.original_pair_corrected_residual_integrable	30	30	new
+SAQG.Full.Dynamics.MovingShearUVPairCorrected.original_pair_mass_sum_integrable	30	30	new
+SAQG.Full.Dynamics.MovingShearUVPrimitive.original_pair_cutoff_primitive	30	30	new
+SAQG.Full.Dynamics.MovingShearUVResidual.original_cutoff_log_residual_tendsto	30	30	new
+SAQG.Full.Dynamics.MovingShearUVResidual.original_occupied_cutoff_log_residual	30	30	new
+SAQG.Full.Dynamics.MovingShearUVResidual.original_occupied_cutoff_residual_deriv	30	30	new
+SAQG.Full.Dynamics.MovingShearUVResidualAverage.complianceLogResidual_measurable	30	30	new
+SAQG.Full.Dynamics.MovingShearUVResidualAverage.original_average_uv_log_residual_difference_tendsto	30	30	new
+SAQG.Full.Dynamics.MovingShearUVResidualAverage.original_compliance_gaps_first_absolute_moment	30	30	new
+SAQG.Full.Dynamics.MovingShearUVResidualAverage.original_compliance_log_residual_average_tendsto	30	30	new
+SAQG.Full.Dynamics.MovingShearUVResidualAverage.original_compliance_log_residual_integrable	30	30	new
+SAQG.Full.Dynamics.MovingShearUVResidualAverage.original_pair_log_residual_average_tendsto	30	30	new
+SAQG.Full.Dynamics.MovingShearUVResidualAverage.original_pair_log_residual_integrable	30	30	new
+SAQG.Full.Dynamics.MovingShearUVResidualAverage.pairLogResidual_measurable	30	30	new
+SAQG.Full.Dynamics.MovingShearUVResidualBounds.original_compliance_cutoff_residual_upper	30	30	new
+SAQG.Full.Dynamics.MovingShearUVResidualBounds.original_compliance_residual_abs_dominated	30	30	new
+SAQG.Full.Dynamics.MovingShearUVResidualBounds.original_compliance_residual_first_moment_dominates	30	30	new
+SAQG.Full.Dynamics.MovingShearUVResidualBounds.original_compliance_residual_global_tail_upper	30	30	new
+SAQG.Full.Dynamics.MovingShearUVResidualBounds.original_equal_gap_cutoff_square_root	30	30	new
+SAQG.Full.Dynamics.MovingShearUVResidualBounds.original_occupied_pair_residual_nonpos	30	30	new
+SAQG.Full.Dynamics.MovingShearUVResidualBounds.original_pair_cutoff_residual_abs_bound	30	30	new
+SAQG.Full.Dynamics.MovingShearUVResidualBounds.original_pair_cutoff_residual_lower	30	30	new
+SAQG.Full.Dynamics.MovingShearUVScalar.actual_compliance_pointwise_uv_lower	30	30	new
+SAQG.Full.Dynamics.MovingShearUVScalar.actual_equal_gap_profile	30	30	new
+SAQG.Full.Dynamics.MovingShearUVScalar.actual_pair_normalized_uv_upper	30	30	new
+SAQG.Full.Dynamics.MovingShearUVScalar.inv_sqrt_one_sub_lower_quadratic	30	30	new
+SAQG.Full.Dynamics.MovingShearUVScalar.inv_sqrt_one_sub_upper_quadratic	30	30	new
+SAQG.Full.Dynamics.MovingShearUVScalar.same_normalized_pair_clamped_density	30	30	new
+SAQG.Full.Dynamics.MovingShearUVSignClosure.original_compliance_gaps_area	30	30	new
+SAQG.Full.Dynamics.MovingShearUVSignClosure.original_cumulative_eq_corrected_difference	30	30	new
+SAQG.Full.Dynamics.MovingShearUVSignClosure.original_cumulative_eq_residual_difference	30	30	new
+SAQG.Full.Dynamics.MovingShearUVSignClosure.original_signed_cumulative_eventually_positive_of_exposure_means	30	30	new
+SAQG.Full.Dynamics.MovingShearUVSignClosure.original_uv_three_sign_reversals	30	30	new
+SAQG.Full.Dynamics.MovingShearUVSignClosure.original_uv_three_sign_reversals_of_exposure_means	30	30	new
+SAQG.Full.Dynamics.PressureLineMoments.actual_cut_integral_weak_loading_cubic_bound	25		shared
+SAQG.Full.Dynamics.PressureLineMoments.actual_finite_port_vs_held_pressure_at_same_edge	25		shared
+SAQG.Full.Dynamics.PressureLineMoments.actual_weak_loading_cubic_bound	25		shared
+SAQG.Full.Dynamics.PressureLineMoments.aligned_response_no_other_nonzero_eigenvalue	25	25	new
+SAQG.Full.Dynamics.PressureLineMoments.aligned_response_on_its_axis	25	25	new
+SAQG.Full.Dynamics.PressureLineMoments.lineRatio_scale_actual	25		shared
+SAQG.Full.Dynamics.PressureLineMoments.phaseOne_scale_actual	25		shared
+SAQG.Full.Dynamics.PressureLineMoments.phaseTwo_scale_actual	25		shared
+SAQG.Full.Dynamics.PressureLineMoments.real_strain_ray_normSq	25	25	new
+SAQG.Full.Dynamics.PressureShare.actual_aligned_cfc_complement	25		new
+SAQG.Full.Dynamics.PressureShare.actual_aligned_measured_line_drives_the_same_divider	25	25	new
+SAQG.Full.Dynamics.PressureShare.actual_aligned_pressure_W	25	25	new
+SAQG.Full.Dynamics.PressureShare.actual_aligned_read_uses_the_same_positive_complement	25		new
+SAQG.Full.Dynamics.PressureShare.actual_axis_projection_algebra	25		new
+SAQG.Full.Dynamics.PressureShare.actual_degenerate_rotation_preserves_spectral_reading	25	25	new
+SAQG.Full.Dynamics.PressureShare.actual_equal_small_shifts_line_phase_strict	25	25	new
+SAQG.Full.Dynamics.PressureShare.actual_held_log_length_derivative	25	25	new
+SAQG.Full.Dynamics.PressureShare.actual_isotropic_pressure_covariance	25		new
+SAQG.Full.Dynamics.PressureShare.actual_isotropic_pressure_eigenvalues	25	25	new
+SAQG.Full.Dynamics.PressureShare.actual_isotropic_static_direction_tensor	25		new
+SAQG.Full.Dynamics.PressureShare.actual_joint_weak_loading_pressure_discrepancy	25	25	new
+SAQG.Full.Dynamics.PressureShare.actual_loaded_ring_pressure_weights	25	25	new
+SAQG.Full.Dynamics.PressureShare.actual_measured_pressure_divider	25	25	new
+SAQG.Full.Dynamics.PressureShare.actual_mounted_spring_dense_at_held_strain	25	25	new
+SAQG.Full.Dynamics.PressureShare.actual_mounted_spring_graph_closed	25	25	new
+SAQG.Full.Dynamics.PressureShare.actual_one_rigid_level_nonzero_share_changes_opening	25	25	new
+SAQG.Full.Dynamics.PressureShare.actual_parallel_share_reading	25	25	new
+SAQG.Full.Dynamics.PressureShare.actual_perpendicular_share_reading	25	25	new
+SAQG.Full.Dynamics.PressureShare.actual_positive_oscillator_minimum	25	25	new
+SAQG.Full.Dynamics.PressureShare.actual_positive_pressure_share_changes_measured_opening	25	25	new
+SAQG.Full.Dynamics.PressureShare.actual_quartet_line_weights	25	25	new
+SAQG.Full.Dynamics.PressureShare.actual_rectangular_pushforward	25		new
+SAQG.Full.Dynamics.PressureShare.actual_rigid_phase_measured_moment_ratio	25	25	new
+SAQG.Full.Dynamics.PressureShare.actual_rigid_rectangle_first_moments	25		new
+SAQG.Full.Dynamics.PressureShare.actual_ring_pressure_moments_are_original_sums	25		new
+SAQG.Full.Dynamics.PressureShare.actual_shifted_quartet_measure_moments	25		new
+SAQG.Full.Dynamics.PressureShare.calibrated_share_slopes_and_fourth_order	25	25	new
+SAQG.Full.Dynamics.PressureShare.empty_region_limit_disables_held_share	25	25	new
+SAQG.Full.Dynamics.PressureShare.held_pressure_kernel_two_derivatives	25		new
+SAQG.Full.Dynamics.PressureShare.held_species_pressure_integral	25		new
+SAQG.Full.Dynamics.PressureShare.inverse_pressure_multiplier_dense_range	25		new
+SAQG.Full.Dynamics.PressureShare.isotropic_actual_fourth_moments	25		new
+SAQG.Full.Dynamics.PressureShare.literal_rectangular_scaling	25		new
+SAQG.Full.Dynamics.PressureShare.material_strain_actual_direction_coeff	25		new
+SAQG.Full.Dynamics.PressureShare.material_strain_basis_spans_symmetric_traceless	25	25	new
+SAQG.Full.Dynamics.PressureShare.material_strain_trace_normalized	25	25	new
+SAQG.Full.Dynamics.PressureShare.measured_ring_pressure_actual_hasSum	25		new
+SAQG.Full.Dynamics.PressureShare.nonzero_axial_tension_changes_its_static_tensor	25	25	new
+SAQG.Full.Dynamics.PressureShare.normalized_physical_contraction_iff_budget	25		new
+SAQG.Full.Dynamics.PressureShare.original_equal_gap_raw_cuts_coincide_after_scaling	25		new
+SAQG.Full.Dynamics.PressureShare.original_pair_and_pressure_calibrated_readings	25	25	new
+SAQG.Full.Dynamics.PressureShare.original_phase_response_weak_loading_limit	25	25	new
+SAQG.Full.Dynamics.PressureShare.original_quiet_screen_complete_level_fraction	25	25	new
+SAQG.Full.Dynamics.PressureShare.original_rigid_phase_first_triangle	25		new
+SAQG.Full.Dynamics.PressureShare.original_single_level_pair_is_rigid_exposed	25	25	new
+SAQG.Full.Dynamics.PressureShare.original_single_rigid_loaded_phase_opens_three_halves	25	25	new
+SAQG.Full.Dynamics.PressureShare.original_unloaded_common_first_inverse_moment	25	25	new
+SAQG.Full.Dynamics.PressureShare.original_unloaded_line_phase_same_normalized_measure	25	25	new
+SAQG.Full.Dynamics.PressureShare.physical_divider_rotation_angle	25	25	new
+SAQG.Full.Dynamics.PressureShare.physical_pressure_port_gram	25		new
+SAQG.Full.Dynamics.PressureShare.pressure_defect_square_root_intertwines	25		shared
+SAQG.Full.Dynamics.PressureShare.pressure_other_defect_nonnegative	25		shared
+SAQG.Full.Dynamics.PressureShare.pressure_reciprocal_block_unitary	25		shared
+SAQG.Full.Dynamics.PressureShare.pressure_unique_positive_gain	25	25	shared
+SAQG.Full.Dynamics.PressureShare.resolved_proper_frequency_stays_on_first_pressure_branch	25	25	new
+SAQG.Full.Dynamics.PressureShare.same_quiet_screen_share_fraction	25		new
+SAQG.Full.Dynamics.PressureShare.unchanged_full_phase_path_forces_no_line	25	25	shared
+SAQG.Full.Dynamics.Section16LoadedPoles.actual_pole_edge_strict	30		shared
+SAQG.Full.Dynamics.Section16LoadedPoles.loaded_characteristic_polynomial	30		shared
+SAQG.Full.Dynamics.Section16LoadedPoles.loaded_det_ratio	30		shared
+SAQG.Full.Dynamics.Section16LoadedPoles.unloaded_harmonic_first_strict	30		shared
+SAQG.Full.Dynamics.Section16PoleDensity.collective_single_absorption	30		shared
+SAQG.Full.Dynamics.Section16PoleDensity.collective_single_law_density	30		shared
+SAQG.Full.Dynamics.Section16PoleDensityMeasure.actual_pole_measure_is_mixed_density	30		shared
+SAQG.Full.Dynamics.Section16PoleDensityMeasure.pole_measure_is_mixed_density	30		shared
+SAQG.Full.Dynamics.Section16PoleMeasure.actual_pole_first_moment_top	30		shared
+SAQG.Full.Dynamics.Section16PoleMeasure.actual_pole_stationary_response	30		shared
+SAQG.Full.Dynamics.Section16PoleMeasure.pole_measure_probe_lintegral	30		shared
+SAQG.Full.Dynamics.Section16PoleMeasure.pole_measure_total_mass	30		shared
+SAQG.Full.Dynamics.Section16PoleMeasure.positivePoleMeasure	30		shared
+SAQG.Full.Dynamics.Section16PoleOnset.actual_first_pole_absorbs	31		shared
+SAQG.Full.Dynamics.Section16PoleOnset.actual_first_pole_onset_coefficient	31		shared
+SAQG.Full.Dynamics.Section16PoleOnset.actual_first_pole_window	31		shared
+SAQG.Full.Dynamics.Section16Reciprocal.compliance_no_absorption_below_its_edge	30		shared
+SAQG.Full.Dynamics.Section16Reciprocal.inverse_port_derivative	30		shared
+SAQG.Full.Dynamics.Section16Reciprocal.inverse_port_strict_increment	30		shared
+SAQG.Full.Dynamics.Section16Reciprocal.literal_pole_compliance_integrand_order	30		shared
+SAQG.Full.Dynamics.Section16Reciprocal.strict_variance_all_shift	30		shared
+SAQG.Full.Dynamics.Section30.Watson.actual_watson_cutoff_remainder_at_origin	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.actual_watson_cutoff_remainder_finite	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.actual_watson_cutoff_remainder_from_right	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.actual_watson_cutoff_remainder_literal	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.actual_watson_cutoff_remainder_relation	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.actual_watson_cutoff_tail_polynomial	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.actual_watson_cutoff_weighted_tail_tendsto	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.actual_watson_right_cutoff_ladder	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.cutoff_divided_difference_exact	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.cutoff_divided_difference_finite	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.cutoff_divided_difference_origin	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.cutoff_exists_finite_extension_from_right	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.cutoff_right_primitive_exact	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.damped_general_half_moment	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.damped_half_gaussian	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.damped_model_recurrence	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.damped_phase_asymptotic	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.damped_power_hasDerivAt	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.damped_power_integrable	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.damped_power_tendsto_top	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.damped_power_tendsto_zero	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.five_halves_readout	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.gamma_five_halves	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.gamma_seven_halves	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.halfline_ibp	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.initial_singular_bound	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.iterated_halfline_ibp	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.iterated_singular_remainder_bound	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.localized_watson_model	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.model_natural_rescale	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.model_normalized_difference	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.normalized_model_isBigO_sub	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.normalized_model_value	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.original_retarded_cut_phase_and_deficit	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.oscillatory_damped_exact	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.outer_singular_bound	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.phase_hasDerivAt	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.phase_norm	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.physical_sine_asymptotic_from_complex	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.printed_complex_real_im	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.real_imag_preserves_oscillatory_error	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.real_sine_from_complex_halfline	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.seven_halves_readout	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.singular_fourier_bound	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.smooth_right_compact_sine_asymptotic	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.smoothed_weighted_ladder_asymptotic	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.watson_smooth_coefficient_finite	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.watson_smooth_coefficient_next	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.weighted_power_integrable	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.weighted_power_ladder	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.weighted_power_left_boundary	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.weighted_power_norm	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.weighted_power_right_boundary	30	30	new
+SAQG.Full.Dynamics.Section30.Watson.weighted_power_step	30	30	new
+SAQG.Full.Dynamics.Section31.actual_compliance_dark_poles_bright_in_window	31	31	new
+SAQG.Full.Dynamics.Section31.actual_compliance_one_station_bound	31	31	new
+SAQG.Full.Dynamics.Section31.actual_first_chart_data	31	31	new
+SAQG.Full.Dynamics.Section31.actual_first_comparison_window_nonempty	31	31	new
+SAQG.Full.Dynamics.Section31.actual_first_ratio_is_exact_mass_coordinate	31	31	new
+SAQG.Full.Dynamics.Section31.actual_first_window_second_derivative_contrast	31	31	new
+SAQG.Full.Dynamics.Section31.actual_first_window_shape_jet	31	31	new
+SAQG.Full.Dynamics.Section31.actual_four_station_compliance_cut_zero	31	31	new
+SAQG.Full.Dynamics.Section31.actual_held_pair_scan_derivatives	31	31	new
+SAQG.Full.Dynamics.Section31.actual_mass_tail_to_pulse_average	31	31	new
+SAQG.Full.Dynamics.Section31.actual_matter_slope_strictly_falls	31	31	new
+SAQG.Full.Dynamics.Section31.actual_matter_spectral_sum_interior	31	31	new
+SAQG.Full.Dynamics.Section31.actual_matter_spectral_sum_right	31	31	new
+SAQG.Full.Dynamics.Section31.actual_pair_first_window_lip_profile	31	31	new
+SAQG.Full.Dynamics.Section31.actual_pair_measured_pulse_formula	31	31	new
+SAQG.Full.Dynamics.Section31.actual_quadratic_load_second_harmonic	31	31	new
+SAQG.Full.Dynamics.Section31.actual_rank_one_matter_curvature	31	31	new
+SAQG.Full.Dynamics.Section31.actual_rectangle_normalized_strict_excess	31	31	new
+SAQG.Full.Dynamics.Section31.actual_same_specimen_unpulsed_readouts	31	31	new
+SAQG.Full.Dynamics.Section31.actual_secant_triangular_continuous_endpoints	31	31	new
+SAQG.Full.Dynamics.Section31.actual_second_secant_triangular_integral	31	31	new
+SAQG.Full.Dynamics.Section31.actual_settled_load_strict_excess	31	31	new
+SAQG.Full.Dynamics.Section31.actual_settled_mass_pair_profile	31	31	new
+SAQG.Full.Dynamics.Section31.actual_settled_same_body_mass_comparison	31	31	new
+SAQG.Full.Dynamics.Section31.actual_station_compliance_full_integrable	31	31	new
+SAQG.Full.Dynamics.Section31.actual_station_compliance_profile_dark	31	31	new
+SAQG.Full.Dynamics.Section31.actual_station_compliance_profile_integrable	31	31	new
+SAQG.Full.Dynamics.Section31.actual_station_difference_localizes_rectangle	31	31	new
+SAQG.Full.Dynamics.Section31.actual_two_band_normalized_pulse_shape	31	31	new
+SAQG.Full.Dynamics.Section31.actual_two_level_entire_probe_window	31	31	new
+SAQG.Full.Dynamics.Section31.actual_two_level_equal_dressed_weights	31	31	new
+SAQG.Full.Dynamics.Section31.actual_two_level_exact_normalized_curvature	31	31	new
+SAQG.Full.Dynamics.Section31.actual_two_level_exact_normalized_pulse	31	31	new
+SAQG.Full.Dynamics.Section31.actual_two_level_right_curvature_value	31	31	new
+SAQG.Full.Dynamics.Section31.actual_unpulsed_pair_pole_beta_ratio	31	31	new
+SAQG.Full.Dynamics.Section31.actual_unpulsed_two_band_ratio_strict	31	31	new
+SAQG.Full.Dynamics.Section31.bare_chart_matter_hasDerivWithinAt	31	31	new
+SAQG.Full.Dynamics.Section31.bare_two_level_window_persists	31	31	new
+SAQG.Full.Dynamics.Section31.bright_pole_holder_curvature	31	31	new
+SAQG.Full.Dynamics.Section31.bright_pole_strict_mass_derivatives	31	31	new
+SAQG.Full.Dynamics.Section31.calibrated_band_offset_and_gain	31	31	new
+SAQG.Full.Dynamics.Section31.causal_reference_elastic_transfer	31	31	shared
+SAQG.Full.Dynamics.Section31.causal_reference_upper_halfplane_no_poles	31	31	shared
+SAQG.Full.Dynamics.Section31.displacement_imaginary_part_does_not_isolate_absorption	31	31	shared
+SAQG.Full.Dynamics.Section31.entire_actual_lowest_below_first_secular_zero	31	31	new
+SAQG.Full.Dynamics.Section31.equal_two_level_pulse_exact_bracket	31	31	new
+SAQG.Full.Dynamics.Section31.first_window_literal_four_edges	31	31	new
+SAQG.Full.Dynamics.Section31.isolated_absorption_ignores_real_support	31	31	shared
+SAQG.Full.Dynamics.Section31.literal_compliance_edge_primitive	31	31	new
+SAQG.Full.Dynamics.Section31.load_chart_hasDerivAt	31	31	new
+SAQG.Full.Dynamics.Section31.matterVelocity_hasDerivAt	31	31	new
+SAQG.Full.Dynamics.Section31.matter_velocity_weight_integrable	31	31	new
+SAQG.Full.Dynamics.Section31.measured_bridge_null	31	31	shared
+SAQG.Full.Dynamics.Section31.measured_bridge_reciprocity	31	31	shared
+SAQG.Full.Dynamics.Section31.measured_two_reaction_nulls	31	31	shared
+SAQG.Full.Dynamics.Section31.null_graph_gauss_exact	31	31	new
+SAQG.Full.Dynamics.Section31.null_graph_gauss_odd_overlap_limit	31	31	new
+SAQG.Full.Dynamics.Section31.null_graph_metric_inverse	31	31	new
+SAQG.Full.Dynamics.Section31.null_graph_normal_and_two_tangents	31	31	new
+SAQG.Full.Dynamics.Section31.one_station_work_cancels_from_measured_rectangle	31	31	new
+SAQG.Full.Dynamics.Section31.original_actual_three_settled_load_secants	31	31	new
+SAQG.Full.Dynamics.Section31.original_bare_pair_pulse_is_settled_mass_weight	31	31	new
+SAQG.Full.Dynamics.Section31.original_bare_secular_interlacing	31	31	new
+SAQG.Full.Dynamics.Section31.original_beta_average_strict	31	31	new
+SAQG.Full.Dynamics.Section31.original_centred_higher_geometric	31	31	new
+SAQG.Full.Dynamics.Section31.original_centred_inverse_positive_geometric	31	31	new
+SAQG.Full.Dynamics.Section31.original_compliance_pole_bare_right_scan_derivatives	31	31	new
+SAQG.Full.Dynamics.Section31.original_first_chart_mass_lifts	31	31	new
+SAQG.Full.Dynamics.Section31.original_first_numerator_continuous	31	31	new
+SAQG.Full.Dynamics.Section31.original_first_numerator_strict	31	31	new
+SAQG.Full.Dynamics.Section31.original_first_ratio_is_inverse_elasticity	31	31	new
+SAQG.Full.Dynamics.Section31.original_first_window_three_strict_cuts	31	31	new
+SAQG.Full.Dynamics.Section31.original_four_station_compliance_cut_zero	31	31	new
+SAQG.Full.Dynamics.Section31.original_four_station_cut_pair_integral	31	31	new
+SAQG.Full.Dynamics.Section31.original_four_station_cut_pole_integral	31	31	new
+SAQG.Full.Dynamics.Section31.original_inverse_load_positive_residue	31	31	new
+SAQG.Full.Dynamics.Section31.original_mass_pulse_strict_frequency_on_same_body	31	31	new
+SAQG.Full.Dynamics.Section31.original_nested_inverse_converges_in_full_first_window	31	31	new
+SAQG.Full.Dynamics.Section31.original_odd_measured_line_forcing	31	31	new
+SAQG.Full.Dynamics.Section31.original_pair_bare_right_scan_derivatives	31	31	new
+SAQG.Full.Dynamics.Section31.original_pair_cut_in_squared_mass_coordinate	31	31	new
+SAQG.Full.Dynamics.Section31.original_pole_cut_identity	31	31	new
+SAQG.Full.Dynamics.Section31.original_pole_cut_in_squared_mass_coordinate	31	31	new
+SAQG.Full.Dynamics.Section31.original_same_body_interior_pulse_choices	31	31	new
+SAQG.Full.Dynamics.Section31.original_same_gain_band_ratio	31	31	new
+SAQG.Full.Dynamics.Section31.original_station_all_pairs_sampling_at_load	31	31	new
+SAQG.Full.Dynamics.Section31.original_station_chart_curvature_matches_spectrum	31	31	new
+SAQG.Full.Dynamics.Section31.original_station_double_primitive	31	31	new
+SAQG.Full.Dynamics.Section31.original_station_full_preparation_is_per_load_integral	31	31	new
+SAQG.Full.Dynamics.Section31.original_station_only_lowest_pair_density	31	31	new
+SAQG.Full.Dynamics.Section31.original_station_optical_pair_as_chart_weight	31	31	new
+SAQG.Full.Dynamics.Section31.original_station_optical_pair_coefficient	31	31	new
+SAQG.Full.Dynamics.Section31.original_station_per_load_aemeasurable	31	31	new
+SAQG.Full.Dynamics.Section31.original_station_pole_coefficient_strict	31	31	new
+SAQG.Full.Dynamics.Section31.original_station_pole_derivatives	31	31	new
+SAQG.Full.Dynamics.Section31.original_station_pole_weighted_integrand	31	31	new
+SAQG.Full.Dynamics.Section31.original_three_station_cuts_same_measured_rectangle	31	31	new
+SAQG.Full.Dynamics.Section31.original_two_level_bare_actual_pulse_and_012	31	31	new
+SAQG.Full.Dynamics.Section31.original_two_level_pulse_and_finite_settled_realizable	31	31	new
+SAQG.Full.Dynamics.Section31.pair_held_window_first_derivative	31	31	new
+SAQG.Full.Dynamics.Section31.pair_held_window_second_derivative	31	31	new
+SAQG.Full.Dynamics.Section31.pair_window_difference_of_primitives_is_literal	31	31	new
+SAQG.Full.Dynamics.Section31.physical_first_profile_strictAnti	31	31	new
+SAQG.Full.Dynamics.Section31.physical_first_window_width_bounds	31	31	new
+SAQG.Full.Dynamics.Section31.physical_two_distinct_visible_base	31	31	new
+SAQG.Full.Dynamics.Section31.physical_two_level_first_pulse_ratio	31	31	new
+SAQG.Full.Dynamics.Section31.pulse_average_affine	31	31	new
+SAQG.Full.Dynamics.Section31.pulse_average_reflected_square	31	31	new
+SAQG.Full.Dynamics.Section31.pulse_average_strict_mono_open	31	31	new
+SAQG.Full.Dynamics.Section31.pulse_average_strict_unit_band	31	31	new
+SAQG.Full.Dynamics.Section31.scalar_transfer_cancels_from_odd_readbacks	31	31	new
+SAQG.Full.Dynamics.Section31.second_load_response_exact_normalization	31	31	new
+SAQG.Full.Dynamics.Section31.separated_packet_graph_odd_term_zero	31	31	new
+SAQG.Full.Dynamics.Section31.settled_mass_bracket_is_positive_velocity_average	31	31	new
+SAQG.Full.Dynamics.Section31.settled_pair_mass_contrast_strict_unit	31	31	new
+SAQG.Full.Dynamics.Section31.triangular_strict_positive	31	31	new
+SAQG.Full.Dynamics.axialGapKernel_laplace	30		new
+SAQG.Full.Dynamics.axialHeat_bounds	30		new
+SAQG.Full.Dynamics.clamped_pair_density	30		shared
+SAQG.Full.Dynamics.derivative_guide_f_slope	30		shared
+SAQG.Full.Dynamics.guide_change_of_variables	30		new
+SAQG.Full.Dynamics.guide_derivative_signs	30		shared
+SAQG.Full.Dynamics.guide_inverse_exists	30		shared
+SAQG.Full.Dynamics.guide_measure_below	30		new
+SAQG.Full.Dynamics.guide_measure_edge_atom	30		shared
+SAQG.Full.Dynamics.guide_measure_unit	30		new
+SAQG.Full.Dynamics.guide_slope_limit	30		shared
+SAQG.Full.Dynamics.guide_stieltjes_transform	30		shared
+SAQG.Full.Dynamics.loadedFixed_euclidean_shear	30		shared
+SAQG.Full.Dynamics.loadedLevelLaw_measurable	30		new
+SAQG.Full.Dynamics.loadedVisibleSpread_of_base	30		shared
+SAQG.Full.Dynamics.loaded_exposure_response	30		new
+SAQG.Full.Dynamics.loaded_exposure_response_div	30		shared
+SAQG.Full.Dynamics.loaded_exposure_response_integrable	30		new
+SAQG.Full.Dynamics.loaded_gap	30		new
+SAQG.Full.Dynamics.loaded_posDef	30		new
+SAQG.Full.Dynamics.loaded_spectral_port	30		shared
+SAQG.Full.Dynamics.mixedExposure_ac	30		shared
+SAQG.Full.Dynamics.mixedExposure_response	30		shared
+SAQG.Full.Dynamics.mixedPairComplex_euclidean	30		shared
+SAQG.Full.Dynamics.mixedPair_full_lowerLip	30		shared
+SAQG.Full.Dynamics.mixedPair_inverse_lowerLip	30		shared
+SAQG.Full.Dynamics.mixedPair_silent_below_gap	30		shared
+SAQG.Full.Dynamics.mixed_exposure_mass_eq_guide	30		new
+SAQG.Full.Dynamics.mixed_pair_inverse_massless_residue	30		new
+SAQG.Full.Dynamics.mixed_pair_inverse_massless_residue_positive	30		new
+SAQG.Full.Dynamics.optimal_preparation	30		shared
+SAQG.Full.Dynamics.optimal_unique	30		shared
+SAQG.Full.Dynamics.pairComplexFactor_decompose	30		new
+SAQG.Full.Dynamics.pairKernel_single_shear_measure	30		shared
+SAQG.Full.Dynamics.pairPole_threshold	30		shared
+SAQG.Full.Dynamics.pairPole_threshold_attained	30		shared
+SAQG.Full.Dynamics.pairResponseComplex_analytic	30		new
+SAQG.Full.Dynamics.pair_calibration	30		new
+SAQG.Full.Dynamics.pair_integrable_all	30		new
+SAQG.Full.Dynamics.pair_integral_continuousAt_zero	30		shared
+SAQG.Full.Dynamics.pair_spectrum_density	30		shared
+SAQG.Full.Dynamics.plane_pair_feynman	30		shared
+SAQG.Full.Dynamics.positive_pair_response	30		shared
+SAQG.Full.Dynamics.radial_square_integral	30		shared
+SAQG.Full.Dynamics.rectangular_load_log	30		shared
+SAQG.Full.Dynamics.resolvedPairKernel_exact	30		shared
+SAQG.Full.Dynamics.static_guide_full_stieltjes	30		shared
+SAQG.Full.Gravity.ProductScreen.AreaODE.original_actual_prescribed_closed_pulse_local_area	27	27	new
+SAQG.Full.Gravity.ProductScreen.AreaODE.original_actual_prescribed_quiet_mean_continuous	27		new
+SAQG.Full.Gravity.ProductScreen.AreaODE.original_mean_area_picard_state	27		new
+SAQG.Full.Gravity.ProductScreen.AreaODE.original_mean_area_time_positive	27		new
+SAQG.Full.Gravity.ProductScreen.AreaODE.original_mean_area_tube	27		new
+SAQG.Full.Gravity.ProductScreen.AreaODE.original_prescribed_mean_positive_area_local	27		new
+SAQG.Full.Gravity.ProductScreen.AtlasTrace.actual_patch_l2_dirichlet_integral	27		new
+SAQG.Full.Gravity.ProductScreen.AtlasTrace.atlas_energy_eq_any_active_chart	27		new
+SAQG.Full.Gravity.ProductScreen.AtlasTrace.coverWeight_measurable	27		new
+SAQG.Full.Gravity.ProductScreen.AtlasTrace.coverWeight_pos_iff	27		new
+SAQG.Full.Gravity.ProductScreen.AtlasTrace.coverWeight_sum	27		new
+SAQG.Full.Gravity.ProductScreen.AtlasTrace.cover_count_pos	27		new
+SAQG.Full.Gravity.ProductScreen.AtlasTrace.overlap_covector_energy	27		new
+SAQG.Full.Gravity.ProductScreen.AtlasTrace.patch_gradient_measurable	27		new
+SAQG.Full.Gravity.ProductScreen.AtlasTrace.patch_gradient_memLp	27		new
+SAQG.Full.Gravity.ProductScreen.AtlasTrace.patch_gradient_norm_sq	27		new
+SAQG.Full.Gravity.ProductScreen.CoverPoincare.actual_compact_finite_point_neighborhood_refinement	27		new
+SAQG.Full.Gravity.ProductScreen.CoverPoincare.actual_finite_connected_cover_global_dirichlet	27		new
+SAQG.Full.Gravity.ProductScreen.CoverPoincare.actual_finite_connected_cover_poincare	27		new
+SAQG.Full.Gravity.ProductScreen.CoverPoincare.actual_finite_connected_cover_variance	27		new
+SAQG.Full.Gravity.ProductScreen.CoverPoincare.actual_finite_open_cover_overlap_paths	27		new
+SAQG.Full.Gravity.ProductScreen.CoverPoincare.actual_four_core_finite_coordinate_refinement	27		new
+SAQG.Full.Gravity.ProductScreen.CoverPoincare.actual_four_core_finite_open_cover_overlap_paths	27		new
+SAQG.Full.Gravity.ProductScreen.CoverPoincare.actual_four_core_local_coordinates_global_dirichlet	27		new
+SAQG.Full.Gravity.ProductScreen.CoverPoincare.actual_four_core_open_cover_global_dirichlet	27		new
+SAQG.Full.Gravity.ProductScreen.CoverPoincare.actual_four_core_screen_compact	27		new
+SAQG.Full.Gravity.ProductScreen.CoverPoincare.actual_four_core_screen_connected	27		new
+SAQG.Full.Gravity.ProductScreen.CoverPoincare.actual_global_physical_mean_minimizes_square	27		new
+SAQG.Full.Gravity.ProductScreen.CoverPoincare.actual_open_cover_overlap_reachable	27		new
+SAQG.Full.Gravity.ProductScreen.CoverPoincare.actual_positive_overlap_centres	27		new
+SAQG.Full.Gravity.ProductScreen.EdgeChart.actual_edge_coordinates_safe_of_exterior	27		new
+SAQG.Full.Gravity.ProductScreen.EdgeChart.actual_edge_coords_pullback	27		new
+SAQG.Full.Gravity.ProductScreen.EdgeChart.actual_edge_half_sheet_restricted_area	27		new
+SAQG.Full.Gravity.ProductScreen.EdgeChart.actual_edge_half_wedge_coords	27		new
+SAQG.Full.Gravity.ProductScreen.EdgeChart.actual_edge_native_Fields_energy	27		new
+SAQG.Full.Gravity.ProductScreen.EdgeChart.actual_edge_native_exact_increment	27		new
+SAQG.Full.Gravity.ProductScreen.EdgeChart.actual_edge_native_preserves_volume	27		new
+SAQG.Full.Gravity.ProductScreen.EdgeChart.actual_edge_region_energy_measurable	27		new
+SAQG.Full.Gravity.ProductScreen.EdgeChart.actual_edge_wedge_native_roundtrip	27		new
+SAQG.Full.Gravity.ProductScreen.EdgeChart.actual_edge_wedge_point_right_inverse	27		new
+SAQG.Full.Gravity.ProductScreen.EdgeChart.actual_quiet_edge_integral_transport	27		new
+SAQG.Full.Gravity.ProductScreen.EdgeChart.actual_quiet_edge_restrict_cartesian_pushforward	27		new
+SAQG.Full.Gravity.ProductScreen.EdgeChart.actual_unfolded_edge_line_area_zero	27		new
+SAQG.Full.Gravity.ProductScreen.EdgeChart.edgeIntoQuiet_continuous	27		new
+SAQG.Full.Gravity.ProductScreen.EdgeChart.original_edge_half_measure_preimage	27		new
+SAQG.Full.Gravity.ProductScreen.EdgeChart.original_quiet_edge_chart_homeomorphism	27		new
+SAQG.Full.Gravity.ProductScreen.EdgeChart.original_quiet_edge_point_open_rectangle	27		new
+SAQG.Full.Gravity.ProductScreen.EdgeChart.original_quiet_unfolded_edge_poincare	27		new
+SAQG.Full.Gravity.ProductScreen.EdgeChart.quietEdgeRegion_open	27		new
+SAQG.Full.Gravity.ProductScreen.EdgeChart.safeEdgeDomain_open	27		new
+SAQG.Full.Gravity.ProductScreen.LocalPoincare.actual_cap_area_det_positive	27		new
+SAQG.Full.Gravity.ProductScreen.LocalPoincare.actual_cap_density_weighted_inverse_ellipticity	27		new
+SAQG.Full.Gravity.ProductScreen.LocalPoincare.actual_cap_inverse_dominates_cartesian	27		new
+SAQG.Full.Gravity.ProductScreen.LocalPoincare.actual_cap_inverse_energy_continuous	27		new
+SAQG.Full.Gravity.ProductScreen.LocalPoincare.actual_cap_inverse_energy_rotated	27		new
+SAQG.Full.Gravity.ProductScreen.LocalPoincare.actual_cap_weighted_box_integral	27		new
+SAQG.Full.Gravity.ProductScreen.LocalPoincare.actual_flat_area_energy_cartesian	27		new
+SAQG.Full.Gravity.ProductScreen.LocalPoincare.actual_flat_area_energy_measurable	27		new
+SAQG.Full.Gravity.ProductScreen.LocalPoincare.actual_flat_coords_roundtrip	27		new
+SAQG.Full.Gravity.ProductScreen.LocalPoincare.actual_flat_region_open	27		new
+SAQG.Full.Gravity.ProductScreen.LocalPoincare.actual_flat_region_preimage_on_own_sheet	27		new
+SAQG.Full.Gravity.ProductScreen.LocalPoincare.actual_interval_pair_from_derivative	27		new
+SAQG.Full.Gravity.ProductScreen.LocalPoincare.actual_interval_poincare	27		new
+SAQG.Full.Gravity.ProductScreen.LocalPoincare.actual_measured_cap_rectangular_poincare	27		new
+SAQG.Full.Gravity.ProductScreen.LocalPoincare.actual_quiet_flat_integral_transport	27		new
+SAQG.Full.Gravity.ProductScreen.LocalPoincare.actual_quiet_flat_restrict_cartesian_pushforward	27		new
+SAQG.Full.Gravity.ProductScreen.LocalPoincare.actual_rectangle_poincare	27		new
+SAQG.Full.Gravity.ProductScreen.LocalPoincare.interval_integral_real_cauchy	27		new
+SAQG.Full.Gravity.ProductScreen.LocalPoincare.line_variance_from_pair	27		new
+SAQG.Full.Gravity.ProductScreen.LocalPoincare.original_quiet_flat_region_poincare	27		new
+SAQG.Full.Gravity.ProductScreen.LocalPoincare.rectInt_eq_setIntegral	27		new
+SAQG.Full.Gravity.ProductScreen.NativeBoxCap.actual_cap_region_energy_measurable	27		new
+SAQG.Full.Gravity.ProductScreen.NativeBoxCap.actual_cap_region_energy_pull	27		new
+SAQG.Full.Gravity.ProductScreen.NativeBoxCap.actual_cap_region_measurable	27		new
+SAQG.Full.Gravity.ProductScreen.NativeBoxCap.actual_cap_region_preimage_on_disk	27		new
+SAQG.Full.Gravity.ProductScreen.NativeBoxCap.actual_quiet_cap_integral_transport	27		new
+SAQG.Full.Gravity.ProductScreen.NativeBoxCap.actual_quiet_cap_restrict_cartesian_pushforward	27		new
+SAQG.Full.Gravity.ProductScreen.NativeBoxCap.original_quiet_cap_region_poincare	27		new
+SAQG.Full.Gravity.ProductScreen.NativeBoxLocal.actual_box_derivative_extensions	27		new
+SAQG.Full.Gravity.ProductScreen.NativeBoxLocal.actual_native_box_variance_patch_le_energy	27		new
+SAQG.Full.Gravity.ProductScreen.NativeBoxLocal.actual_registered_cap_energy_region	27		new
+SAQG.Full.Gravity.ProductScreen.NativeBoxLocal.actual_registered_edge_energy_region	27		new
+SAQG.Full.Gravity.ProductScreen.NativeBoxLocal.actual_registered_flat_energy_region	27		new
+SAQG.Full.Gravity.ProductScreen.NativeBoxLocal.actual_registered_weld_energy_region	27		new
+SAQG.Full.Gravity.ProductScreen.NativeBoxLocal.actual_single_box_quadratic_with_native_extensions	27		new
+SAQG.Full.Gravity.ProductScreen.NativeBoxLocal.original_actual_shared_cap_box_poincare	27		new
+SAQG.Full.Gravity.ProductScreen.NativeBoxLocal.original_actual_shared_edge_box_poincare	27		new
+SAQG.Full.Gravity.ProductScreen.NativeBoxLocal.original_actual_shared_flat_box_poincare	27		new
+SAQG.Full.Gravity.ProductScreen.NativeBoxLocal.original_actual_shared_weld_box_poincare	27		new
+SAQG.Full.Gravity.ProductScreen.SheetArea.original_actual_each_sheet_cutoff_area	27		new
+SAQG.Full.Gravity.ProductScreen.SheetArea.original_flat_exterior_sheet_area	27		new
+SAQG.Full.Gravity.ProductScreen.SheetArea.original_flat_quiet_sheet_total_area	27		new
+SAQG.Full.Gravity.ProductScreen.SheetArea.original_planar_disk_volume	27		new
+SAQG.Full.Gravity.ProductScreen.SheetArea.original_planar_quarter_disk_area	27		new
+SAQG.Full.Gravity.ProductScreen.SheetArea.original_sheet_cutoff_is_registered_quarter	27		new
+SAQG.Full.Gravity.ProductScreen.SheetArea.planar_disk_measurable	27		new
+SAQG.Full.Gravity.ProductScreen.SheetArea.planar_quarter_disk_measurable	27		new
+SAQG.Full.Gravity.ProductScreen.WeakEnergy.actual_area_mean_numerator	27		new
+SAQG.Full.Gravity.ProductScreen.WeakEnergy.actual_centered_area_source_has_zero_mean	27		new
+SAQG.Full.Gravity.ProductScreen.WeakEnergy.actual_chart_energy_trace_norm_sq	27		new
+SAQG.Full.Gravity.ProductScreen.WeakEnergy.actual_completed_potential_zero_mean	27		new
+SAQG.Full.Gravity.ProductScreen.WeakEnergy.actual_poincare_extends_to_energy_completion	27		new
+SAQG.Full.Gravity.ProductScreen.WeakEnergy.original_mean_zero_weak_inverse_on_completed_energy	27		new
+SAQG.Full.Gravity.ProductScreen.WeldPoincare.actual_old_weld_box_bound_nonnegative	27		new
+SAQG.Full.Gravity.ProductScreen.WeldPoincare.actual_weld_conformal_integral	27		new
+SAQG.Full.Gravity.ProductScreen.WeldPoincare.actual_weld_old_region_pushforward	27		new
+SAQG.Full.Gravity.ProductScreen.WeldPoincare.old_weld_into_quiet_measurable	27		new
+SAQG.Full.Gravity.ProductScreen.WeldPoincare.original_actual_weld_cartesian_box_poincare	27		new
+SAQG.Full.Gravity.ProductScreen.WeldPoincare.original_circular_weld_integral_transport	27		new
+SAQG.Full.Gravity.ProductScreen.WeldPoincare.original_old_weld_weight_bound	27		new
+SAQG.Full.Gravity.ProductScreen.actualLinearCovectorTrace	27		new
+SAQG.Full.Gravity.ProductScreen.actualPillowOneCapHomeomorph	27		new
+SAQG.Full.Gravity.ProductScreen.actualSmoothUnitCore	27		new
+SAQG.Full.Gravity.ProductScreen.actualSmoothUnitCore_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.actual_C2_first_partial_differentiable	27		new
+SAQG.Full.Gravity.ProductScreen.actual_C2_screen_mixed_commute	27		new
+SAQG.Full.Gravity.ProductScreen.actual_annular_cap_branch_local_solution_from_flat	27		new
+SAQG.Full.Gravity.ProductScreen.actual_annular_core_readout_cap_formula	27		new
+SAQG.Full.Gravity.ProductScreen.actual_annular_core_readout_has_positive_point	27		new
+SAQG.Full.Gravity.ProductScreen.actual_annular_core_readout_positive_mean	27		new
+SAQG.Full.Gravity.ProductScreen.actual_annular_core_readout_smooth_cap_expression	27		new
+SAQG.Full.Gravity.ProductScreen.actual_annular_core_readout_zero_near_every_centre	27		new
+SAQG.Full.Gravity.ProductScreen.actual_annular_forcing_exact_on_registered_branch	27		new
+SAQG.Full.Gravity.ProductScreen.actual_annular_fourier_collar_exact	27		new
+SAQG.Full.Gravity.ProductScreen.actual_annular_fourier_exterior_exact	27		new
+SAQG.Full.Gravity.ProductScreen.actual_annular_inverse_continuous_on_physical_screen	27		new
+SAQG.Full.Gravity.ProductScreen.actual_annular_inverse_topological_descent	27		new
+SAQG.Full.Gravity.ProductScreen.actual_annular_isothermal_forcing_constant_at_branch	27		new
+SAQG.Full.Gravity.ProductScreen.actual_annular_pillow_all_resolved_cap_germs	27		new
+SAQG.Full.Gravity.ProductScreen.actual_annular_pillow_even_fourier_solution	27		new
+SAQG.Full.Gravity.ProductScreen.actual_annular_pulse_constant_contrast_near_every_centre	27		new
+SAQG.Full.Gravity.ProductScreen.actual_annular_rhs_on_each_pillow_branch	27		new
+SAQG.Full.Gravity.ProductScreen.actual_annular_scalar_cap_regular_original_pde	27		new
+SAQG.Full.Gravity.ProductScreen.actual_annular_scalar_on_true_circular_weld	27		new
+SAQG.Full.Gravity.ProductScreen.actual_any_constant_height_is_gauge	27		new
+SAQG.Full.Gravity.ProductScreen.actual_arbitrary_measure_same_screen_even_fourier	27		new
+SAQG.Full.Gravity.ProductScreen.actual_area_derivative_trace	27		new
+SAQG.Full.Gravity.ProductScreen.actual_axial_determinant_and_null_inverse	27		new
+SAQG.Full.Gravity.ProductScreen.actual_axial_height_force_zero	27	27	new
+SAQG.Full.Gravity.ProductScreen.actual_axial_material_first_variation	27	27	new
+SAQG.Full.Gravity.ProductScreen.actual_branch_complex_laplacian_eq_euclidean	27		new
+SAQG.Full.Gravity.ProductScreen.actual_branch_frame_even_for_lattice_inverse	27		new
+SAQG.Full.Gravity.ProductScreen.actual_branch_frame_laplacian	27		new
+SAQG.Full.Gravity.ProductScreen.actual_broad_core_curvature	27	27	new
+SAQG.Full.Gravity.ProductScreen.actual_cap_area_weld_balance	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_cartesian_conformal_weight_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_cartesian_to_screen_continuous	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_chart_old_distance	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_collar_derivative_radial_expression	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_collar_inverse_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_collar_inverse_true	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_conformal_weight_at_centre	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_curvature_is_pi_times_normalized_material	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_curvature_measure_mass	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_disk_to_old_corner_homeomorphism	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_disk_weld_bijective	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_disk_weld_radius	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_iso_area_jacobian	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_iso_image_exact_disc	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_iso_inverse_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_isothermal_chart_bijective	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_isothermal_chart_centre	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_isothermal_chart_radius	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_isothermal_chart_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_isothermal_chart_weld	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_isothermal_divergence_is_flat	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_isothermal_fderiv_apply	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_isothermal_fderiv_injective	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_isothermal_has_smooth_local_inverse	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_isothermal_local_poisson_reduction	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_isothermal_metric_pullback	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_isothermal_radius_increasing	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_isothermal_radius_ode	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_isothermal_radius_weld_collar	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_isothermal_unit_conductivity	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_material_concentrated_on_its_real_patch	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_native_coordinate_of_mem	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_polar_point_continuous	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_radial_curvature_is_half_material	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_radial_curvature_measure_mass	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_unit_material_normalized	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_weld_band_preimage	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_weld_covector_energy	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_weld_det	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_weld_hasFDerivAt	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_weld_image_exact_inner_band	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cap_weld_smooth_away_from_centre	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cartesian_cap_area_sandwich	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cartesian_cap_det_away	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cartesian_laplacian_eq_complex	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cartesian_laplacian_nonnegative_at_min	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cartesian_polar_metric_identity	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cartesian_pulse_laplacian_germ	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cartesian_weld_preimage_on_disk	27		new
+SAQG.Full.Gravity.ProductScreen.actual_chart_pushforward_withDensity_by_Jacobian	27		new
+SAQG.Full.Gravity.ProductScreen.actual_clamp_cap_is_exact	27		new
+SAQG.Full.Gravity.ProductScreen.actual_closed_harmonic_gauge_uniqueness	27		new
+SAQG.Full.Gravity.ProductScreen.actual_closed_screen_split	27	27	new
+SAQG.Full.Gravity.ProductScreen.actual_compact_nested_covector_atlas	27		new
+SAQG.Full.Gravity.ProductScreen.actual_complete_local_tensor_reduction	27		new
+SAQG.Full.Gravity.ProductScreen.actual_complex_square_is_old_corner_square	27		new
+SAQG.Full.Gravity.ProductScreen.actual_concrete_cap_H_contDiff	27		new
+SAQG.Full.Gravity.ProductScreen.actual_concrete_cap_Hi_contDiff	27		new
+SAQG.Full.Gravity.ProductScreen.actual_concrete_cap_cartesian_smooth	27	27	new
+SAQG.Full.Gravity.ProductScreen.actual_concrete_cap_centre_flat	27		new
+SAQG.Full.Gravity.ProductScreen.actual_concrete_cap_cofactor_inverse	27		new
+SAQG.Full.Gravity.ProductScreen.actual_concrete_cap_metric_positive	27		new
+SAQG.Full.Gravity.ProductScreen.actual_concrete_cap_radial_weld_homeomorphism	27		new
+SAQG.Full.Gravity.ProductScreen.actual_concrete_core_readout_cap_formula	27		new
+SAQG.Full.Gravity.ProductScreen.actual_concrete_core_readout_dark_outside	27		new
+SAQG.Full.Gravity.ProductScreen.actual_concrete_core_readout_one_at_centre	27		new
+SAQG.Full.Gravity.ProductScreen.actual_concrete_core_readout_positive_mean	27		new
+SAQG.Full.Gravity.ProductScreen.actual_concrete_core_readout_smooth_cap_expression	27		new
+SAQG.Full.Gravity.ProductScreen.actual_concrete_flat_to_weld_old_area_factor	27		new
+SAQG.Full.Gravity.ProductScreen.actual_concrete_flat_to_weld_old_hasFDerivAt	27		new
+SAQG.Full.Gravity.ProductScreen.actual_conformal_pulse_tensor_equation	27		new
+SAQG.Full.Gravity.ProductScreen.actual_conformal_pulse_tensor_laplacian	27		new
+SAQG.Full.Gravity.ProductScreen.actual_continuous_heights_ae_eq_iff_eq	27		new
+SAQG.Full.Gravity.ProductScreen.actual_core_cone_overlap_metric	27	27	new
+SAQG.Full.Gravity.ProductScreen.actual_core_gaussian_density	27	27	new
+SAQG.Full.Gravity.ProductScreen.actual_core_radial_deficit	27	27	new
+SAQG.Full.Gravity.ProductScreen.actual_corner_angular_form_doubles	27		new
+SAQG.Full.Gravity.ProductScreen.actual_corner_coordinate_preserved	27		new
+SAQG.Full.Gravity.ProductScreen.actual_corner_dist_sq_continuous	27		new
+SAQG.Full.Gravity.ProductScreen.actual_corner_placement_boundary_iff	27		new
+SAQG.Full.Gravity.ProductScreen.actual_corner_radial_velocity	27		new
+SAQG.Full.Gravity.ProductScreen.actual_corner_right_inverse	27		new
+SAQG.Full.Gravity.ProductScreen.actual_corner_right_inverse_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.actual_corner_square_velocity	27		new
+SAQG.Full.Gravity.ProductScreen.actual_corner_top_inverse	27		new
+SAQG.Full.Gravity.ProductScreen.actual_corner_top_inverse_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.actual_covector_atlas_energy_integrable	27		new
+SAQG.Full.Gravity.ProductScreen.actual_covector_atlas_function_add	27		new
+SAQG.Full.Gravity.ProductScreen.actual_covector_atlas_function_measurable	27		new
+SAQG.Full.Gravity.ProductScreen.actual_covector_atlas_function_memLp	27		new
+SAQG.Full.Gravity.ProductScreen.actual_covector_atlas_function_smul	27		new
+SAQG.Full.Gravity.ProductScreen.actual_cutoff_point_in_weld_open	27		new
+SAQG.Full.Gravity.ProductScreen.actual_dark_screen_tidal_trace	27		new
+SAQG.Full.Gravity.ProductScreen.actual_diff_metric_compatibility	27		new
+SAQG.Full.Gravity.ProductScreen.actual_distinct_rectangle_core_patches_disjoint	27		new
+SAQG.Full.Gravity.ProductScreen.actual_double_rectangle_roof_homeo	27		new
+SAQG.Full.Gravity.ProductScreen.actual_each_angular_branch_area_transport	27		new
+SAQG.Full.Gravity.ProductScreen.actual_edge_flat_covector_energy	27		new
+SAQG.Full.Gravity.ProductScreen.actual_edge_half_native_strict_box	27		new
+SAQG.Full.Gravity.ProductScreen.actual_edge_native_hasFDerivAt	27		new
+SAQG.Full.Gravity.ProductScreen.actual_edge_unfolding_same_metric	27		new
+SAQG.Full.Gravity.ProductScreen.actual_edge_weld_covector_energy	27		new
+SAQG.Full.Gravity.ProductScreen.actual_einstein_axial	27		new
+SAQG.Full.Gravity.ProductScreen.actual_einstein_screen	27		new
+SAQG.Full.Gravity.ProductScreen.actual_entire_resolved_cap_gauss_integral	27		new
+SAQG.Full.Gravity.ProductScreen.actual_equal_height_native_pullback	27		new
+SAQG.Full.Gravity.ProductScreen.actual_explicit_pulse_initial_and_late_slope	27		new
+SAQG.Full.Gravity.ProductScreen.actual_exterior_straight_seams_quiet_null	27		new
+SAQG.Full.Gravity.ProductScreen.actual_finitely_sewn_screen_green	27		new
+SAQG.Full.Gravity.ProductScreen.actual_flat_area_strict_box_ae	27		new
+SAQG.Full.Gravity.ProductScreen.actual_flat_branch_area_weld_balance	27		new
+SAQG.Full.Gravity.ProductScreen.actual_flat_exterior_area_density_one	27		new
+SAQG.Full.Gravity.ProductScreen.actual_flat_exterior_complete_tensor_equivalence	27		new
+SAQG.Full.Gravity.ProductScreen.actual_flat_exterior_height_laplacian	27		new
+SAQG.Full.Gravity.ProductScreen.actual_flat_exterior_measurable	27		new
+SAQG.Full.Gravity.ProductScreen.actual_flat_exterior_quiet_gaussian_zero	27		new
+SAQG.Full.Gravity.ProductScreen.actual_flat_weld_covector_energy	27		new
+SAQG.Full.Gravity.ProductScreen.actual_flat_weld_native_area_transports	27		new
+SAQG.Full.Gravity.ProductScreen.actual_flat_weld_old_coords_eq_chart	27		new
+SAQG.Full.Gravity.ProductScreen.actual_folded_corner_disk_homeomorphism	27		new
+SAQG.Full.Gravity.ProductScreen.actual_folded_corner_first_edge_chart	27		new
+SAQG.Full.Gravity.ProductScreen.actual_folded_corner_second_edge_chart	27		new
+SAQG.Full.Gravity.ProductScreen.actual_four_core_finite_compact_covector_atlas	27		new
+SAQG.Full.Gravity.ProductScreen.actual_four_core_finite_tagged_covector_atlas	27		new
+SAQG.Full.Gravity.ProductScreen.actual_four_core_nested_native_box	27		new
+SAQG.Full.Gravity.ProductScreen.actual_four_core_quiet_area_finite	27		new
+SAQG.Full.Gravity.ProductScreen.actual_four_core_quiet_area_open_positive	27		new
+SAQG.Full.Gravity.ProductScreen.actual_four_core_quiet_area_positive	27		new
+SAQG.Full.Gravity.ProductScreen.actual_four_core_screen_chart	27		new
+SAQG.Full.Gravity.ProductScreen.actual_four_core_screen_charts_disjoint	27		new
+SAQG.Full.Gravity.ProductScreen.actual_four_core_tagged_native_box	27		new
+SAQG.Full.Gravity.ProductScreen.actual_four_resolved_unit_core_total	27		new
+SAQG.Full.Gravity.ProductScreen.actual_full_specimen_curvature_measure_mass	27	27	new
+SAQG.Full.Gravity.ProductScreen.actual_general_all_chart_joint_smooth_is_original_native	27		new
+SAQG.Full.Gravity.ProductScreen.actual_general_cap_input_joint_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.actual_general_cap_iso_source_joint_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.actual_general_cap_pullback_pde	27		new
+SAQG.Full.Gravity.ProductScreen.actual_general_cap_pullback_value	27		new
+SAQG.Full.Gravity.ProductScreen.actual_general_output_native_cap_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.actual_general_pillow_rhs_joint_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.actual_general_pillow_rhs_zero_mean	27		new
+SAQG.Full.Gravity.ProductScreen.actual_general_rhs_flat_collar_exact	27		new
+SAQG.Full.Gravity.ProductScreen.actual_general_rhs_native_cap_exact	27		new
+SAQG.Full.Gravity.ProductScreen.actual_haar_face_is_affine_strict_box	27		new
+SAQG.Full.Gravity.ProductScreen.actual_haar_face_open_union_ae	27		new
+SAQG.Full.Gravity.ProductScreen.actual_haar_face_pairwise_disjoint	27		new
+SAQG.Full.Gravity.ProductScreen.actual_height_C2_follows_from_joint_chart	27		new
+SAQG.Full.Gravity.ProductScreen.actual_height_embedding_area_mean_numerator	27		new
+SAQG.Full.Gravity.ProductScreen.actual_height_embedding_injective	27		new
+SAQG.Full.Gravity.ProductScreen.actual_height_embedding_represents_height	27		new
+SAQG.Full.Gravity.ProductScreen.actual_height_multiplier_divergence	27		new
+SAQG.Full.Gravity.ProductScreen.actual_height_partial_along_screen	27		new
+SAQG.Full.Gravity.ProductScreen.actual_height_shift_axial_line	27		new
+SAQG.Full.Gravity.ProductScreen.actual_instantiated_cap_chart_area_density	27		new
+SAQG.Full.Gravity.ProductScreen.actual_instantiated_cap_complete_tensor_equivalence	27		new
+SAQG.Full.Gravity.ProductScreen.actual_instantiated_cap_inverse_form	27		new
+SAQG.Full.Gravity.ProductScreen.actual_intrinsic_curvature_first_skew	27		new
+SAQG.Full.Gravity.ProductScreen.actual_intrinsic_ricci_is_contraction	27		new
+SAQG.Full.Gravity.ProductScreen.actual_iso_cap_inverse_left	27		new
+SAQG.Full.Gravity.ProductScreen.actual_iso_cap_inverse_measurable	27		new
+SAQG.Full.Gravity.ProductScreen.actual_iso_cap_inverse_right	27		new
+SAQG.Full.Gravity.ProductScreen.actual_isothermal_cap_centre_unit_weight	27		new
+SAQG.Full.Gravity.ProductScreen.actual_isothermal_radius_surjective	27		new
+SAQG.Full.Gravity.ProductScreen.actual_isothermal_weld_uses_scaled_complex_square	27		new
+SAQG.Full.Gravity.ProductScreen.actual_joint_branched_poisson_square_descent	27		new
+SAQG.Full.Gravity.ProductScreen.actual_joint_cartesian_pulse_is_native_contrast	27		new
+SAQG.Full.Gravity.ProductScreen.actual_joint_even_harmonic_square_descent	27		new
+SAQG.Full.Gravity.ProductScreen.actual_joint_even_harmonic_square_germ	27		new
+SAQG.Full.Gravity.ProductScreen.actual_joint_regular_square_descent	27		new
+SAQG.Full.Gravity.ProductScreen.actual_lattice_even_inverse_topological_descent	27		new
+SAQG.Full.Gravity.ProductScreen.actual_linear_covector_trace_dirichlet_integral	27		new
+SAQG.Full.Gravity.ProductScreen.actual_linear_covector_trace_represents	27		new
+SAQG.Full.Gravity.ProductScreen.actual_local_cap_iso_inverse_agrees	27		new
+SAQG.Full.Gravity.ProductScreen.actual_local_time_complex_poisson_particular	27		new
+SAQG.Full.Gravity.ProductScreen.actual_material_radial_measure_mass	27		new
+SAQG.Full.Gravity.ProductScreen.actual_metric_screen_jet_space	27		new
+SAQG.Full.Gravity.ProductScreen.actual_metric_screen_jet_u	27		new
+SAQG.Full.Gravity.ProductScreen.actual_mixed_rank_one_pulse	27		new
+SAQG.Full.Gravity.ProductScreen.actual_native_box_active_quadratic	27		new
+SAQG.Full.Gravity.ProductScreen.actual_native_box_energy_measurable	27		new
+SAQG.Full.Gravity.ProductScreen.actual_native_box_nested	27		new
+SAQG.Full.Gravity.ProductScreen.actual_native_box_region_open	27		new
+SAQG.Full.Gravity.ProductScreen.actual_native_box_test_contains	27		new
+SAQG.Full.Gravity.ProductScreen.actual_native_cap_area_transports_to_inner_old_band	27		new
+SAQG.Full.Gravity.ProductScreen.actual_native_cap_isothermal_area_transport	27		new
+SAQG.Full.Gravity.ProductScreen.actual_native_cap_weld_covector_chain	27		new
+SAQG.Full.Gravity.ProductScreen.actual_native_covector_add	27		new
+SAQG.Full.Gravity.ProductScreen.actual_native_covector_continuousOn	27		new
+SAQG.Full.Gravity.ProductScreen.actual_native_covector_smul	27		new
+SAQG.Full.Gravity.ProductScreen.actual_native_edge_flat_covector_chain	27		new
+SAQG.Full.Gravity.ProductScreen.actual_native_flat_weld_covector_chain	27		new
+SAQG.Full.Gravity.ProductScreen.actual_native_half_square_image	27		new
+SAQG.Full.Gravity.ProductScreen.actual_native_inverse_triple_continuous	27		new
+SAQG.Full.Gravity.ProductScreen.actual_native_inverse_triple_positive	27		new
+SAQG.Full.Gravity.ProductScreen.actual_native_open_data_has_nested_box	27		new
+SAQG.Full.Gravity.ProductScreen.actual_native_pillow_cap_area_doubles	27		new
+SAQG.Full.Gravity.ProductScreen.actual_native_pillow_cap_radius	27		new
+SAQG.Full.Gravity.ProductScreen.actual_native_pullback_fderiv_independent_of_height_rep	27		new
+SAQG.Full.Gravity.ProductScreen.actual_native_time_mean_smooth_on_same_measure	27		new
+SAQG.Full.Gravity.ProductScreen.actual_native_time_smooth_source_lifts_globally	27		new
+SAQG.Full.Gravity.ProductScreen.actual_native_time_source_continuous_slice	27		new
+SAQG.Full.Gravity.ProductScreen.actual_nested_atlas_mean_zero_weak_inverse	27		new
+SAQG.Full.Gravity.ProductScreen.actual_nested_atlas_smooth_core_poincare	27		new
+SAQG.Full.Gravity.ProductScreen.actual_nested_old_corner_chart_coordinates	27		new
+SAQG.Full.Gravity.ProductScreen.actual_nonzero_roof_depth_in_strict_flat_interior	27		new
+SAQG.Full.Gravity.ProductScreen.actual_old_corner_chart_on_sheet	27		new
+SAQG.Full.Gravity.ProductScreen.actual_old_corner_chart_radius	27		new
+SAQG.Full.Gravity.ProductScreen.actual_old_flat_images_overlap_volume_zero	27		new
+SAQG.Full.Gravity.ProductScreen.actual_old_weld_area_is_cap_plus_two_flat	27		new
+SAQG.Full.Gravity.ProductScreen.actual_old_weld_inverse_quadratic	27		new
+SAQG.Full.Gravity.ProductScreen.actual_old_weld_metric_cap_pullback	27		new
+SAQG.Full.Gravity.ProductScreen.actual_old_weld_metric_flat_pullback	27		new
+SAQG.Full.Gravity.ProductScreen.actual_open_cap_patch_quiet_area_positive	27		new
+SAQG.Full.Gravity.ProductScreen.actual_open_noncap_point_quiet_flat_area_positive	27		new
+SAQG.Full.Gravity.ProductScreen.actual_open_positive_mean_of_nonzero_pulse	27		new
+SAQG.Full.Gravity.ProductScreen.actual_oriented_cap_periodic_even	27		new
+SAQG.Full.Gravity.ProductScreen.actual_original_focusing	27	27	new
+SAQG.Full.Gravity.ProductScreen.actual_original_measured_pulse_time_mean_positive	27		new
+SAQG.Full.Gravity.ProductScreen.actual_original_native_box_dispatch	27		new
+SAQG.Full.Gravity.ProductScreen.actual_original_native_cap_energy	27		new
+SAQG.Full.Gravity.ProductScreen.actual_original_physical_cap_or_sheet_ae	27		new
+SAQG.Full.Gravity.ProductScreen.actual_partial_screen_eq_fderiv	27		new
+SAQG.Full.Gravity.ProductScreen.actual_periodic_physical_readout_smooth_from_affine_chart	27		new
+SAQG.Full.Gravity.ProductScreen.actual_periodic_physical_readout_smooth_from_local_chart	27		new
+SAQG.Full.Gravity.ProductScreen.actual_periodic_physical_readout_smooth_other_representative	27		new
+SAQG.Full.Gravity.ProductScreen.actual_periodic_wrap_open_quotient	27		new
+SAQG.Full.Gravity.ProductScreen.actual_physical_cap_energy_matches_active_chart	27		new
+SAQG.Full.Gravity.ProductScreen.actual_physical_centered_pulse_ae	27		new
+SAQG.Full.Gravity.ProductScreen.actual_physical_flat_energy_matches_active_chart	27		new
+SAQG.Full.Gravity.ProductScreen.actual_physical_poisson_is_original_cartesian	27	27	new
+SAQG.Full.Gravity.ProductScreen.actual_physical_quiet_mean_numerator	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_annular_weighted_vanishes	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_cap_branch_native_on_disc	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_cap_branch_readback_complex_square	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_cap_haar_branch_readback	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_cap_old_preimage_in_cell	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_cap_radial_area_doubling	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_cap_reparam_chart_eq	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_cap_reparam_continuous	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_cap_reparam_identity_on_collar	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_cap_reparam_radius	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_cap_reparam_uses_square	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_cap_weight_and_label_match_flat	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_cap_weight_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_correct_one_cap_bijective	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_correct_one_cap_continuous	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_correct_one_cap_identity_beyond_collar	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_exterior_unchanged_physical	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_flat_circle_exact_fibres	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_flat_circle_surjective	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_flat_edge_affine_readback	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_flat_face_affine_readback	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_flat_old_corner_dist_from_plane	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_flat_torus_exact_fibres	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_flat_torus_quotient	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_flat_torus_surjective	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_four_cap_homeomorph_identity_outer	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_four_cap_homeomorph_matches_each	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_global_shape_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_global_weight_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_global_weight_wrap	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_haar_cell_lintegral	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_haar_face_flat_readback	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_iso_scalar_proper_readback	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_lifted_annular_rhs_even	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_lifted_annular_rhs_periodic_x	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_lifted_annular_rhs_periodic_y	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_lifted_annular_rhs_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_lintegral_signed_affine_image	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_native_branch_map	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_native_old_other_distance	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_native_old_own_distance	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_native_scaled_iso_inside	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_native_scaled_iso_left_inverse	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_near_branch_physical_square	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_near_old_quarters	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_normalized_branch_affine	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_normalized_edge_affine	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_normalized_face_affine	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_normalized_signed_affine_laplacian	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_old_disk_or_exterior	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_old_disks_disjoint	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_old_dist_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_one_cap_chart_readback	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_ordinary_disk_integral_squared	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_ordinary_disk_polar_integral	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_oriented_plane_laplacian	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_physical_cover_cap_readback	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_physical_cover_fibres	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_physical_cover_quotient	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_physical_edge_affine_outer	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_physical_edge_affine_readback	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_physical_face_affine_readback	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_polar_corner_norm_sq	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_profile_reads_old_distance	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_radius_at_iso	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_radius_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_scaled_square_doubles_iso_area	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_scaled_square_injOn_half	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_square_weight_is_native	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_torus_annular_rhs_wrap	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_torus_annular_rhs_zero_mean	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_torus_annular_shape_same_area	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_torus_quiet_weight_same_area	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_torus_radial_profile_mean	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_torus_weight_continuous	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_torus_weight_nonnegative	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_torus_weight_on_old_cap	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_torus_weight_on_old_exterior	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_weight_correction_vanishes	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_weight_on_flat_collar	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_weight_on_native_cap	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_weight_plane_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_weld_in_outer_collar	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_weld_native_readbacks	27		new
+SAQG.Full.Gravity.ProductScreen.actual_planar_axis_level_ae	27		new
+SAQG.Full.Gravity.ProductScreen.actual_planar_circle_level_volume_zero	27		new
+SAQG.Full.Gravity.ProductScreen.actual_planar_linear_det	27		new
+SAQG.Full.Gravity.ProductScreen.actual_plane_harmonic_local_max_constant	27		new
+SAQG.Full.Gravity.ProductScreen.actual_polar_connection	27		new
+SAQG.Full.Gravity.ProductScreen.actual_polar_inverse	27		new
+SAQG.Full.Gravity.ProductScreen.actual_polar_ricci	27		new
+SAQG.Full.Gravity.ProductScreen.actual_positive_pulse_leaves_negative_expansion	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pulse_c2_germ_representative	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pulse_cartesian_laplacian_cornerScale	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pulse_continuous_slice	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pulse_covariant_rank_one	27		new
+SAQG.Full.Gravity.ProductScreen.actual_pulse_positive_c2_germ_representative	27		new
+SAQG.Full.Gravity.ProductScreen.actual_quiet_area_exact_over_cap	27		new
+SAQG.Full.Gravity.ProductScreen.actual_quiet_area_is_open_positive	27		new
+SAQG.Full.Gravity.ProductScreen.actual_quiet_cap_contribution_in_old_weld_chart	27		new
+SAQG.Full.Gravity.ProductScreen.actual_quiet_cap_patch_disjoint	27		new
+SAQG.Full.Gravity.ProductScreen.actual_quiet_cap_patch_measurable	27		new
+SAQG.Full.Gravity.ProductScreen.actual_quiet_cartesian_cap_radial_integral	27		new
+SAQG.Full.Gravity.ProductScreen.actual_quiet_classical_cartesian_equation	27		new
+SAQG.Full.Gravity.ProductScreen.actual_quiet_conformal_divergence_is_cartesian	27		new
+SAQG.Full.Gravity.ProductScreen.actual_quiet_conformal_open_readback_at_every_point	27	27	new
+SAQG.Full.Gravity.ProductScreen.actual_quiet_conformal_parameter_open	27		new
+SAQG.Full.Gravity.ProductScreen.actual_quiet_conformal_unit_conductivity	27	27	new
+SAQG.Full.Gravity.ProductScreen.actual_quiet_conformal_weight_positive	27		new
+SAQG.Full.Gravity.ProductScreen.actual_quiet_conformal_weight_smoothAt	27		new
+SAQG.Full.Gravity.ProductScreen.actual_quiet_flat_contribution_in_old_weld_chart	27		new
+SAQG.Full.Gravity.ProductScreen.actual_quiet_flat_region_right_inverse	27		new
+SAQG.Full.Gravity.ProductScreen.actual_quiet_intrinsic_screen_einstein	27		new
+SAQG.Full.Gravity.ProductScreen.actual_quiet_mean_zero_contrast_completed_atlas	27		new
+SAQG.Full.Gravity.ProductScreen.actual_quiet_post_pulse_slope	27		new
+SAQG.Full.Gravity.ProductScreen.actual_raised_parallel_null	27		new
+SAQG.Full.Gravity.ProductScreen.actual_raw_corner_square_abs_det	27		new
+SAQG.Full.Gravity.ProductScreen.actual_raw_corner_square_hasFDerivAt	27		new
+SAQG.Full.Gravity.ProductScreen.actual_rectangular_flux	27		new
+SAQG.Full.Gravity.ProductScreen.actual_registered_angular_branch_matches_old_weld	27		new
+SAQG.Full.Gravity.ProductScreen.actual_registered_old_chart_raw_corner	27		new
+SAQG.Full.Gravity.ProductScreen.actual_restricted_coordinate_scalar_bounded	27		new
+SAQG.Full.Gravity.ProductScreen.actual_restricted_coordinate_scalar_measurable	27		new
+SAQG.Full.Gravity.ProductScreen.actual_restricted_covector_add	27		new
+SAQG.Full.Gravity.ProductScreen.actual_restricted_covector_bounded	27		new
+SAQG.Full.Gravity.ProductScreen.actual_restricted_covector_measurable	27		new
+SAQG.Full.Gravity.ProductScreen.actual_restricted_covector_smul	27		new
+SAQG.Full.Gravity.ProductScreen.actual_ricci_lower_r	27		new
+SAQG.Full.Gravity.ProductScreen.actual_ricci_mixed	27		new
+SAQG.Full.Gravity.ProductScreen.actual_ricci_screen_block	27		new
+SAQG.Full.Gravity.ProductScreen.actual_ricci_upper_r	27		new
+SAQG.Full.Gravity.ProductScreen.actual_ricci_uu	27		new
+SAQG.Full.Gravity.ProductScreen.actual_rigid_closed_no_positive_solution	27		new
+SAQG.Full.Gravity.ProductScreen.actual_roof_edge_is_signed_flat_unfolding	27		new
+SAQG.Full.Gravity.ProductScreen.actual_roof_horizontal_vertical_swap	27		new
+SAQG.Full.Gravity.ProductScreen.actual_roof_open_edge_homeomorphism	27		new
+SAQG.Full.Gravity.ProductScreen.actual_roof_open_edge_region_open	27		new
+SAQG.Full.Gravity.ProductScreen.actual_roof_seam_vertex_or_open_edge	27		new
+SAQG.Full.Gravity.ProductScreen.actual_rounded_corner_overlap_with_flat_metric	27		new
+SAQG.Full.Gravity.ProductScreen.actual_scalar_chart_domain_open	27		new
+SAQG.Full.Gravity.ProductScreen.actual_scalar_curvature	27		new
+SAQG.Full.Gravity.ProductScreen.actual_scalar_weld_native_inverse	27		new
+SAQG.Full.Gravity.ProductScreen.actual_scaled_square_abs_det	27		new
+SAQG.Full.Gravity.ProductScreen.actual_scaled_square_angle_doubles	27		new
+SAQG.Full.Gravity.ProductScreen.actual_screen_area_scales	27		new
+SAQG.Full.Gravity.ProductScreen.actual_screen_det_derivative	27		new
+SAQG.Full.Gravity.ProductScreen.actual_screen_einstein_from_genuine_smooth_chart	27		new
+SAQG.Full.Gravity.ProductScreen.actual_screen_energy_is_inverse_metric_quad	27		new
+SAQG.Full.Gravity.ProductScreen.actual_screen_metric_compatibility	27		new
+SAQG.Full.Gravity.ProductScreen.actual_screen_trace_connection	27		new
+SAQG.Full.Gravity.ProductScreen.actual_sewn_closed_flux	27		new
+SAQG.Full.Gravity.ProductScreen.actual_shared_atlas_energy_nonnegative	27		new
+SAQG.Full.Gravity.ProductScreen.actual_single_patch_energy_integrable	27		new
+SAQG.Full.Gravity.ProductScreen.actual_single_patch_energy_le_card_weighted	27		new
+SAQG.Full.Gravity.ProductScreen.actual_single_patch_energy_le_shared	27		new
+SAQG.Full.Gravity.ProductScreen.actual_single_patch_integral_le_shared_trace	27		new
+SAQG.Full.Gravity.ProductScreen.actual_single_patch_quadratic_measurable	27		new
+SAQG.Full.Gravity.ProductScreen.actual_single_patch_quadratic_nonnegative	27		new
+SAQG.Full.Gravity.ProductScreen.actual_smooth_height_l2_core_constants	27		new
+SAQG.Full.Gravity.ProductScreen.actual_smooth_height_l2_core_contains_one_nonzero	27		new
+SAQG.Full.Gravity.ProductScreen.actual_smooth_height_l2_core_unique_representative	27		new
+SAQG.Full.Gravity.ProductScreen.actual_smooth_quiet_screen_full_local_pulse	27		new
+SAQG.Full.Gravity.ProductScreen.actual_smooth_representative_embeds	27		new
+SAQG.Full.Gravity.ProductScreen.actual_smooth_representative_native	27		new
+SAQG.Full.Gravity.ProductScreen.actual_specific_spherical_atlas_covers	27		new
+SAQG.Full.Gravity.ProductScreen.actual_specimen_vertices_lie_in_cap_interior	27		new
+SAQG.Full.Gravity.ProductScreen.actual_square_existing_scalar_germ	27		new
+SAQG.Full.Gravity.ProductScreen.actual_square_local_inverse_regular_readback	27		new
+SAQG.Full.Gravity.ProductScreen.actual_stretched_core_area	27		new
+SAQG.Full.Gravity.ProductScreen.actual_stretched_core_radius	27		new
+SAQG.Full.Gravity.ProductScreen.actual_strict_cap_native_chart_coordinate	27		new
+SAQG.Full.Gravity.ProductScreen.actual_tagged_atlas_energy_equals_physical_ae	27		new
+SAQG.Full.Gravity.ProductScreen.actual_tagged_trace_physical_dirichlet_integral	27		new
+SAQG.Full.Gravity.ProductScreen.actual_tagged_trace_physical_energy_pair_ae	27		new
+SAQG.Full.Gravity.ProductScreen.actual_time_physical_descendant_continuous	27		new
+SAQG.Full.Gravity.ProductScreen.actual_time_physical_descendant_readback	27		new
+SAQG.Full.Gravity.ProductScreen.actual_total_curvature_of_the_four_resolved_chart_disks	27		new
+SAQG.Full.Gravity.ProductScreen.actual_total_quiet_area_restrict_to_registered_cap	27		new
+SAQG.Full.Gravity.ProductScreen.actual_trace_cap_quadratic	27		new
+SAQG.Full.Gravity.ProductScreen.actual_trace_coefficients_bounded	27		new
+SAQG.Full.Gravity.ProductScreen.actual_trace_coefficients_measurable	27		new
+SAQG.Full.Gravity.ProductScreen.actual_trace_coefficients_positive	27		new
+SAQG.Full.Gravity.ProductScreen.actual_trace_weld_quadratic	27		new
+SAQG.Full.Gravity.ProductScreen.actual_two_dimensional_intrinsic_einstein	27		new
+SAQG.Full.Gravity.ProductScreen.actual_two_flat_weld_images_cover_outer	27		new
+SAQG.Full.Gravity.ProductScreen.actual_unfolded_corner_overlap_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.actual_uniform_pulse_is_positive_and_nonzero	27		new
+SAQG.Full.Gravity.ProductScreen.actual_uniform_pulse_off_support	27		new
+SAQG.Full.Gravity.ProductScreen.actual_uniform_pulse_readout_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.actual_uniform_pulse_solves_all_original_components	27		new
+SAQG.Full.Gravity.ProductScreen.actual_unit_square_time_average_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.actual_unit_square_time_average_smoothOn	27		new
+SAQG.Full.Gravity.ProductScreen.actual_warped_connection	27		new
+SAQG.Full.Gravity.ProductScreen.actual_weighted_laplacian_is_flux_divergence	27		new
+SAQG.Full.Gravity.ProductScreen.actual_weighted_pulse_flux_from_genuine_smooth_chart	27		new
+SAQG.Full.Gravity.ProductScreen.actual_weld_annulus_chart	27		new
+SAQG.Full.Gravity.ProductScreen.actual_weld_boundary_quiet_area_zero	27		new
+SAQG.Full.Gravity.ProductScreen.actual_weld_chart_agrees_with_native_cap	27		new
+SAQG.Full.Gravity.ProductScreen.actual_weld_native_coordinate_of_mem	27		new
+SAQG.Full.Gravity.ProductScreen.actual_weld_radial_rescale_preserves_angle	27		new
+SAQG.Full.Gravity.ProductScreen.concreteBump_mass_positive	27		new
+SAQG.Full.Gravity.ProductScreen.concreteBump_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.concreteWeldIntercept_bounds	27		new
+SAQG.Full.Gravity.ProductScreen.concreteWeldRadius_increasing	27		new
+SAQG.Full.Gravity.ProductScreen.concreteWeldRadius_metric_collar	27		new
+SAQG.Full.Gravity.ProductScreen.concreteWeldRadius_outer_bound	27		new
+SAQG.Full.Gravity.ProductScreen.core_area_exterior	27		new
+SAQG.Full.Gravity.ProductScreen.core_curvature_times_radius	27		new
+SAQG.Full.Gravity.ProductScreen.core_exact_centre	27		new
+SAQG.Full.Gravity.ProductScreen.core_missing_angle_and_equal_radius	27		new
+SAQG.Full.Gravity.ProductScreen.core_moment_exterior	27		new
+SAQG.Full.Gravity.ProductScreen.core_positive_radius	27		new
+SAQG.Full.Gravity.ProductScreen.core_radius_expanded	27		new
+SAQG.Full.Gravity.ProductScreen.core_radius_first	27		new
+SAQG.Full.Gravity.ProductScreen.core_radius_second	27		new
+SAQG.Full.Gravity.ProductScreen.cornerSquare_identifies_exact_axes	27		new
+SAQG.Full.Gravity.ProductScreen.critical_unit_and_four_subcritical_caps	27	27	new
+SAQG.Full.Gravity.ProductScreen.exact_dirichlet_cofactor	27		new
+SAQG.Full.Gravity.ProductScreen.exact_dirichlet_positive	27		new
+SAQG.Full.Gravity.ProductScreen.explicitPulseA_positive	27		new
+SAQG.Full.Gravity.ProductScreen.explicitPulseA_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.explicit_actual_four_core_preparation	27		new
+SAQG.Full.Gravity.ProductScreen.harmonic_even_germ_descends_square	27		new
+SAQG.Full.Gravity.ProductScreen.height_terms_cancel	27		new
+SAQG.Full.Gravity.ProductScreen.holomorphic_even_part_descends_square	27		new
+SAQG.Full.Gravity.ProductScreen.intrinsic_curvature_last_skew	27		new
+SAQG.Full.Gravity.ProductScreen.isoLogIntegrand_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.isothermalRadius_at_centre	27		new
+SAQG.Full.Gravity.ProductScreen.isothermalRadius_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.lower_gamma_actual_formula	27		new
+SAQG.Full.Gravity.ProductScreen.originalCapOpenData	27		new
+SAQG.Full.Gravity.ProductScreen.originalEdgeOpenData	27		new
+SAQG.Full.Gravity.ProductScreen.originalFlatOpenData	27		new
+SAQG.Full.Gravity.ProductScreen.originalWeldOpenData	27		new
+SAQG.Full.Gravity.ProductScreen.original_absolute_focusing	27	27	new
+SAQG.Full.Gravity.ProductScreen.original_actual_angular_pillow_cap_integral_doubles	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_angular_pillow_cap_measure_doubles	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_annular_pulse_solves_area_equation	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_circular_weld_quiet_area_transport	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_classical_contrast_axial_coordinate_gauge	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_closed_nonuniform_pulse_leaves_negative_slope	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_closed_screen_dark_light_comparison	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_closed_screen_forces_quiet_mean	27	27	new
+SAQG.Full.Gravity.ProductScreen.original_actual_developed_pulse_slope_memory	27	27	new
+SAQG.Full.Gravity.ProductScreen.original_actual_finitely_sewn_closed_pulse	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_four_core_point_geometric_classification	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_general_all_cap_joint_pde	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_general_cap_apex_from_joint_branch_germ	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_general_cap_regular_joint_pde	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_general_edge_joint_pde	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_general_flat_joint_pde	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_general_same_screen_joint_pde	27	27	new
+SAQG.Full.Gravity.ProductScreen.original_actual_general_weld_joint_pde	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_joint_contrast_axial_gauge_local	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_physical_pulse_axial_gauge	27	27	new
+SAQG.Full.Gravity.ProductScreen.original_actual_pillow_all_integrable_unit_square	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_pillow_global_quiet_area_double	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_pillow_global_quiet_area_pushforward	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_pillow_global_quiet_integral	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_pillow_global_weighted_haar_integral	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_pillow_torus_cap_pushforward	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_pillow_torus_flat_pushforward	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_post_pulse_slope_unchanged	27	27	new
+SAQG.Full.Gravity.ProductScreen.original_actual_prescribed_pulse_same_screen_full_tensor	27	27	new
+SAQG.Full.Gravity.ProductScreen.original_actual_pulse_covariantly_conserved	27	27	new
+SAQG.Full.Gravity.ProductScreen.original_actual_quiet_classical_unique_mod_axial_shift	27	27	new
+SAQG.Full.Gravity.ProductScreen.original_actual_quiet_pulse_develops_from_rest	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_quiet_pulse_pointwise_tensor	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_quiet_screen_weak_contrast	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_rigid_screen_no_positive_total_source	27	27	new
+SAQG.Full.Gravity.ProductScreen.original_actual_scalar_chart_parameters_cover	27		new
+SAQG.Full.Gravity.ProductScreen.original_actual_screened_profile	27		new
+SAQG.Full.Gravity.ProductScreen.original_annular_fourier_source_even	27		new
+SAQG.Full.Gravity.ProductScreen.original_annular_fourier_source_periodic	27		new
+SAQG.Full.Gravity.ProductScreen.original_annular_fourier_source_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.original_annular_fourier_source_zero	27		new
+SAQG.Full.Gravity.ProductScreen.original_arbitrary_measured_source_one_physical_inverse	27		new
+SAQG.Full.Gravity.ProductScreen.original_corner_patch_to_disk	27		new
+SAQG.Full.Gravity.ProductScreen.original_corner_strict_interior_is_open	27		new
+SAQG.Full.Gravity.ProductScreen.original_dark_patch_zero_tidal_trace	27		new
+SAQG.Full.Gravity.ProductScreen.original_double_rectangle_is_sphere	27	27	new
+SAQG.Full.Gravity.ProductScreen.original_ell_is_null	27		new
+SAQG.Full.Gravity.ProductScreen.original_finitely_sewn_smooth_product_screen_equivalence	27		new
+SAQG.Full.Gravity.ProductScreen.original_four_circular_welds_quiet_null	27		new
+SAQG.Full.Gravity.ProductScreen.original_four_core_material_curvature_balance	27	27	new
+SAQG.Full.Gravity.ProductScreen.original_nontrivial_pulse_exact_slope_memory	27		new
+SAQG.Full.Gravity.ProductScreen.original_nonuniform_one_core_pulse_contrast	27		new
+SAQG.Full.Gravity.ProductScreen.original_rectangle_edge_and_vertex_angles	27	27	new
+SAQG.Full.Gravity.ProductScreen.parallel_null_coordinate	27		new
+SAQG.Full.Gravity.ProductScreen.physical_deficit_from_measured_fixed_material	27	27	new
+SAQG.Full.Gravity.ProductScreen.physical_periodic_readout_deck_even	27		new
+SAQG.Full.Gravity.ProductScreen.physical_periodic_readout_deck_shift	27		new
+SAQG.Full.Gravity.ProductScreen.physical_total_copy_count	27	27	new
+SAQG.Full.Gravity.ProductScreen.pillow_branch_scale_pos	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_compact_radial_profile_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_complex_axis_I	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_complex_axis_one	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_constant_particular_laplacian	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_constant_particular_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_corner_parity_sq	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_even_part_even	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_even_part_laplacian	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_even_part_periodic	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_even_part_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_flat_affine_laplacian	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_flat_circle_cover_continuous	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_flat_circle_cover_involution	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_flat_face_seam	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_flat_torus_cover_continuous	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_flat_torus_cover_involution	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_fold_on_front_arc	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_lift_density_even	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_lift_density_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_normSq_laplacian	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_normalized_affine_inv_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_normalized_affine_inverse_left	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_normalized_affine_inverse_right	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_outer_collar_open	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_profile_plane_periodic	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_profile_torus_continuous	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_profile_torus_wrap	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_reflect_re_im	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_signed_chart_abs_det	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_signed_chart_coordinates	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_signed_chart_hasFDerivAt	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_signed_chart_injective	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_square_eventually_eq_descends_germ	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_square_jacobian	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_square_laplacian_pullback	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_square_orientation_off_branch	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_square_real_derivative	27		new
+SAQG.Full.Gravity.ProductScreen.pillow_wrap_lattice_orbit	27		new
+SAQG.Full.Gravity.ProductScreen.pillowcase_local_poisson_descends_constant_germ	27		new
+SAQG.Full.Gravity.ProductScreen.pillowcase_local_poisson_descends_with_particular	27		new
+SAQG.Full.Gravity.ProductScreen.pulseVelocity_smooth	27		new
+SAQG.Full.Gravity.ProductScreen.reasonably_separated_cores_disjoint	27		new
+SAQG.Full.Gravity.ProductScreen.screen_syms_in_derivative	27		new
+SAQG.Full.Gravity.ProductScreen.smooth_material_gives_smooth_core_radius	27		new
+SAQG.Full.Gravity.ProductScreen.time_harmonic_square_descendant_readback	27		new
+SAQG.Full.Gravity.ProductScreen.time_harmonic_square_descendant_smooth	27		new
+SAQG.Full.Gravity.Section29.all_axis_same_state_adm	29	29	new
+SAQG.Full.Gravity.Section29.axial_boundary_product	29	29	new
+SAQG.Full.Gravity.Section29.axial_metric_scalar_curvature	29	29	new
+SAQG.Full.Gravity.Section29.axial_reduced_time_density	29	29	new
+SAQG.Full.Gravity.Section29.cofactor_resolution_is_unique	29	29	new
+SAQG.Full.Gravity.Section29.conformal_axial_component_derivative	29	29	new
+SAQG.Full.Gravity.Section29.conformal_axial_component_second	29	29	new
+SAQG.Full.Gravity.Section29.full_axial_observations_imply_uniform_adm	29	29	new
+SAQG.Full.Gravity.Section29.held_load_all_four_dimensional_components	29	29	new
+SAQG.Full.Gravity.Section29.held_load_full_trace	29	29	new
+SAQG.Full.Gravity.Section29.held_load_null_equations	29	29	new
+SAQG.Full.Gravity.Section29.held_load_trace_reversed_axial_transverse	29	29	new
+SAQG.Full.Gravity.Section29.held_load_trace_reversed_null	29	29	new
+SAQG.Full.Gravity.Section29.held_load_trace_reversed_screen	29	29	new
+SAQG.Full.Gravity.Section29.held_load_trace_reversed_symmetric	29	29	new
+SAQG.Full.Gravity.Section29.held_load_trace_reversed_uv	29	29	new
+SAQG.Full.Gravity.Section29.isotropic_screen_area_rate	29	29	new
+SAQG.Full.Gravity.Section29.no_transverse_acceleration	29	29	new
+SAQG.Full.Gravity.Section29.normal_observations_recover_measured_coefficients	29	29	new
+SAQG.Full.Gravity.Section29.pointwise_held_load_lift	29	29	new
+SAQG.Full.Gravity.Section29.rankOne_null_actual_tensor	29	29	new
+SAQG.Full.Gravity.Section29.rankOne_null_cofactor_coefficients	29	29	new
+SAQG.Full.Gravity.Section29.rankOne_null_iff_cofactor	29	29	new
+SAQG.Full.Gravity.Section29.reconstructed_fixed_lapse_momentum	29	29	new
+SAQG.Full.Gravity.Section29.regular_warp_smaller_neighborhood	29	29	new
+SAQG.Full.Gravity.Section29.resolving_axes_determine_tensor	29	29	new
+SAQG.Full.Gravity.Section29.scaled_screen_component_derivative	29	29	new
+SAQG.Full.Gravity.Section29.scaled_screen_component_second	29	29	new
+SAQG.Full.Gravity.Section29.source_normal_condition_implies_rank_one_null	29	29	new
+SAQG.Full.Gravity.Section29.tensor_actual_normal_restriction	29	29	new
+SAQG.Full.Gravity.Section29.three_clocks	29	29	new
+SAQG.Full.Gravity.Section29.three_equal_nonzero_clocks	29	29	new
+SAQG.Full.Gravity.Section29.three_normal_axes_readback	29	29	new
+SAQG.Full.Gravity.Section29.warp_inverse	29	29	new
+SAQG.Full.Gravity.Section29.warp_ricci_uu	29	29	new
+SAQG.Full.Gravity.Section29.warp_ricci_uv	29	29	new
+SAQG.Full.Gravity.Section29.warp_ricci_ux	29	29	new
+SAQG.Full.Gravity.Section29.warp_ricci_uy	29	29	new
+SAQG.Full.Gravity.Section29.warp_ricci_vu	29	29	new
+SAQG.Full.Gravity.Section29.warp_ricci_vv	29	29	new
+SAQG.Full.Gravity.Section29.warp_ricci_vx	29	29	new
+SAQG.Full.Gravity.Section29.warp_ricci_vy	29	29	new
+SAQG.Full.Gravity.Section29.warp_ricci_xu	29	29	new
+SAQG.Full.Gravity.Section29.warp_ricci_xv	29	29	new
+SAQG.Full.Gravity.Section29.warp_ricci_xx	29	29	new
+SAQG.Full.Gravity.Section29.warp_ricci_xy	29	29	new
+SAQG.Full.Gravity.Section29.warp_ricci_yu	29	29	new
+SAQG.Full.Gravity.Section29.warp_ricci_yv	29	29	new
+SAQG.Full.Gravity.Section29.warp_ricci_yx	29	29	new
+SAQG.Full.Gravity.Section29.warp_ricci_yy	29	29	new
+SAQG.Gravity.AreaCarrier.actual_antisymmetric_double_divergence_zero	26	26	new
+SAQG.Gravity.AreaCarrier.actual_antisymmetric_flux_is_differentiated	26	26	new
+SAQG.Gravity.AreaCarrier.actual_axial_raised_and_lowered_material_stress	26	26	new
+SAQG.Gravity.AreaCarrier.actual_carrier_chart_gradient_transport	26	26	new
+SAQG.Gravity.AreaCarrier.actual_carrier_compact_pullback_smooth	26	26	new
+SAQG.Gravity.AreaCarrier.actual_carrier_covariant_horizontal_projection	26	26	new
+SAQG.Gravity.AreaCarrier.actual_carrier_exterior_derivative_is_internal	26	26	new
+SAQG.Gravity.AreaCarrier.actual_carrier_product_connection	26	26	new
+SAQG.Gravity.AreaCarrier.actual_carrier_raised_torsion_horizontal_zero	26	26	new
+SAQG.Gravity.AreaCarrier.actual_carrier_torsion_orthogonal_to_both_fronts	26	26	new
+SAQG.Gravity.AreaCarrier.actual_curvature_determinant_elimination	26	26	new
+SAQG.Gravity.AreaCarrier.actual_densitized_ribbon_divergence_is_volume_times_tensor_divergence	26	26	new
+SAQG.Gravity.AreaCarrier.actual_end_constraint_propagates	26	26	new
+SAQG.Gravity.AreaCarrier.actual_label_expansion_log	26	26	new
+SAQG.Gravity.AreaCarrier.actual_line_current_flux_law	26	26	new
+SAQG.Gravity.AreaCarrier.actual_local_internal_torques_are_distinct_same_horizontal_gauge	26	26	new
+SAQG.Gravity.AreaCarrier.actual_metric_law_reduced_ricci	26	26	new
+SAQG.Gravity.AreaCarrier.actual_mixture_stress_determinant	26	26	new
+SAQG.Gravity.AreaCarrier.actual_mixture_tensor_entries	26	26	new
+SAQG.Gravity.AreaCarrier.actual_ribbon_curvature_readings	26	26	new
+SAQG.Gravity.AreaCarrier.actual_ribbon_densitized_covariant_divergence	26	26	new
+SAQG.Gravity.AreaCarrier.actual_ribbon_density_source	26	26	new
+SAQG.Gravity.AreaCarrier.actual_ribbon_end_constraint_at	26	26	new
+SAQG.Gravity.AreaCarrier.actual_ribbon_eulerian_density_at	26	26	new
+SAQG.Gravity.AreaCarrier.actual_ribbon_line_weight_derivative	26	26	new
+SAQG.Gravity.AreaCarrier.actual_ribbon_stress_determinant	26	26	new
+SAQG.Gravity.AreaCarrier.actual_spatial_screen_flux_density	26	26	new
+SAQG.Gravity.AreaCarrier.actual_three_label_jacobi_at	26	26	new
+SAQG.Gravity.AreaCarrier.actual_unresolved_ribbon_histories_have_degenerate_tensor	26	26	new
+SAQG.Gravity.AreaCarrier.axial_boost_preserves_stress_det	26	26	new
+SAQG.Gravity.AreaCarrier.axial_null_boost_product	26	26	new
+SAQG.Gravity.AreaCarrier.axial_traceReversal_involutive	26	26	new
+SAQG.Gravity.AreaCarrier.carrier_advected_gram	26	26	new
+SAQG.Gravity.AreaCarrier.carrier_lifted_null_front_geometry	26	26	new
+SAQG.Gravity.AreaCarrier.carrier_weight_sum	26	26	new
+SAQG.Gravity.AreaCarrier.centered_carrier_variance_identity	26	26	new
+SAQG.Gravity.AreaCarrier.centered_carrier_variance_nonneg	26	26	new
+SAQG.Gravity.AreaCarrier.helical_internal_force_is_actual_acceleration	26	26	new
+SAQG.Gravity.AreaCarrier.helical_internal_force_is_raised_same_three_form	26	26	new
+SAQG.Gravity.AreaCarrier.helical_internal_lift_has_original_normalization	26	26	new
+SAQG.Gravity.AreaCarrier.helical_internal_true_sheet_velocities	26	26	new
+SAQG.Gravity.AreaCarrier.intrinsic_sheet_density_determinant_invariant	26	26	new
+SAQG.Gravity.AreaCarrier.literal_carrier_full_metric_variation	26	26	new
+SAQG.Gravity.AreaCarrier.local_internal_three_form_is_actual_exterior_derivative	26	26	new
+SAQG.Gravity.AreaCarrier.mixture_variance_bias_sign	26	26	new
+SAQG.Gravity.AreaCarrier.one_null_front_extinguishes_corresponding_reading	26	26	new
+SAQG.Gravity.AreaCarrier.original_actual_carrier_horizontal_force	26	26	new
+SAQG.Gravity.AreaCarrier.original_actual_carrier_time_connection_rate	26	26	new
+SAQG.Gravity.AreaCarrier.original_actual_coplanar_mixture_curvature	26	26	new
+SAQG.Gravity.AreaCarrier.original_actual_measured_screen_strength	26	26	new
+SAQG.Gravity.AreaCarrier.original_actual_regular_chart_density	26	26	new
+SAQG.Gravity.AreaCarrier.original_actual_regular_chart_has_no_end_source	26	26	new
+SAQG.Gravity.AreaCarrier.original_area_carrier_absolute_strength	26	26	new
+SAQG.Gravity.AreaCarrier.original_carrier_advected_bracket_as_ordinary_jets	26	26	new
+SAQG.Gravity.AreaCarrier.original_carrier_advected_mixed_covariant	26	26	new
+SAQG.Gravity.AreaCarrier.original_carrier_alpha_is_log_rate	26	26	new
+SAQG.Gravity.AreaCarrier.original_carrier_determinant_force	26	26	new
+SAQG.Gravity.AreaCarrier.original_carrier_internal_kinematic_discrepancy	26	26	new
+SAQG.Gravity.AreaCarrier.original_carrier_map_action_boundary_and_bulk	26	26	new
+SAQG.Gravity.AreaCarrier.original_carrier_metric_variation_density	26	26	new
+SAQG.Gravity.AreaCarrier.original_carrier_null_norm_rate	26	26	new
+SAQG.Gravity.AreaCarrier.original_carrier_observer_energy_current	26	26	new
+SAQG.Gravity.AreaCarrier.original_mixture_inferred_strength_bias	26	26	new
+SAQG.Gravity.AreaCarrier.original_opposite_carrier_ray_transport	26	26	new
+SAQG.Gravity.AreaCarrier.original_quiet_area_carrier_curvature	26	26	new
+SAQG.Gravity.AreaCarrier.original_smooth_end_constraint_transport	26	26	new
+SAQG.Gravity.AreaCarrier.reduced_same_body_frame_exact	26	26	new
+SAQG.Gravity.AreaCarrier.true_null_readings_normalization	26	26	new
+SAQG.Gravity.Section27Fourier.actual_complex_poisson_solution	27		new
+SAQG.Gravity.Section27Fourier.actual_even_local_time_euclidean_poisson_particular	27		new
+SAQG.Gravity.Section27Fourier.actual_even_real_timeRectangularPoisson_of_Haar	27		new
+SAQG.Gravity.Section27Fourier.actual_fourier_rapid_decay	27		new
+SAQG.Gravity.Section27Fourier.actual_fourier_weighted_summable	27		new
+SAQG.Gravity.Section27Fourier.actual_local_euclidean_poisson_particular	27		new
+SAQG.Gravity.Section27Fourier.actual_local_time_euclidean_poisson_germ	27		new
+SAQG.Gravity.Section27Fourier.actual_local_time_euclidean_poisson_particular	27		new
+SAQG.Gravity.Section27Fourier.actual_real_rectangular_poisson_solution	27		new
+SAQG.Gravity.Section27Fourier.actual_real_timeRectangularPoisson	27		new
+SAQG.Gravity.Section27Fourier.actual_real_timeRectangularPoisson_of_Haar	27		new
+SAQG.Gravity.Section27Fourier.actual_time_cutoff_preparation	27		new
+SAQG.Gravity.Section27Fourier.actual_time_unitSquare_mean_zero_local_preparation	27		new
+SAQG.Gravity.Section27Fourier.actual_unitSquare_mean_zero_local_preparation	27		new
+SAQG.Gravity.Section27Fourier.axisPartial_periodic	27		new
+SAQG.Gravity.Section27Fourier.axisPartial_slice_hasDerivAt	27		new
+SAQG.Gravity.Section27Fourier.axisPartial_smooth	27		new
+SAQG.Gravity.Section27Fourier.circle_coeff_derivative	27		new
+SAQG.Gravity.Section27Fourier.circle_coeff_on_unit	27		new
+SAQG.Gravity.Section27Fourier.cisPhase_iteratedDeriv	27		new
+SAQG.Gravity.Section27Fourier.coeff_zero_complexify	27		new
+SAQG.Gravity.Section27Fourier.continuous_descend	27		new
+SAQG.Gravity.Section27Fourier.dirPartial_timeSlab	27		new
+SAQG.Gravity.Section27Fourier.euclideanLap_affine	27		new
+SAQG.Gravity.Section27Fourier.euclideanLap_eq_partials	27		new
+SAQG.Gravity.Section27Fourier.exact_sourceCoeff_square	27		new
+SAQG.Gravity.Section27Fourier.hasTimeDerivAt_timedCoeff	27		new
+SAQG.Gravity.Section27Fourier.latticePeriodic_of_axes	27		new
+SAQG.Gravity.Section27Fourier.local_spatial_lattice_support_uniform	27		new
+SAQG.Gravity.Section27Fourier.meanReal_eq_unitSquare	27		new
+SAQG.Gravity.Section27Fourier.modeEnergy_budget	27		new
+SAQG.Gravity.Section27Fourier.modeSeries_iteratedFDeriv	27		new
+SAQG.Gravity.Section27Fourier.modeSeries_smooth	27		new
+SAQG.Gravity.Section27Fourier.mode_eq_cis	27		new
+SAQG.Gravity.Section27Fourier.mode_iteratedFDeriv_bound	27		new
+SAQG.Gravity.Section27Fourier.mode_iteratedFDeriv_bound_smul	27		new
+SAQG.Gravity.Section27Fourier.mode_iteratedFDeriv_on_directions	27		new
+SAQG.Gravity.Section27Fourier.normL1_uniform_timeSlab	27		new
+SAQG.Gravity.Section27Fourier.norm_phase_le	27		new
+SAQG.Gravity.Section27Fourier.periodize_eq_on_unitSquare	27		new
+SAQG.Gravity.Section27Fourier.periodize_integral_unitSquare	27		new
+SAQG.Gravity.Section27Fourier.periodize_periodic	27		new
+SAQG.Gravity.Section27Fourier.poissonCoeff_mode_inversion	27		new
+SAQG.Gravity.Section27Fourier.poissonCoeff_summable	27		new
+SAQG.Gravity.Section27Fourier.rectangularLap_eq_partials	27		new
+SAQG.Gravity.Section27Fourier.rectangularLap_mode	27		new
+SAQG.Gravity.Section27Fourier.rectangularLap_spatialEvenPart	27		new
+SAQG.Gravity.Section27Fourier.rectangularLap_spatial_reflection	27		new
+SAQG.Gravity.Section27Fourier.smooth_periodize	27		new
+SAQG.Gravity.Section27Fourier.source_fourier_reconstruction	27		new
+SAQG.Gravity.Section27Fourier.spatialEvenPart_even	27		new
+SAQG.Gravity.Section27Fourier.spatialEvenPart_periodic	27		new
+SAQG.Gravity.Section27Fourier.spatialEvenPart_smooth	27		new
+SAQG.Gravity.Section27Fourier.spatialPower_is_slice	27		new
+SAQG.Gravity.Section27Fourier.summable_weight_reciprocal	27		new
+SAQG.Gravity.Section27Fourier.timePartial_hasDerivAt	27		new
+SAQG.Gravity.Section27Fourier.timePartial_spatialPeriodic	27		new
+SAQG.Gravity.Section27Fourier.time_spatial_periodization_joint_smooth	27		new
+SAQG.Gravity.Section27Fourier.timedCoeff_timePower	27		new
+SAQG.Gravity.Section27Fourier.timedCoeff_uniform_rapid	27		new
+SAQG.Gravity.Section27Fourier.timedComplexSolution_actual_spatial_equation	27		new
+SAQG.Gravity.Section27Fourier.timedComplexSolution_joint_smooth	27		new
+SAQG.Gravity.Section27Fourier.timedMode_joint_majorant	27		new
+SAQG.Gravity.Section27Fourier.timedPoissonCoeff_timePower	27		new
+SAQG.Gravity.Section27Fourier.timedPoissonCoeff_uniform_rapid	27		new
+SAQG.Gravity.Section27Fourier.torusCoeff_axisPartial	27		new
+SAQG.Gravity.Section27Fourier.torusCoeff_axisPower	27		new
+SAQG.Gravity.Section27Fourier.torusCoeff_fubini_one	27		new
+SAQG.Gravity.Section27Fourier.torusCoeff_fubini_zero	27		new
+SAQG.Gravity.Section27Fourier.wrap_fiber_lattice	27		new
+SAQG.Gravity.Section27Fourier.wrap_quotient	27		new
+SAQG.Lane3.Junction.boundary_forces_scatter	30		new
+SAQG.Lane3.Junction.crossing_decomposition	30		new
+SAQG.Lane3.Junction.crossing_decomposition_unique	30		new
+SAQG.Lane3.Junction.crossing_singlet	30		new
+SAQG.Lane3.Junction.crossing_triplet	30		new
+SAQG.Lane3.Junction.scatter_involutive	30		new
+SAQG.Lane3.Junction.scatter_preserves_current	30		new
+SAQG.Lane3.Junction.scatter_uniform	30		new
+SAQG.Lane3.Junction.scatter_zero_sum	30		new
+SAQG.Lane3.Junction.total_sub_const	30		new
+SAQG.Lane3.Junction.total_uniform	30		new
+SAQG.Lane3.contact_transfer_numerator	30		new
+SAQG.Lane3.cross_square	30		new
+SAQG.Lane3.generator_anticommute	30		new
+SAQG.Lane3.generator_square	30		new
+SAQG.Lane3.generator_symmetric	30		new
+SAQG.Lane3.lifted_square	30		new
+SAQG.Lane3.mass_norm_identity	30		new
+SAQG.Lane3.mass_square	30		new
+SAQG.Lane3.mass_symmetric	30		new
+SAQG.Lane3.moving_square	30		new
+SAQG.Lane3.pole_polynomial	30		new
+SAQG.Release.AbelAmplitude.fixed_abel_kallen_lipschitz	31		new
+SAQG.Release.AbelAmplitude.transverseFactor_lipschitz	31		new
+SAQG.Release.AbelClosedSourceChart.extension_zero_lipschitz	31		shared
+SAQG.Release.AbelClosedSourceChart.inverse_lipschitz_on_exact_image	31		shared
+SAQG.Release.AbelClosedSourceChart.sourceClamp_lipschitz	31		shared
+SAQG.Release.AbelTranslation.sqrtInv_integrable	31		shared
+SAQG.Release.AbelTranslation.translatedAbel_lipschitz	31		shared
+SAQG.Release.AbelTransport.monotone_opening_change	31		new
+SAQG.Release.AbelTransport.reflected_opening_change	31		new
+SAQG.Release.AllBandExposure.exposureProfile_lipschitz	31		shared
+SAQG.Release.AllBandExposure.exposure_sum_density	31		shared
+SAQG.Release.AllBandKallenAbel.actual_weighted_abel_ennreal	31		shared
+SAQG.Release.AllBandKallenAbel.loadThreshold_cont	31		new
+SAQG.Release.AllBandKallenAbel.loadThreshold_strict	31		new
+SAQG.Release.AllBandPhysicalDensity.actual_density_all_branches	31		new
+SAQG.Release.AllBandRegularity.actual_weighted_lipschitz	31		shared
+SAQG.Release.AllBandRegularity.compact_actual_pair	31		shared
+SAQG.Release.AtomicInversion.atomicMeasure_finite	30		new
+SAQG.Release.AtomicInversion.atomicMeasure_gap	30		new
+SAQG.Release.AtomicInversion.clamped_at_zero	30		new
+SAQG.Release.AtomicInversion.clamped_from_shear	30		new
+SAQG.Release.AtomicInversion.clamped_hasDeriv	30		new
+SAQG.Release.AtomicInversion.clamped_normalized_product	30		new
+SAQG.Release.AtomicInversion.clamped_strictMono_gap	30		new
+SAQG.Release.AtomicInversion.factor_from_simple_zeros	30		new
+SAQG.Release.AtomicInversion.gap_unique_zero	30		new
+SAQG.Release.AtomicInversion.instantaneous_nonneg	30		new
+SAQG.Release.AtomicInversion.integral_atomicMeasure	30		new
+SAQG.Release.AtomicInversion.inverseWeight_pos	30		new
+SAQG.Release.AtomicInversion.last_unique_zero_reserved	30		new
+SAQG.Release.AtomicInversion.no_last_zero_saturated	30		new
+SAQG.Release.AtomicInversion.released_positive_atomic_measure	30		new
+SAQG.Release.AtomicInversion.reserved_atomic_inversion	30		new
+SAQG.Release.AtomicInversion.reserved_normalized_product	30		new
+SAQG.Release.AtomicInversion.saturated_atomic_inversion	30		new
+SAQG.Release.AtomicInversion.saturated_instantaneous_pos	30		new
+SAQG.Release.AtomicInversion.slope_pos	30		new
+SAQG.Release.Boundary.clamped_normalized_phase	30		new
+SAQG.Release.Boundary.clamped_weighted_integrable	30		new
+SAQG.Release.Boundary.elastic_forward_cut	30		new
+SAQG.Release.Boundary.elastic_probability_limit	30		new
+SAQG.Release.Boundary.poisson_scale	30		new
+SAQG.Release.Boundary.poisson_tendsto	30		new
+SAQG.Release.Boundary.released_density_formula	30		new
+SAQG.Release.Boundary.released_im_tendsto	30		new
+SAQG.Release.Boundary.released_weighted_integrable	30		new
+SAQG.Release.Boundary.resolvent_integrable	30		new
+SAQG.Release.Boundary.stieltjes_im_tendsto	30		new
+SAQG.Release.Boundary.stieltjes_withDensity	30		new
+SAQG.Release.CompactInversion.compactResponse_one	30		new
+SAQG.Release.CompactInversion.compact_limit_of_response	30		new
+SAQG.Release.CompactInversion.continuum_inverse_from_measured_K	30		new
+SAQG.Release.CompactInversion.continuum_inverse_of_compact_response	30		new
+SAQG.Release.CompactInversion.kernel_continuous	30		new
+SAQG.Release.CompactInversion.kernel_denominator_pos	30		new
+SAQG.Release.CompactInversion.kernel_integrable	30		new
+SAQG.Release.CompactInversion.no_instantaneous_of_K_atTop	30		new
+SAQG.Release.CompactInversion.pack_response	30		new
+SAQG.Release.CompactInversion.releasedMeasure_gap	30		new
+SAQG.Release.CompactInversion.released_integrable	30		new
+SAQG.Release.CompactInversion.released_integral	30		new
+SAQG.Release.CompactInversion.response_continuous	30		new
+SAQG.Release.CompactInversion.response_of_cluster	30		new
+SAQG.Release.FirstBandContactMeasure.actual_band_eleven	31		new
+SAQG.Release.FirstBandExposure.exposure_sum_first_cut	31		new
+SAQG.Release.FirstBandIsolation.physical_first_band_triangle	31		new
+SAQG.Release.FirstBandOpeningBound.actual_lowest_support	31		new
+SAQG.Release.FirstBandOpeningBound.actual_opening_no_atom	31		new
+SAQG.Release.FirstBandOpeningBound.profile_weight_upper	31		new
+SAQG.Release.FirstBandProfile.average_lipschitz	31		new
+SAQG.Release.FirstBandProfile.density_normalization	31		new
+SAQG.Release.FirstBandProfile.density_positive	31		new
+SAQG.Release.FirstBandProfile.weight_regular	31		new
+SAQG.Release.FirstBandRelease.clamped_first_band_from_contact	31		new
+SAQG.Release.FirstBandRelease.physical_first_eleven_released	31		new
+SAQG.Release.FirstOpeningCoefficient.first_profile_absorption_edge	31		new
+SAQG.Release.MeasuredAllTimelike.actual_clamped_support_from_pair_edges	30		new
+SAQG.Release.MeasuredAllTimelike.actual_mixed_density_integral	30		new
+SAQG.Release.MeasuredAllTimelike.actual_mixed_density_representative	30		new
+SAQG.Release.MeasuredAllTimelike.actual_mixed_measure_density	30		new
+SAQG.Release.MeasuredContinuumPositive.actual_clamped_density_pos_above	30		new
+SAQG.Release.MeasuredContinuumPositive.actual_clamped_mass_open_above	30		new
+SAQG.Release.MeasuredFirstBranch.actual_first_window_released	31		new
+SAQG.Release.MeasuredFirstBranch.actual_loadRatio_eq	31		new
+SAQG.Release.MeasuredFirstBranch.clamped_eleven_from_actual_matrix	31		new
+SAQG.Release.MeasuredFirstBranch.physical_first_window_nonempty	31		new
+SAQG.Release.MeasuredFirstBranch.secondIndex_spec	31		new
+SAQG.Release.MeasuredFirstOpening.actual_first_edge_observables	31		new
+SAQG.Release.MeasuredFullOptical.actual_full_lower_lip	31		shared
+SAQG.Release.MeasuredFullOptical.actual_measured_weighted_regular	31		shared
+SAQG.Release.MeasuredFullOptical.actual_optical_rep_pos	31		shared
+SAQG.Release.MeasuredFullOptical.actual_released_optical_on_band	31		shared
+SAQG.Release.MeasuredFullOptical.all_physical_optical_bands	31		shared
+SAQG.Release.MeasuredInversion.bin_measurable	30		new
+SAQG.Release.MeasuredInversion.cell_expectation	30		new
+SAQG.Release.MeasuredInversion.dynamics_shear_positive_inverse	30		new
+SAQG.Release.MeasuredInversion.gridR_error	30		new
+SAQG.Release.MeasuredInversion.gridR_of_bin	30		new
+SAQG.Release.MeasuredInversion.gridR_tendsto	30		new
+SAQG.Release.MeasuredInversion.mass_gap	30		new
+SAQG.Release.MeasuredInversion.measuredK_pos	30		new
+SAQG.Release.MeasuredInversion.measured_positive_inverse	30		new
+SAQG.Release.MeasuredInversion.quadrature	30		new
+SAQG.Release.MeasuredInversion.quadrature_response_tendsto	30		new
+SAQG.Release.MeasuredInversion.weight_pos	30		new
+SAQG.Release.MeasuredInversion.weight_sum	30		new
+SAQG.Release.MeasuredOpticalFromRegularity.actual_full_lower_lip	31		shared
+SAQG.Release.MeasuredOpticalFromRegularity.actual_optical_rep_pos	31		shared
+SAQG.Release.MeasuredOpticalFromRegularity.actual_released_optical_on_band	31		shared
+SAQG.Release.MeasuredOpticalFromRegularity.all_physical_optical_bands	31		shared
+SAQG.Release.MeasuredPairThresholds.pair_edge_contDiffOn	31		new
+SAQG.Release.MeasuredPairThresholds.pair_edge_hasDerivAt	31		new
+SAQG.Release.MeasuredPairThresholds.pair_edge_slope_pos	31		new
+SAQG.Release.MeasuredPairThresholds.pair_edge_strictMono	31		new
+SAQG.Release.MeasuredPairThresholds.pair_edges_separated	31		new
+SAQG.Release.MeasuredPairThresholds.plus_slope_contDiffOn	31		new
+SAQG.Release.MeasuredPairThresholds.projector_contDiffOn	31		new
+SAQG.Release.MeasuredRealBoundary.fullLip_imaginary_exact	31		new
+SAQG.Release.MeasuredRealBoundary.highPVWeight_moving_slope	31		new
+SAQG.Release.MeasuredRealBoundary.highPV_spacelike_difference_bounded	31		new
+SAQG.Release.MeasuredRealBoundary.highWeight_area_lower	31		new
+SAQG.Release.MeasuredRealBoundary.highWeight_moving_slope	31		new
+SAQG.Release.MeasuredRealBoundary.physical_full_high_lowerLip	31		new
+SAQG.Release.MeasuredRealBoundary.physical_inverse_high_lowerLip	31		new
+SAQG.Release.MeasuredRealBoundary.physical_real_lip_log_coefficient	31		new
+SAQG.Release.MeasuredRealBoundary.physical_real_lip_minus_euclidean_bounded	31		new
+SAQG.Release.MeasuredRealBoundary.tailRatio_derivative_bound	31		new
+SAQG.Release.MeasuredRealBoundary.tailRatio_hasDerivAt	31		new
+SAQG.Release.MeasuredTimelike.actualSamples_area	30		new
+SAQG.Release.MeasuredTimelike.actual_clampedComplex_euclidean	30		new
+SAQG.Release.MeasuredTimelike.actual_clamped_imaginary_limit	30		new
+SAQG.Release.MeasuredTimelike.actual_high_density_restrict	30		new
+SAQG.Release.MeasuredTimelike.actual_weighted_clamped_absorption_limit	30		new
+SAQG.Release.MeasuredTimelike.clamped_lip_im_exact	30		new
+SAQG.Release.MeasuredTimelike.highWeight_bounds	30		new
+SAQG.Release.MeasuredTimelike.highWeight_continuousAt	30		new
+SAQG.Release.MeasuredTimelike.highWeight_eq_density	30		new
+SAQG.Release.MeasuredTimelike.highWeight_tendsto	30		new
+SAQG.Release.MeasuredTimelike.mixed_tail_integral	30		new
+SAQG.Release.MetricContinuum.central_optical_exact	31		new
+SAQG.Release.MetricContinuum.central_optical_exact_pos	31		new
+SAQG.Release.MetricContinuum.clamped_at_zero	31		new
+SAQG.Release.MetricContinuum.clamped_im_positive	31		new
+SAQG.Release.MetricContinuum.clamped_ratio_bound	31		new
+SAQG.Release.MetricContinuum.euclidean_phase_by_parts	31		new
+SAQG.Release.MetricContinuum.first_window_metric_cut_negative	31		new
+SAQG.Release.MixedInverse.fixed_loaded_first_moment_top	30		new
+SAQG.Release.MixedInverse.mixed_loaded_first_moment_top	30		new
+SAQG.Release.MixedInverse.parameter_fraction_inv_diverges	30		new
+SAQG.Release.MixedInverse.physical_mixed_pair_released	30		new
+SAQG.Release.MixedInverse.physical_pair_kernel_atTop	30		new
+SAQG.Release.MixedInverse.single_pair_first_moment	30		new
+SAQG.Release.MixedInverse.truncated_first_moment	30		new
+SAQG.Release.MixedInverse.weighted_response_atTop	30		new
+SAQG.Release.MixedKernelLog.constant_response_exact	30		new
+SAQG.Release.MixedKernelLog.constant_response_log_limit	30		new
+SAQG.Release.MixedKernelLog.loaded_eigenvalue_ceiling	30		new
+SAQG.Release.MixedKernelLog.loaded_response_sandwich	30		new
+SAQG.Release.MixedKernelLog.physical_kernel_sandwich	30		new
+SAQG.Release.MixedKernelLog.physical_pair_log_coefficient	30		new
+SAQG.Release.MixedKernelLog.physical_pair_log_coefficient_scaled	30		new
+SAQG.Release.PhysicalAbelCharts.opening_lipschitz_bounded	31		shared
+SAQG.Release.PhysicalAbelCharts.separation_floor	31		shared
+SAQG.Release.PhysicalAbelCharts.transverse_edge_lipschitz	31		shared
+SAQG.Release.PrincipalValue.principal_value_radius_independent	30		new
+SAQG.Release.PrincipalValue.released_full_boundary	30		new
+SAQG.Release.PrincipalValue.remainder_integrable	30		new
+SAQG.Release.PrincipalValue.stieltjes_full_boundary	30		new
+SAQG.Release.PrincipalValue.stieltjes_im_tendsto_local	30		new
+SAQG.Release.PrincipalValue.stieltjes_re_tendsto	30		new
+SAQG.Release.PrincipalValue.symmetric_principal_value	30		new
+SAQG.Release.ReleasedAnalyticIdentity.clampedComplex_retarded_analytic	31		new
+SAQG.Release.ReleasedAnalyticIdentity.released_actual_retarded	31		new
+SAQG.Release.ReleasedAnalyticIdentity.released_integral_analytic_reduction	31		new
+SAQG.Release.ReleasedAnalyticIdentity.timelike_retarded_mem	31		new
+SAQG.Release.ReleasedAnalyticIdentity.weightedReleased_finite	31		new
+SAQG.Release.ReleasedHighStrip.physical_clamped_im_strip	31		new
+SAQG.Release.ReleasedHighStrip.physical_inverse_im_strip_bound	31		new
+SAQG.Release.ReleasedHighStrip.squaredPoisson_integrable	31		new
+SAQG.Release.ReleasedIntervalInversion.interval_stieltjes_inversion	31		new
+SAQG.Release.ReleasedIntervalInversion.weightedTail_locallyFinite	31		new
+SAQG.Release.ReleasedMeasureUnique.positive_measure_eq_of_poisson	31		new
+SAQG.Release.ReleasedMeasureUnique.retarded_presentation_unique	31		new
+SAQG.Release.ReleasedMeasuredDensity.physical_released_high_intervals	31		new
+SAQG.Release.ReleasedMeasuredDensity.physical_released_high_measure	31		new
+SAQG.Release.ReleasedOpenBand.physical_open_band_intervals	31		new
+SAQG.Release.ReleasedOpenBand.physical_open_band_measure	31		new
+SAQG.Release.ReleasedThresholdEdge.actual_lowest_edge_no_atom	31		new
+SAQG.Release.ReleasedThresholdEdge.clamped_edge_integrable	31		new
+SAQG.Release.ReleasedThresholdEdge.clamped_edge_negative	31		new
+SAQG.Release.ReleasedThresholdEdge.measured_threshold_no_atom	31		new
+SAQG.Release.Scattering.absorption_nonnegative	30		new
+SAQG.Release.Scattering.central_optical_positive	30		new
+SAQG.Release.Scattering.disk_real_bound	30		new
+SAQG.Release.Scattering.drive_cube	30		new
+SAQG.Release.Scattering.growth_exits_disk	30		new
+SAQG.Release.Scattering.released_density	30		new
+SAQG.Release.Threshold.beta_weight_integrable	31		new
+SAQG.Release.Threshold.beta_weight_mass	31		new
+SAQG.Release.Threshold.contact_cut_change_variable	31		new
+SAQG.Release.Threshold.convolution_at_opening	31		new
+SAQG.Release.Threshold.exact_first_window_phase	31		new
+SAQG.Release.Threshold.load_ratio_limit	31		new
+SAQG.Release.Threshold.loaded_cut_edge_limit	31		new
+SAQG.Release.Threshold.loaded_cut_exact	31		new
+SAQG.Release.Threshold.loaded_eigencurve_edge	31		new
+SAQG.Release.Threshold.loaded_window_scaling	31		new
+SAQG.Release.Threshold.phase_from_contact_window	31		new
+SAQG.Sections.Gravity.Collision.actual_affine_geodesic_normalization	28	28	new
+SAQG.Sections.Gravity.Collision.actual_axial_null_coordinate_scale	28	28	new
+SAQG.Sections.Gravity.Collision.actual_axial_null_is_one_family	28	28	new
+SAQG.Sections.Gravity.Collision.actual_beacon_mixed_local	28	28	new
+SAQG.Sections.Gravity.Collision.actual_boost_area_charge_derivative	28	28	new
+SAQG.Sections.Gravity.Collision.actual_bulk_clock_bounds	28	28	new
+SAQG.Sections.Gravity.Collision.actual_calibrated_null_rate	28	28	new
+SAQG.Sections.Gravity.Collision.actual_charge_memory_with_potential	28	28	shared
+SAQG.Sections.Gravity.Collision.actual_clock_memory_loaded_trajectory_image	28	28	new
+SAQG.Sections.Gravity.Collision.actual_clock_primitive_derivative	28	28	new
+SAQG.Sections.Gravity.Collision.actual_curvature_inverse_metric_direction	28	28	new
+SAQG.Sections.Gravity.Collision.actual_decreasing_weight_beacon_strict	28	28	new
+SAQG.Sections.Gravity.Collision.actual_determinant_displacement_variation	28	28	new
+SAQG.Sections.Gravity.Collision.actual_double_null_ricci	28	28	new
+SAQG.Sections.Gravity.Collision.actual_double_null_scalar	28	28	new
+SAQG.Sections.Gravity.Collision.actual_einstein_beacon_strict	28	28	new
+SAQG.Sections.Gravity.Collision.actual_einstein_clock_primitive	28	28	new
+SAQG.Sections.Gravity.Collision.actual_einstein_finite_deficit_second_order	28	28	new
+SAQG.Sections.Gravity.Collision.actual_einstein_focus_with_clock	28	28	new
+SAQG.Sections.Gravity.Collision.actual_einstein_screen_reduced_density	28	28	new
+SAQG.Sections.Gravity.Collision.actual_endpoint_change_to_charge	28	28	new
+SAQG.Sections.Gravity.Collision.actual_endpoint_clock_bounds	28	28	new
+SAQG.Sections.Gravity.Collision.actual_finite_beacon_area_bulk	28	28	shared
+SAQG.Sections.Gravity.Collision.actual_finite_clock_bounds	28	28	new
+SAQG.Sections.Gravity.Collision.actual_focus_does_not_fix_clock	28	28	new
+SAQG.Sections.Gravity.Collision.actual_focusing_weighted_ray_derivative	28	28	new
+SAQG.Sections.Gravity.Collision.actual_held_sector_box_product	28	28	new
+SAQG.Sections.Gravity.Collision.actual_held_topological_curvature	28	28	new
+SAQG.Sections.Gravity.Collision.actual_held_topological_no_bulk_change	28	28	new
+SAQG.Sections.Gravity.Collision.actual_increasing_weight_beacon_strict	28	28	new
+SAQG.Sections.Gravity.Collision.actual_independent_inverse_metric_paths	28	28	new
+SAQG.Sections.Gravity.Collision.actual_initially_parallel_first_kick	28	28	new
+SAQG.Sections.Gravity.Collision.actual_integrated_charge_memory	28	28	shared
+SAQG.Sections.Gravity.Collision.actual_kinetic_potential_metric_variation	28	28	new
+SAQG.Sections.Gravity.Collision.actual_late_memory_constant_vertical_extension	28	28	new
+SAQG.Sections.Gravity.Collision.actual_late_pulse_total	28	28	new
+SAQG.Sections.Gravity.Collision.actual_linear_charge_late_constant	28	28	new
+SAQG.Sections.Gravity.Collision.actual_live_curvature_load_term	28	28	new
+SAQG.Sections.Gravity.Collision.actual_loaded_axial_displacement	28	28	new
+SAQG.Sections.Gravity.Collision.actual_loaded_chart_determinant	28	28	new
+SAQG.Sections.Gravity.Collision.actual_loaded_flux_change_variables	28	28	new
+SAQG.Sections.Gravity.Collision.actual_loaded_flux_point	28	28	new
+SAQG.Sections.Gravity.Collision.actual_loaded_inverse_current	28	28	new
+SAQG.Sections.Gravity.Collision.actual_loaded_null_current	28	28	new
+SAQG.Sections.Gravity.Collision.actual_loaded_trajectory_nested_profiles	28	28	new
+SAQG.Sections.Gravity.Collision.actual_loaded_wave_equation	28	28	new
+SAQG.Sections.Gravity.Collision.actual_loaded_wave_separation	28	28	new
+SAQG.Sections.Gravity.Collision.actual_local_area_variation	28	28	new
+SAQG.Sections.Gravity.Collision.actual_log_charge_wake_slope	28	28	new
+SAQG.Sections.Gravity.Collision.actual_missing_null_variation_blind	28	28	new
+SAQG.Sections.Gravity.Collision.actual_normal_christoffel	28	28	new
+SAQG.Sections.Gravity.Collision.actual_normal_frame_curvature_twice_curl	28	28	new
+SAQG.Sections.Gravity.Collision.actual_null_curvature_density_divergence	28	28	new
+SAQG.Sections.Gravity.Collision.actual_null_hilbert_focusing	28	28	new
+SAQG.Sections.Gravity.Collision.actual_null_wake_readout	28	28	new
+SAQG.Sections.Gravity.Collision.actual_orbit_metric_derivative	28	28	new
+SAQG.Sections.Gravity.Collision.actual_orbit_metric_inverse	28	28	new
+SAQG.Sections.Gravity.Collision.actual_orbit_transfer_derivative	28	28	new
+SAQG.Sections.Gravity.Collision.actual_original_collision_charge_coordinate_clock	28	28	new
+SAQG.Sections.Gravity.Collision.actual_parallel_affine_pencil_area_nonincreasing	28	28	new
+SAQG.Sections.Gravity.Collision.actual_positive_affine_beacon_log	28	28	shared
+SAQG.Sections.Gravity.Collision.actual_positive_clock_weight_extrema	28	28	new
+SAQG.Sections.Gravity.Collision.actual_quiet_reference_conditions	28	28	new
+SAQG.Sections.Gravity.Collision.actual_rect_product_measure_readout	28	28	new
+SAQG.Sections.Gravity.Collision.actual_rectangle_mixed_ftc	28	28	shared
+SAQG.Sections.Gravity.Collision.actual_reduced_mixed_metric_equations	28	28	new
+SAQG.Sections.Gravity.Collision.actual_reference_character_drops_out	28	28	new
+SAQG.Sections.Gravity.Collision.actual_sampled_rectangle_past_area_bounds	28	28	new
+SAQG.Sections.Gravity.Collision.actual_screen_area_ratio	28	28	new
+SAQG.Sections.Gravity.Collision.actual_screen_axial_christoffel_derivative	28	28	new
+SAQG.Sections.Gravity.Collision.actual_screen_ricci_retains_intrinsic_curvature	28	28	new
+SAQG.Sections.Gravity.Collision.actual_shared_determinant_hilbert_stress	28	28	new
+SAQG.Sections.Gravity.Collision.actual_shared_genuine_overlap_positive	28	28	new
+SAQG.Sections.Gravity.Collision.actual_shared_later_area_larger	28	28	new
+SAQG.Sections.Gravity.Collision.actual_smoothed_corner_turn	28	28	new
+SAQG.Sections.Gravity.Collision.actual_split_field_zero_mixed	28	28	new
+SAQG.Sections.Gravity.Collision.actual_stationary_focus_linearization	28	28	new
+SAQG.Sections.Gravity.Collision.actual_two_dimensional_single_curvature_component	28	28	new
+SAQG.Sections.Gravity.Collision.actual_ungauged_curvature_density	28	28	new
+SAQG.Sections.Gravity.Collision.actual_ungauged_curvature_numerator	28	28	new
+SAQG.Sections.Gravity.Collision.actual_ungauged_metric_determinant	28	28	new
+SAQG.Sections.Gravity.Collision.actual_warped_axial_ricci	28	28	new
+SAQG.Sections.Gravity.Collision.actual_warped_screen_scalar	28	28	new
+SAQG.Sections.Gravity.Collision.actual_weyl_changes_matter_clock	28	28	new
+SAQG.Sections.Gravity.Collision.actual_weyl_kinetic_shift	28	28	new
+SAQG.Sections.Gravity.Collision.independent_normal_variation_detects_all_components	28	28	new
+SAQG.Sections.Gravity.Collision.loaded_axes_constraints_and_jacobian	28	28	new
+SAQG.Sections.Gravity.Collision.original_einstein_finite_readout	28	28	new
+SAQG.Sections.Gravity.Collision.original_held_beacon_jet	28	28	new
+SAQG.Sections.Gravity.Collision.original_held_charge_jet	28	28	new
+SAQG.Sections.Gravity.Collision.original_same_empty_weight_collision	28	28	new
+SAQG.Sections.Gravity.Collision.shared_mixed_nonnegative_and_support	28	28	new
+SAQG.Sections.Gravity.Collision.split_ribbons_zero_mixed	28	28	new
+SAQG.Sections.Gravity.Collision.universal_charge_increment_forces_same_derivative	28	28	new
+_private.Release.ReleasedMeasuredDensity.0.SAQG.Release.ReleasedMeasuredDensity.no_atom_of_lip_tendsto	31		new
+_private.Release.ReleasedMeasuredDensity.0.SAQG.Release.ReleasedMeasuredDensity.released_lip_im	31		new
+_private.Release.ReleasedMeasuredDensity.0.SAQG.Release.ReleasedMeasuredDensity.weighted_poisson_integrable	31		new
+_private.Release.ReleasedOpenBand.0.SAQG.Release.ReleasedOpenBand.actual_im_lower_of_band	31		new
+SAQG.Full.Gravity.ProductScreen.actual_pillow_signed_square_on_whole_weld			local-27

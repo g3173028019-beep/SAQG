@@ -1,0 +1,89 @@
+import Gravity.AreaCarrierStrength
+import Gravity.AreaCarrierMixture
+import Gravity.AreaCarrierMaterialStress
+import Gravity.AreaCarrierSheetEuler
+import Gravity.AreaCarrierDensityFlow
+import Gravity.AreaCarrierConservation
+import Gravity.AreaCarrierLabelChart
+import Gravity.AreaCarrierProduct
+import Gravity.AreaCarrierFrame
+import Gravity.AreaCarrierSmoothConservation
+import Gravity.AreaCarrierOriginal
+import Gravity.AreaCarrierInternalHistories
+
+/-! Original Section 26 strict cross-module kernel replay. -/
+open SAQG.Gravity.AreaCarrier
+
+#print axioms axial_traceReversal_involutive
+#print axioms actual_metric_law_reduced_ricci
+#print axioms true_null_readings_normalization
+#print axioms reduced_same_body_frame_exact
+#print axioms actual_ribbon_curvature_readings
+#print axioms actual_ribbon_stress_determinant
+#print axioms actual_curvature_determinant_elimination
+#print axioms original_area_carrier_absolute_strength
+#print axioms original_quiet_area_carrier_curvature
+#print axioms axial_boost_preserves_stress_det
+#print axioms axial_null_boost_product
+#print axioms one_null_front_extinguishes_corresponding_reading
+#print axioms carrier_weight_sum
+#print axioms centered_carrier_variance_identity
+#print axioms centered_carrier_variance_nonneg
+#print axioms actual_mixture_tensor_entries
+#print axioms actual_mixture_stress_determinant
+#print axioms original_actual_coplanar_mixture_curvature
+#print axioms mixture_variance_bias_sign
+#print axioms actual_unresolved_ribbon_histories_have_degenerate_tensor
+#print axioms carrier_lifted_null_front_geometry
+#print axioms carrier_advected_gram
+#print axioms literal_carrier_full_metric_variation
+#print axioms intrinsic_sheet_density_determinant_invariant
+#print axioms actual_spatial_screen_flux_density
+#print axioms original_carrier_metric_variation_density
+#print axioms original_carrier_map_action_boundary_and_bulk
+#print axioms original_carrier_advected_mixed_covariant
+#print axioms original_carrier_determinant_force
+#print axioms original_opposite_carrier_ray_transport
+#print axioms actual_three_label_jacobi_at
+#print axioms actual_label_expansion_log
+#print axioms actual_ribbon_density_source
+#print axioms actual_ribbon_line_weight_derivative
+#print axioms actual_ribbon_end_constraint_at
+#print axioms actual_ribbon_eulerian_density_at
+#print axioms SAQG.Gravity.AreaCarrier.actual_antisymmetric_flux_is_differentiated
+#print axioms SAQG.Gravity.AreaCarrier.actual_line_current_flux_law
+#print axioms SAQG.Gravity.AreaCarrier.actual_antisymmetric_double_divergence_zero
+#print axioms SAQG.Gravity.AreaCarrier.actual_end_constraint_propagates
+#print axioms SAQG.Gravity.AreaCarrier.actual_ribbon_densitized_covariant_divergence
+#print axioms SAQG.Gravity.AreaCarrier.actual_densitized_ribbon_divergence_is_volume_times_tensor_divergence
+#print axioms actual_carrier_chart_gradient_transport
+#print axioms original_actual_regular_chart_density
+#print axioms original_actual_regular_chart_has_no_end_source
+#print axioms actual_carrier_product_connection
+#print axioms actual_carrier_compact_pullback_smooth
+#print axioms actual_carrier_exterior_derivative_is_internal
+#print axioms actual_carrier_raised_torsion_horizontal_zero
+#print axioms actual_carrier_torsion_orthogonal_to_both_fronts
+#print axioms actual_carrier_covariant_horizontal_projection
+#print axioms actual_axial_raised_and_lowered_material_stress
+#print axioms original_actual_measured_screen_strength
+#print axioms original_carrier_observer_energy_current
+#print axioms original_mixture_inferred_strength_bias
+#print axioms original_smooth_end_constraint_transport
+#print axioms original_carrier_alpha_is_log_rate
+#print axioms original_actual_carrier_horizontal_force
+#print axioms original_actual_carrier_time_connection_rate
+#print axioms original_carrier_null_norm_rate
+#print axioms original_carrier_advected_bracket_as_ordinary_jets
+#print axioms original_carrier_internal_kinematic_discrepancy
+#print axioms local_internal_three_form_is_actual_exterior_derivative
+#print axioms helical_internal_true_sheet_velocities
+#print axioms helical_internal_force_is_raised_same_three_form
+#print axioms helical_internal_force_is_actual_acceleration
+#print axioms helical_internal_lift_has_original_normalization
+#print axioms actual_local_internal_torques_are_distinct_same_horizontal_gauge
+#print axioms SAQG.Foundation.WessZumino.coordMetricPair_actual_variation
+#print axioms SAQG.Foundation.WessZumino.coordKineticRawVariation_by_parts
+#print axioms SAQG.Foundation.WessZumino.coordBAction_actual_variation
+#print axioms SAQG.Foundation.WessZumino.nullEmbedCov_mixed
+#print axioms SAQG.Foundation.WessZumino.nullMetricPair_derivative

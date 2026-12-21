@@ -7,5 +7,22 @@
   },
   "original_archive_sha256": "f450c506f3eb68887efa4a384b3246947a93467cd0158dc86a000be3b150db54",
   "original_lakefile_sha256": "9f8a9cd409eb928a982aa7eab4bd8e63a89ed4f51a0ff12dd75e7c1ff214050c",
-  "original_lean_source_count": 1446
+  "original_lean_source_count": 1446,
+  "sections_25_to_31": {
+    "archive_sha256": "d108a93f10555c2810f362f3dad270865c3a70d0d4cab5b529d082ef7930b5b5",
+    "source_count": 519,
+    "shared": 176,
+    "new": 343,
+    "entries": [
+      "Gravity.Section26OriginalAudit",
+      "Gravity.Section27OriginalJointAudit",
+      "Gravity.Section28Audit",
+      "SAQGSection25",
+      "Section29Audit",
+      "Section30Audit",
+      "Section30UVSignAudit",
+      "Section31Audit"
+    ],
+    "previous_commit": "5db9b55e11df54c344969d7519f919190c31d55a"
+  }
 }

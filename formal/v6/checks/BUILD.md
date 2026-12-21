@@ -1,4 +1,10 @@
-# Independent source rebuild · 21 December 2026
+# Build and audit record · 21 December 2026
+
+## Incremental build of §§25–31
+
+The [section guide](SECTIONS-25-31.md) records the eight entry points and their scope. This extension reuses the previously built dependencies. It contributes 343 new sources, 1,644 new names from the input and one locally proved lemma to the base below. The merged index contains 4,625 distinct names. Of these, 4,619 use the three standard axioms, one uses only `propext`, and five report no axioms. The counts combine the two checked inventories. This update did not run a new full build.
+
+## Original 2,980-name source rebuild
 
 [Project guide](../README.md) · [Joint theorem signatures](JointSix.txt) · [All reported names](Verified.tsv) · [Source digests](Sources.tsv)
 
@@ -28,6 +34,6 @@ Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
 | Classical.choice,Quot.sound,propext | 2975 |
 | propext | 1 |
 
-The local source archive and reference paper are identified in [reference.json](reference.json). The build configuration declares `allowNonModules = true` to prevent repeated mixed-module import warnings. This is the only change to the supplied Lake configuration. The original aggregate failed when importing both first-jet modules because Lean generated the same local matrix instance names. We [named the two phase instances](instance-names.diff) and rebuilt their dependents. The types, values, priorities, statements and proof bodies are unchanged. Source linter warnings were retained. We did not globally promote style diagnostics to errors or weaken proof obligations. The bundled `IntegrationAudit` checks the declarations imported by its own entry point. The independent name replay has a separate scope and includes the six joint results.
+The original source archive and reference paper are identified in [reference.json](reference.json). The build configuration declares `allowNonModules = true` to prevent repeated mixed-module import warnings. This was the only configuration change for the base rebuild. The incremental update adds the new root modules to the Lake library globs. The original aggregate failed when importing both first-jet modules because Lean generated the same local matrix instance names. We [named the two phase instances](instance-names.diff) and rebuilt their dependents. The types, values, priorities, statements and proof bodies are unchanged. Source linter warnings were retained. We did not globally promote style diagnostics to errors or weaken proof obligations. The bundled `IntegrationAudit` checks the declarations imported by its own entry point. The independent name replay has a separate scope and includes the six joint results.
 
 These checks concern elaboration, kernel checking and recorded axiom dependencies. They do not validate the physical premises, independently reconstruct the experiments or certify every sentence in the paper. See [the corrected inverse](../../../docs/ERRATUM-17.md).

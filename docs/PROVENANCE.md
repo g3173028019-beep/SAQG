@@ -10,6 +10,10 @@ The papers are theoretical working drafts. Their derivations, physical assumptio
 
 ## Edition history
 
+### Lean extension for §§25–31 · 21 December 2026
+
+Starting from the [original V6 check set](https://github.com/g3173028019-beep/SAQG/tree/5db9b55e11df54c344969d7519f919190c31d55a/formal/v6), a targeted build added 343 modules and reused 176 unchanged modules from the previous proof set. A missing lemma on the open weld annulus was proved locally in [the signed-square module](../formal/v6/Gravity/Section27PillowSignedSquare.lean#L164). [Verification scope](../formal/v6/checks/SECTIONS-25-31.md) · [Input digests](../formal/v6/checks/reference.json). This update leaves the published papers unchanged.
+
 ### [Sixth edition · §17 correction and Lean sources](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.21.6.1) · 21 December 2026
 
 The formalization targets the original sixth-edition manuscript at [45f0de4](https://github.com/g3173028019-beep/SAQG/commit/45f0de419440aa86d08b2ddceabcf7a812ec4e9f). The [erratum](ERRATUM-17.md) explains the corrected intermediate inverse, the unchanged final expression and the corresponding Lean checks. All source modules were rebuilt locally with Lean 4.37.1. [Scope and assumptions](../formal/v6/) · [Rebuild report](../formal/v6/checks/BUILD.md)

@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/cover.svg" width="100%" alt="SAQG 共享面积量子引力"></p>
 
-[English](README.md) · [阅读核心论文](papers/overview/manuscript.pdf) · [下载第六版](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.21.6.1) · [技术审阅](docs/REVIEW.md)
+[English](README.md) · [阅读核心论文](papers/overview/manuscript.pdf) · [下载第六版论文](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.21.6.1) · [技术审阅](docs/REVIEW.md)
 
 # 共享面积量子引力
 
@@ -8,7 +8,7 @@
 
 **12 月 21 日更新** · [第 17 节勘误](docs/ERRATUM-17.md) · [Lean 4.37.1 工程](formal/v6/) · [六个联合定理的完整陈述和公理依赖](formal/v6/checks/JointSix.txt)
 
-长稿第 67 页补上中间逆式遗漏的因子，式（17.3）及响应排序不变。工程列出 2,980 个具名声明的公理依赖，包含上游引理。六个联合定理在给定制备、校准和几何估计的条件下，将剪切响应、零动量斜率和几何作用量的弱极限联系起来。
+长稿第 67 页补上中间逆式遗漏的因子，式（17.3）及响应排序不变。工程列出 4,625 个具名声明的公理依赖，包含上游引理。六个联合定理在给定制备、校准和几何估计的条件下，将剪切响应、零动量斜率和几何作用量的弱极限联系起来。
 
 两个端点共享一块面积时，它们的量子运动能否决定引力的强度？SAQG 从端点相遇时的形变出发，研究共享带如何携带能量，以及同一组微观参数如何决定材料对剪切的响应和光束的聚焦。
 
@@ -17,6 +17,10 @@
 | [共享面积量子引力](papers/overview/) | 从接触区的量子演化到四维引力场 | [16 页](papers/overview/manuscript.pdf) | [TeX](papers/overview/main.tex) |
 | [共享面积的动力学](papers/theory/) | 量子物质、四维引力与非线性响应的适用范围 | [124 页](papers/theory/manuscript.pdf) | [TeX](papers/theory/main.tex) |
 | [辐射能带走什么](papers/return/) | 能量、反冲与量子信息恢复，沿用第五版 | [34 页](papers/return/manuscript.pdf) | [TeX](papers/return/main.tex) |
+
+**[第 25–31 节 Lean 核验](formal/v6/checks/SECTIONS-25-31.md)** · [逐节声明索引](formal/v6/checks/SectionNames.tsv) · [合并总表](formal/v6/checks/Verified.tsv)
+
+本次增量加入 343 份源码，覆盖压力与面积载体、四核心屏面、碰撞与时钟、方向响应和吸收谱。局部合编核对了分节记录中的 1,756 个声明，另有一条本地补证的第 27 节环带引理。论文发布页保留原有形式化快照，合并版请从[当前工程](formal/v6/)获取。
 
 ## 阅读路径
 

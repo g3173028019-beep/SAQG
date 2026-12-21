@@ -4,6 +4,12 @@
 
 The project checks mathematical statements associated with [the technical paper](../../papers/theory/manuscript.pdf). Its reference is [45f0de4](https://github.com/g3173028019-beep/SAQG/blob/45f0de419440aa86d08b2ddceabcf7a812ec4e9f/papers/theory/main.tex), including a counterexample to an intermediate formula on page 67. The corrected edition changes that line only.
 
+## Sections 25–31
+
+[Section guide and checked scope](checks/SECTIONS-25-31.md) · [Name index](checks/SectionNames.tsv) · [Module index](checks/SectionModules.tsv)
+
+The current inventory contains 1,789 Lean source files and 4,625 distinct named declarations. The latest update used eight targeted Lake entry points, including two for §30. The update checks 1,756 names from the section logs, including 1,644 additions, and one locally proved §27 lemma. The [earlier release](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.21.6.1) preserves the preceding 2,980-name snapshot.
+
 ## Start with the shared coefficient
 
 For one prepared mass spectrum the proposed coefficient is $F=MJ/(4\pi)$. The six results below are in the namespace `SAQG.Comparison`. [Read the full signatures](checks/JointSix.txt) for the hypotheses and quantifiers.
@@ -29,13 +35,14 @@ The toolchain selects Lean **4.37.1**. The manifest locks Mathlib at `58f6e1abec
 python3 verify.py --hashes
 lake exe cache get
 python3 verify.py --six
+python3 verify.py --sections-25-31
 python3 verify.py
 ```
 
-The cache command is optional and retrieves external dependencies. A full verification includes the six results. Use the shorter command when you want only the joint chain. For experiments in an edited copy, run `lake build` and the audit commands directly. Linux or a WSL-native directory is recommended.
+The cache command is optional and retrieves external dependencies. Choose one verification mode. The two shorter commands check the six joint results or §§25–31 respectively. With no flag the script builds all targets and checks the merged declaration index. For experiments in an edited copy, run `lake build` and the audit commands directly. Linux or a WSL-native directory is recommended.
 
-- `lake build` builds the 1,445 project modules. A [second historical audit entry](audit/replay-variants/s35-massive/SAQGSection35SpatialAudit.lean) is checked separately with `lake env lean` because it shares its filename with the current entry.
-- [AllNamed.lean](checks/AllNamed.lean) imports the project together and requests types and axiom dependencies for the 2,974 distinct names in the supplied evidence and the six additional names above. The list includes prerequisites and supporting lemmas. Each declaration is counted once.
+- `lake build` builds the 1,788 project modules. A [second historical audit entry](audit/replay-variants/s35-massive/SAQGSection35SpatialAudit.lean) is checked separately with `lake env lean` because it shares its filename with the current entry.
+- [AllNamed.lean](checks/AllNamed.lean) imports the project together and requests types and axiom dependencies for the 4,625 names in the merged index. The list includes prerequisites and supporting lemmas. Each declaration is counted once.
 - The permitted axiom set is `propext`, `Classical.choice`, `Quot.sound`. The audit compares the actual set for each declaration with the index. The older [16 checks](../SAQGChecks.lean) are outside this count.
 - Lake's `allowNonModules` setting declares the use of legacy Lean files with module-system dependencies. It avoids repeated import-format warnings without changing any proof statements. Style diagnostics can still appear.
 

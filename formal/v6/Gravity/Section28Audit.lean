@@ -1,0 +1,109 @@
+import Gravity.CollisionRectangle
+import Gravity.CollisionMatter
+import Gravity.CollisionNormalGeometry
+import Gravity.CollisionAction
+import Gravity.CollisionCurvatureVariation
+import Gravity.CollisionScalarCurvature
+import Gravity.CollisionChecks
+import Gravity.CollisionFieldEvolution
+import Gravity.CollisionBeaconBounds
+import Gravity.CollisionFocusedBounds
+import Gravity.CollisionExperiment
+import Gravity.CollisionWave
+import Gravity.CollisionTrajectory
+import Gravity.CollisionLateReadout
+
+#print axioms SAQG.Sections.Gravity.Collision.actual_rectangle_mixed_ftc
+#print axioms SAQG.Sections.Gravity.Collision.actual_charge_memory_with_potential
+#print axioms SAQG.Sections.Gravity.Collision.actual_integrated_charge_memory
+#print axioms SAQG.Sections.Gravity.Collision.actual_positive_affine_beacon_log
+#print axioms SAQG.Sections.Gravity.Collision.actual_finite_beacon_area_bulk
+#print axioms SAQG.Sections.Gravity.Collision.actual_shared_determinant_hilbert_stress
+#print axioms SAQG.Sections.Gravity.Collision.shared_mixed_nonnegative_and_support
+#print axioms SAQG.Sections.Gravity.Collision.split_ribbons_zero_mixed
+#print axioms SAQG.Sections.Gravity.Collision.loaded_axes_constraints_and_jacobian
+#print axioms SAQG.Sections.Gravity.Collision.actual_orbit_metric_inverse
+#print axioms SAQG.Sections.Gravity.Collision.actual_orbit_metric_derivative
+#print axioms SAQG.Sections.Gravity.Collision.actual_normal_christoffel
+#print axioms SAQG.Sections.Gravity.Collision.actual_axial_null_is_one_family
+#print axioms SAQG.Sections.Gravity.Collision.actual_calibrated_null_rate
+#print axioms SAQG.Sections.Gravity.Collision.actual_affine_geodesic_normalization
+#print axioms SAQG.Sections.Gravity.Collision.actual_warped_axial_ricci
+#print axioms SAQG.Sections.Gravity.Collision.actual_null_hilbert_focusing
+#print axioms SAQG.Sections.Gravity.Collision.actual_null_wake_readout
+#print axioms SAQG.Sections.Gravity.Collision.actual_smoothed_corner_turn
+#print axioms SAQG.Sections.Gravity.Collision.actual_boost_area_charge_derivative
+#print axioms SAQG.Sections.Gravity.Collision.actual_einstein_focus_with_clock
+#print axioms SAQG.Sections.Gravity.Collision.actual_kinetic_potential_metric_variation
+#print axioms SAQG.Sections.Gravity.Collision.actual_local_area_variation
+#print axioms SAQG.Sections.Gravity.Collision.actual_orbit_transfer_derivative
+#print axioms SAQG.Sections.Gravity.Collision.actual_null_curvature_density_divergence
+#print axioms SAQG.Sections.Gravity.Collision.actual_reduced_mixed_metric_equations
+#print axioms SAQG.Sections.Gravity.Collision.actual_einstein_screen_reduced_density
+#print axioms SAQG.Sections.Gravity.Collision.actual_held_sector_box_product
+#print axioms SAQG.Sections.Gravity.Collision.actual_live_curvature_load_term
+#print axioms SAQG.Sections.Gravity.Collision.actual_ungauged_metric_determinant
+#print axioms SAQG.Sections.Gravity.Collision.actual_ungauged_curvature_numerator
+#print axioms SAQG.Sections.Gravity.Collision.actual_ungauged_curvature_density
+#print axioms SAQG.Sections.Gravity.Collision.actual_curvature_inverse_metric_direction
+#print axioms SAQG.Sections.Gravity.Collision.actual_independent_inverse_metric_paths
+#print axioms SAQG.Sections.Gravity.Collision.independent_normal_variation_detects_all_components
+#print axioms SAQG.Sections.Gravity.Collision.actual_screen_area_ratio
+#print axioms SAQG.Sections.Gravity.Collision.actual_two_dimensional_single_curvature_component
+#print axioms SAQG.Sections.Gravity.Collision.actual_double_null_ricci
+#print axioms SAQG.Sections.Gravity.Collision.actual_double_null_scalar
+#print axioms SAQG.Sections.Gravity.Collision.actual_screen_axial_christoffel_derivative
+#print axioms SAQG.Sections.Gravity.Collision.actual_screen_ricci_retains_intrinsic_curvature
+#print axioms SAQG.Sections.Gravity.Collision.actual_warped_screen_scalar
+#print axioms SAQG.Sections.Gravity.Collision.actual_stationary_focus_linearization
+#print axioms SAQG.Sections.Gravity.Collision.actual_initially_parallel_first_kick
+#print axioms SAQG.Sections.Gravity.Collision.actual_quiet_reference_conditions
+#print axioms SAQG.Sections.Gravity.Collision.actual_reference_character_drops_out
+#print axioms SAQG.Sections.Gravity.Collision.actual_held_topological_curvature
+#print axioms SAQG.Sections.Gravity.Collision.actual_held_topological_no_bulk_change
+#print axioms SAQG.Sections.Gravity.Collision.actual_weyl_changes_matter_clock
+#print axioms SAQG.Sections.Gravity.Collision.actual_weyl_kinetic_shift
+#print axioms SAQG.Sections.Gravity.Collision.actual_normal_frame_curvature_twice_curl
+#print axioms SAQG.Sections.Gravity.Collision.actual_focus_does_not_fix_clock
+#print axioms SAQG.Sections.Gravity.Collision.actual_log_charge_wake_slope
+#print axioms SAQG.Sections.Gravity.Collision.actual_axial_null_coordinate_scale
+#print axioms SAQG.Sections.Gravity.Collision.actual_missing_null_variation_blind
+#print axioms SAQG.Sections.Gravity.Collision.actual_clock_primitive_derivative
+#print axioms SAQG.Sections.Gravity.Collision.actual_beacon_mixed_local
+#print axioms SAQG.Sections.Gravity.Collision.original_held_charge_jet
+#print axioms SAQG.Sections.Gravity.Collision.original_held_beacon_jet
+#print axioms SAQG.Sections.Gravity.Collision.actual_bulk_clock_bounds
+#print axioms SAQG.Sections.Gravity.Collision.actual_endpoint_clock_bounds
+#print axioms SAQG.Sections.Gravity.Collision.actual_endpoint_change_to_charge
+#print axioms SAQG.Sections.Gravity.Collision.actual_finite_clock_bounds
+#print axioms SAQG.Sections.Gravity.Collision.actual_einstein_beacon_strict
+#print axioms SAQG.Sections.Gravity.Collision.actual_focusing_weighted_ray_derivative
+#print axioms SAQG.Sections.Gravity.Collision.actual_parallel_affine_pencil_area_nonincreasing
+#print axioms SAQG.Sections.Gravity.Collision.actual_sampled_rectangle_past_area_bounds
+#print axioms SAQG.Sections.Gravity.Collision.actual_positive_clock_weight_extrema
+#print axioms SAQG.Sections.Gravity.Collision.actual_decreasing_weight_beacon_strict
+#print axioms SAQG.Sections.Gravity.Collision.actual_increasing_weight_beacon_strict
+#print axioms SAQG.Sections.Gravity.Collision.universal_charge_increment_forces_same_derivative
+#print axioms SAQG.Sections.Gravity.Collision.actual_linear_charge_late_constant
+#print axioms SAQG.Sections.Gravity.Collision.actual_split_field_zero_mixed
+#print axioms SAQG.Sections.Gravity.Collision.original_same_empty_weight_collision
+#print axioms SAQG.Sections.Gravity.Collision.actual_shared_genuine_overlap_positive
+#print axioms SAQG.Sections.Gravity.Collision.actual_shared_later_area_larger
+#print axioms SAQG.Sections.Gravity.Collision.actual_determinant_displacement_variation
+#print axioms SAQG.Sections.Gravity.Collision.actual_loaded_inverse_current
+#print axioms SAQG.Sections.Gravity.Collision.actual_loaded_null_current
+#print axioms SAQG.Sections.Gravity.Collision.actual_loaded_wave_equation
+#print axioms SAQG.Sections.Gravity.Collision.actual_loaded_wave_separation
+#print axioms SAQG.Sections.Gravity.Collision.actual_loaded_chart_determinant
+#print axioms SAQG.Sections.Gravity.Collision.actual_loaded_axial_displacement
+#print axioms SAQG.Sections.Gravity.Collision.actual_loaded_flux_point
+#print axioms SAQG.Sections.Gravity.Collision.actual_loaded_flux_change_variables
+#print axioms SAQG.Sections.Gravity.Collision.actual_rect_product_measure_readout
+#print axioms SAQG.Sections.Gravity.Collision.actual_clock_memory_loaded_trajectory_image
+#print axioms SAQG.Sections.Gravity.Collision.actual_einstein_finite_deficit_second_order
+#print axioms SAQG.Sections.Gravity.Collision.actual_late_memory_constant_vertical_extension
+#print axioms SAQG.Sections.Gravity.Collision.actual_loaded_trajectory_nested_profiles
+#print axioms SAQG.Sections.Gravity.Collision.actual_late_pulse_total
+#print axioms SAQG.Sections.Gravity.Collision.actual_original_collision_charge_coordinate_clock
+#print axioms SAQG.Sections.Gravity.Collision.actual_einstein_clock_primitive
+#print axioms SAQG.Sections.Gravity.Collision.original_einstein_finite_readout

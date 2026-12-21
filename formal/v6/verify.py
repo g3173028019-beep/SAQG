@@ -36,7 +36,7 @@ def sources():
         require(path not in names, 'Duplicate checksum entry: ' + path)
         names.add(path)
     pinned = {f for f in names if f.endswith('.lean') and not f.startswith('checks/')}
-    require(VARIANT in pinned and len(pinned) == 1446, 'Invalid source inventory')
+    require(VARIANT in pinned and len(pinned) == 1789, 'Invalid source inventory')
     print(f'Checked {len(names)} release files, including {len(pinned)} archived Lean sources.')
     return pinned
 
@@ -69,7 +69,9 @@ def audit(file, expected=None):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--hashes', action='store_true', help='only verify distributed bytes')
-    parser.add_argument('--six', action='store_true', help='build only the joint dependency chain and audit its six results')
+    modes = parser.add_mutually_exclusive_group()
+    modes.add_argument('--sections-25-31', action='store_true', help='build only the eight section entry points and audit their names')
+    modes.add_argument('--six', action='store_true', help='build only the joint dependency chain and audit its six results')
     args = parser.parse_args()
     files = sources()
     if args.hashes:
@@ -82,13 +84,35 @@ def main():
         rows = list(csv.reader(f, delimiter='\t'))[1:]
     full = {n: a for n, a, group in rows}
     six = {n: a for n, a, group in rows if group == 'JointSix'}
-    require(len(rows) == len(full) == 2980 and len(six) == 6, 'Unexpected named audit inventory')
+    require(len(rows) == len(full) == 4625 and len(six) == 6, 'Unexpected named audit inventory')
     os.environ.setdefault('LEAN_NUM_THREADS', '5')
-    run('lake', 'build', '+UnifiedSpectrum', '+UnifiedResponse', '+FullBridge', '+PartitionBridge', '+CalibrationChain')
+    if args.sections_25_31:
+        config = json.loads((CHECKS / 'reference.json').read_text(encoding='utf-8'))
+        targets = config['sections_25_to_31']['entries']
+        require(len(set(targets)) == 8, 'Expected eight audit roots')
+        run('lake', 'build', *('+' + n for n in targets))
+    else:
+        run('lake', 'build', '+UnifiedSpectrum', '+UnifiedResponse', '+FullBridge', '+PartitionBridge', '+CalibrationChain')
     for pkg in deps:
         path = ROOT / '.lake/packages' / pkg['name']
         actual = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=path, text=True).strip()
         require(actual == pkg['rev'], 'Dependency revision differs for ' + pkg['name'])
+    if args.sections_25_31:
+        with (CHECKS / 'SectionNames.tsv').open(encoding='utf-8') as f:
+            names = list(csv.reader(f, delimiter='\t'))[1:]
+        expected = {n: full[n] for n, _, _, _ in names}
+        require(len(names) == len(expected) == 1757 and sum(bool(t[2]) for t in names) == 638,
+                'Section name inventory mismatch')
+        with (CHECKS / 'SectionModules.tsv').open(encoding='utf-8') as f:
+            subset = list(csv.reader(f, delimiter='\t'))[1:]
+        require(len(subset) == 519 and sum(t[2] == 'new' for t in subset) == 343,
+                'Section source inventory mismatch')
+        missing = [n for n, _, _ in subset if n not in files or not
+                   (ROOT / '.lake/build/lib/lean' / (n[:-5] + '.olean')).is_file()]
+        require(not missing, f'Unbuilt section files: {missing[:12]}')
+        audit('checks/Sections25to31.lean', expected)
+        print('Sections 25–31: build and named audit passed.')
+        return
     audit('checks/JointSix.lean', six)
     if args.six:
         return

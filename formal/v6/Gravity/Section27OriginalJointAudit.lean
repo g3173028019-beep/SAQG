@@ -1,0 +1,38 @@
+import Gravity.Section27ActualRigidPulseObstruction
+import Gravity.Section27ActualQuietWeakContrast
+import Gravity.Section27ActualPulseSlope
+import Gravity.Section27PulseConservation
+
+/-! Joint kernel audit for original §27, source pin 45f0de4. -/
+namespace SAQG.Full.Gravity.ProductScreen
+#print axioms actual_axial_material_first_variation
+#print axioms actual_axial_height_force_zero
+#print axioms physical_deficit_from_measured_fixed_material
+#print axioms physical_total_copy_count
+#print axioms critical_unit_and_four_subcritical_caps
+#print axioms original_double_rectangle_is_sphere
+#print axioms original_rectangle_edge_and_vertex_angles
+#print axioms actual_core_gaussian_density
+#print axioms actual_core_radial_deficit
+#print axioms actual_core_cone_overlap_metric
+#print axioms actual_concrete_cap_cartesian_smooth
+#print axioms actual_broad_core_curvature
+#print axioms original_four_core_material_curvature_balance
+#print axioms actual_full_specimen_curvature_measure_mass
+#print axioms actual_quiet_conformal_open_readback_at_every_point
+#print axioms actual_quiet_conformal_unit_conductivity
+#print axioms actual_closed_screen_split
+#print axioms actual_original_focusing
+#print axioms original_actual_pulse_covariantly_conserved
+#print axioms original_actual_general_same_screen_joint_pde
+#print axioms actual_physical_poisson_is_original_cartesian
+#print axioms AreaODE.original_actual_prescribed_closed_pulse_local_area
+#print axioms original_actual_prescribed_pulse_same_screen_full_tensor
+#print axioms original_actual_closed_screen_forces_quiet_mean
+#print axioms original_actual_rigid_screen_no_positive_total_source
+#print axioms original_actual_quiet_classical_unique_mod_axial_shift
+#print axioms original_actual_physical_pulse_axial_gauge
+#print axioms original_actual_developed_pulse_slope_memory
+#print axioms original_actual_post_pulse_slope_unchanged
+#print axioms original_absolute_focusing
+end SAQG.Full.Gravity.ProductScreen

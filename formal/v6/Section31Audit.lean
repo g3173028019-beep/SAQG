@@ -1,0 +1,155 @@
+import Dynamics.Section31MatterCurvature
+import Dynamics.Section31ActualSpectralSum
+import Dynamics.Section31ActualFirstWindow
+import Dynamics.Section31ActualFirstLip
+import Dynamics.Section31PhysicalAbelCoordinate
+import Dynamics.Section31PhysicalOrdering
+import Dynamics.Section31OriginalShapeAverage
+import Dynamics.Section31OriginalShape
+import Dynamics.Section31ShapeReadout
+import Dynamics.Section31ActualLeadingShape
+import Dynamics.Section31SecularInterlacing
+import Dynamics.Section31SecularPositiveSeries
+import Dynamics.Section31SecularPhysicalConvergence
+import Dynamics.Section31ReciprocalBridge
+import Dynamics.Section31GaussPulse
+import Dynamics.Section31LoadReadback
+import Dynamics.Section31AbelPulse
+import Dynamics.Section31ScannedPairResponse
+import Dynamics.Section31ActualTwoLevel
+import Dynamics.Section31TwoLevelPredictions
+import Dynamics.Section31BareRightScan
+import Dynamics.Section31PulseReadout
+import Dynamics.Section31PulseFrequency
+import Dynamics.Section31ActualSettledMass
+import Dynamics.Section31SettledMass
+import Dynamics.Section31SettledSpecimen
+import Dynamics.Section31FiniteReadback
+import Dynamics.Section31ActualSettledLoad
+import Dynamics.Section31ComplianceWindowKernel
+import Dynamics.Section31StationRectangle
+import Dynamics.Section31StationMeasuredPair
+import Dynamics.Section31StationPairIntegral
+import Dynamics.Section31StationFTC
+import Dynamics.Section31StationPoleTrace
+import Dynamics.Section31ActualStationCompliance
+import Dynamics.Section31StationCertificate
+
+/-! Original §31 joint audit. All verified lanes share one active project. -/
+
+#print axioms SAQG.Full.Dynamics.Section31.actual_compliance_dark_poles_bright_in_window
+#print axioms SAQG.Full.Dynamics.Section31.actual_compliance_one_station_bound
+#print axioms SAQG.Full.Dynamics.Section31.actual_first_chart_data
+#print axioms SAQG.Full.Dynamics.Section31.actual_first_comparison_window_nonempty
+#print axioms SAQG.Full.Dynamics.Section31.actual_first_ratio_is_exact_mass_coordinate
+#print axioms SAQG.Full.Dynamics.Section31.actual_first_window_second_derivative_contrast
+#print axioms SAQG.Full.Dynamics.Section31.actual_first_window_shape_jet
+#print axioms SAQG.Full.Dynamics.Section31.actual_four_station_compliance_cut_zero
+#print axioms SAQG.Full.Dynamics.Section31.actual_held_pair_scan_derivatives
+#print axioms SAQG.Full.Dynamics.Section31.actual_mass_tail_to_pulse_average
+#print axioms SAQG.Full.Dynamics.Section31.actual_matter_slope_strictly_falls
+#print axioms SAQG.Full.Dynamics.Section31.actual_matter_spectral_sum_interior
+#print axioms SAQG.Full.Dynamics.Section31.actual_matter_spectral_sum_right
+#print axioms SAQG.Full.Dynamics.Section31.actual_pair_first_window_lip_profile
+#print axioms SAQG.Full.Dynamics.Section31.actual_pair_measured_pulse_formula
+#print axioms SAQG.Full.Dynamics.Section31.actual_quadratic_load_second_harmonic
+#print axioms SAQG.Full.Dynamics.Section31.actual_rank_one_matter_curvature
+#print axioms SAQG.Full.Dynamics.Section31.actual_rectangle_normalized_strict_excess
+#print axioms SAQG.Full.Dynamics.Section31.actual_same_specimen_unpulsed_readouts
+#print axioms SAQG.Full.Dynamics.Section31.actual_secant_triangular_continuous_endpoints
+#print axioms SAQG.Full.Dynamics.Section31.actual_second_secant_triangular_integral
+#print axioms SAQG.Full.Dynamics.Section31.actual_settled_load_strict_excess
+#print axioms SAQG.Full.Dynamics.Section31.actual_settled_mass_pair_profile
+#print axioms SAQG.Full.Dynamics.Section31.actual_settled_same_body_mass_comparison
+#print axioms SAQG.Full.Dynamics.Section31.actual_station_compliance_full_integrable
+#print axioms SAQG.Full.Dynamics.Section31.actual_station_compliance_profile_dark
+#print axioms SAQG.Full.Dynamics.Section31.actual_station_compliance_profile_integrable
+#print axioms SAQG.Full.Dynamics.Section31.actual_station_difference_localizes_rectangle
+#print axioms SAQG.Full.Dynamics.Section31.actual_two_band_normalized_pulse_shape
+#print axioms SAQG.Full.Dynamics.Section31.actual_two_level_entire_probe_window
+#print axioms SAQG.Full.Dynamics.Section31.actual_two_level_equal_dressed_weights
+#print axioms SAQG.Full.Dynamics.Section31.actual_two_level_exact_normalized_curvature
+#print axioms SAQG.Full.Dynamics.Section31.actual_two_level_exact_normalized_pulse
+#print axioms SAQG.Full.Dynamics.Section31.actual_two_level_right_curvature_value
+#print axioms SAQG.Full.Dynamics.Section31.actual_unpulsed_pair_pole_beta_ratio
+#print axioms SAQG.Full.Dynamics.Section31.actual_unpulsed_two_band_ratio_strict
+#print axioms SAQG.Full.Dynamics.Section31.bare_chart_matter_hasDerivWithinAt
+#print axioms SAQG.Full.Dynamics.Section31.bare_two_level_window_persists
+#print axioms SAQG.Full.Dynamics.Section31.bright_pole_holder_curvature
+#print axioms SAQG.Full.Dynamics.Section31.bright_pole_strict_mass_derivatives
+#print axioms SAQG.Full.Dynamics.Section31.calibrated_band_offset_and_gain
+#print axioms SAQG.Full.Dynamics.Section31.causal_reference_elastic_transfer
+#print axioms SAQG.Full.Dynamics.Section31.causal_reference_upper_halfplane_no_poles
+#print axioms SAQG.Full.Dynamics.Section31.displacement_imaginary_part_does_not_isolate_absorption
+#print axioms SAQG.Full.Dynamics.Section31.entire_actual_lowest_below_first_secular_zero
+#print axioms SAQG.Full.Dynamics.Section31.equal_two_level_pulse_exact_bracket
+#print axioms SAQG.Full.Dynamics.Section31.first_window_literal_four_edges
+#print axioms SAQG.Full.Dynamics.Section31.isolated_absorption_ignores_real_support
+#print axioms SAQG.Full.Dynamics.Section31.literal_compliance_edge_primitive
+#print axioms SAQG.Full.Dynamics.Section31.load_chart_hasDerivAt
+#print axioms SAQG.Full.Dynamics.Section31.matterVelocity_hasDerivAt
+#print axioms SAQG.Full.Dynamics.Section31.matter_velocity_weight_integrable
+#print axioms SAQG.Full.Dynamics.Section31.measured_bridge_null
+#print axioms SAQG.Full.Dynamics.Section31.measured_bridge_reciprocity
+#print axioms SAQG.Full.Dynamics.Section31.measured_two_reaction_nulls
+#print axioms SAQG.Full.Dynamics.Section31.null_graph_gauss_exact
+#print axioms SAQG.Full.Dynamics.Section31.null_graph_gauss_odd_overlap_limit
+#print axioms SAQG.Full.Dynamics.Section31.null_graph_metric_inverse
+#print axioms SAQG.Full.Dynamics.Section31.null_graph_normal_and_two_tangents
+#print axioms SAQG.Full.Dynamics.Section31.one_station_work_cancels_from_measured_rectangle
+#print axioms SAQG.Full.Dynamics.Section31.original_actual_three_settled_load_secants
+#print axioms SAQG.Full.Dynamics.Section31.original_bare_pair_pulse_is_settled_mass_weight
+#print axioms SAQG.Full.Dynamics.Section31.original_bare_secular_interlacing
+#print axioms SAQG.Full.Dynamics.Section31.original_beta_average_strict
+#print axioms SAQG.Full.Dynamics.Section31.original_centred_higher_geometric
+#print axioms SAQG.Full.Dynamics.Section31.original_centred_inverse_positive_geometric
+#print axioms SAQG.Full.Dynamics.Section31.original_compliance_pole_bare_right_scan_derivatives
+#print axioms SAQG.Full.Dynamics.Section31.original_first_chart_mass_lifts
+#print axioms SAQG.Full.Dynamics.Section31.original_first_numerator_continuous
+#print axioms SAQG.Full.Dynamics.Section31.original_first_numerator_strict
+#print axioms SAQG.Full.Dynamics.Section31.original_first_ratio_is_inverse_elasticity
+#print axioms SAQG.Full.Dynamics.Section31.original_first_window_three_strict_cuts
+#print axioms SAQG.Full.Dynamics.Section31.original_four_station_compliance_cut_zero
+#print axioms SAQG.Full.Dynamics.Section31.original_four_station_cut_pair_integral
+#print axioms SAQG.Full.Dynamics.Section31.original_four_station_cut_pole_integral
+#print axioms SAQG.Full.Dynamics.Section31.original_inverse_load_positive_residue
+#print axioms SAQG.Full.Dynamics.Section31.original_mass_pulse_strict_frequency_on_same_body
+#print axioms SAQG.Full.Dynamics.Section31.original_nested_inverse_converges_in_full_first_window
+#print axioms SAQG.Full.Dynamics.Section31.original_odd_measured_line_forcing
+#print axioms SAQG.Full.Dynamics.Section31.original_pair_bare_right_scan_derivatives
+#print axioms SAQG.Full.Dynamics.Section31.original_pair_cut_in_squared_mass_coordinate
+#print axioms SAQG.Full.Dynamics.Section31.original_pole_cut_identity
+#print axioms SAQG.Full.Dynamics.Section31.original_pole_cut_in_squared_mass_coordinate
+#print axioms SAQG.Full.Dynamics.Section31.original_same_body_interior_pulse_choices
+#print axioms SAQG.Full.Dynamics.Section31.original_same_gain_band_ratio
+#print axioms SAQG.Full.Dynamics.Section31.original_station_all_pairs_sampling_at_load
+#print axioms SAQG.Full.Dynamics.Section31.original_station_chart_curvature_matches_spectrum
+#print axioms SAQG.Full.Dynamics.Section31.original_station_double_primitive
+#print axioms SAQG.Full.Dynamics.Section31.original_station_full_preparation_is_per_load_integral
+#print axioms SAQG.Full.Dynamics.Section31.original_station_only_lowest_pair_density
+#print axioms SAQG.Full.Dynamics.Section31.original_station_optical_pair_as_chart_weight
+#print axioms SAQG.Full.Dynamics.Section31.original_station_optical_pair_coefficient
+#print axioms SAQG.Full.Dynamics.Section31.original_station_per_load_aemeasurable
+#print axioms SAQG.Full.Dynamics.Section31.original_station_pole_coefficient_strict
+#print axioms SAQG.Full.Dynamics.Section31.original_station_pole_derivatives
+#print axioms SAQG.Full.Dynamics.Section31.original_station_pole_weighted_integrand
+#print axioms SAQG.Full.Dynamics.Section31.original_three_station_cuts_same_measured_rectangle
+#print axioms SAQG.Full.Dynamics.Section31.original_two_level_bare_actual_pulse_and_012
+#print axioms SAQG.Full.Dynamics.Section31.original_two_level_pulse_and_finite_settled_realizable
+#print axioms SAQG.Full.Dynamics.Section31.pair_held_window_first_derivative
+#print axioms SAQG.Full.Dynamics.Section31.pair_held_window_second_derivative
+#print axioms SAQG.Full.Dynamics.Section31.pair_window_difference_of_primitives_is_literal
+#print axioms SAQG.Full.Dynamics.Section31.physical_first_profile_strictAnti
+#print axioms SAQG.Full.Dynamics.Section31.physical_first_window_width_bounds
+#print axioms SAQG.Full.Dynamics.Section31.physical_two_distinct_visible_base
+#print axioms SAQG.Full.Dynamics.Section31.physical_two_level_first_pulse_ratio
+#print axioms SAQG.Full.Dynamics.Section31.pulse_average_affine
+#print axioms SAQG.Full.Dynamics.Section31.pulse_average_reflected_square
+#print axioms SAQG.Full.Dynamics.Section31.pulse_average_strict_mono_open
+#print axioms SAQG.Full.Dynamics.Section31.pulse_average_strict_unit_band
+#print axioms SAQG.Full.Dynamics.Section31.scalar_transfer_cancels_from_odd_readbacks
+#print axioms SAQG.Full.Dynamics.Section31.second_load_response_exact_normalization
+#print axioms SAQG.Full.Dynamics.Section31.separated_packet_graph_odd_term_zero
+#print axioms SAQG.Full.Dynamics.Section31.settled_mass_bracket_is_positive_velocity_average
+#print axioms SAQG.Full.Dynamics.Section31.settled_pair_mass_contrast_strict_unit
+#print axioms SAQG.Full.Dynamics.Section31.triangular_strict_positive

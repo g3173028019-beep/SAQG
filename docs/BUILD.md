@@ -32,6 +32,6 @@ The script runs three passes with shell escape disabled and writes the results u
 
 ## Check the formal statements
 
-The [Lean guide](../formal/README.md) covers the full project and earlier companion. In the [V6 directory](../formal/v6/), run `python3 verify.py --hashes` for the local distribution, `python3 verify.py --six` for the joint chain or `python3 verify.py` for the complete check. The project has its own [checksum manifest](../formal/v6/SHA256SUMS).
+The [Lean guide](../formal/README.md) covers the full project and earlier companion. In the [V6 directory](../formal/v6/), run `python3 verify.py --hashes` for the local distribution, `python3 verify.py --six` for the joint chain, `python3 verify.py --sections-25-31` for the [eight incremental entry points](../formal/v6/checks/SECTIONS-25-31.md) or `python3 verify.py` for the complete check. The project has its own [checksum manifest](../formal/v6/SHA256SUMS).
 
 [Review questions](REVIEW.md) · [Provenance](PROVENANCE.md)
