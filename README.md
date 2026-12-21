@@ -15,7 +15,7 @@
 
 **22 December update** · [Technical paper correction, §17](docs/ERRATUM-17.md) · [Lean 4.37.1 project](formal/v6/) · [Six joint results](formal/v6/checks/JointSix.txt)
 
-The correction restores a missing factor in the intermediate inverse on page 67. Equation (17.3) and the ordering of the responses are unchanged. The formal project records the axiom dependencies of 6,969 named declarations, including prerequisites. The six joint results relate a common calibration to spectral response and a conditional geometric limit.
+The correction restores a missing factor in the intermediate inverse on page 67. Equation (17.3) and the ordering of the responses are unchanged. The formal project records the axiom dependencies of 7,692 named declarations, including prerequisites. The six joint results relate a common calibration to spectral response and a conditional geometric limit.
 
 Can the quantum motion of two ends sharing an area determine the strength of gravity? At a junction the overlap generates a change of shape. An occupied ribbon carries energy between junctions. The proposed dynamics relates its tension to the response of a moving support and to the focusing of light.
 
@@ -25,9 +25,9 @@ Can the quantum motion of two ends sharing an area determine the strength of gra
 | **02** | [**The dynamics of shared area**](papers/theory/) <br> Quantum matter, four-dimensional gravity and the limits of the nonlinear response | [124 pages](papers/theory/manuscript.pdf) | [TeX](papers/theory/main.tex) |
 | **03** | [**What radiation can carry away**](papers/return/) <br> Information and recoil · unchanged fifth-edition companion | [34 pages](papers/return/manuscript.pdf) | [TeX](papers/return/main.tex) |
 
-**[Unified Lean index · 6,969 declarations](formal/v6/checks/Verified.tsv)** · [Project and proof guide](formal/v6/)
+**[Unified Lean index · 7,692 declarations](formal/v6/checks/Verified.tsv)** · [Project and proof guide](formal/v6/)
 
-The current project contains 2,368 Lean source files. The 22 December extension includes the local §8 variation proofs and the §33 high-energy scattering test. Section 9 remains unchanged. The paper release preserves an earlier snapshot.
+[Sections 2–36](formal/v6/checks/SECTIONS.md) now all have Lean entries in the 2,896-source collection. [Section 9](formal/v6/checks/SECTION-09.md) includes the conditional finite lift and a calculation showing why a fixed radial extension fails. Establishing a common physical reference history remains open. The current index collects existing audit records. The paper release preserves an earlier snapshot.
 
 ## Follow one physical state
 

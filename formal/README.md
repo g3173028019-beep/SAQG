@@ -1,14 +1,20 @@
 # Lean checks for shared-area gravity
 
-[Sixth-edition project](v6/) · [Six joint results](v6/checks/JointSix.txt) · [6,969 named checks](v6/checks/Verified.tsv) · [Page 67 correction](../docs/ERRATUM-17.md)
+[Sixth-edition project](v6/) · [Six joint results](v6/checks/JointSix.txt) · [7,692 named checks](v6/checks/Verified.tsv) · [Page 67 correction](../docs/ERRATUM-17.md)
 
 The [V6 project](v6/) pins Lean 4.37.1 and its dependencies. Its README explains how to rebuild the sources and compare axiom sets. The [build report](v6/checks/BUILD.md) distinguishes compiled modules, imported prerequisites and named checks.
+
+## Section map and the reference ring
+
+[Sections 2–36](v6/checks/SECTIONS.md) · [Section 9 results and open proof](v6/checks/SECTION-09.md) · [Section 9 declarations](v6/checks/Section09Names.tsv)
+
+The 2,896-source project now indexes 7,692 distinct declarations with recorded axiom reports. The §9 update includes the common chart construction, the finite smooth lift under its reference hypotheses and the radial projection test. The source merge uses saved verification records. A fresh combined build has not been run.
 
 ## Sections 2–8, 10–12 and 32–36
 
 [Scope and entry points](v6/checks/DEC22.md) · [Names by group](v6/checks/Dec22Names.tsv) · [Module index](v6/checks/Dec22Modules.tsv)
 
-Run `python3 verify.py --dec22` from `formal/v6` to select the 29 targeted entry points and check 3,099 names. The update adds 2,344 names to the previous 4,625. It includes the local §8 variation and bracket proofs. The §9 snapshots are excluded.
+Run `python3 verify.py --dec22` from `formal/v6` to select the 29 targeted entry points and check 3,099 names. The update adds 2,344 names to the previous 4,625. It includes the local §8 variation and bracket proofs. The separate §9 update has its own replay entry.
 
 ## Sections 25–31
 

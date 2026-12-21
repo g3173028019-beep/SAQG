@@ -1,0 +1,6 @@
+'SAQG.Sections.Gravity.MaterialGramConnection.Spatial9.actual_cloud_visiting_basis_matches_local_ring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SAQG.Sections.Gravity.MaterialGramConnection.Spatial9.original_same_joint_cloud_controlled_ring_strictness_and_curl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -10,6 +10,12 @@ The papers are theoretical working drafts. Their derivations, physical assumptio
 
 ## Edition history
 
+### Section 9 · 22 December 2026
+
+[Results and remaining proof](../formal/v6/checks/SECTION-09.md) · [Source inventory](../formal/v6/checks/Section09Modules.tsv) · [Previous revision](https://github.com/g3173028019-beep/SAQG/tree/6b3ede3ffbf5e8b6f8c2a96e8b262662c58c9248/formal/v6)
+
+This merge uses the registered atlas and CK sources from the 02:19 handoff and 03:11 increment, followed by local proofs and the reference-witness calculation. It retains the explicit local matrix instance names of the §9 checkout in the two shared first-jet files. Only these instance names changed in those files. The paper text and the earlier replay records are unchanged. No new combined verification was performed.
+
 ### Lean extension for §§2–8, 10–12 and 32–36 · 22 December 2026
 
 [Targeted audit](../formal/v6/checks/DEC22.md) · [Input hashes](../formal/v6/checks/reference.json) · [Previous checkout](https://github.com/g3173028019-beep/SAQG/tree/0533c473b914d4fd0d28c8da97caa0273bb98359/formal/v6)

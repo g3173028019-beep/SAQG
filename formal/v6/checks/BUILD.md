@@ -1,12 +1,18 @@
 # Build and audit record · 21 December 2026
 
+## 22 December · Section 9 source integration
+
+[Statement guide](SECTION-09.md) · [Named reports](Section09Names.tsv) · [Module inventory](Section09Modules.tsv)
+
+The release adds the saved §9 results and three import roots. Its merged index lists 7,692 names. The new replay entry collects 752 public names from individual module logs. The index was assembled without a new combined Lean run.
+
 ## 22 December · Targeted verification
 
 [Sections 2–8, 10–12 and 32–36](DEC22.md) · [Names](Dec22Names.tsv) · [Source inventory](Dec22Modules.tsv)
 
 Lean 4.37.1 checked 579 added modules against the existing dependencies and replayed 3,099 named declarations in one environment. Of these, 2,344 were new to the index. Section 9 remained outside the update. The command was `python3 verify.py --dec22`. The previous and current imports were also loaded together to check namespace compatibility. This was an incremental verification.
 
-Across the combined 6,969-name inventory, 6,951 entries report all three standard axioms, 13 report none, three report only `propext`, one reports only `Quot.sound` and one reports `Quot.sound` and `propext`. The individual reports are in [Verified.tsv](Verified.tsv).
+Across that 6,969-name inventory, 6,951 entries report all three standard axioms, 13 report none, three report only `propext`, one reports only `Quot.sound` and one reports `Quot.sound` and `propext`. The individual reports are in [Verified.tsv](Verified.tsv).
 
 ## Previous incremental build of §§25–31
 

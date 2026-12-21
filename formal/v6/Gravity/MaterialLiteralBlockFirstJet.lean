@@ -11,8 +11,8 @@ open SAQG.Quantum.CompactReference
 open SAQG.Sections.Gravity.QuietAnalyticChart
 noncomputable section
 set_option maxHeartbeats 1100000
-local instance (priority := 2500) : NormedAddCommGroup M3 := Matrix.linftyOpNormedAddCommGroup
-local instance (priority := 2500) : NormedSpace ℝ M3 := Matrix.linftyOpNormedSpace
+local instance (priority := 2500) quietLaunchBlockNormedAdd : NormedAddCommGroup M3 := Matrix.linftyOpNormedAddCommGroup
+local instance (priority := 2500) quietLaunchBlockNormedSpace : NormedSpace ℝ M3 := Matrix.linftyOpNormedSpace
 
 private abbrev ReferenceBlockInput := ℝ×ℝ×ℝ×ℝ
 private def reference_compact_args (κ k : ℝ) (a : ReferenceBlockInput) : M3 :=

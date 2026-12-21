@@ -2,7 +2,7 @@
 
 [Project](../README.md) · [Names by source group](Dec22Names.tsv) · [Modules by source group](Dec22Modules.tsv) · [Lean audit](Dec22.lean) · [Merged declaration index](Verified.tsv)
 
-This update uses [the technical paper](../../../papers/theory/manuscript.pdf). Its section numbers and text in the ranges below agree with the source at [45f0de4](https://github.com/g3173028019-beep/SAQG/blob/45f0de419440aa86d08b2ddceabcf7a812ec4e9f/papers/theory/main.tex). The only manuscript change since that reference was in §17. Section 9 was excluded. The previously published work on that section remains unchanged.
+This update uses [the technical paper](../../../papers/theory/manuscript.pdf). Its section numbers and text in the ranges below agree with the source at [45f0de4](https://github.com/g3173028019-beep/SAQG/blob/45f0de419440aa86d08b2ddceabcf7a812ec4e9f/papers/theory/main.tex). The only manuscript change since that reference was in §17. Section 9 was excluded. See the subsequent [§9 integration](SECTION-09.md).
 
 ## Proof map
 

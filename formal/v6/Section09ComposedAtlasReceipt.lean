@@ -1,0 +1,20 @@
+import Gravity.Section09HamiltonFromActualWindow
+import Gravity.Section09HamiltonActualWindowDonors
+import Gravity.Section09HamiltonActualDonorGuardWindow
+import Gravity.Section09HamiltonLiteralRingReference
+import Gravity.Section09HamiltonPhysicalOutputCutoff
+
+/-! Joint receipt for the actual forward map, native donor family and
+Hamilton application. This receipt does not assert an analytic-reference
+existence theorem that its imports do not prove. -/
+open SAQG.Sections.Gravity.Hamilton09
+#print axioms original_actual_moving_window_donors
+#print axioms original_common_actual_donor_guard_window
+#print axioms original_actual_forward_tame_from_registered_compact_charts
+#print axioms original_actual_forward_readback_on_smaller_native_tube
+#print axioms ValidPackedDonor.original_direct_atlas_donor_rows_from_same_sites
+#print axioms original_direct_packed_physical_atlas_exterior_slope
+#print axioms original_actual_joint_tame_right_correction_from_native_window
+#print axioms original_same_sites_packed_Hamilton_finite_lift
+#print axioms original_section09_same_actual_atlas_finite_smooth_lift
+#print axioms original_section09_finite_smooth_lift_from_same_valid_window

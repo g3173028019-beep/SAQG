@@ -31,7 +31,7 @@
       "02-12": "6fc0d4a2ac2b34ba38230f84c28ab1ec51efe408847a890c0d00d598b9701c84",
       "32-36": "115ff4f7a29307d70d45e058b46da96693d751ab0fb3d590c9bc920a96ed29d1"
     },
-    "sections": "2\u20138, 10\u201312, 32\u201336",
+    "sections": "2–8, 10–12, 32–36",
     "entries": [
       "Atlas8Audit",
       "Bracket8Audit",
@@ -72,5 +72,24 @@
     "updated": [
       "Release.CanonicalSourceTails"
     ]
+  },
+  "section09": {
+    "entries": [
+      "Gravity.MaterialCKQuietXLaunchReturn",
+      "JointControl",
+      "WitnessReadback"
+    ],
+    "source_count": 712,
+    "new": 528,
+    "shared_local_instance_names": [
+      "Gravity.MaterialLiteralBlockFirstJet",
+      "Gravity.MaterialLiteralPhaseFirstJet"
+    ],
+    "named": 752,
+    "new_names": 723,
+    "baseline_commit": "6b3ede3ffbf5e8b6f8c2a96e8b262662c58c9248",
+    "prior_import_pins": 595,
+    "reported_from": "individual module logs",
+    "merged_build_replayed": false
   }
 }

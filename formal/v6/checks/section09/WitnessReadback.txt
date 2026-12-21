@@ -1,0 +1,21 @@
+'SAQG.Sections.Gravity.MaterialGramConnection.Quiet9.ReferenceVisit.actual_first_column' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SAQG.Sections.Gravity.MaterialGramConnection.Quiet9.ReferenceVisit.radial_symbol_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SAQG.Sections.Gravity.MaterialGramConnection.Quiet9.ReferenceVisit.radial_defect_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SAQG.Sections.Gravity.MaterialGramConnection.Quiet9.ReferenceVisit.radial_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SAQG.Sections.Gravity.MaterialGramConnection.Quiet9.ReferenceVisit.radial_meridian_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SAQG.Sections.Gravity.MaterialGramConnection.Quiet9.ReferenceVisit.no_radial_normal_germ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SAQG.Sections.Gravity.MaterialGramConnection.Quiet9.ReferenceVisit.no_radial_fixed_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

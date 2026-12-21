@@ -1,0 +1,1 @@
+'SAQG.Sections.Gravity.MaterialExterior.joined_stage_trace' depends on axioms: [propext, Classical.choice, Quot.sound]

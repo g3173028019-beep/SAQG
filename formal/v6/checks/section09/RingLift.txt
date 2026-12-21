@@ -1,0 +1,1 @@
+'SAQG.Sections.Gravity.Hamilton09.lift_of_guarded_ring' depends on axioms: [propext, Classical.choice, Quot.sound]

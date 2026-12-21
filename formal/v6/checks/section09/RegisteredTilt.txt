@@ -1,0 +1,3 @@
+'SAQG.Sections.Gravity.MaterialExterior.chosen_registered_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -11,8 +11,8 @@ open SAQG.Quantum.CompactReference
 open SAQG.Sections.Gravity.QuietAnalyticChart
 noncomputable section
 set_option maxHeartbeats 1100000
-local instance (priority := 2500) phaseJetM3AddNorm : NormedAddCommGroup M3 := Matrix.linftyOpNormedAddCommGroup
-local instance (priority := 2500) phaseJetM3RealNorm : NormedSpace ℝ M3 := Matrix.linftyOpNormedSpace
+local instance (priority := 2500) quietLaunchPhaseNormedAdd : NormedAddCommGroup M3 := Matrix.linftyOpNormedAddCommGroup
+local instance (priority := 2500) quietLaunchPhaseNormedSpace : NormedSpace ℝ M3 := Matrix.linftyOpNormedSpace
 
 private abbrev ReferencePhaseInput := ℝ×ℝ×ℝ×ℝ×ℝ
 private def reference_phase_args (κ k : ℝ) (a : ReferencePhaseInput) : M3 :=

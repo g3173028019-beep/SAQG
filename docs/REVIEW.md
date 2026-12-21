@@ -4,6 +4,8 @@
 
 [Six joint Lean results](../formal/v6/checks/JointSix.txt) · [§17 correction](ERRATUM-17.md). In the joint statements, identify which hypotheses supply the reference charge, the registered area and the estimates for variations.
 
+For [§9](../formal/v6/checks/SECTION-09.md), trace the normal frame and the contracted connection through the derivatives used in the curl. Check whether the registered history supplies the same data as the projected frame used by the inverse.
+
 For [§§25–31](../formal/v6/checks/SECTIONS-25-31.md), compare which data are held fixed in the pulse and frequency experiments. In §29 distinguish the directional charge hypothesis from the resulting kinetic form. The [name index](../formal/v6/checks/SectionNames.tsv) lists the direct checks and their dependencies separately.
 
 For [the 22 December proofs](../formal/v6/checks/DEC22.md), check where the local §8 limit uses strict mesh regularity, and distinguish the §33 fixed-order elastic obstruction from an all-orders scattering claim.
